@@ -17,13 +17,15 @@ jobs:
     name: safe-production-smoke
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    env:
+      SMOKE_UA: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36'
     steps:
       - name: Site and static asset availability
         run: |
           set -euo pipefail
-          apex=$(curl -sS -o /dev/null -w '%{http_code}' --max-time 20 https://easyworktools.online/)
-          www=$(curl -sS -o /dev/null -w '%{http_code}' --max-time 20 https://www.easyworktools.online/)
-          asset=$(curl -sS -o /dev/null -w '%{http_code}' --max-time 20 https://easyworktools.online/assets/app.js)
+          apex=$(curl -sS -A "$SMOKE_UA" -H 'Accept: text/html,application/xhtml+xml' -o /dev/null -w '%{http_code}' --max-time 20 https://easyworktools.online/)
+          www=$(curl -sS -A "$SMOKE_UA" -H 'Accept: text/html,application/xhtml+xml' -o /dev/null -w '%{http_code}' --max-time 20 https://www.easyworktools.online/)
+          asset=$(curl -sS -A "$SMOKE_UA" -o /dev/null -w '%{http_code}' --max-time 20 https://easyworktools.online/assets/app.js)
           echo "apex=$apex www=$www asset=$asset"
           test "$apex" = "200"
           test "$www" = "200" -o "$www" = "301" -o "$www" = "302"
@@ -34,7 +36,7 @@ jobs:
           set -euo pipefail
           headers=$(mktemp)
           trap 'rm -f "$headers"' EXIT
-          status=$(curl -sS -D "$headers" -o /dev/null --max-time 20 \
+          status=$(curl -sS -A "$SMOKE_UA" -D "$headers" -o /dev/null --max-time 20 \
             -X OPTIONS \
             -H 'Origin: https://easyworktools.online' \
             -H 'Access-Control-Request-Method: POST' \
@@ -51,7 +53,7 @@ jobs:
       - name: Thumbnail API fail-closed probe (no upstream fetch)
         run: |
           set -euo pipefail
-          status=$(curl -sS -o /dev/null --max-time 20 \
+          status=$(curl -sS -A "$SMOKE_UA" -o /dev/null --max-time 20 \
             -w '%{http_code}' \
             https://easyworktools.online/api/thumbnail)
           echo "thumbnail_no_query=$status"
@@ -60,7 +62,7 @@ jobs:
       - name: Internal report path remains blocked
         run: |
           set -euo pipefail
-          status=$(curl -sS -o /dev/null --max-time 20 \
+          status=$(curl -sS -A "$SMOKE_UA" -o /dev/null --max-time 20 \
             -w '%{http_code}' \
             https://easyworktools.online/reports/security-remediation/)
           echo "reports_status=$status"
@@ -70,6 +72,6 @@ jobs:
         run: |
           set -euo pipefail
           expected=4435b02125b2b2c5daa6904b70ed69640a2c20750e180fcb9ebb9317266a0eea
-          actual=$(curl -sS --max-time 20 https://easyworktools.online/ads.txt | sha256sum | cut -d' ' -f1)
+          actual=$(curl -sS -A "$SMOKE_UA" --max-time 20 https://easyworktools.online/ads.txt | sha256sum | cut -d' ' -f1)
           echo "ads_sha256_match=$([ "$actual" = "$expected" ] && echo yes || echo no)"
           test "$actual" = "$expected"
