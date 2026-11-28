@@ -44,8 +44,8 @@ jobs:
             https://easyworktools.online/api/feedback)
           echo "feedback_preflight=$status"
           test "$status" = "204"
-          grep -qi '^access-control-allow-origin: https://easyworktools.online\r\?$' "$headers"
-          if grep -qi '^access-control-allow-origin: \*\r\?$' "$headers"; then
+          grep -qi '^access-control-allow-origin: https://easyworktools.online[[:space:]]*$' "$headers"
+          if grep -qi '^access-control-allow-origin: \*[[:space:]]*$' "$headers"; then
             echo 'wildcard CORS on feedback API' >&2
             exit 1
           fi
