@@ -23,6 +23,12 @@
   var submitting = false;
   var tsWidgetId = null;
   var tsSiteKey = '';
+  /* Turnstile tokens are valid for 300s and may be replaced by a background
+   * refresh. Keeping the callback token in memory avoids depending on the
+   * hidden input's class name and avoids a race where a retry clears it. */
+  var tsToken = '';
+  var tsTokenAt = 0;
+  var TOKEN_MAX_AGE_MS = 4 * 60 * 1000;
 
   var REQUEST_TYPES = ['Report a Tool Issue', 'Suggest a New Tool', 'Help'];
   var MAX_FIELD = 200;
@@ -49,6 +55,8 @@
   }
 
   function resetTurnstile() {
+    tsToken = '';
+    tsTokenAt = 0;
     if (tsWidgetId !== null && window.turnstile) {
       try { window.turnstile.reset(tsWidgetId); } catch (_) { /* widget already gone */ }
     }
@@ -58,6 +66,38 @@
     var endpoint = String(window.EWT_FEEDBACK_ENDPOINT || '').trim();
     tsSiteKey = String(window.EWT_TURNSTILE_SITE_KEY || '').trim();
     return endpoint;
+  }
+
+  /* Read the latest token without ever exposing it. The callback value is the
+   * primary source; getResponse() and the widget's hidden field are fallbacks
+   * for a callback that has not fired yet. The hidden field is selected by NAME
+   * because Turnstile adds name="cf-turnstile-response" without a class. */
+  function readTurnstileToken() {
+    var now = Date.now();
+    if (tsToken && now - tsTokenAt > TOKEN_MAX_AGE_MS) {
+      tsToken = '';
+      tsTokenAt = 0;
+    }
+    if (tsToken) return tsToken;
+
+    var fresh = '';
+    try {
+      if (tsWidgetId !== null && window.turnstile && typeof window.turnstile.getResponse === 'function') {
+        fresh = window.turnstile.getResponse(tsWidgetId) || '';
+      }
+    } catch (_) { /* widget not ready */ }
+
+    if (!fresh) {
+      var input = form.querySelector('input[name="cf-turnstile-response"]');
+      fresh = input ? String(input.value || '') : '';
+    }
+
+    fresh = String(fresh || '').trim();
+    if (fresh) {
+      tsToken = fresh;
+      tsTokenAt = now;
+    }
+    return fresh;
   }
 
   function startTurnstile() {
@@ -74,7 +114,19 @@
       tsWidgetId = window.turnstile.render(box, {
         sitekey: tsSiteKey,
         theme: 'auto',
-        appearance: 'always'
+        appearance: 'always',
+        callback: function (token) {
+          tsToken = typeof token === 'string' ? token.trim() : '';
+          tsTokenAt = tsToken ? Date.now() : 0;
+        },
+        'expired-callback': function () {
+          tsToken = '';
+          tsTokenAt = 0;
+        },
+        'error-callback': function () {
+          tsToken = '';
+          tsTokenAt = 0;
+        }
       });
     };
 
@@ -128,8 +180,7 @@
       details: details
     };
 
-    var tokenNode = form.querySelector('.cf-turnstile-response');
-    var turnstileToken = tokenNode ? String(tokenNode.value || '').trim() : '';
+    var turnstileToken = readTurnstileToken();
     if (tsSiteKey && !turnstileToken) {
       return { error: 'Please complete the security check above, then send your request again.' };
     }
@@ -174,6 +225,7 @@
 
     var checked = validate(new FormData(form));
     if (checked.error) {
+      if (/security check/.test(checked.error)) resetTurnstile();
       setStatus(checked.error, 'error');
       return;
     }

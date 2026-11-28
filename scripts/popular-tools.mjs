@@ -146,6 +146,28 @@ export function selectTools(tools, slug, byTitle) {
   return (groups.get(slug) || []).slice();
 }
 
+/* The Featured Tools showcase is NOT the 28-card All Tools sample. It takes
+ * exactly one curated pick from each category, using the same POPULAR_PICKS
+ * source of truth so the featured deck cannot drift into ten AI Write cards.
+ * Order follows the stable biggest-category-first pass used by selectTools. */
+export function selectFeaturedTools(tools, byTitle) {
+  const sizes = categorySizes(tools, byTitle);
+  const biggestFirst = [...sizes.entries()].sort((a, b) => b[1] - a[1]).map(e => e[0]);
+  const keys = new Set(tools.map(t => toolKey(t.url)));
+  const seen = new Set();
+  const chosen = [];
+
+  for (const cat of biggestFirst) {
+    const want = POPULAR_PICKS[cat];
+    if (!want || !keys.has(want) || seen.has(want)) continue;
+    const tool = tools.find(t => toolKey(t.url) === want && categoryOf(t, byTitle) === cat);
+    if (!tool) continue;
+    seen.add(want);
+    chosen.push(tool);
+  }
+  return chosen;
+}
+
 /* Payload for the data island: the per-tab selection ONLY.
  *
  * This used to carry a second copy of every reachable tool's title,
@@ -175,6 +197,18 @@ export function assertPopularTools(tools, byTitle) {
   }
   const picked = Object.values(POPULAR_PICKS);
   if (new Set(picked).size !== picked.length) bad.push('POPULAR_PICKS contains a duplicate tool');
+
+  const featured = selectFeaturedTools(tools, byTitle);
+  const featuredCats = featured.map(t => categoryOf(t, byTitle));
+  if (featured.length !== slugs.length) {
+    bad.push(`featured selection has ${featured.length} tools, expected one per ${slugs.length} categories`);
+  }
+  if (new Set(featuredCats).size !== featuredCats.length) {
+    bad.push('featured selection contains more than one tool from a category');
+  }
+  if (new Set(featured.map(t => toolKey(t.url))).size !== featured.length) {
+    bad.push('featured selection contains a duplicate tool');
+  }
 
   for (const tab of buildTabs()) {
     const got = selectTools(tools, tab.id, byTitle);
