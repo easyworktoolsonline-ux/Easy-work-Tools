@@ -165,6 +165,89 @@ test('feedback: missing or invalid Turnstile secret fails closed', async () => {
   }
 });
 
+test('feedback: a wrong Turnstile hostname fails closed without delivery', async () => {
+  resetFeedbackStateForTests();
+  let delivered = false;
+  const restore = useFetch(async (url) => {
+    const value = String(url);
+    if (value.includes('siteverify')) {
+      return jsonResponse({ success: true, hostname: 'www.easyworktools.online' });
+    }
+    if (value.includes('script.google.com')) {
+      delivered = true;
+      return jsonResponse({ result: 'success' });
+    }
+    throw new Error('unexpected fetch');
+  });
+  try {
+    const response = await onRequestPost({
+      request: feedbackRequest(validFeedback()),
+      env: ENV
+    });
+    assert.equal(response.status, 403);
+    assert.deepEqual(await response.json(), { ok: false, error: 'CAPTCHA_FAILED' });
+    assert.equal(delivered, false);
+  } finally {
+    restore();
+  }
+});
+
+test('feedback: siteverify failure fails closed without delivery', async () => {
+  resetFeedbackStateForTests();
+  let delivered = false;
+  const restore = useFetch(async (url) => {
+    const value = String(url);
+    if (value.includes('siteverify')) {
+      return jsonResponse({ success: false, 'error-codes': ['internal-error'] });
+    }
+    if (value.includes('script.google.com')) {
+      delivered = true;
+      return jsonResponse({ result: 'success' });
+    }
+    throw new Error('unexpected fetch');
+  });
+  try {
+    const response = await onRequestPost({
+      request: feedbackRequest(validFeedback()),
+      env: ENV
+    });
+    assert.equal(response.status, 403);
+    assert.deepEqual(await response.json(), { ok: false, error: 'CAPTCHA_FAILED' });
+    assert.equal(delivered, false);
+  } finally {
+    restore();
+  }
+});
+
+test('feedback: a verification timeout fails closed without delivery', async () => {
+  resetFeedbackStateForTests();
+  let delivered = false;
+  const restore = useFetch(async (url) => {
+    const value = String(url);
+    if (value.includes('siteverify')) {
+      const aborted = new Error('aborted');
+      aborted.name = 'AbortError';
+      throw aborted;
+    }
+    if (value.includes('script.google.com')) {
+      delivered = true;
+      return jsonResponse({ result: 'success' });
+    }
+    throw new Error('unexpected fetch');
+  });
+  try {
+    const response = await onRequestPost({
+      request: feedbackRequest(validFeedback()),
+      env: ENV
+    });
+    assert.equal(response.status, 403);
+    assert.deepEqual(await response.json(), { ok: false, error: 'CAPTCHA_FAILED' });
+    assert.equal(delivered, false);
+  } finally {
+    restore();
+  }
+});
+
 test('feedback: upstream error is mapped to a generic public code', async () => {
   resetFeedbackStateForTests();
   const restore = useFetch(async (url) => {

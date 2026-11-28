@@ -9,7 +9,7 @@ import {
   CATEGORY_WARNINGS,
 } from './category-sections.mjs';
 import { CATEGORIES, catSlug, CARD_SCRIM } from './categories.mjs';
-import { buildTabs, selectTools, buildIsland, assertPopularTools, slugByTitle, toolKey, ALL_TAB, CARD_SLOTS } from './popular-tools.mjs';
+import { buildTabs, selectTools, selectFeaturedTools, buildIsland, assertPopularTools, slugByTitle, toolKey, ALL_TAB, CARD_SLOTS } from './popular-tools.mjs';
 import { featuredToolIcon } from './featured-tool-icons.mjs';
 
 /* Per-category intro copy, used as the page's visible intro AND as its meta
@@ -871,9 +871,9 @@ const tabsSrc = `${prefix}assets/tool-tabs.js`;
    * Each pick has a purpose-drawn SVG selected by tool URL, not card position,
    * so changing the carousel order cannot give a tool the wrong glyph.
    *
-   * The nine tools are the same curated per-category picks the All Tools tab
-   * uses, read from popular-tools.mjs, so the two views cannot disagree about
-   * what "best" means.
+   * The deck holds exactly one curated pick per represented category, read
+   * from the same POPULAR_PICKS source of truth as the All Tools tab, so it
+   * cannot turn into a wall of AI Write cards.
    *
    * Each card is one <a> wrapping the whole surface: a single click target with
    * exactly one link, and no nested anchor. The "Open Tool" affordance is a
@@ -881,7 +881,7 @@ const tabsSrc = `${prefix}assets/tool-tabs.js`;
    * a screen reader announces the tool once, not twice.
    * ========================================================================== */
    function renderToolShowcase(tools, byTitle, iconSvg) {
-     const list = selectTools(tools, ALL_TAB, byTitle);
+     const list = selectFeaturedTools(tools, byTitle);
      const cards = list.map((t) => {
        const key = toolKey(t.url);
        const glyph = featuredToolIcon(key, iconSvg(t.iconKey || 'tool'));
