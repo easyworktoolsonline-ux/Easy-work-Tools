@@ -4,7 +4,7 @@ import { cleanAll, dirtyShell } from './clean-urls.mjs';
 import { ensureOgMetadata } from './og-metadata.mjs';
 import {
   validateCategories, toolCardAttrs, renderCarousel, renderFilter,
-  renderCategoryPageBody, renderCategorySchema, categoryBreadcrumbItems,
+  renderCategoryPageBody, renderCategorySchema,
   MARK_START, MARK_END, fillMarked,
   CATEGORY_WARNINGS,
 } from './category-sections.mjs';
@@ -377,7 +377,7 @@ function addHeaderActions(html) {
 
 /* Read an already-present BreadcrumbList instead of inventing a second label
    source. Several hand-written pages have schema labels that differ slightly
-   from their H1; the visible trail must repeat those exact schema labels. */
+   from their H1, so the JSON-LD labels are preserved exactly. */
 function existingBreadcrumbItems(html) {
   for (const script of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/gi)) {
     let data;
@@ -394,9 +394,9 @@ function existingBreadcrumbItems(html) {
   return null;
 }
 
-/* One item list drives both the existing JSON-LD and the new visible trail.
-   Keeping this as a pure function is what makes schema/visible label parity
-   testable and prevents a second breadcrumb system appearing in the build. */
+/* Build the BreadcrumbList JSON-LD from existing schema labels or, when a page
+   has none, from its heading/title. Visible breadcrumbs are intentionally
+   removed site-wide; the structured data is preserved. */
 function breadcrumbItemsForPage(html, relFile) {
   const norm = relFile.replace(/\\/g, '/');
   if (norm === 'index.html' || norm === '404.html' || norm.startsWith('categories/')) return null;
@@ -442,22 +442,11 @@ function injectBreadcrumbSchema(html, relFile, items = breadcrumbItemsForPage(ht
   return html.replace('</head>', () => tag + '</head>');
 }
 
-/* Accessible, static, root-relative breadcrumb markup. The marker lets builds
-   replace their own previous output, so repeated runs stay idempotent. */
-function injectVisibleBreadcrumb(html, items) {
-  if (!items || items.length < 2 || !/<main\b[^>]*>/i.test(html)) return html;
-  html = html.replace(/\s*<nav\b[^>]*data-ewt-breadcrumb="1"[\s\S]*?<\/nav>/gi, '\n');
-  const crumbs = items.map((item, i) => {
-    const label = escHtml(item.name);
-    const isCurrent = i === items.length - 1;
-    const part = isCurrent
-      ? '<span aria-current="page">' + label + '</span>'
-      : '<a href="' + escHtml(new URL(item.item).pathname || '/') + '">' + label + '</a>';
-    return (i ? '<span aria-hidden="true">/</span>' : '') + part;
-  }).join('');
-  const nav = '<nav class="breadcrumb" data-ewt-breadcrumb="1" aria-label="Breadcrumb">'
-    + '<div class="container">' + crumbs + '</div></nav>';
-  return html.replace(/(<main\b[^>]*>)/i, (_, open) => open + '\n' + nav + '\n');
+/* Site-wide visible breadcrumb removal. The same stripper runs on every HTML
+   file on every build, so older generated output cannot carry the nav forward.
+   BreadcrumbList JSON-LD is deliberately left alone. */
+function removeVisibleBreadcrumbs(html) {
+  return html.replace(/\s*<nav\b[^>]*data-ewt-breadcrumb="1"[\s\S]*?<\/nav>/gi, '\n');
 }
 
 function updateFooter(html, prefix, relFile) {
@@ -592,8 +581,7 @@ for (const c of CATEGORIES) {
   const pageHead = head;
 
   const foot = deepen(shellFoot).replace(/[^\n]*tool-filter\.js[^\n]*\n?/g, '');
-  let page = pageHead + '\n' + deepen(shellChrome) + body + '</main>' + foot;
-  page = injectVisibleBreadcrumb(page, categoryBreadcrumbItems(c, SITE_ORIGIN));
+  const page = pageHead + '\n' + deepen(shellChrome) + body + '</main>' + foot;
 
   const dir = path.join(root, 'categories', c.slug);
   await fs.mkdir(dir, { recursive: true });
@@ -625,7 +613,8 @@ for (const f of allHtml) {
   text = updateFooter(text, prefix, relFile);
   const breadcrumbItems = breadcrumbItemsForPage(text, relFile);
   text = injectBreadcrumbSchema(text, relFile, breadcrumbItems);
-  text = injectVisibleBreadcrumb(text, breadcrumbItems);
+  // Strip the generated nav on every run; schema above stays intact.
+  text = removeVisibleBreadcrumbs(text);
   text = text.replace(/<button class="search-close" type="button" onclick="closeSearch\(\)">Close(?:\s*\?)?<\/button>/gi, '<button class="search-close" type="button" onclick="closeSearch()">Close ✕</button>');
 
   // Remove previously generated data/app blocks so repeated builds stay clean.
@@ -1666,12 +1655,6 @@ function normaliseInternalLinks() {
     const before = readFileSync(file, 'utf8');
     let after = before;
 
-    /* Breadcrumb hrefs are deliberately root-relative. Shield the whole nav
-       from the depth-relative rewrite below, then put it back unchanged. */
-    const crumbNavs = [];
-    after = after.replace(/<nav class="breadcrumb" data-ewt-breadcrumb="1"[\s\S]*?<\/nav>/gi,
-      (nav) => '\u0000EWT_CRUMB_' + (crumbNavs.push(nav) - 1) + '\u0000');
-
     /* A leading slash discards pageDir in posix.resolve; anything else is
        resolved against it. So one call proves both sides of every rewrite. */
     const sitePath = (href) => {
@@ -1745,7 +1728,6 @@ function normaliseInternalLinks() {
       return open + next + '"';
     });
 
-    after = after.replace(/\u0000EWT_CRUMB_(\d+)\u0000/g, (_, i) => crumbNavs[Number(i)] || '');
     if (after !== before) { writeFileSync(file, after); changedFiles++; }
   }
 
