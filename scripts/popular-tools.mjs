@@ -27,6 +27,11 @@
  *   2. then the other categories' curated picks, largest category first
  *   3. then anything still missing, largest category first
  * Every step skips a tool already on screen, so a URL never appears twice.
+ *
+ * The 28 selected URLs are then only REORDERED for display. The first card of
+ * each category follows the declared CATEGORIES order and is evenly spaced
+ * across the slots, so the large AI Write surplus cannot form a solid wall of
+ * consecutive AI cards. Selection, links, colours and card markup are unchanged.
  * ------------------------------------------------------------------------ */
 
 import { CATEGORIES } from './categories.mjs';
@@ -134,7 +139,7 @@ export function selectTools(tools, slug, byTitle) {
     /* top up from the whole catalogue, biggest category first */
     for (const cat of biggestFirst) for (const t of groups.get(cat)) { if (chosen.length >= CARD_SLOTS) break; take(t); }
     for (const t of tools) { if (chosen.length >= CARD_SLOTS) break; take(t); }
-    return chosen.slice(0, CARD_SLOTS);
+    return balanceAllTools(chosen.slice(0, CARD_SLOTS), byTitle);
   }
 
   /* A CATEGORY TAB SHOWS EVERY TOOL IN ONLY THAT CATEGORY - no padding or cap.
@@ -144,6 +149,62 @@ export function selectTools(tools, slug, byTitle) {
    * /tools/ filter rather than showing only a sample of that category.
    */
   return (groups.get(slug) || []).slice();
+}
+
+/* Display-only reordering for the mixed All Tools grid.
+ *
+ * The selection above is already final: this function never adds, removes or
+ * duplicates a tool, and it never touches a card's markup or metadata. It only
+ * decides where each selected tool sits in the grid.
+ *
+ * The first occurrence of every declared category is placed at an evenly
+ * spaced slot - 0,3,6,...,27 for the 28-card / ten-category grid - so the
+ * category order is exactly CATEGORIES (AI Write, Image, PDF, Developer, SEO,
+ * Text, Converter, Calculator, Video & Audio, Utility) and the nine non-AI
+ * cards act as separators across the whole grid instead of clustering at the
+ * top. Every remaining tool keeps its selected relative order and fills the
+ * gaps left to right.
+ */
+export function balanceAllTools(tools, byTitle) {
+  const slots = tools.length;
+  if (!slots) return [];
+
+  const firstByCat = new Map();
+  for (const tool of tools) {
+    const cat = categoryOf(tool, byTitle);
+    if (cat && !firstByCat.has(cat)) firstByCat.set(cat, tool);
+  }
+
+  const cats = CATEGORIES.map(c => c.slug);
+  const result = new Array(slots).fill(null);
+  const used = new Set();
+  const place = (tool, index) => {
+    if (!tool || index < 0 || index >= slots || result[index]) return false;
+    const key = toolKey(tool.url);
+    if (used.has(key)) return false;
+    used.add(key);
+    result[index] = tool;
+    return true;
+  };
+
+  if (cats.length === 1) {
+    place(firstByCat.get(cats[0]), 0);
+  } else {
+    const last = slots - 1;
+    for (let i = 0; i < cats.length; i++) {
+      place(firstByCat.get(cats[i]), Math.round(i * last / (cats.length - 1)));
+    }
+  }
+
+  let cursor = 0;
+  for (let i = 0; i < slots; i++) {
+    if (result[i]) continue;
+    while (cursor < slots && used.has(toolKey(tools[cursor].url))) cursor++;
+    if (cursor >= slots) break;
+    place(tools[cursor], i);
+    cursor++;
+  }
+  return result.filter(Boolean);
 }
 
 /* The Featured Tools showcase is NOT the 28-card All Tools sample. It takes
@@ -234,5 +295,39 @@ export function assertPopularTools(tools, byTitle) {
       }
     }
   }
+
+  /* The mixed grid is a DISPLAY ORDER, not a different selection. Verify the
+     category order is the declared one, the first cards are evenly spaced, and
+     no desktop row or four-card window becomes a solid AI Write block. */
+  const all = selectTools(tools, ALL_TAB, byTitle);
+  const allCats = all.map(t => categoryOf(t, byTitle));
+  const expectedCats = CATEGORIES.map(c => c.slug);
+  const firstCats = allCats.filter((c, i) => allCats.indexOf(c) === i);
+  const firstSlots = expectedCats.map(c => allCats.indexOf(c));
+  const expectedSlots = expectedCats.length > 1
+    ? expectedCats.map((_, i) => Math.round(i * (CARD_SLOTS - 1) / (expectedCats.length - 1)))
+    : [0];
+
+  if (JSON.stringify(firstCats) !== JSON.stringify(expectedCats)) {
+    bad.push(`All Tools first-appearance order is ${firstCats.join(',') || 'empty'}, expected ${expectedCats.join(',')}`);
+  }
+  if (JSON.stringify(firstSlots) !== JSON.stringify(expectedSlots)) {
+    bad.push(`All Tools category positions are [${firstSlots.join(',')}], expected [${expectedSlots.join(',')}]`);
+  }
+  for (let i = 0; i + 4 <= all.length; i += 4) {
+    const row = allCats.slice(i, i + 4);
+    if (row.every(c => c === 'ai-write')) {
+      bad.push(`All Tools desktop row ${i / 4 + 1} contains only AI Write tools`);
+    }
+  }
+  let aiStreak = 0;
+  for (const cat of allCats) {
+    aiStreak = cat === 'ai-write' ? aiStreak + 1 : 0;
+    if (aiStreak > 3) {
+      bad.push('All Tools contains more than three consecutive AI Write tools');
+      break;
+    }
+  }
+
   return bad;
 }
