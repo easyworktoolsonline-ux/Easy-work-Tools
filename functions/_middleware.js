@@ -24,10 +24,24 @@
 //      /robots.txt, /sitemap.xml, /.well-known/security.txt
 //
 // Local development hosts are left untouched so `wrangler pages dev` and
-// similar local previews keep working.
+// similar local previews keep working. Cloudflare Pages preview deployments
+// are also served locally by this Function, but only for a non-main branch
+// on a genuine *.easy-work-tools.pages.dev hostname. Production branch
+// deployments still redirect to the canonical domain.
 
 const CANONICAL_HOST = 'easyworktools.online';
 const SKIP_HOSTS = new Set(['localhost', '127.0.0.1']);
+const PAGES_HOST = 'easy-work-tools.pages.dev';
+const PAGES_PREVIEW_SUFFIX = `.${PAGES_HOST}`;
+
+function isPagesPreview(context, hostname) {
+  const branch = context.env?.CF_PAGES_BRANCH;
+  return typeof branch === 'string'
+    && branch.length > 0
+    && branch !== 'main'
+    && hostname !== PAGES_HOST
+    && hostname.endsWith(PAGES_PREVIEW_SUFFIX);
+}
 
 // Exact paths that must never be served. Compared against a decoded,
 // normalized path so encoded variants cannot bypass the check.
@@ -130,7 +144,9 @@ export async function onRequest(context) {
   const { request, next } = context;
   const url = new URL(request.url);
 
-  if (url.hostname === CANONICAL_HOST || SKIP_HOSTS.has(url.hostname)) {
+  if (url.hostname === CANONICAL_HOST
+    || SKIP_HOSTS.has(url.hostname)
+    || isPagesPreview(context, url.hostname)) {
     const path = normalizedPath(url.pathname);
     if (isInternalReport(path)) return reportNotFound();
     if (isPrivateFile(path)) return gone();
