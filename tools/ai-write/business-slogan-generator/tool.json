@@ -1,12 +1,12 @@
 {
-    "title":  "Business Slogan Generator",
-    "description":  "Generate catchy business slogan ideas online for free. Create memorable taglines for brands, products, and campaigns with this AI slogan generator.",
-    "iconKey":  "lorem-ipsum",
-    "tags":  [
-                 "ai write",
-                 "business slogan generator",
-                 "ai writing",
-                 "ai tool"
-             ],
-    "category":  "AI Write"
+  "title": "Business Slogan Generator",
+  "description": "Build short slogan and tagline ideas from a keyword using rule-based patterns.",
+  "iconKey": "lorem-ipsum",
+  "tags": [
+    "ai write",
+    "business slogan generator",
+    "ai writing",
+    "ai tool"
+  ],
+  "category": "AI Write"
 }

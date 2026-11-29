@@ -156,7 +156,8 @@ export function renderPage(spec, root, relatedCards) {
   if (spec.needsLazy && !html.includes('lazy-libs.js')) html = html.replace('</head>', '<script src="../../assets/vendor/lazy-libs.js" defer></script>\n</head>');
   html = html.replace('</head>', `<style id="image-tool-extras">${EXTRA_CSS}${spec.extraCss || ''}</style>\n</head>`);
   /* the template carries the toast element twice; one is enough */
-  const toast = '<div id="toast" role="status" aria-live="polite">Done</div>';
+  html = html.replace(/(<div id="toast"[^>]*>)\s*Done\s*(<\/div>)/gi, '$1$2');
+  const toast = '<div id="toast" role="status" aria-live="polite"></div>';
   const t1 = html.indexOf(toast), t2 = html.indexOf(toast, t1 + 1);
   if (t2 > 0) html = html.slice(0, t2) + html.slice(t2 + toast.length);
   return html;

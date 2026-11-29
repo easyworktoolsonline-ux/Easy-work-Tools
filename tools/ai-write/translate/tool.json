@@ -1,12 +1,12 @@
 {
-    "title":  "Translate",
-    "description":  "Translate and rewrite text online for free with this AI writing tool. Convert content into clear language for different audiences quickly in your browser.",
-    "iconKey":  "url-parser",
-    "tags":  [
-                 "ai write",
-                 "translate",
-                 "ai writing",
-                 "ai tool"
-             ],
-    "category":  "AI Write"
+  "title": "Translate",
+  "description": "Look up words and phrases in a built-in dictionary. This is a phrase dictionary, not a neural translator.",
+  "iconKey": "url-parser",
+  "tags": [
+    "ai write",
+    "translate",
+    "ai writing",
+    "ai tool"
+  ],
+  "category": "AI Write"
 }

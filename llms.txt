@@ -27,7 +27,7 @@ See https://easyworktools.online/security for the exact details.
 
 Every tool is also reachable from a per-category page that lists the whole set:
 
-- [AI Write](https://easyworktools.online/categories/ai-write/) - Write, rewrite, summarize, and generate articles, emails, and social copy with free AI writing tools that run right in your browser. (54 tools)
+- [AI Write](https://easyworktools.online/categories/ai-write/) - Browser-based text utilities for drafting, cleaning, summarizing and checking copy. These are rule-based tools that run locally; no hosted language model is called. (54 tools)
 - [Image Tools](https://easyworktools.online/categories/image/) - Resize, convert, compress, edit and inspect images online. Everything runs in your browser, so your photos never leave your device. (46 tools)
 - [PDF Tools](https://easyworktools.online/categories/pdf/) - Convert, merge, split, compress, reorder, and watermark PDF files free in your browser—no account, no uploads, and nothing to install. (37 tools)
 - [Developer Tools](https://easyworktools.online/categories/developer/) - Format, encode, decode, validate and generate the things developers need constantly: JSON, Base64, JWT, regex, hashes and slugs. (19 tools)
@@ -44,60 +44,60 @@ Browse all tools: https://easyworktools.online/tools/
 
 ### AI Write (54)
 
-- [AI Detector](https://easyworktools.online/tools/ai-write/ai-detector/) - Detect AI-generated patterns in your text with this free AI content detector. Review writing authenticity, get quick insights, and improve content quality online in your browser.
-- [AI Humanizer](https://easyworktools.online/tools/ai-write/ai-humanizer/) - Humanize AI-generated text to sound more natural and clear with this free AI humanizer. Refine tone, improve flow, and make content read like it was written by a person.
-- [AI Rephraser](https://easyworktools.online/tools/ai-write/ai-rephraser/) - Rephrase sentences and paragraphs with this free AI rephraser. Improve clarity, vary wording, and keep your original meaning while rewriting text online in seconds.
-- [Article Generator](https://easyworktools.online/tools/ai-write/article-generator/) - Generate SEO-friendly article drafts online with this free AI article generator. Turn a topic into structured, readable content you can edit and publish faster.
-- [Article Rewriter](https://easyworktools.online/tools/ai-write/article-rewriter/) - Rewrite articles online for free with this AI article rewriter. Refresh wording, improve readability, and create a clearer version of your content in your browser.
-- [Article Writer](https://easyworktools.online/tools/ai-write/article-writer/) - Write article drafts quickly with this free AI article writer. Create structured, informative content from your topic or brief directly in your browser.
-- [Bill of Sale](https://easyworktools.online/tools/ai-write/bill-of-sale/) - Create a clear bill of sale draft with this free AI generator. Add buyer, seller, and item details to produce a simple document you can review before use.
-- [Blog Outline Generator](https://easyworktools.online/tools/ai-write/blog-outline-generator/) - Generate a structured blog post outline online for free. Organize headings, sections, and key points so you can plan and write content faster with AI assistance.
-- [Blog Post Generator](https://easyworktools.online/tools/ai-write/blog-post-generator/) - Create blog post drafts with this free AI blog post generator. Turn ideas into readable articles with helpful structure, headings, and content in your browser.
-- [Blog Post Ideas](https://easyworktools.online/tools/ai-write/blog-post-ideas/) - Generate blog post ideas online for free. Discover relevant topics, angles, and titles to plan your content calendar and overcome writer's block quickly.
-- [Blog Post Rewriter](https://easyworktools.online/tools/ai-write/blog-post-rewriter/) - Rewrite blog posts online with this free AI tool. Improve clarity, update phrasing, and make existing articles more engaging while preserving your message.
-- [Business Name Generator](https://easyworktools.online/tools/ai-write/business-name-generator/) - Generate creative business name ideas online for free. Explore brandable options for startups, products, and projects with this AI business name generator.
-- [Business Plan Generator](https://easyworktools.online/tools/ai-write/business-plan-generator/) - Create a business plan draft online with this free AI generator. Outline goals, strategy, and key sections to organize your business idea more clearly.
-- [Business Slogan Generator](https://easyworktools.online/tools/ai-write/business-slogan-generator/) - Generate catchy business slogan ideas online for free. Create memorable taglines for brands, products, and campaigns with this AI slogan generator.
-- [Cold Email Writer](https://easyworktools.online/tools/ai-write/cold-email-writer/) - Write effective cold emails with this free AI cold email writer. Create clear, professional outreach messages tailored to your goal directly in your browser.
-- [Content Brief Generator](https://easyworktools.online/tools/ai-write/content-brief-generator/) - Generate content briefs online for free. Define goals, audience, keywords, and structure so writers can produce focused, high-quality content faster.
-- [Content Improver](https://easyworktools.online/tools/ai-write/content-improver/) - Improve your content with this free AI content improver. Enhance clarity, flow, and readability online while keeping your original intent and message.
-- [Content Paraphraser](https://easyworktools.online/tools/ai-write/content-paraphraser/) - Paraphrase content online for free with this AI paraphraser. Reword text clearly and naturally to avoid repetition while preserving meaning.
-- [Content Planner](https://easyworktools.online/tools/ai-write/content-planner/) - Plan content online with this free AI content planner. Organize topics, formats, and publishing ideas to build a clear and consistent content strategy.
-- [Content Shortener](https://easyworktools.online/tools/ai-write/content-shortener/) - Shorten content online for free with this AI text shortener. Condense long drafts into clearer, concise versions while keeping the key points intact.
-- [Content Summarizer](https://easyworktools.online/tools/ai-write/content-summarizer/) - Summarize content online for free with this AI summarizer. Turn long text into concise, easy-to-read summaries that highlight the main points quickly.
-- [Essay Writer](https://easyworktools.online/tools/ai-write/essay-writer/) - Draft essays online with this free AI essay writer. Organize ideas into a clear structure and generate readable content you can review and refine in your browser.
-- [Explain It](https://easyworktools.online/tools/ai-write/explain-it/) - Explain complex topics in simple terms with this free AI tool. Paste text or a concept to get clearer, easier-to-understand explanations online instantly.
-- [FAQ Generator](https://easyworktools.online/tools/ai-write/faq-generator/) - Generate FAQs online for free with this AI FAQ generator. Create relevant questions and clear answers for websites, products, services, or support pages.
-- [FB Headline Generator](https://easyworktools.online/tools/ai-write/fb-headline-generator/) - Generate Facebook headline ideas online for free. Create attention-grabbing headlines for posts and ads with this AI headline generator.
-- [Grammar Fixer](https://easyworktools.online/tools/ai-write/grammar-fixer/) - Fix grammar, spelling, and punctuation online for free. Improve sentence clarity and correctness quickly with this AI grammar fixer in your browser.
-- [Instagram Caption Generator](https://easyworktools.online/tools/ai-write/instagram-caption-generator/) - Generate Instagram captions online for free. Create engaging, on-brand caption ideas for posts and reels with this AI caption generator.
-- [Instagram Story Idea](https://easyworktools.online/tools/ai-write/instagram-story-idea/) - Generate Instagram Story ideas online for free. Get creative prompts and content concepts to keep your audience engaged with this AI tool.
-- [Landing Page Copy Generator](https://easyworktools.online/tools/ai-write/landing-page-copy-generator/) - Generate landing page copy online for free. Create clear headlines, benefits, and calls to action for marketing pages with this AI copy generator.
-- [LinkedIn Post Generator](https://easyworktools.online/tools/ai-write/linkedin-post-generator/) - Generate LinkedIn post ideas and drafts online for free. Create professional, engaging content for your profile or company page with this AI writing tool.
-- [Meta Description Generator](https://easyworktools.online/tools/ai-write/meta-description-generator/) - Generate SEO meta descriptions online for free. Create concise, compelling snippets for pages and articles with this AI meta description generator.
-- [NDA Generator](https://easyworktools.online/tools/ai-write/nda-generator/) - Create an NDA draft online with this free AI generator. Outline key confidentiality terms and parties to produce a starting document you can review.
-- [Paragraph Completer](https://easyworktools.online/tools/ai-write/paragraph-completer/) - Complete paragraphs online for free with this AI writing tool. Continue your draft naturally and finish ideas with clear, relevant text in your browser.
-- [Paragraph Rewriter](https://easyworktools.online/tools/ai-write/paragraph-rewriter/) - Rewrite paragraphs online for free with this AI paragraph rewriter. Improve clarity, tone, and flow while keeping the original meaning of your text.
-- [Paragraph Writer](https://easyworktools.online/tools/ai-write/paragraph-writer/) - Write paragraphs online with this free AI paragraph writer. Generate clear, well-structured text from a prompt or topic directly in your browser.
-- [Podcast Script Writer](https://easyworktools.online/tools/ai-write/podcast-script-writer/) - Generate podcast script drafts online for free. Create intros, segments, and talking points for episodes with this AI podcast script writer.
-- [Poll Generator](https://easyworktools.online/tools/ai-write/poll-generator/) - Generate poll questions and answer options online for free. Create engaging polls for social media, communities, or feedback with this AI poll generator.
-- [Post Writer](https://easyworktools.online/tools/ai-write/post-writer/) - Write social or blog posts online with this free AI post writer. Turn ideas into clear, ready-to-edit drafts quickly in your browser.
-- [Press Release Generator](https://easyworktools.online/tools/ai-write/press-release-generator/) - Generate press release drafts online for free. Create structured announcements with key details and professional wording using this AI writing tool.
-- [Privacy Policy Generator](https://easyworktools.online/tools/ai-write/privacy-policy-generator/) - Create a privacy policy draft online with this free AI generator. Outline common sections and details to help you prepare a starting document for review.
-- [Purchase Agreement](https://easyworktools.online/tools/ai-write/purchase-agreement/) - Create a purchase agreement draft online with this free AI generator. Organize buyer, seller, and item terms into a clear starting document.
-- [Real Estate Descriptions](https://easyworktools.online/tools/ai-write/real-estate-descriptions/) - Generate real estate property descriptions online for free. Create clear, appealing listing copy from property details with this AI writing tool.
-- [Search](https://easyworktools.online/tools/ai-write/search/) - Use AI-powered writing search to explore topics and generate helpful content ideas online for free. Find inspiration and draft text quickly in your browser.
-- [Sentence Rewriter](https://easyworktools.online/tools/ai-write/sentence-rewriter/) - Rewrite sentences online for free with this AI sentence rewriter. Improve clarity, tone, and readability while preserving your original meaning.
-- [Story Generator](https://easyworktools.online/tools/ai-write/story-generator/) - Generate story ideas and drafts online for free. Create creative narratives from prompts with this AI story generator in your browser.
-- [Summarize YouTube](https://easyworktools.online/tools/ai-write/summarize-youtube/) - Summarize YouTube video content online with this free AI tool. Get key points and takeaways quickly to understand videos without watching everything.
-- [TikTok Script Writer](https://easyworktools.online/tools/ai-write/tiktok-script-writer/) - Generate TikTok script ideas and drafts online for free. Plan hooks, scenes, and calls to action for short-form videos with this AI writing tool.
-- [Title Rewriter](https://easyworktools.online/tools/ai-write/title-rewriter/) - Rewrite titles online for free with this AI title rewriter. Create clearer, more engaging headlines and titles while keeping the core topic intact.
-- [Tone of Voice](https://easyworktools.online/tools/ai-write/tone-of-voice/) - Adjust the tone of voice in your text online for free. Rewrite content to sound more formal, friendly, persuasive, or clear with this AI tool.
-- [Translate](https://easyworktools.online/tools/ai-write/translate/) - Translate and rewrite text online for free with this AI writing tool. Convert content into clear language for different audiences quickly in your browser.
-- [Trivia Generator](https://easyworktools.online/tools/ai-write/trivia-generator/) - Generate trivia questions and answers online for free. Create fun quizzes for games, classes, or events with this AI trivia generator.
-- [Twitter Generator](https://easyworktools.online/tools/ai-write/twitter-generator/) - Generate tweets and post ideas online for free. Create concise, engaging Twitter/X content from your topic with this AI writing tool.
-- [Word Counter](https://easyworktools.online/tools/ai-write/word-counter/) - Count words, characters, sentences, and reading time online for free. Analyze your text instantly with this simple browser-based word counter tool.
-- [YouTube Script Writer](https://easyworktools.online/tools/ai-write/youtube-script-writer/) - Generate YouTube video script drafts online for free. Plan intros, segments, and outros to create structured video content with this AI script writer.
+- [AI Detector](https://easyworktools.online/tools/ai-write/ai-detector/) - Check measurable writing-style signals such as sentence length and punctuation patterns. This is a style-signal checker, not an authorship detector.
+- [AI Humanizer](https://easyworktools.online/tools/ai-write/ai-humanizer/) - Simplify wording and vary sentence structure with rule-based substitutions. A browser-based text editor, not a model-based humanizer.
+- [AI Rephraser](https://easyworktools.online/tools/ai-write/ai-rephraser/) - Reword sentences with rule-based substitutions and tone rules. Runs entirely in your browser; no language model is used.
+- [Article Generator](https://easyworktools.online/tools/ai-write/article-generator/) - Build an SEO article brief from a topic, with headings and key points to write from. Produces a brief, not publishable text.
+- [Article Rewriter](https://easyworktools.online/tools/ai-write/article-rewriter/) - Rework an article’s wording with rule-based transforms. Edit the result yourself before publishing.
+- [Article Writer](https://easyworktools.online/tools/ai-write/article-writer/) - Build an article outline and section scaffold from a topic or brief. You write the final text.
+- [Bill of Sale](https://easyworktools.online/tools/ai-write/bill-of-sale/) - Fill in buyer, seller and item details to produce a simple bill-of-sale template you can review.
+- [Blog Outline Generator](https://easyworktools.online/tools/ai-write/blog-outline-generator/) - Build a structured blog outline with headings and key points. Runs in your browser from a fixed template.
+- [Blog Post Generator](https://easyworktools.online/tools/ai-write/blog-post-generator/) - Build a blog post plan and SEO brief from your ideas. This is an outline, not a finished article.
+- [Blog Post Ideas](https://easyworktools.online/tools/ai-write/blog-post-ideas/) - Generate topic and title ideas from keywords with a deterministic rule set. Plan a content calendar in your browser.
+- [Blog Post Rewriter](https://easyworktools.online/tools/ai-write/blog-post-rewriter/) - Rework an existing blog post’s wording with rule-based transforms. Review the result before publishing.
+- [Business Name Generator](https://easyworktools.online/tools/ai-write/business-name-generator/) - Combine word lists into brandable business-name ideas. All generation happens in your browser.
+- [Business Plan Generator](https://easyworktools.online/tools/ai-write/business-plan-generator/) - Build a business-plan outline with goals, strategy and key sections. You complete the plan.
+- [Business Slogan Generator](https://easyworktools.online/tools/ai-write/business-slogan-generator/) - Build short slogan and tagline ideas from a keyword using rule-based patterns.
+- [Cold Email Writer](https://easyworktools.online/tools/ai-write/cold-email-writer/) - Fill a cold-email template with your goal, recipient and context. A starting draft you edit yourself.
+- [Content Brief Generator](https://easyworktools.online/tools/ai-write/content-brief-generator/) - Build a content brief covering goals, audience, keywords and structure. Runs locally in your browser.
+- [Content Improver](https://easyworktools.online/tools/ai-write/content-improver/) - Run rule-based checks and substitutions to improve clarity and consistency. Edit the result yourself.
+- [Content Paraphraser](https://easyworktools.online/tools/ai-write/content-paraphraser/) - Reword text with rule-based substitutions while keeping the original meaning. Browser-based only.
+- [Content Planner](https://easyworktools.online/tools/ai-write/content-planner/) - Organize topics and formats into a simple content plan you can export. All work stays in your browser.
+- [Content Shortener](https://easyworktools.online/tools/ai-write/content-shortener/) - Condense text to a target length using rule-based trimming. Review the shortened result.
+- [Content Summarizer](https://easyworktools.online/tools/ai-write/content-summarizer/) - Build an extractive or length-based summary from text you paste. No video or web fetch.
+- [Essay Writer](https://easyworktools.online/tools/ai-write/essay-writer/) - Build an essay outline and planning scaffold. This is a structure to write from, not a finished essay.
+- [Explain It](https://easyworktools.online/tools/ai-write/explain-it/) - Simplify pasted text with rule-based replacements and plain-language structure.
+- [FAQ Generator](https://easyworktools.online/tools/ai-write/faq-generator/) - Build FAQ questions from your text and templates, with editable answer prompts. You supply the answers.
+- [FB Headline Generator](https://easyworktools.online/tools/ai-write/fb-headline-generator/) - Build Facebook headline variants from a topic using rule-based patterns.
+- [Grammar Fixer](https://easyworktools.online/tools/ai-write/grammar-fixer/) - Check common grammar and spacing issues such as repeated whitespace and it/its usage, with suggested corrections.
+- [Instagram Caption Generator](https://easyworktools.online/tools/ai-write/instagram-caption-generator/) - Build Instagram caption and hashtag ideas from a topic using templates.
+- [Instagram Story Idea](https://easyworktools.online/tools/ai-write/instagram-story-idea/) - Build Instagram Story prompts and concept ideas from a topic using rule-based templates.
+- [Landing Page Copy Generator](https://easyworktools.online/tools/ai-write/landing-page-copy-generator/) - Build a landing-page section template with headline, benefits and call to action.
+- [LinkedIn Post Generator](https://easyworktools.online/tools/ai-write/linkedin-post-generator/) - Build a LinkedIn post draft from a topic using a fixed structure. Edit before publishing.
+- [Meta Description Generator](https://easyworktools.online/tools/ai-write/meta-description-generator/) - Build SEO meta-description drafts to a target length from a topic or summary.
+- [NDA Generator](https://easyworktools.online/tools/ai-write/nda-generator/) - Fill in parties and confidentiality terms to produce an NDA starting template for review.
+- [Paragraph Completer](https://easyworktools.online/tools/ai-write/paragraph-completer/) - Build a paragraph scaffold with rule-based continuation prompts. You write the final sentences.
+- [Paragraph Rewriter](https://easyworktools.online/tools/ai-write/paragraph-rewriter/) - Rework a paragraph’s wording with rule-based transforms and tone rules.
+- [Paragraph Writer](https://easyworktools.online/tools/ai-write/paragraph-writer/) - Build a paragraph scaffold from a topic or prompt. You write the final text.
+- [Podcast Script Writer](https://easyworktools.online/tools/ai-write/podcast-script-writer/) - Build a podcast script outline with intro, segments and talking points. You write the final script.
+- [Poll Generator](https://easyworktools.online/tools/ai-write/poll-generator/) - Build poll questions and answer options from your topic, ready to copy into a polling tool.
+- [Post Writer](https://easyworktools.online/tools/ai-write/post-writer/) - Build a social or blog post scaffold from your topic using a fixed structure.
+- [Press Release Generator](https://easyworktools.online/tools/ai-write/press-release-generator/) - Build a press-release template with headline, key details and boilerplate sections.
+- [Privacy Policy Generator](https://easyworktools.online/tools/ai-write/privacy-policy-generator/) - Fill in your site’s details to build a privacy-policy starting template for review.
+- [Purchase Agreement](https://easyworktools.online/tools/ai-write/purchase-agreement/) - Fill in buyer, seller and item terms to build a purchase-agreement starting template.
+- [Real Estate Descriptions](https://easyworktools.online/tools/ai-write/real-estate-descriptions/) - Build property listing descriptions from details you enter using rule-based templates.
+- [Search](https://easyworktools.online/tools/ai-write/search/) - Search inside text, HTML, code, CSV or logs you paste. Every match shows its line, column and context. This is a text finder, not a web search.
+- [Sentence Rewriter](https://easyworktools.online/tools/ai-write/sentence-rewriter/) - Rework a sentence’s wording with rule-based transforms while keeping its meaning.
+- [Story Generator](https://easyworktools.online/tools/ai-write/story-generator/) - Build a story scaffold with characters, setting and plot prompts. You write the narrative.
+- [Summarize YouTube](https://easyworktools.online/tools/ai-write/summarize-youtube/) - Build a video-summary template from information you paste. This tool does not fetch or watch YouTube videos.
+- [TikTok Script Writer](https://easyworktools.online/tools/ai-write/tiktok-script-writer/) - Build a short-form script outline with hook, scenes and call to action.
+- [Title Rewriter](https://easyworktools.online/tools/ai-write/title-rewriter/) - Rewrite titles with rule-based transforms to create clearer headline options.
+- [Tone of Voice](https://easyworktools.online/tools/ai-write/tone-of-voice/) - Score your text against six tone targets and suggest rule-based adjustments.
+- [Translate](https://easyworktools.online/tools/ai-write/translate/) - Look up words and phrases in a built-in dictionary. This is a phrase dictionary, not a neural translator.
+- [Trivia Generator](https://easyworktools.online/tools/ai-write/trivia-generator/) - Build a quiz shell with questions and option placeholders. You supply the correct answers.
+- [Twitter Generator](https://easyworktools.online/tools/ai-write/twitter-generator/) - Build short post and tweet drafts from a topic using rule-based templates.
+- [Word Counter](https://easyworktools.online/tools/ai-write/word-counter/) - Paste text for live counts of words, characters, sentences, paragraphs, unique words, average lengths, reading time and speaking time.
+- [YouTube Script Writer](https://easyworktools.online/tools/ai-write/youtube-script-writer/) - Build a YouTube script outline with intro, segments and outro. You write the final script.
 
 ### Text (12)
 

@@ -120,8 +120,8 @@ npm run build
 
 The build is designed to be repeatable: generated search data, `ai-catalog.json` and AdSense markers are removed/rebuilt cleanly on subsequent runs. **Running it twice produces no diff** — 439 files, 0 added, 0 removed, 0 changed. The only field that moves is the `updated` date inside `ai-catalog.json`, which is intentional.
 
-The build indexes **128 tools** and **121 blog posts** and writes
-`tools-manifest.json`, `blog-manifest.json`, `sitemap.xml` (261 URLs) and
+The build indexes **242 tools** and **129 blog entries** and writes
+`tools-manifest.json`, `blog-manifest.json`, `sitemap.xml` (392 URLs) and
 `ai-catalog.json`.
 
 ### One build bug worth knowing about
@@ -215,7 +215,7 @@ order when creating a new one.
 
 ### 4. One distinct icon per tool
 
-`iconSvg(key)` in `assets/app.js` holds the key registry. Each of the 128 tools
+`iconSvg(key)` in `assets/app.js` holds the key registry. Each of the 242 tools
 maps to its own key via `iconKey` in its `tool.json`; blog cards use `blog`. The
 build **fails** on an unknown key, so a missing branch fails the deploy rather
 than shipping a generic tile.
@@ -235,7 +235,7 @@ Three things are generated from **one** source of truth,
 Each entry declares `slug`, `title`, `tagline`, `c1`, `c2`, `scrim`, `link`,
 `iconKey`, `featured` and `subs`. **The tool counts are read from the manifest**,
 never typed in — the hand-written section this replaced had drifted to "118+ free
-online tools" on a site with 128.
+online tools" on a site with 242.
 
 **The homepage carousel is sorted by tool count, highest first.** The sort runs at
 build time over the manifest, so the order follows the counts automatically.

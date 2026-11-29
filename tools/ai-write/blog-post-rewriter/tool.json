@@ -1,12 +1,12 @@
 {
-    "title":  "Blog Post Rewriter",
-    "description":  "Rewrite blog posts online with this free AI tool. Improve clarity, update phrasing, and make existing articles more engaging while preserving your message.",
-    "iconKey":  "text-sort",
-    "tags":  [
-                 "ai write",
-                 "blog post rewriter",
-                 "ai writing",
-                 "ai tool"
-             ],
-    "category":  "AI Write"
+  "title": "Blog Post Rewriter",
+  "description": "Rework an existing blog post’s wording with rule-based transforms. Review the result before publishing.",
+  "iconKey": "text-sort",
+  "tags": [
+    "ai write",
+    "blog post rewriter",
+    "ai writing",
+    "ai tool"
+  ],
+  "category": "AI Write"
 }

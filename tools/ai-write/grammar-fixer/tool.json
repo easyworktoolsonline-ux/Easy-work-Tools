@@ -1,12 +1,12 @@
 {
-    "title":  "Grammar Fixer",
-    "description":  "Fix grammar, spelling, and punctuation online for free. Improve sentence clarity and correctness quickly with this AI grammar fixer in your browser.",
-    "iconKey":  "text-clean",
-    "tags":  [
-                 "ai write",
-                 "grammar fixer",
-                 "ai writing",
-                 "ai tool"
-             ],
-    "category":  "AI Write"
+  "title": "Grammar Fixer",
+  "description": "Check common grammar and spacing issues such as repeated whitespace and it/its usage, with suggested corrections.",
+  "iconKey": "text-clean",
+  "tags": [
+    "ai write",
+    "grammar fixer",
+    "ai writing",
+    "ai tool"
+  ],
+  "category": "AI Write"
 }

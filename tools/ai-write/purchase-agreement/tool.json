@@ -1,12 +1,12 @@
 {
-    "title":  "Purchase Agreement",
-    "description":  "Create a purchase agreement draft online with this free AI generator. Organize buyer, seller, and item terms into a clear starting document.",
-    "iconKey":  "blog",
-    "tags":  [
-                 "ai write",
-                 "purchase agreement",
-                 "ai writing",
-                 "ai tool"
-             ],
-    "category":  "AI Write"
+  "title": "Purchase Agreement",
+  "description": "Fill in buyer, seller and item terms to build a purchase-agreement starting template.",
+  "iconKey": "blog",
+  "tags": [
+    "ai write",
+    "purchase agreement",
+    "ai writing",
+    "ai tool"
+  ],
+  "category": "AI Write"
 }

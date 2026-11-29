@@ -35,7 +35,7 @@
       "name": "Age Calculator",
       "url": "https://easyworktools.online/tools/age-calculator/",
       "description": "Calculate exact age in years, months and days online for free.",
-      "category": null,
+      "category": "Calculator Tools",
       "keywords": [
         "age calculator",
         "calculate age",
@@ -55,8 +55,8 @@
     {
       "name": "AI Detector",
       "url": "https://easyworktools.online/tools/ai-write/ai-detector/",
-      "description": "Detect AI-generated patterns in your text with this free AI content detector. Review writing authenticity, get quick insights, and improve content quality online in your browser.",
-      "category": null,
+      "description": "Check measurable writing-style signals such as sentence length and punctuation patterns. This is a style-signal checker, not an authorship detector.",
+      "category": "AI Write",
       "keywords": [
         "ai write",
         "ai detector",
@@ -76,8 +76,8 @@
     {
       "name": "AI Humanizer",
       "url": "https://easyworktools.online/tools/ai-write/ai-humanizer/",
-      "description": "Humanize AI-generated text to sound more natural and clear with this free AI humanizer. Refine tone, improve flow, and make content read like it was written by a person.",
-      "category": null,
+      "description": "Simplify wording and vary sentence structure with rule-based substitutions. A browser-based text editor, not a model-based humanizer.",
+      "category": "AI Write",
       "keywords": [
         "ai write",
         "ai humanizer",
@@ -97,8 +97,8 @@
     {
       "name": "AI Rephraser",
       "url": "https://easyworktools.online/tools/ai-write/ai-rephraser/",
-      "description": "Rephrase sentences and paragraphs with this free AI rephraser. Improve clarity, vary wording, and keep your original meaning while rewriting text online in seconds.",
-      "category": null,
+      "description": "Reword sentences with rule-based substitutions and tone rules. Runs entirely in your browser; no language model is used.",
+      "category": "AI Write",
       "keywords": [
         "ai write",
         "ai rephraser",
@@ -118,8 +118,8 @@
     {
       "name": "Article Generator",
       "url": "https://easyworktools.online/tools/ai-write/article-generator/",
-      "description": "Generate SEO-friendly article drafts online with this free AI article generator. Turn a topic into structured, readable content you can edit and publish faster.",
-      "category": null,
+      "description": "Build an SEO article brief from a topic, with headings and key points to write from. Produces a brief, not publishable text.",
+      "category": "AI Write",
       "keywords": [
         "ai write",
         "article generator",
@@ -139,8 +139,8 @@
     {
       "name": "Article Rewriter",
       "url": "https://easyworktools.online/tools/ai-write/article-rewriter/",
-      "description": "Rewrite articles online for free with this AI article rewriter. Refresh wording, improve readability, and create a clearer version of your content in your browser.",
-      "category": null,
+      "description": "Rework an article’s wording with rule-based transforms. Edit the result yourself before publishing.",
+      "category": "AI Write",
       "keywords": [
         "ai write",
         "article rewriter",
@@ -160,8 +160,8 @@
     {
       "name": "Article Writer",
       "url": "https://easyworktools.online/tools/ai-write/article-writer/",
-      "description": "Write article drafts quickly with this free AI article writer. Create structured, informative content from your topic or brief directly in your browser.",
-      "category": null,
+      "description": "Build an article outline and section scaffold from a topic or brief. You write the final text.",
+      "category": "AI Write",
       "keywords": [
         "ai write",
         "article writer",
@@ -181,8 +181,8 @@
     {
       "name": "Bill of Sale",
       "url": "https://easyworktools.online/tools/ai-write/bill-of-sale/",
-      "description": "Create a clear bill of sale draft with this free AI generator. Add buyer, seller, and item details to produce a simple document you can review before use.",
-      "category": null,
+      "description": "Fill in buyer, seller and item details to produce a simple bill-of-sale template you can review.",
+      "category": "AI Write",
       "keywords": [
         "ai write",
         "bill of sale",
@@ -202,8 +202,8 @@
     {
       "name": "Blog Outline Generator",
       "url": "https://easyworktools.online/tools/ai-write/blog-outline-generator/",
-      "description": "Generate a structured blog post outline online for free. Organize headings, sections, and key points so you can plan and write content faster with AI assistance.",
-      "category": null,
+      "description": "Build a structured blog outline with headings and key points. Runs in your browser from a fixed template.",
+      "category": "AI Write",
       "keywords": [
         "ai write",
         "blog outline generator",
@@ -223,8 +223,8 @@
     {
       "name": "Blog Post Generator",
       "url": "https://easyworktools.online/tools/ai-write/blog-post-generator/",
-      "description": "Create blog post drafts with this free AI blog post generator. Turn ideas into readable articles with helpful structure, headings, and content in your browser.",
-      "category": null,
+      "description": "Build a blog post plan and SEO brief from your ideas. This is an outline, not a finished article.",
+      "category": "AI Write",
       "keywords": [
         "ai write",
         "blog post generator",
@@ -244,8 +244,8 @@
     {
       "name": "Blog Post Ideas",
       "url": "https://easyworktools.online/tools/ai-write/blog-post-ideas/",
-      "description": "Generate blog post ideas online for free. Discover relevant topics, angles, and titles to plan your content calendar and overcome writer's block quickly.",
-      "category": null,
+      "description": "Generate topic and title ideas from keywords with a deterministic rule set. Plan a content calendar in your browser.",
+      "category": "AI Write",
       "keywords": [
         "ai write",
         "blog post ideas",
@@ -265,8 +265,8 @@
     {
       "name": "Blog Post Rewriter",
       "url": "https://easyworktools.online/tools/ai-write/blog-post-rewriter/",
-      "description": "Rewrite blog posts online with this free AI tool. Improve clarity, update phrasing, and make existing articles more engaging while preserving your message.",
-      "category": null,
+      "description": "Rework an existing blog post’s wording with rule-based transforms. Review the result before publishing.",
+      "category": "AI Write",
       "keywords": [
         "ai write",
         "blog post rewriter",
@@ -286,8 +286,8 @@
     {
       "name": "Business Name Generator",
       "url": "https://easyworktools.online/tools/ai-write/business-name-generator/",
-      "description": "Generate creative business name ideas online for free. Explore brandable options for startups, products, and projects with this AI business name generator.",
-      "category": null,
+      "description": "Combine word lists into brandable business-name ideas. All generation happens in your browser.",
+      "category": "AI Write",
       "keywords": [
         "ai write",
         "business name generator",
@@ -307,8 +307,8 @@
     {
       "name": "Business Plan Generator",
       "url": "https://easyworktools.online/tools/ai-write/business-plan-generator/",
-      "description": "Create a business plan draft online with this free AI generator. Outline goals, strategy, and key sections to organize your business idea more clearly.",
-      "category": null,
+      "description": "Build a business-plan outline with goals, strategy and key sections. You complete the plan.",
+      "category": "AI Write",
       "keywords": [
         "ai write",
         "business plan generator",
@@ -328,8 +328,8 @@
     {
       "name": "Business Slogan Generator",
       "url": "https://easyworktools.online/tools/ai-write/business-slogan-generator/",
-      "description": "Generate catchy business slogan ideas online for free. Create memorable taglines for brands, products, and campaigns with this AI slogan generator.",
-      "category": null,
+      "description": "Build short slogan and tagline ideas from a keyword using rule-based patterns.",
+      "category": "AI Write",
       "keywords": [
         "ai write",
         "business slogan generator",
@@ -349,8 +349,8 @@
     {
       "name": "Cold Email Writer",
       "url": "https://easyworktools.online/tools/ai-write/cold-email-writer/",
-      "description": "Write effective cold emails with this free AI cold email writer. Create clear, professional outreach messages tailored to your goal directly in your browser.",
-      "category": null,
+      "description": "Fill a cold-email template with your goal, recipient and context. A starting draft you edit yourself.",
+      "category": "AI Write",
       "keywords": [
         "ai write",
         "cold email writer",
@@ -370,8 +370,8 @@
     {
       "name": "Content Brief Generator",
       "url": "https://easyworktools.online/tools/ai-write/content-brief-generator/",
-      "description": "Generate content briefs online for free. Define goals, audience, keywords, and structure so writers can produce focused, high-quality content faster.",
-      "category": null,
+      "description": "Build a content brief covering goals, audience, keywords and structure. Runs locally in your browser.",
+      "category": "AI Write",
       "keywords": [
         "ai write",
         "content brief generator",
@@ -391,8 +391,8 @@
     {
       "name": "Content Improver",
       "url": "https://easyworktools.online/tools/ai-write/content-improver/",
-      "description": "Improve your content with this free AI content improver. Enhance clarity, flow, and readability online while keeping your original intent and message.",
-      "category": null,
+      "description": "Run rule-based checks and substitutions to improve clarity and consistency. Edit the result yourself.",
+      "category": "AI Write",
       "keywords": [
         "ai write",
         "content improver",
@@ -412,8 +412,8 @@
     {
       "name": "Content Paraphraser",
       "url": "https://easyworktools.online/tools/ai-write/content-paraphraser/",
-      "description": "Paraphrase content online for free with this AI paraphraser. Reword text clearly and naturally to avoid repetition while preserving meaning.",
-      "category": null,
+      "description": "Reword text with rule-based substitutions while keeping the original meaning. Browser-based only.",
+      "category": "AI Write",
       "keywords": [
         "ai write",
         "content paraphraser",
@@ -433,8 +433,8 @@
     {
       "name": "Content Planner",
       "url": "https://easyworktools.online/tools/ai-write/content-planner/",
-      "description": "Plan content online with this free AI content planner. Organize topics, formats, and publishing ideas to build a clear and consistent content strategy.",
-      "category": null,
+      "description": "Organize topics and formats into a simple content plan you can export. All work stays in your browser.",
+      "category": "AI Write",
       "keywords": [
         "ai write",
         "content planner",
@@ -454,8 +454,8 @@
     {
       "name": "Content Shortener",
       "url": "https://easyworktools.online/tools/ai-write/content-shortener/",
-      "description": "Shorten content online for free with this AI text shortener. Condense long drafts into clearer, concise versions while keeping the key points intact.",
-      "category": null,
+      "description": "Condense text to a target length using rule-based trimming. Review the shortened result.",
+      "category": "AI Write",
       "keywords": [
         "ai write",
         "content shortener",
@@ -475,8 +475,8 @@
     {
       "name": "Content Summarizer",
       "url": "https://easyworktools.online/tools/ai-write/content-summarizer/",
-      "description": "Summarize content online for free with this AI summarizer. Turn long text into concise, easy-to-read summaries that highlight the main points quickly.",
-      "category": null,
+      "description": "Build an extractive or length-based summary from text you paste. No video or web fetch.",
+      "category": "AI Write",
       "keywords": [
         "ai write",
         "content summarizer",
@@ -496,8 +496,8 @@
     {
       "name": "Essay Writer",
       "url": "https://easyworktools.online/tools/ai-write/essay-writer/",
-      "description": "Draft essays online with this free AI essay writer. Organize ideas into a clear structure and generate readable content you can review and refine in your browser.",
-      "category": null,
+      "description": "Build an essay outline and planning scaffold. This is a structure to write from, not a finished essay.",
+      "category": "AI Write",
       "keywords": [
         "ai write",
         "essay writer",
@@ -517,8 +517,8 @@
     {
       "name": "Explain It",
       "url": "https://easyworktools.online/tools/ai-write/explain-it/",
-      "description": "Explain complex topics in simple terms with this free AI tool. Paste text or a concept to get clearer, easier-to-understand explanations online instantly.",
-      "category": null,
+      "description": "Simplify pasted text with rule-based replacements and plain-language structure.",
+      "category": "AI Write",
       "keywords": [
         "ai write",
         "explain it",
@@ -538,8 +538,8 @@
     {
       "name": "FAQ Generator",
       "url": "https://easyworktools.online/tools/ai-write/faq-generator/",
-      "description": "Generate FAQs online for free with this AI FAQ generator. Create relevant questions and clear answers for websites, products, services, or support pages.",
-      "category": null,
+      "description": "Build FAQ questions from your text and templates, with editable answer prompts. You supply the answers.",
+      "category": "AI Write",
       "keywords": [
         "ai write",
         "faq generator",
@@ -559,8 +559,8 @@
     {
       "name": "FB Headline Generator",
       "url": "https://easyworktools.online/tools/ai-write/fb-headline-generator/",
-      "description": "Generate Facebook headline ideas online for free. Create attention-grabbing headlines for posts and ads with this AI headline generator.",
-      "category": null,
+      "description": "Build Facebook headline variants from a topic using rule-based patterns.",
+      "category": "AI Write",
       "keywords": [
         "ai write",
         "fb headline generator",
@@ -580,8 +580,8 @@
     {
       "name": "Grammar Fixer",
       "url": "https://easyworktools.online/tools/ai-write/grammar-fixer/",
-      "description": "Fix grammar, spelling, and punctuation online for free. Improve sentence clarity and correctness quickly with this AI grammar fixer in your browser.",
-      "category": null,
+      "description": "Check common grammar and spacing issues such as repeated whitespace and it/its usage, with suggested corrections.",
+      "category": "AI Write",
       "keywords": [
         "ai write",
         "grammar fixer",
@@ -601,8 +601,8 @@
     {
       "name": "Instagram Caption Generator",
       "url": "https://easyworktools.online/tools/ai-write/instagram-caption-generator/",
-      "description": "Generate Instagram captions online for free. Create engaging, on-brand caption ideas for posts and reels with this AI caption generator.",
-      "category": null,
+      "description": "Build Instagram caption and hashtag ideas from a topic using templates.",
+      "category": "AI Write",
       "keywords": [
         "ai write",
         "instagram caption generator",
@@ -622,8 +622,8 @@
     {
       "name": "Instagram Story Idea",
       "url": "https://easyworktools.online/tools/ai-write/instagram-story-idea/",
-      "description": "Generate Instagram Story ideas online for free. Get creative prompts and content concepts to keep your audience engaged with this AI tool.",
-      "category": null,
+      "description": "Build Instagram Story prompts and concept ideas from a topic using rule-based templates.",
+      "category": "AI Write",
       "keywords": [
         "ai write",
         "instagram story idea",
@@ -643,8 +643,8 @@
     {
       "name": "Landing Page Copy Generator",
       "url": "https://easyworktools.online/tools/ai-write/landing-page-copy-generator/",
-      "description": "Generate landing page copy online for free. Create clear headlines, benefits, and calls to action for marketing pages with this AI copy generator.",
-      "category": null,
+      "description": "Build a landing-page section template with headline, benefits and call to action.",
+      "category": "AI Write",
       "keywords": [
         "ai write",
         "landing page copy generator",
@@ -664,8 +664,8 @@
     {
       "name": "LinkedIn Post Generator",
       "url": "https://easyworktools.online/tools/ai-write/linkedin-post-generator/",
-      "description": "Generate LinkedIn post ideas and drafts online for free. Create professional, engaging content for your profile or company page with this AI writing tool.",
-      "category": null,
+      "description": "Build a LinkedIn post draft from a topic using a fixed structure. Edit before publishing.",
+      "category": "AI Write",
       "keywords": [
         "ai write",
         "linkedin post generator",
@@ -685,8 +685,8 @@
     {
       "name": "Meta Description Generator",
       "url": "https://easyworktools.online/tools/ai-write/meta-description-generator/",
-      "description": "Generate SEO meta descriptions online for free. Create concise, compelling snippets for pages and articles with this AI meta description generator.",
-      "category": null,
+      "description": "Build SEO meta-description drafts to a target length from a topic or summary.",
+      "category": "AI Write",
       "keywords": [
         "ai write",
         "meta description generator",
@@ -706,8 +706,8 @@
     {
       "name": "NDA Generator",
       "url": "https://easyworktools.online/tools/ai-write/nda-generator/",
-      "description": "Create an NDA draft online with this free AI generator. Outline key confidentiality terms and parties to produce a starting document you can review.",
-      "category": null,
+      "description": "Fill in parties and confidentiality terms to produce an NDA starting template for review.",
+      "category": "AI Write",
       "keywords": [
         "ai write",
         "nda generator",
@@ -727,8 +727,8 @@
     {
       "name": "Paragraph Completer",
       "url": "https://easyworktools.online/tools/ai-write/paragraph-completer/",
-      "description": "Complete paragraphs online for free with this AI writing tool. Continue your draft naturally and finish ideas with clear, relevant text in your browser.",
-      "category": null,
+      "description": "Build a paragraph scaffold with rule-based continuation prompts. You write the final sentences.",
+      "category": "AI Write",
       "keywords": [
         "ai write",
         "paragraph completer",
@@ -748,8 +748,8 @@
     {
       "name": "Paragraph Rewriter",
       "url": "https://easyworktools.online/tools/ai-write/paragraph-rewriter/",
-      "description": "Rewrite paragraphs online for free with this AI paragraph rewriter. Improve clarity, tone, and flow while keeping the original meaning of your text.",
-      "category": null,
+      "description": "Rework a paragraph’s wording with rule-based transforms and tone rules.",
+      "category": "AI Write",
       "keywords": [
         "ai write",
         "paragraph rewriter",
@@ -769,8 +769,8 @@
     {
       "name": "Paragraph Writer",
       "url": "https://easyworktools.online/tools/ai-write/paragraph-writer/",
-      "description": "Write paragraphs online with this free AI paragraph writer. Generate clear, well-structured text from a prompt or topic directly in your browser.",
-      "category": null,
+      "description": "Build a paragraph scaffold from a topic or prompt. You write the final text.",
+      "category": "AI Write",
       "keywords": [
         "ai write",
         "paragraph writer",
@@ -790,8 +790,8 @@
     {
       "name": "Podcast Script Writer",
       "url": "https://easyworktools.online/tools/ai-write/podcast-script-writer/",
-      "description": "Generate podcast script drafts online for free. Create intros, segments, and talking points for episodes with this AI podcast script writer.",
-      "category": null,
+      "description": "Build a podcast script outline with intro, segments and talking points. You write the final script.",
+      "category": "AI Write",
       "keywords": [
         "ai write",
         "podcast script writer",
@@ -811,8 +811,8 @@
     {
       "name": "Poll Generator",
       "url": "https://easyworktools.online/tools/ai-write/poll-generator/",
-      "description": "Generate poll questions and answer options online for free. Create engaging polls for social media, communities, or feedback with this AI poll generator.",
-      "category": null,
+      "description": "Build poll questions and answer options from your topic, ready to copy into a polling tool.",
+      "category": "AI Write",
       "keywords": [
         "ai write",
         "poll generator",
@@ -832,8 +832,8 @@
     {
       "name": "Post Writer",
       "url": "https://easyworktools.online/tools/ai-write/post-writer/",
-      "description": "Write social or blog posts online with this free AI post writer. Turn ideas into clear, ready-to-edit drafts quickly in your browser.",
-      "category": null,
+      "description": "Build a social or blog post scaffold from your topic using a fixed structure.",
+      "category": "AI Write",
       "keywords": [
         "ai write",
         "post writer",
@@ -853,8 +853,8 @@
     {
       "name": "Press Release Generator",
       "url": "https://easyworktools.online/tools/ai-write/press-release-generator/",
-      "description": "Generate press release drafts online for free. Create structured announcements with key details and professional wording using this AI writing tool.",
-      "category": null,
+      "description": "Build a press-release template with headline, key details and boilerplate sections.",
+      "category": "AI Write",
       "keywords": [
         "ai write",
         "press release generator",
@@ -874,8 +874,8 @@
     {
       "name": "Privacy Policy Generator",
       "url": "https://easyworktools.online/tools/ai-write/privacy-policy-generator/",
-      "description": "Create a privacy policy draft online with this free AI generator. Outline common sections and details to help you prepare a starting document for review.",
-      "category": null,
+      "description": "Fill in your site’s details to build a privacy-policy starting template for review.",
+      "category": "AI Write",
       "keywords": [
         "ai write",
         "privacy policy generator",
@@ -895,8 +895,8 @@
     {
       "name": "Purchase Agreement",
       "url": "https://easyworktools.online/tools/ai-write/purchase-agreement/",
-      "description": "Create a purchase agreement draft online with this free AI generator. Organize buyer, seller, and item terms into a clear starting document.",
-      "category": null,
+      "description": "Fill in buyer, seller and item terms to build a purchase-agreement starting template.",
+      "category": "AI Write",
       "keywords": [
         "ai write",
         "purchase agreement",
@@ -916,8 +916,8 @@
     {
       "name": "Real Estate Descriptions",
       "url": "https://easyworktools.online/tools/ai-write/real-estate-descriptions/",
-      "description": "Generate real estate property descriptions online for free. Create clear, appealing listing copy from property details with this AI writing tool.",
-      "category": null,
+      "description": "Build property listing descriptions from details you enter using rule-based templates.",
+      "category": "AI Write",
       "keywords": [
         "ai write",
         "real estate descriptions",
@@ -937,8 +937,8 @@
     {
       "name": "Search",
       "url": "https://easyworktools.online/tools/ai-write/search/",
-      "description": "Use AI-powered writing search to explore topics and generate helpful content ideas online for free. Find inspiration and draft text quickly in your browser.",
-      "category": null,
+      "description": "Search inside text, HTML, code, CSV or logs you paste. Every match shows its line, column and context. This is a text finder, not a web search.",
+      "category": "AI Write",
       "keywords": [
         "ai write",
         "search",
@@ -958,8 +958,8 @@
     {
       "name": "Sentence Rewriter",
       "url": "https://easyworktools.online/tools/ai-write/sentence-rewriter/",
-      "description": "Rewrite sentences online for free with this AI sentence rewriter. Improve clarity, tone, and readability while preserving your original meaning.",
-      "category": null,
+      "description": "Rework a sentence’s wording with rule-based transforms while keeping its meaning.",
+      "category": "AI Write",
       "keywords": [
         "ai write",
         "sentence rewriter",
@@ -979,8 +979,8 @@
     {
       "name": "Story Generator",
       "url": "https://easyworktools.online/tools/ai-write/story-generator/",
-      "description": "Generate story ideas and drafts online for free. Create creative narratives from prompts with this AI story generator in your browser.",
-      "category": null,
+      "description": "Build a story scaffold with characters, setting and plot prompts. You write the narrative.",
+      "category": "AI Write",
       "keywords": [
         "ai write",
         "story generator",
@@ -1000,8 +1000,8 @@
     {
       "name": "Summarize YouTube",
       "url": "https://easyworktools.online/tools/ai-write/summarize-youtube/",
-      "description": "Summarize YouTube video content online with this free AI tool. Get key points and takeaways quickly to understand videos without watching everything.",
-      "category": null,
+      "description": "Build a video-summary template from information you paste. This tool does not fetch or watch YouTube videos.",
+      "category": "AI Write",
       "keywords": [
         "ai write",
         "summarize youtube",
@@ -1021,8 +1021,8 @@
     {
       "name": "TikTok Script Writer",
       "url": "https://easyworktools.online/tools/ai-write/tiktok-script-writer/",
-      "description": "Generate TikTok script ideas and drafts online for free. Plan hooks, scenes, and calls to action for short-form videos with this AI writing tool.",
-      "category": null,
+      "description": "Build a short-form script outline with hook, scenes and call to action.",
+      "category": "AI Write",
       "keywords": [
         "ai write",
         "tiktok script writer",
@@ -1042,8 +1042,8 @@
     {
       "name": "Title Rewriter",
       "url": "https://easyworktools.online/tools/ai-write/title-rewriter/",
-      "description": "Rewrite titles online for free with this AI title rewriter. Create clearer, more engaging headlines and titles while keeping the core topic intact.",
-      "category": null,
+      "description": "Rewrite titles with rule-based transforms to create clearer headline options.",
+      "category": "AI Write",
       "keywords": [
         "ai write",
         "title rewriter",
@@ -1063,8 +1063,8 @@
     {
       "name": "Tone of Voice",
       "url": "https://easyworktools.online/tools/ai-write/tone-of-voice/",
-      "description": "Adjust the tone of voice in your text online for free. Rewrite content to sound more formal, friendly, persuasive, or clear with this AI tool.",
-      "category": null,
+      "description": "Score your text against six tone targets and suggest rule-based adjustments.",
+      "category": "AI Write",
       "keywords": [
         "ai write",
         "tone of voice",
@@ -1084,8 +1084,8 @@
     {
       "name": "Translate",
       "url": "https://easyworktools.online/tools/ai-write/translate/",
-      "description": "Translate and rewrite text online for free with this AI writing tool. Convert content into clear language for different audiences quickly in your browser.",
-      "category": null,
+      "description": "Look up words and phrases in a built-in dictionary. This is a phrase dictionary, not a neural translator.",
+      "category": "AI Write",
       "keywords": [
         "ai write",
         "translate",
@@ -1105,8 +1105,8 @@
     {
       "name": "Trivia Generator",
       "url": "https://easyworktools.online/tools/ai-write/trivia-generator/",
-      "description": "Generate trivia questions and answers online for free. Create fun quizzes for games, classes, or events with this AI trivia generator.",
-      "category": null,
+      "description": "Build a quiz shell with questions and option placeholders. You supply the correct answers.",
+      "category": "AI Write",
       "keywords": [
         "ai write",
         "trivia generator",
@@ -1126,8 +1126,8 @@
     {
       "name": "Twitter Generator",
       "url": "https://easyworktools.online/tools/ai-write/twitter-generator/",
-      "description": "Generate tweets and post ideas online for free. Create concise, engaging Twitter/X content from your topic with this AI writing tool.",
-      "category": null,
+      "description": "Build short post and tweet drafts from a topic using rule-based templates.",
+      "category": "AI Write",
       "keywords": [
         "ai write",
         "twitter generator",
@@ -1147,8 +1147,8 @@
     {
       "name": "Word Counter",
       "url": "https://easyworktools.online/tools/ai-write/word-counter/",
-      "description": "Count words, characters, sentences, and reading time online for free. Analyze your text instantly with this simple browser-based word counter tool.",
-      "category": null,
+      "description": "Paste text for live counts of words, characters, sentences, paragraphs, unique words, average lengths, reading time and speaking time.",
+      "category": "AI Write",
       "keywords": [
         "ai write",
         "word counter",
@@ -1168,8 +1168,8 @@
     {
       "name": "YouTube Script Writer",
       "url": "https://easyworktools.online/tools/ai-write/youtube-script-writer/",
-      "description": "Generate YouTube video script drafts online for free. Plan intros, segments, and outros to create structured video content with this AI script writer.",
-      "category": null,
+      "description": "Build a YouTube script outline with intro, segments and outro. You write the final script.",
+      "category": "AI Write",
       "keywords": [
         "ai write",
         "youtube script writer",
@@ -1190,7 +1190,7 @@
       "name": "A/m to Oersted Converter",
       "url": "https://easyworktools.online/tools/amps-per-meter-to-oersted/",
       "description": "Free A/m to Oersted converter. Convert ampere per metre searches to Oe, A/cm and kA/m with exact SI and cgs factors.",
-      "category": null,
+      "category": "Converter Tools",
       "keywords": [
         "ampere/m",
         "a/m to oe",
@@ -1212,7 +1212,7 @@
       "name": "Amps to Watts Converter",
       "url": "https://easyworktools.online/tools/amps-to-watts/",
       "description": "Free amps to watts calculator. Convert 10 A at 120 V to watts, include milliamps and kilowatts, and understand the voltage requirement.",
-      "category": null,
+      "category": "Converter Tools",
       "keywords": [
         "amps to watts",
         "conversion ampere watt",
@@ -1234,7 +1234,7 @@
       "name": "Audio Converter",
       "url": "https://easyworktools.online/tools/audio-converter/",
       "description": "Convert MP3, M4A, OGG, FLAC, AAC, or WAV audio into lossless 16-bit PCM WAV directly in your browser. Choose sample rate and mono/stereo with zero uploads.",
-      "category": null,
+      "category": "Video & Audio Tools",
       "keywords": [
         "audio converter",
         "mp3 to wav",
@@ -1255,7 +1255,7 @@
       "name": "Audio Trimmer & Editor",
       "url": "https://easyworktools.online/tools/audio-trimmer/",
       "description": "Trim audio start/end, boost or lower volume, and change playback speed (0.5x–2.0x) locally in your browser. Export lossless WAV with zero uploads.",
-      "category": null,
+      "category": "Video & Audio Tools",
       "keywords": [
         "audio trimmer",
         "audio volume changer",
@@ -1276,7 +1276,7 @@
       "name": "Base64 Encoder & Decoder",
       "url": "https://easyworktools.online/tools/base64-encoder-decoder/",
       "description": "Encode or decode Base64 text and files online for free. Convert text to Base64, decode Base64 back to text, or convert a file to a Base64 data URI.",
-      "category": null,
+      "category": "Developer Tools",
       "keywords": [
         "base64 encoder",
         "base64 decoder",
@@ -1298,7 +1298,7 @@
       "name": "BMI & Daily Calorie (BMR/TDEE) Calculator",
       "url": "https://easyworktools.online/tools/bmi-calculator/",
       "description": "Free BMI & BMR Calculator. Calculate Body Mass Index, healthy weight range, and daily calorie needs (Mifflin-St Jeor) in Metric or Imperial.",
-      "category": null,
+      "category": "Calculator Tools",
       "keywords": [
         "bmi calculator",
         "bmr calculator",
@@ -1319,7 +1319,7 @@
       "name": "BTU to kWh Converter",
       "url": "https://easyworktools.online/tools/btu-to-kwh/",
       "description": "Free BTU to kWh converter. Convert 1 kWh to BTU, BTU in kWh, MJ to J and other energy values with exact factors.",
-      "category": null,
+      "category": "Converter Tools",
       "keywords": [
         "btu to kwh",
         "btu in kwh",
@@ -1342,7 +1342,7 @@
       "name": "Canonical & Meta Robots Checker",
       "url": "https://easyworktools.online/tools/canonical-robots-checker/",
       "description": "Generate canonical link and meta robots tags, or paste page HTML to check canonical, noindex/nofollow directives and catch conflicts, online for free.",
-      "category": null,
+      "category": "SEO Tools",
       "keywords": [
         "canonical tag generator",
         "meta robots generator",
@@ -1363,7 +1363,7 @@
       "name": "Celsius to Fahrenheit Converter",
       "url": "https://easyworktools.online/tools/celsius-to-fahrenheit/",
       "description": "Free Celsius to Fahrenheit converter with the exact ×9/5 + 32 formula. Convert 0°C, 100°C, 11°C, 13°F and any temperature instantly.",
-      "category": null,
+      "category": "Converter Tools",
       "keywords": [
         "celsius to fahrenheit",
         "conversion from celsius to fahrenheit",
@@ -1387,7 +1387,7 @@
       "name": "Chart Maker",
       "url": "https://easyworktools.online/tools/chart-maker/",
       "description": "Make bar, line, area, pie and doughnut charts from pasted or CSV data and download them as PNG, free in your browser.",
-      "category": null,
+      "category": "Image Tools",
       "keywords": [
         "chart maker",
         "bar chart",
@@ -1409,7 +1409,7 @@
       "name": "CM to Feet Converter",
       "url": "https://easyworktools.online/tools/cm-to-feet/",
       "description": "Free cm to feet and inches converter. See 174 cm in feet, 179 cm into foot, 160 cm to feet and reverse feet-to-cm conversions instantly.",
-      "category": null,
+      "category": "Converter Tools",
       "keywords": [
         "cm to feet",
         "174 cm to feet",
@@ -1432,7 +1432,7 @@
       "name": "CM to Inches Converter",
       "url": "https://easyworktools.online/tools/cm-to-inches/",
       "description": "Free cm to inches converter with exact 2.54 cm per inch factor. Convert 12 cm, 160 cm, 174 cm and any value, or switch to inches to cm instantly.",
-      "category": null,
+      "category": "Converter Tools",
       "keywords": [
         "cm to inches",
         "1 inch to cm",
@@ -1456,7 +1456,7 @@
       "name": "WCAG Color Contrast Checker",
       "url": "https://easyworktools.online/tools/color-contrast-checker/",
       "description": "Free WCAG 2.1 color contrast checker. Calculate exact contrast ratios, test AA and AAA compliance for text and UI, and auto-fix failing colors.",
-      "category": null,
+      "category": "Utility Tools",
       "keywords": [
         "color contrast",
         "wcag 2.1",
@@ -1477,7 +1477,7 @@
       "name": "Color Picker & Converter",
       "url": "https://easyworktools.online/tools/color-picker-converter/",
       "description": "Pick a color and instantly convert it between HEX, RGB, HSL and CSS formats online for free. Live color swatch, contrast preview and one-click copy for each format.",
-      "category": null,
+      "category": "Utility Tools",
       "keywords": [
         "color picker online",
         "hex to rgb converter",
@@ -1499,7 +1499,7 @@
       "name": "Compound Interest Calculator",
       "url": "https://easyworktools.online/tools/compound-interest-calculator/",
       "description": "Free Compound Interest Calculator with monthly contributions, daily/monthly/quarterly/annual compounding, and annual growth breakdown.",
-      "category": null,
+      "category": "Calculator Tools",
       "keywords": [
         "compound interest",
         "investment calculator",
@@ -1519,7 +1519,7 @@
       "name": "Centipoise to Pascal-Second Converter",
       "url": "https://easyworktools.online/tools/cp-to-pa-s/",
       "description": "Free centipoise to pascal-second converter. Convert 1 cP to Pa·s, cP to mPa·s and Poise values for fluids accurately.",
-      "category": null,
+      "category": "Converter Tools",
       "keywords": [
         "cp to pa s",
         "cp units",
@@ -1541,7 +1541,7 @@
       "name": "Cron Expression Parser",
       "url": "https://easyworktools.online/tools/cron-expression-parser/",
       "description": "Parse and explain 5-field cron expressions online free. View human-readable schedules and the next 10 execution times in Local and UTC.",
-      "category": null,
+      "category": "Developer Tools",
       "keywords": [
         "cron parser",
         "cron schedule",
@@ -1562,7 +1562,7 @@
       "name": "Cubic Inches to CC Converter",
       "url": "https://easyworktools.online/tools/cubic-inches-to-cc/",
       "description": "Free cubic inches to cc converter using the exact 16.387064 factor. Convert 427 cubic inch to cc, 1 ci to mL and reverse cubic-centimetre values instantly.",
-      "category": null,
+      "category": "Converter Tools",
       "keywords": [
         "cubic inches to cc",
         "427 cubic inch to cc",
@@ -1585,7 +1585,7 @@
       "name": "Cups to Tablespoons Converter",
       "url": "https://easyworktools.online/tools/cups-to-tablespoons/",
       "description": "Free cups to tablespoons converter. See how many tbsp are in 3/4 cup, convert tablespoons to teaspoons and switch between US cups and millilitres.",
-      "category": null,
+      "category": "Converter Tools",
       "keywords": [
         "cups to tablespoons",
         "how many tbsp in 3/4 cup",
@@ -1607,7 +1607,7 @@
       "name": "Date & Business Days Calculator",
       "url": "https://easyworktools.online/tools/date-duration-calculator/",
       "description": "Free Date Duration Calculator. Count exact calendar days, weeks, months, and business days between two dates in your browser.",
-      "category": null,
+      "category": "Calculator Tools",
       "keywords": [
         "date duration",
         "days between dates",
@@ -1628,7 +1628,7 @@
       "name": "Easy Image Resizer",
       "url": "https://easyworktools.online/tools/easy-image-resizer/",
       "description": "Resize and edit images online for free in your browser.",
-      "category": null,
+      "category": "Image Tools",
       "keywords": [
         "image resizer",
         "resize image online",
@@ -1650,7 +1650,7 @@
       "name": "Easy Thumbnail Downloader",
       "url": "https://easyworktools.online/tools/easy-thumbnail-downloader/",
       "description": "Download HD thumbnails from YouTube, Facebook, Instagram, TikTok, Pinterest and Vimeo links.",
-      "category": null,
+      "category": "Image Tools",
       "keywords": [
         "thumbnail downloader",
         "youtube thumbnail download",
@@ -1674,7 +1674,7 @@
       "name": "Fahrenheit to Kelvin Converter",
       "url": "https://easyworktools.online/tools/fahrenheit-to-kelvin/",
       "description": "Free Fahrenheit to Kelvin converter. Convert 32°F to K, 300 K to °F, Fahrenheit to Celsius and more with exact temperature formulas.",
-      "category": null,
+      "category": "Converter Tools",
       "keywords": [
         "fahrenheit to kelvin",
         "f to r",
@@ -1696,7 +1696,7 @@
       "name": "Favicon & App Icon Generator",
       "url": "https://easyworktools.online/tools/favicon-generator/",
       "description": "Generate a complete favicon.ico and app icon PNG set from one image online for free.",
-      "category": null,
+      "category": "Image Tools",
       "keywords": [
         "favicon generator",
         "favicon.ico generator",
@@ -1717,7 +1717,7 @@
       "name": "Feet of Head to PSI Converter",
       "url": "https://easyworktools.online/tools/feet-head-to-psi/",
       "description": "Free feet of head to PSI converter. Convert 33.9 ft head to PSI, psi to ft head and metres of head using exact water-density factors.",
-      "category": null,
+      "category": "Converter Tools",
       "keywords": [
         "feet head to psi",
         "feet of head to psi",
@@ -1740,7 +1740,7 @@
       "name": "Find & Replace",
       "url": "https://easyworktools.online/tools/find-and-replace/",
       "description": "Find and replace text online for free, including whole-word, case-sensitive and regex matching, plus multi-replace for applying a whole list of substitutions at once.",
-      "category": null,
+      "category": "Text Tools",
       "keywords": [
         "find and replace online",
         "regex find and replace",
@@ -1762,7 +1762,7 @@
       "name": "Font Awesome to PNG",
       "url": "https://easyworktools.online/tools/font-awesome-to-png/",
       "description": "Turn any free Font Awesome icon into a PNG at any size and colour, with a transparent or solid background.",
-      "category": null,
+      "category": "Image Tools",
       "keywords": [
         "font awesome to png",
         "icon to png",
@@ -1783,7 +1783,7 @@
       "name": "Fractional Inch to MM Converter",
       "url": "https://easyworktools.online/tools/fraction-to-mm/",
       "description": "Convert fractional inches to millimeters instantly. See 3/8 inch to mm, 5/16 inch to mm, 1/8 inch in mm and 1/12 inch in mm with exact results.",
-      "category": null,
+      "category": "Converter Tools",
       "keywords": [
         "3/8 to millimeters",
         "5/16 to millimeters",
@@ -1806,7 +1806,7 @@
       "name": "Free Image Compressor",
       "url": "https://easyworktools.online/tools/free-image-compressor/",
       "description": "Compress JPG, PNG and WebP images online for free in your browser.",
-      "category": null,
+      "category": "Image Tools",
       "keywords": [
         "image compressor",
         "compress jpg",
@@ -1828,7 +1828,7 @@
       "name": "L/100km to MPG Converter",
       "url": "https://easyworktools.online/tools/fuel-l100km-to-mpg/",
       "description": "Free L/100km to MPG converter. Convert 6 L/100km to US MPG, UK MPG and reverse fuel-economy figures with exact formulas.",
-      "category": null,
+      "category": "Converter Tools",
       "keywords": [
         "ltr/100km to mpg",
         "l 100km to mpg",
@@ -1850,7 +1850,7 @@
       "name": "GIF to APNG Converter",
       "url": "https://easyworktools.online/tools/gif-to-apng/",
       "description": "Convert animated GIFs to full-colour APNG with smooth transparency, free in your browser.",
-      "category": null,
+      "category": "Image Tools",
       "keywords": [
         "gif to apng",
         "animated png",
@@ -1871,7 +1871,7 @@
       "name": "GIF to PDF",
       "url": "https://easyworktools.online/tools/gif-to-pdf/",
       "description": "Convert GIF images into a single PDF, one picture per page, using the first frame of each file. Free, private and fully in your browser",
-      "category": null,
+      "category": "PDF Tools",
       "keywords": [
         "gif to pdf",
         "convert gif to pdf online",
@@ -1891,7 +1891,7 @@
       "name": "Grams to Ounces Converter",
       "url": "https://easyworktools.online/tools/grams-to-ounces/",
       "description": "Free grams to ounces converter using the exact 28.349523125 g per ounce factor. Convert 100 grams to oz, 28 g to ounces and 2.5 oz to grams.",
-      "category": null,
+      "category": "Converter Tools",
       "keywords": [
         "grams to ounces",
         "100 grams to oz",
@@ -1915,7 +1915,7 @@
       "name": "Grams to Pounds Converter",
       "url": "https://easyworktools.online/tools/grams-to-pounds/",
       "description": "Free grams to pounds converter. Convert 2000 grams to pounds, 450 g to lbs and reverse pound-to-gram values instantly with exact factors.",
-      "category": null,
+      "category": "Converter Tools",
       "keywords": [
         "grams to pounds",
         "2000 grams to pounds",
@@ -1937,7 +1937,7 @@
       "name": "Hash Generator",
       "url": "https://easyworktools.online/tools/hash-generator/",
       "description": "Generate MD5, SHA-1, SHA-256, SHA-384 and SHA-512 hashes from text or a file online for free. Compare two hashes for a match.",
-      "category": null,
+      "category": "Developer Tools",
       "keywords": [
         "hash generator",
         "md5 generator",
@@ -1960,7 +1960,7 @@
       "name": "HEIC to AVIF Converter",
       "url": "https://easyworktools.online/tools/heic-to-avif/",
       "description": "Convert iPhone HEIC photos to AVIF. Free, private, in your browser.",
-      "category": null,
+      "category": "Image Tools",
       "keywords": [
         "heic to avif",
         "convert heic to avif",
@@ -1981,7 +1981,7 @@
       "name": "HEIC to JPG Converter",
       "url": "https://easyworktools.online/tools/heic-to-jpg-converter/",
       "description": "Convert HEIC photos from iPhone to JPG online for free. Upload one or more .heic files and download high-quality JPG images, all processed in your browser.",
-      "category": null,
+      "category": "Image Tools",
       "keywords": [
         "heic to jpg converter",
         "heic to jpg online",
@@ -2003,7 +2003,7 @@
       "name": "HEIC to PDF",
       "url": "https://easyworktools.online/tools/heic-to-pdf/",
       "description": "Convert iPhone HEIC and HEIF photos into one PDF, one photo per page, decoded in your browser. Free, private and no upload required",
-      "category": null,
+      "category": "PDF Tools",
       "keywords": [
         "heic to pdf",
         "convert heic to pdf online free",
@@ -2023,7 +2023,7 @@
       "name": "HEIC to PNG Converter",
       "url": "https://easyworktools.online/tools/heic-to-png/",
       "description": "Convert iPhone HEIC and HEIF photos to lossless PNG online for free, in batches.",
-      "category": null,
+      "category": "Image Tools",
       "keywords": [
         "heic to png",
         "heif to png",
@@ -2044,7 +2044,7 @@
       "name": "Hex to Binary Converter",
       "url": "https://easyworktools.online/tools/hex-to-binary/",
       "description": "Free hex to binary converter. Convert hex to binary, binary to hexadecimal and values such as 0x137 bin with exact results.",
-      "category": null,
+      "category": "Converter Tools",
       "keywords": [
         "hex to binary",
         "0x137 bin",
@@ -2065,7 +2065,7 @@
       "name": "Hex to Decimal Converter",
       "url": "https://easyworktools.online/tools/hex-to-decimal/",
       "description": "Free hex to decimal converter. Convert hexadec to decimal, decimal to hex, binary to decimal and octal values instantly.",
-      "category": null,
+      "category": "Converter Tools",
       "keywords": [
         "hex to decimal",
         "hexadec to decimal",
@@ -2088,7 +2088,7 @@
       "name": "Horsepower to Kilowatts Converter",
       "url": "https://easyworktools.online/tools/hp-to-kw/",
       "description": "Free horsepower to kilowatts converter. Convert 1 hp to kW, kW to hp and BTU per hour with exact mechanical horsepower factor.",
-      "category": null,
+      "category": "Converter Tools",
       "keywords": [
         "horsepower to kilowatts",
         "horsepower in kilowatts",
@@ -2111,7 +2111,7 @@
       "name": "Hreflang Generator & Validator",
       "url": "https://easyworktools.online/tools/hreflang-generator/",
       "description": "Build hreflang link tags for international and multilingual SEO with language-region code validation, or paste HTML to check existing hreflang tags for errors, online for free.",
-      "category": null,
+      "category": "SEO Tools",
       "keywords": [
         "hreflang generator",
         "hreflang validator",
@@ -2132,7 +2132,7 @@
       "name": "HTML/CSS/JS Minifier",
       "url": "https://easyworktools.online/tools/html-css-js-minifier/",
       "description": "Minify HTML, CSS or JavaScript online for free. Strip comments and unnecessary whitespace to reduce file size, with before/after size comparison.",
-      "category": null,
+      "category": "Developer Tools",
       "keywords": [
         "html minifier",
         "css minifier",
@@ -2154,7 +2154,7 @@
       "name": "HTML Entity Encoder & Decoder",
       "url": "https://easyworktools.online/tools/html-entity-encoder-decoder/",
       "description": "Encode text to HTML entities or decode HTML entities back to plain text online for free. Handles special characters, symbols and accented letters instantly.",
-      "category": null,
+      "category": "Developer Tools",
       "keywords": [
         "html entity encoder",
         "html entity decoder",
@@ -2176,7 +2176,7 @@
       "name": "HTTP Header & Status Code Checker",
       "url": "https://easyworktools.online/tools/http-header-checker/",
       "description": "Paste raw HTTP response headers to decode the status code, Cache-Control, security headers and compression, with plain-language explanations, online for free.",
-      "category": null,
+      "category": "SEO Tools",
       "keywords": [
         "http header checker",
         "http status code checker",
@@ -2197,7 +2197,7 @@
       "name": "Image Background Color Tool",
       "url": "https://easyworktools.online/tools/image-background-color/",
       "description": "Add a solid background color behind a transparent PNG or WebP online for free.",
-      "category": null,
+      "category": "Image Tools",
       "keywords": [
         "add background color to png",
         "transparent png background",
@@ -2217,7 +2217,7 @@
       "name": "Image Border, Frame & Rounded Corners",
       "url": "https://easyworktools.online/tools/image-border-rounded/",
       "description": "Add a border, frame and rounded corners to any image online for free.",
-      "category": null,
+      "category": "Image Tools",
       "keywords": [
         "add border to image",
         "rounded corners image",
@@ -2238,7 +2238,7 @@
       "name": "Image Collage Maker",
       "url": "https://easyworktools.online/tools/image-collage-maker/",
       "description": "Combine 2 to 9 photos into a grid collage online for free in your browser.",
-      "category": null,
+      "category": "Image Tools",
       "keywords": [
         "photo collage maker",
         "image collage online",
@@ -2259,7 +2259,7 @@
       "name": "Image Color Picker & Palette Extractor",
       "url": "https://easyworktools.online/tools/image-color-picker/",
       "description": "Pick an exact pixel color or extract the dominant palette from any image online for free.",
-      "category": null,
+      "category": "Image Tools",
       "keywords": [
         "image color picker",
         "color picker from image",
@@ -2280,7 +2280,7 @@
       "name": "Image Compare & Difference Checker",
       "url": "https://easyworktools.online/tools/image-compare/",
       "description": "Compare two images with a slider or highlight pixel differences between them online for free.",
-      "category": null,
+      "category": "Image Tools",
       "keywords": [
         "compare two images online",
         "image difference checker",
@@ -2301,7 +2301,7 @@
       "name": "Image Crop & Rotate",
       "url": "https://easyworktools.online/tools/image-crop-rotate/",
       "description": "Crop to any aspect ratio, rotate and flip images online for free in your browser.",
-      "category": null,
+      "category": "Image Tools",
       "keywords": [
         "image cropper",
         "crop image online",
@@ -2322,7 +2322,7 @@
       "name": "Image Dimensions & Aspect Ratio",
       "url": "https://easyworktools.online/tools/image-dimensions-checker/",
       "description": "Check image width, height, megapixels and aspect ratio, or calculate a missing dimension online for free.",
-      "category": null,
+      "category": "Image Tools",
       "keywords": [
         "image dimensions checker",
         "aspect ratio calculator",
@@ -2343,7 +2343,7 @@
       "name": "Image Editor",
       "url": "https://easyworktools.online/tools/image-editor/",
       "description": "Adjust brightness, contrast, saturation and apply filters like grayscale, blur and pixelate online for free.",
-      "category": null,
+      "category": "Image Tools",
       "keywords": [
         "online image editor",
         "photo editor free",
@@ -2364,7 +2364,7 @@
       "name": "Image Filters & Adjustments",
       "url": "https://easyworktools.online/tools/image-filters/",
       "description": "Free online Image Filters tool. Apply brightness, contrast, saturation, grayscale, sepia, and blur to photos in your browser.",
-      "category": null,
+      "category": "Image Tools",
       "keywords": [
         "image filters",
         "photo adjustments",
@@ -2385,7 +2385,7 @@
       "name": "Image Format Converter",
       "url": "https://easyworktools.online/tools/image-format-converter/",
       "description": "Convert JPG, PNG, WebP, GIF, BMP and SVG images to JPG, PNG or WebP online for free.",
-      "category": null,
+      "category": "Image Tools",
       "keywords": [
         "image format converter",
         "jpg to png",
@@ -2407,7 +2407,7 @@
       "name": "Image Hash & File Signature Checker",
       "url": "https://easyworktools.online/tools/image-hash-checker/",
       "description": "Generate SHA-256, SHA-1 and MD5 hashes and verify a file's real format from its signature, online for free.",
-      "category": null,
+      "category": "Image Tools",
       "keywords": [
         "image hash generator",
         "sha256 file hash",
@@ -2428,7 +2428,7 @@
       "name": "Image Merge & Stitch",
       "url": "https://easyworktools.online/tools/image-merge-stitch/",
       "description": "Merge or stitch multiple images edge to edge, horizontally or vertically, online for free.",
-      "category": null,
+      "category": "Image Tools",
       "keywords": [
         "merge images online",
         "stitch images together",
@@ -2449,7 +2449,7 @@
       "name": "Image Metadata Viewer & Remover",
       "url": "https://easyworktools.online/tools/image-metadata-viewer/",
       "description": "View EXIF camera and GPS data, or strip all metadata from an image online for free.",
-      "category": null,
+      "category": "Image Tools",
       "keywords": [
         "exif viewer",
         "remove exif data",
@@ -2470,7 +2470,7 @@
       "name": "Image Splitter",
       "url": "https://easyworktools.online/tools/image-splitter/",
       "description": "Split one image into a grid of rows and columns online for free, with individual downloads.",
-      "category": null,
+      "category": "Image Tools",
       "keywords": [
         "split image online",
         "image grid splitter",
@@ -2491,7 +2491,7 @@
       "name": "Image to Base64 Converter",
       "url": "https://easyworktools.online/tools/image-to-base64/",
       "description": "Convert an image to a Base64 data URI, or decode Base64 back to an image, online for free.",
-      "category": null,
+      "category": "Image Tools",
       "keywords": [
         "image to base64",
         "base64 to image",
@@ -2512,7 +2512,7 @@
       "name": "Image Watermark Tool",
       "url": "https://easyworktools.online/tools/image-watermark/",
       "description": "Add a text or logo watermark to images online for free in your browser.",
-      "category": null,
+      "category": "Image Tools",
       "keywords": [
         "image watermark",
         "add watermark to photo",
@@ -2533,7 +2533,7 @@
       "name": "Inches to Feet Converter",
       "url": "https://easyworktools.online/tools/inches-to-feet/",
       "description": "Free inches to feet converter with exact 12 inches per foot factor. Convert 98 inches to feet, 1 inch in feet and reverse feet-to-inches instantly.",
-      "category": null,
+      "category": "Converter Tools",
       "keywords": [
         "inches to feet",
         "98 inches to feet",
@@ -2556,7 +2556,7 @@
       "name": "JPEG Compressor",
       "url": "https://easyworktools.online/tools/jpeg-compressor/",
       "description": "Compress JPEG images online for free, by quality or exact target file size in KB.",
-      "category": null,
+      "category": "Image Tools",
       "keywords": [
         "jpeg compressor",
         "compress jpeg",
@@ -2577,7 +2577,7 @@
       "name": "JPG to AVIF Converter",
       "url": "https://easyworktools.online/tools/jpg-to-avif/",
       "description": "Convert JPG photos to AVIF for much smaller web images. Free, private, in your browser.",
-      "category": null,
+      "category": "Image Tools",
       "keywords": [
         "jpg to avif",
         "convert jpg to avif",
@@ -2598,7 +2598,7 @@
       "name": "JPG to GIF Converter",
       "url": "https://easyworktools.online/tools/jpg-to-gif/",
       "description": "Convert JPG images to GIF online for free, or combine several into an animated GIF.",
-      "category": null,
+      "category": "Image Tools",
       "keywords": [
         "jpg to gif",
         "jpeg to gif",
@@ -2619,7 +2619,7 @@
       "name": "JPG to PDF",
       "url": "https://easyworktools.online/tools/jpg-to-pdf/",
       "description": "Convert JPG and JPEG images into one PDF, one photo per page, with A4 or fit-to-image sizing. Free, private and fully in your browser",
-      "category": null,
+      "category": "PDF Tools",
       "keywords": [
         "jpg to pdf",
         "jpeg to pdf converter",
@@ -2640,7 +2640,7 @@
       "name": "JPG to SVG Converter",
       "url": "https://easyworktools.online/tools/jpg-to-svg/",
       "description": "Trace JPG images into real SVG vector shapes online, free and in your browser.",
-      "category": null,
+      "category": "Image Tools",
       "keywords": [
         "jpg to svg",
         "jpg vectorizer",
@@ -2661,7 +2661,7 @@
       "name": "JPG to TIFF Converter",
       "url": "https://easyworktools.online/tools/jpg-to-tiff/",
       "description": "Convert JPG images to TIFF online for free, uncompressed or LZW.",
-      "category": null,
+      "category": "Image Tools",
       "keywords": [
         "jpg to tiff",
         "jpeg to tif",
@@ -2682,7 +2682,7 @@
       "name": "JSON ↔ CSV Converter",
       "url": "https://easyworktools.online/tools/json-csv-converter/",
       "description": "Convert JSON to CSV or CSV to JSON online for free. Paste an array of objects or a CSV table and get a clean, downloadable result instantly in your browser.",
-      "category": null,
+      "category": "Developer Tools",
       "keywords": [
         "json to csv converter",
         "csv to json converter",
@@ -2704,7 +2704,7 @@
       "name": "JSON Diff Checker",
       "url": "https://easyworktools.online/tools/json-diff-checker/",
       "description": "Compare two JSON objects online free. Deep structural JSON diff showing exact JSONPaths for added, removed, and modified values.",
-      "category": null,
+      "category": "Developer Tools",
       "keywords": [
         "json diff",
         "compare json",
@@ -2725,7 +2725,7 @@
       "name": "JSON Formatter",
       "url": "https://easyworktools.online/tools/json-formatter/",
       "description": "Format, validate and minify JSON online for free in your browser.",
-      "category": null,
+      "category": "Developer Tools",
       "keywords": [
         "json formatter",
         "json validator",
@@ -2746,7 +2746,7 @@
       "name": "JWT Decoder",
       "url": "https://easyworktools.online/tools/jwt-decoder/",
       "description": "Decode a JSON Web Token (JWT) online for free. View the header and payload as readable JSON, with expiry and issued-at claims shown as dates.",
-      "category": null,
+      "category": "Developer Tools",
       "keywords": [
         "jwt decoder",
         "decode jwt online",
@@ -2768,7 +2768,7 @@
       "name": "Kilobits to Megabytes Converter",
       "url": "https://easyworktools.online/tools/kb-to-mb/",
       "description": "Free kilobits to megabytes converter. See how many kbits in a MB, convert kilobytes to MB and understand bit-vs-byte notation instantly.",
-      "category": null,
+      "category": "Converter Tools",
       "keywords": [
         "how many kbits in a mb",
         "kbits to mb",
@@ -2790,7 +2790,7 @@
       "name": "Keyword Density Checker",
       "url": "https://easyworktools.online/tools/keyword-density-checker/",
       "description": "Check keyword density and word frequency in any text online for free. See how often single words and two or three word phrases repeat, with percentages.",
-      "category": null,
+      "category": "SEO Tools",
       "keywords": [
         "keyword density checker",
         "keyword density tool",
@@ -2812,7 +2812,7 @@
       "name": "kg/m³ to g/cm³ Converter",
       "url": "https://easyworktools.online/tools/kg-m3-to-g-cm3/",
       "description": "Free kg/m3 to g/cm3 converter. Convert 1000 kg/m3 to g/cm3, lb/ft3 and density values used in science and engineering.",
-      "category": null,
+      "category": "Converter Tools",
       "keywords": [
         "kg m3 to g cm3",
         "kg m3 ag cm3",
@@ -2835,7 +2835,7 @@
       "name": "KHz to Hz Converter",
       "url": "https://easyworktools.online/tools/khz-to-hz/",
       "description": "Free kHz to Hz converter. Convert khz en hz, MHz to Hz, frequency to wavelength inputs and radio frequencies instantly.",
-      "category": null,
+      "category": "Converter Tools",
       "keywords": [
         "khz to hz",
         "khz",
@@ -2858,7 +2858,7 @@
       "name": "Knots to MPH Converter",
       "url": "https://easyworktools.online/tools/knots-to-mph/",
       "description": "Free knots to mph converter with exact 1.150779 mph per knot factor. Convert 10 knots, 100 knots and mph back to knots instantly.",
-      "category": null,
+      "category": "Converter Tools",
       "keywords": [
         "knots to mph",
         "knots per hour to mph",
@@ -2879,7 +2879,7 @@
       "name": "LBS to KG Converter",
       "url": "https://easyworktools.online/tools/lbs-to-kg/",
       "description": "Free lbs to kg and kg to lbs converter with the exact 0.45359237 kg per pound factor. Convert 157 lbs, 65 kg, 37 lbs and more instantly.",
-      "category": null,
+      "category": "Converter Tools",
       "keywords": [
         "lbs to kg",
         "157 lbs to kg",
@@ -2904,7 +2904,7 @@
       "name": "Line & List Tools",
       "url": "https://easyworktools.online/tools/line-list-tools/",
       "description": "Reverse, shuffle, number, filter and reformat lines of text online for free. Add a prefix or suffix to every line, extract matching lines, or convert a list to a comma-separated string.",
-      "category": null,
+      "category": "Text Tools",
       "keywords": [
         "line tools online",
         "reverse lines",
@@ -2926,7 +2926,7 @@
       "name": "Liters to Gallons Converter (US)",
       "url": "https://easyworktools.online/tools/liters-to-gallons/",
       "description": "Free liters to US gallons converter. Convert 50 litres to gallons, 1 gallon to litres and more with the exact 3.785411784 L per US gal factor.",
-      "category": null,
+      "category": "Converter Tools",
       "keywords": [
         "liters to gallons",
         "convert l to gallons us",
@@ -2948,7 +2948,7 @@
       "name": "Liters to Milliliters Converter",
       "url": "https://easyworktools.online/tools/liters-to-milliliters/",
       "description": "Free liters to milliliters converter. Convert 1 L to mL, 0.5 L to mL and reverse values instantly with the exact 1000 factor.",
-      "category": null,
+      "category": "Converter Tools",
       "keywords": [
         "liters to milliliters",
         "how to transfer ml to l",
@@ -2969,7 +2969,7 @@
       "name": "Liters to UK Gallons Converter",
       "url": "https://easyworktools.online/tools/liters-to-uk-gallons/",
       "description": "Free litres to UK gallons converter using the exact 4.54609 L per imperial gallon factor. Convert 10 litres, 1 UK gallon and more instantly.",
-      "category": null,
+      "category": "Converter Tools",
       "keywords": [
         "liters in gallons uk",
         "litres to imperial gallons",
@@ -2991,7 +2991,7 @@
       "name": "Loan & EMI Calculator",
       "url": "https://easyworktools.online/tools/loan-emi-calculator/",
       "description": "Free online Loan & EMI Calculator. Compute monthly payments, total interest, and principal breakdown with an exportable amortization table.",
-      "category": null,
+      "category": "Calculator Tools",
       "keywords": [
         "loan calculator",
         "emi calculator",
@@ -3012,7 +3012,7 @@
       "name": "Lorem Ipsum Generator",
       "url": "https://easyworktools.online/tools/lorem-ipsum-generator/",
       "description": "Generate Lorem Ipsum placeholder text online for free — by paragraphs, sentences or words, with an optional classic opening line and HTML output.",
-      "category": null,
+      "category": "Text Tools",
       "keywords": [
         "lorem ipsum generator",
         "placeholder text generator",
@@ -3034,7 +3034,7 @@
       "name": "LPM to GPM Converter",
       "url": "https://easyworktools.online/tools/lpm-to-gpm/",
       "description": "Free LPM to GPM converter. Convert lpm to gpm us, gpm to ltr/min, cfm to m3/h and flow rates with exact volume factors.",
-      "category": null,
+      "category": "Converter Tools",
       "keywords": [
         "lpm to gpm",
         "lpm to gpm us",
@@ -3057,7 +3057,7 @@
       "name": "Make Background Transparent",
       "url": "https://easyworktools.online/tools/make-background-transparent/",
       "description": "Click a colour to make it transparent and save a PNG, free in your browser.",
-      "category": null,
+      "category": "Image Tools",
       "keywords": [
         "transparent background",
         "make transparent",
@@ -3078,7 +3078,7 @@
       "name": "Markdown ↔ HTML Converter",
       "url": "https://easyworktools.online/tools/markdown-html-converter/",
       "description": "Convert Markdown to HTML, Markdown to plain text, or HTML to plain text online for free, with a live safe preview and one-click copy of the result.",
-      "category": null,
+      "category": "Developer Tools",
       "keywords": [
         "markdown to html converter",
         "markdown to text",
@@ -3100,7 +3100,7 @@
       "name": "Markdown Live Preview & HTML Exporter",
       "url": "https://easyworktools.online/tools/markdown-previewer/",
       "description": "Free online Markdown Live Previewer. Write Markdown and inspect live rendered HTML with headings, lists, tables, code blocks, and export.",
-      "category": null,
+      "category": "Developer Tools",
       "keywords": [
         "markdown preview",
         "markdown editor",
@@ -3121,7 +3121,7 @@
       "name": "Mbps to MB/s Converter",
       "url": "https://easyworktools.online/tools/mbps-to-mbs/",
       "description": "Free Mbps to MB/s converter. See that 100 Mbps is 12.5 MB/s and convert kbps, Gbps and binary byte rates accurately.",
-      "category": null,
+      "category": "Converter Tools",
       "keywords": [
         "mbps to MB/s",
         "kilobytes to mbps converter",
@@ -3143,7 +3143,7 @@
       "name": "Meme Generator",
       "url": "https://easyworktools.online/tools/meme-generator/",
       "description": "Free online Meme Generator. Add top and bottom outlined meme text to any JPG, PNG, or WebP image and download watermark-free PNG.",
-      "category": null,
+      "category": "Image Tools",
       "keywords": [
         "meme generator",
         "meme maker",
@@ -3163,7 +3163,7 @@
       "name": "Meta Tag Generator",
       "url": "https://easyworktools.online/tools/meta-tag-generator/",
       "description": "Generate SEO meta title and description tags, plus Open Graph and Twitter Card tags, online for free. Live character counters and ready-to-paste HTML output.",
-      "category": null,
+      "category": "SEO Tools",
       "keywords": [
         "meta tag generator",
         "seo meta tags online",
@@ -3185,7 +3185,7 @@
       "name": "Miles to KM Converter",
       "url": "https://easyworktools.online/tools/miles-to-km/",
       "description": "Free miles to km converter and km to miles converter. Convert 14 miles, 1 mile, 10 km and any distance with the exact 1.609344 factor.",
-      "category": null,
+      "category": "Converter Tools",
       "keywords": [
         "miles to km",
         "km to miles",
@@ -3208,7 +3208,7 @@
       "name": "ML to OZ Converter (US & UK)",
       "url": "https://easyworktools.online/tools/ml-to-oz/",
       "description": "Free ml to oz converter with separate US and UK fluid ounce standards. Convert 400 ml to oz, 800 ml to oz and fluid ounces to millilitres instantly.",
-      "category": null,
+      "category": "Converter Tools",
       "keywords": [
         "ml to oz",
         "400 mil to oz",
@@ -3231,7 +3231,7 @@
       "name": "MM to Inches Converter",
       "url": "https://easyworktools.online/tools/mm-to-inches/",
       "description": "Free mm to inches converter using the exact 25.4 mm per inch factor. Convert 22 mm, 9 mm, 4 inches and fractional inches to millimeters instantly.",
-      "category": null,
+      "category": "Converter Tools",
       "keywords": [
         "mm to inches",
         "22mm to inches",
@@ -3254,7 +3254,7 @@
       "name": "MPa to PSI Converter",
       "url": "https://easyworktools.online/tools/mpa-to-psi/",
       "description": "Free MPa to PSI converter. Convert m pascal to psi, psi to mpa, 1 MPa to PSI and MPa to ksi with exact pressure factors.",
-      "category": null,
+      "category": "Converter Tools",
       "keywords": [
         "mpa to psi",
         "m pascal to psi",
@@ -3277,7 +3277,7 @@
       "name": "MPH to KPH Converter",
       "url": "https://easyworktools.online/tools/mph-to-kph/",
       "description": "Free mph to kph converter using the exact 1.609344 factor. Convert 60 mph to km/h, 100 km/h to mph and any road speed instantly.",
-      "category": null,
+      "category": "Converter Tools",
       "keywords": [
         "mph to kph",
         "miles and hour to kilometers",
@@ -3301,7 +3301,7 @@
       "name": "Newtons to Pounds-Force Converter",
       "url": "https://easyworktools.online/tools/newtons-to-pounds-force/",
       "description": "Free newtons to pounds-force converter. Convert kN to lbf, n in lb, 1 kN to lbf and lbf to newtons with exact force factors.",
-      "category": null,
+      "category": "Converter Tools",
       "keywords": [
         "newtons to pounds-force",
         "kn en lbs",
@@ -3324,7 +3324,7 @@
       "name": "NM to FT LBS Converter",
       "url": "https://easyworktools.online/tools/nm-to-ft-lbs/",
       "description": "Free Nm to ft-lbs torque converter with exact 1.355817948 factor. Convert 25 Nm, ft lbs to Nm and inch-pounds to foot-pounds instantly.",
-      "category": null,
+      "category": "Converter Tools",
       "keywords": [
         "nm to ft lbs",
         "25 nm ft lbs",
@@ -3347,7 +3347,7 @@
       "name": "Online Text Case Converter",
       "url": "https://easyworktools.online/tools/online-text-case-converter/",
       "description": "Convert text to uppercase, lowercase, title case, sentence case, camelCase, PascalCase, snake_case, CONSTANT_CASE, dot.case and more online for free.",
-      "category": null,
+      "category": "Text Tools",
       "keywords": [
         "text case converter",
         "uppercase",
@@ -3376,7 +3376,7 @@
       "name": "Running Pace to MPH Converter",
       "url": "https://easyworktools.online/tools/pace-to-mph/",
       "description": "Free minutes-per-mile to mph converter. Convert 8 min/mile to mph, 10 mph to pace and train with accurate speed targets.",
-      "category": null,
+      "category": "Converter Tools",
       "keywords": [
         "minutes per mile to mph",
         "pace to mph",
@@ -3398,7 +3398,7 @@
       "name": "Password Generator",
       "url": "https://easyworktools.online/tools/password-generator/",
       "description": "Generate strong, random passwords online for free with a live strength meter.",
-      "category": null,
+      "category": "Utility Tools",
       "keywords": [
         "password generator",
         "strong password generator",
@@ -3419,7 +3419,7 @@
       "name": "Add Images to PDF",
       "url": "https://easyworktools.online/tools/pdf-add-images/",
       "description": "Add JPG, PNG or WebP images to an existing PDF as extra pages - at the end or after any page number, sized to match the document or to each image.",
-      "category": null,
+      "category": "PDF Tools",
       "keywords": [
         "add images to pdf",
         "insert image into pdf",
@@ -3442,7 +3442,7 @@
       "name": "Add Text to PDF",
       "url": "https://easyworktools.online/tools/pdf-add-text/",
       "description": "Add text to a PDF online for free. Type your wording, choose a position, colour and size, then write it onto one page or every page in your browser.",
-      "category": null,
+      "category": "PDF Tools",
       "keywords": [
         "add text to pdf",
         "write on pdf online",
@@ -3464,7 +3464,7 @@
       "name": "Annotate PDF",
       "url": "https://easyworktools.online/tools/pdf-annotate/",
       "description": "Annotate a PDF online free. Draw, highlight and mark up any page with a pen, highlighter or box, then download the annotated PDF in your browser.",
-      "category": null,
+      "category": "PDF Tools",
       "keywords": [
         "annotate pdf online",
         "pdf annotation tool free",
@@ -3486,7 +3486,7 @@
       "name": "PDF Booklet Maker",
       "url": "https://easyworktools.online/tools/pdf-booklet/",
       "description": "Create printable PDF booklets online free. Automatic saddle-stitch 2-up page imposition with blank-page padding, sheet size, and fold margin.",
-      "category": null,
+      "category": "PDF Tools",
       "keywords": [
         "pdf booklet",
         "saddle stitch",
@@ -3507,7 +3507,7 @@
       "name": "PDF Compressor",
       "url": "https://easyworktools.online/tools/pdf-compressor/",
       "description": "Compress PDF files online for free to reduce file size for email, uploads and storage limits. Adjust the compression level and download the smaller PDF instantly.",
-      "category": null,
+      "category": "PDF Tools",
       "keywords": [
         "pdf compressor",
         "compress pdf online",
@@ -3529,7 +3529,7 @@
       "name": "Create PDF",
       "url": "https://easyworktools.online/tools/pdf-create/",
       "description": "Create a new PDF from your own text with control over page size, margins, font and line spacing - built right in your browser.",
-      "category": null,
+      "category": "PDF Tools",
       "keywords": [
         "create pdf",
         "create a pdf online free",
@@ -3552,7 +3552,7 @@
       "name": "Crop PDF",
       "url": "https://easyworktools.online/tools/pdf-crop/",
       "description": "Crop PDF pages online for free. Trim the top, right, bottom and left margins, preview the crop area, and download the trimmed PDF in your browser.",
-      "category": null,
+      "category": "PDF Tools",
       "keywords": [
         "crop pdf online",
         "crop pdf pages free",
@@ -3573,7 +3573,7 @@
       "name": "Delete Pages from PDF",
       "url": "https://easyworktools.online/tools/pdf-delete-pages/",
       "description": "Delete pages from a PDF online for free. Tick the pages to remove and download a new PDF without them, right in your browser",
-      "category": null,
+      "category": "PDF Tools",
       "keywords": [
         "delete pages from pdf",
         "remove pages from pdf online",
@@ -3595,7 +3595,7 @@
       "name": "Edit PDF",
       "url": "https://easyworktools.online/tools/pdf-edit/",
       "description": "Edit a PDF online free. Add text, images, shapes and highlights, white out content, draw or sign, then rotate, reorder or delete pages and download - all in your browser, nothing uploaded.",
-      "category": null,
+      "category": "PDF Tools",
       "keywords": [
         "edit pdf online",
         "pdf editor free",
@@ -3618,7 +3618,7 @@
       "name": "Extract Images from PDF",
       "url": "https://easyworktools.online/tools/pdf-extract-images/",
       "description": "Extract images from PDF online for free. Download the original embedded photos and graphics from every page as PNG files, right in your browser",
-      "category": null,
+      "category": "PDF Tools",
       "keywords": [
         "extract images from pdf",
         "pdf image downloader",
@@ -3639,7 +3639,7 @@
       "name": "Extract Text from PDF",
       "url": "https://easyworktools.online/tools/pdf-extract-text/",
       "description": "Extract text from PDF online for free. Pull the words out of every page into a plain text file you can copy or download, all inside your browser",
-      "category": null,
+      "category": "PDF Tools",
       "keywords": [
         "extract text from pdf",
         "pdf text extractor online",
@@ -3660,7 +3660,7 @@
       "name": "PDF Flatten",
       "url": "https://easyworktools.online/tools/pdf-flatten/",
       "description": "Flatten PDF online free. Convert interactive form fields, annotations, and transparent layers into static non-editable PDF pages in your browser.",
-      "category": null,
+      "category": "PDF Tools",
       "keywords": [
         "flatten pdf",
         "lock pdf forms",
@@ -3681,7 +3681,7 @@
       "name": "Merge PDF",
       "url": "https://easyworktools.online/tools/pdf-merge/",
       "description": "Combine multiple PDF files into one document online for free. Add PDFs, arrange the order, then merge and download, all in your browser.",
-      "category": null,
+      "category": "PDF Tools",
       "keywords": [
         "merge pdf",
         "combine pdf files online free",
@@ -3702,7 +3702,7 @@
       "name": "PDF Metadata Editor",
       "url": "https://easyworktools.online/tools/pdf-metadata-editor/",
       "description": "View and edit a PDF's title, author, subject, keywords and other document properties, or clear them entirely, free in your browser.",
-      "category": null,
+      "category": "PDF Tools",
       "keywords": [
         "pdf metadata editor",
         "edit pdf properties",
@@ -3724,7 +3724,7 @@
       "name": "PDF Organizer",
       "url": "https://easyworktools.online/tools/pdf-organizer/",
       "description": "Merge multiple PDFs, reorder, rotate, delete or extract pages, all in your browser for free.",
-      "category": null,
+      "category": "PDF Tools",
       "keywords": [
         "merge pdf",
         "split pdf",
@@ -3748,7 +3748,7 @@
       "name": "PDF Overlay",
       "url": "https://easyworktools.online/tools/pdf-overlay/",
       "description": "Overlay one PDF onto another online free. Apply vector letterheads, templates, or watermarks in foreground or background with adjustable opacity.",
-      "category": null,
+      "category": "PDF Tools",
       "keywords": [
         "pdf overlay",
         "stamp pdf",
@@ -3769,7 +3769,7 @@
       "name": "Add Page Numbers to PDF",
       "url": "https://easyworktools.online/tools/pdf-page-numbers/",
       "description": "Add page numbers to a PDF online for free. Choose the position, starting number, font size and format, preview page 1, then download",
-      "category": null,
+      "category": "PDF Tools",
       "keywords": [
         "add page numbers to pdf",
         "number pdf pages online",
@@ -3791,7 +3791,7 @@
       "name": "PDF Page Size Checker",
       "url": "https://easyworktools.online/tools/pdf-page-size-checker/",
       "description": "Check PDF page size online free. Inspect every page width, height, standard paper format (A4, Letter, Legal), rotation, and PDF metadata in your browser.",
-      "category": null,
+      "category": "PDF Tools",
       "keywords": [
         "pdf page size",
         "pdf dimensions",
@@ -3812,7 +3812,7 @@
       "name": "Rearrange PDF Pages",
       "url": "https://easyworktools.online/tools/pdf-rearrange/",
       "description": "Rearrange PDF pages online for free. Drag thumbnails or use Move left and Move right to reorder pages, then download the reordered PDF",
-      "category": null,
+      "category": "PDF Tools",
       "keywords": [
         "rearrange pdf pages",
         "reorder pdf pages online",
@@ -3834,7 +3834,7 @@
       "name": "PDF Repair",
       "url": "https://easyworktools.online/tools/pdf-repair/",
       "description": "Repair corrupted PDF files online free. Rebuild broken xref tables and recover readable pages from damaged PDFs directly in your browser.",
-      "category": null,
+      "category": "PDF Tools",
       "keywords": [
         "repair pdf",
         "fix corrupted pdf",
@@ -3855,7 +3855,7 @@
       "name": "Rotate PDF",
       "url": "https://easyworktools.online/tools/pdf-rotate/",
       "description": "Rotate PDF pages online for free. Turn a single page or the whole document 90, 180 or 270 degrees and download the corrected PDF instantly in your browser.",
-      "category": null,
+      "category": "PDF Tools",
       "keywords": [
         "rotate pdf online",
         "rotate pdf pages free",
@@ -3878,7 +3878,7 @@
       "name": "Sign PDF",
       "url": "https://easyworktools.online/tools/pdf-sign/",
       "description": "Sign a PDF online free. Draw your signature or type your name, place it on the page, and download the signed PDF in your browser.",
-      "category": null,
+      "category": "PDF Tools",
       "keywords": [
         "sign pdf online free",
         "esign pdf",
@@ -3900,7 +3900,7 @@
       "name": "Split PDF",
       "url": "https://easyworktools.online/tools/pdf-split/",
       "description": "Split PDF files online for free. Extract pages into one PDF or separate every page into its own file, downloaded as a PDF or ZIP.",
-      "category": null,
+      "category": "PDF Tools",
       "keywords": [
         "split pdf",
         "split pdf online free",
@@ -3921,7 +3921,7 @@
       "name": "Summarize PDF",
       "url": "https://easyworktools.online/tools/pdf-summarize/",
       "description": "Summarize a PDF in your browser - the tool scores every sentence, keeps the most important ones and gives you a short summary to copy or download.",
-      "category": null,
+      "category": "PDF Tools",
       "keywords": [
         "summarize pdf",
         "pdf summarizer",
@@ -3944,7 +3944,7 @@
       "name": "PDF to EPUB",
       "url": "https://easyworktools.online/tools/pdf-to-epub/",
       "description": "Convert a PDF to EPUB online free. Rebuild a PDF as a reflowable EPUB 3 e-book with chapters, ready for Kindle, Kobo, Apple Books and Calibre - all in your browser.",
-      "category": null,
+      "category": "PDF Tools",
       "keywords": [
         "pdf to epub",
         "convert pdf to ebook",
@@ -3966,7 +3966,7 @@
       "name": "PDF to JPG",
       "url": "https://easyworktools.online/tools/pdf-to-jpg/",
       "description": "Convert PDF to JPG online for free. Turn every page or a chosen page range into a high quality JPG image and download one file or a ZIP in your browser",
-      "category": null,
+      "category": "PDF Tools",
       "keywords": [
         "pdf to jpg",
         "convert pdf to jpg online free",
@@ -3987,7 +3987,7 @@
       "name": "PDF to PNG",
       "url": "https://easyworktools.online/tools/pdf-to-png/",
       "description": "Convert PDF to PNG online for free. Export every page or a chosen page range as a lossless PNG image and download one file or a ZIP in your browser",
-      "category": null,
+      "category": "PDF Tools",
       "keywords": [
         "pdf to png",
         "convert pdf to png online free",
@@ -4008,7 +4008,7 @@
       "name": "PDF to PowerPoint",
       "url": "https://easyworktools.online/tools/pdf-to-ppt/",
       "description": "Convert a PDF to PowerPoint online free. Turn each PDF page into a slide - as faithful images or editable text - and download a standard .pptx for PowerPoint, Google Slides and Keynote, entirely in your browser.",
-      "category": null,
+      "category": "PDF Tools",
       "keywords": [
         "pdf to powerpoint",
         "pdf to pptx",
@@ -4030,7 +4030,7 @@
       "name": "PDF to Text",
       "url": "https://easyworktools.online/tools/pdf-to-text/",
       "description": "Convert a PDF to text online for free - turn one or many PDFs into plain .txt files, with page markers and a choice of one file per PDF or a single combined file.",
-      "category": null,
+      "category": "PDF Tools",
       "keywords": [
         "convert pdf to txt",
         "turn pdf into text",
@@ -4052,7 +4052,7 @@
       "name": "PDF to TIFF",
       "url": "https://easyworktools.online/tools/pdf-to-tiff/",
       "description": "Convert a PDF to TIFF online free. Render every page as a lossless baseline TIFF - one multi-page file or a ZIP of single-page TIFFs - at 72, 150 or 300 DPI, entirely in your browser.",
-      "category": null,
+      "category": "PDF Tools",
       "keywords": [
         "pdf to tiff",
         "convert pdf to tiff",
@@ -4074,7 +4074,7 @@
       "name": "PDF to Word",
       "url": "https://easyworktools.online/tools/pdf-to-word/",
       "description": "Convert a PDF to Word online free. Rebuild a PDF as an editable .docx with headings and bold preserved, ready for Microsoft Word, Google Docs, LibreOffice and Apple Pages - all in your browser.",
-      "category": null,
+      "category": "PDF Tools",
       "keywords": [
         "pdf to word",
         "pdf to docx",
@@ -4096,7 +4096,7 @@
       "name": "PDF Watermark & Branding",
       "url": "https://easyworktools.online/tools/pdf-watermark/",
       "description": "Add a text or image watermark to every page of a PDF — control opacity, size, rotation and position, free in your browser.",
-      "category": null,
+      "category": "PDF Tools",
       "keywords": [
         "pdf watermark",
         "add watermark to pdf",
@@ -4118,7 +4118,7 @@
       "name": "Percentage Calculator",
       "url": "https://easyworktools.online/tools/percentage-calculator/",
       "description": "Calculate percentages, percentage increase/decrease and ratios online for free.",
-      "category": null,
+      "category": "Calculator Tools",
       "keywords": [
         "percentage calculator",
         "percent calculator",
@@ -4139,7 +4139,7 @@
       "name": "Pixels to Inches Converter",
       "url": "https://easyworktools.online/tools/pixels-to-inches/",
       "description": "Free pixels to inches converter. Convert px to in, inch to px, pixels to points and screen sizes using the standard 96 CSS px per inch rule.",
-      "category": null,
+      "category": "Converter Tools",
       "keywords": [
         "pixels to inches",
         "pixel sizes in inches",
@@ -4162,7 +4162,7 @@
       "name": "PNG to AVIF Converter",
       "url": "https://easyworktools.online/tools/png-to-avif/",
       "description": "Convert PNG images to AVIF and keep transparency. Free, private, in your browser.",
-      "category": null,
+      "category": "Image Tools",
       "keywords": [
         "png to avif",
         "convert png to avif",
@@ -4183,7 +4183,7 @@
       "name": "PNG to EPS Converter",
       "url": "https://easyworktools.online/tools/png-to-eps/",
       "description": "Convert PNG images to EPS (Encapsulated PostScript) online for free.",
-      "category": null,
+      "category": "Image Tools",
       "keywords": [
         "png to eps",
         "image to eps",
@@ -4204,7 +4204,7 @@
       "name": "PNG to GIF Converter",
       "url": "https://easyworktools.online/tools/png-to-gif/",
       "description": "Convert PNG images to GIF online for free, keeping transparency, or build an animated GIF.",
-      "category": null,
+      "category": "Image Tools",
       "keywords": [
         "png to gif",
         "png to animated gif",
@@ -4225,7 +4225,7 @@
       "name": "PNG to PDF",
       "url": "https://easyworktools.online/tools/png-to-pdf/",
       "description": "Convert PNG images into one PDF, one picture per page, keeping transparency on a white background. Free, private and fully in your browser",
-      "category": null,
+      "category": "PDF Tools",
       "keywords": [
         "png to pdf",
         "png to pdf converter online",
@@ -4246,7 +4246,7 @@
       "name": "PNG to SVG Converter",
       "url": "https://easyworktools.online/tools/png-to-svg/",
       "description": "Trace PNG images into real SVG vector shapes online, free and in your browser.",
-      "category": null,
+      "category": "Image Tools",
       "keywords": [
         "png to svg",
         "png vectorizer",
@@ -4267,7 +4267,7 @@
       "name": "PNG to TIFF Converter",
       "url": "https://easyworktools.online/tools/png-to-tiff/",
       "description": "Convert PNG images to TIFF online for free, with alpha transparency kept.",
-      "category": null,
+      "category": "Image Tools",
       "keywords": [
         "png to tiff",
         "png to tif",
@@ -4288,7 +4288,7 @@
       "name": "Pounds to Stone Converter",
       "url": "https://easyworktools.online/tools/pounds-to-stone/",
       "description": "Free pounds to stone converter. Convert 12 stone in pounds, 154 pounds to stone and kilograms to stone and pounds with exact 14 lb per stone factor.",
-      "category": null,
+      "category": "Converter Tools",
       "keywords": [
         "pounds to stone",
         "how many pounds are in stone",
@@ -4311,7 +4311,7 @@
       "name": "Profile Photo Maker",
       "url": "https://easyworktools.online/tools/profile-photo-maker/",
       "description": "Crop a photo into a circle or rounded-square profile picture with border and background, free in your browser.",
-      "category": null,
+      "category": "Image Tools",
       "keywords": [
         "profile photo maker",
         "circle crop",
@@ -4332,7 +4332,7 @@
       "name": "PSI to Bar Converter",
       "url": "https://easyworktools.online/tools/psi-to-bar/",
       "description": "Free PSI to bar converter with exact 1 bar = 14.5037738 PSI factor. Convert 50 bar, 32 PSI, kPa, MPa and atm instantly.",
-      "category": null,
+      "category": "Converter Tools",
       "keywords": [
         "psi to bar",
         "pressure bar to psi conversion",
@@ -4356,7 +4356,7 @@
       "name": "QR Code Generator",
       "url": "https://easyworktools.online/tools/qr-code-generator/",
       "description": "Free online QR code generator with PNG and vector SVG export. Customize colors, size, and error correction level—100% locally in your browser.",
-      "category": null,
+      "category": "Utility Tools",
       "keywords": [
         "qr code generator",
         "qr svg",
@@ -4377,7 +4377,7 @@
       "name": "Readability Checker",
       "url": "https://easyworktools.online/tools/readability-checker/",
       "description": "Check the readability of your writing online for free with the Flesch Reading Ease and Flesch-Kincaid Grade Level formulas, explained in plain language.",
-      "category": null,
+      "category": "Text Tools",
       "keywords": [
         "readability checker online",
         "flesch reading ease calculator",
@@ -4399,7 +4399,7 @@
       "name": "Readability Score Checker",
       "url": "https://easyworktools.online/tools/readability-score-checker/",
       "description": "Paste your text to get a Flesch Reading Ease score, Flesch-Kincaid grade level, and sentence/paragraph length breakdown, online for free.",
-      "category": null,
+      "category": "Text Tools",
       "keywords": [
         "readability score checker",
         "flesch reading ease calculator",
@@ -4420,7 +4420,7 @@
       "name": "Redirect Rules Generator & Chain Checker",
       "url": "https://easyworktools.online/tools/redirect-rules-generator/",
       "description": "Generate 301/302/307/308 redirect rules for Apache, Nginx, Netlify and Vercel, or paste a URL mapping to detect redirect chains, loops and duplicate sources, online for free.",
-      "category": null,
+      "category": "SEO Tools",
       "keywords": [
         "redirect generator",
         "htaccess redirect generator",
@@ -4441,7 +4441,7 @@
       "name": "Regex Tester",
       "url": "https://easyworktools.online/tools/regex-tester/",
       "description": "Test regular expressions online for free. Highlight matches in your text live, see capture groups, and get flag options for global, case-insensitive and multiline matching.",
-      "category": null,
+      "category": "Developer Tools",
       "keywords": [
         "regex tester",
         "regular expression tester online",
@@ -4463,7 +4463,7 @@
       "name": "Remove Background from Image",
       "url": "https://easyworktools.online/tools/remove-background-from-image/",
       "description": "Remove a plain background by colour and save a transparent PNG, free in your browser. Not AI.",
-      "category": null,
+      "category": "Image Tools",
       "keywords": [
         "remove background",
         "background remover",
@@ -4484,7 +4484,7 @@
       "name": "Remove Duplicate Lines",
       "url": "https://easyworktools.online/tools/remove-duplicate-lines/",
       "description": "Remove duplicate lines from a list or block of text online for free. Case-sensitive or case-insensitive matching, with optional sorting and trimming.",
-      "category": null,
+      "category": "Text Tools",
       "keywords": [
         "remove duplicate lines",
         "duplicate line remover",
@@ -4506,7 +4506,7 @@
       "name": "Robots.txt Generator & Tester",
       "url": "https://easyworktools.online/tools/robots-txt-generator/",
       "description": "Build a valid robots.txt file with a rule builder, or paste an existing robots.txt and test whether a URL path is allowed or blocked for a given crawler, online for free.",
-      "category": null,
+      "category": "SEO Tools",
       "keywords": [
         "robots.txt generator",
         "robots.txt tester",
@@ -4528,7 +4528,7 @@
       "name": "Schema Markup Generator & JSON-LD Validator",
       "url": "https://easyworktools.online/tools/schema-markup-generator/",
       "description": "Generate valid JSON-LD structured data for Article, Product, LocalBusiness, FAQ, HowTo, Review and 7 more schema types, or paste existing JSON-LD to validate it, online for free.",
-      "category": null,
+      "category": "SEO Tools",
       "keywords": [
         "schema markup generator",
         "json-ld generator",
@@ -4550,7 +4550,7 @@
       "name": "SEO Page Analyzer",
       "url": "https://easyworktools.online/tools/seo-page-analyzer/",
       "description": "Paste a page's HTML source to get a full on-page SEO checklist: title, meta description, heading structure, word count, image alt text, links, canonical, robots and more, online for free.",
-      "category": null,
+      "category": "SEO Tools",
       "keywords": [
         "seo page analyzer",
         "on-page seo checker",
@@ -4571,7 +4571,7 @@
       "name": "Google SERP Snippet Preview",
       "url": "https://easyworktools.online/tools/serp-snippet-preview/",
       "description": "See how your title and meta description will look in Google search results on desktop and mobile, with real pixel-width truncation warnings, online for free.",
-      "category": null,
+      "category": "SEO Tools",
       "keywords": [
         "serp preview",
         "google serp snippet preview",
@@ -4592,7 +4592,7 @@
       "name": "Social Share Preview",
       "url": "https://easyworktools.online/tools/social-share-preview/",
       "description": "See how your link will look when shared on Facebook, X (Twitter) and LinkedIn using your Open Graph and Twitter Card tags, online for free.",
-      "category": null,
+      "category": "Image Tools",
       "keywords": [
         "social share preview",
         "open graph preview",
@@ -4613,7 +4613,7 @@
       "name": "SQL Formatter & Beautifier",
       "url": "https://easyworktools.online/tools/sql-formatter/",
       "description": "Format and beautify SQL queries online free. Supports SELECT, JOIN, WHERE, GROUP BY, subqueries, keyword uppercasing, and SQL minification.",
-      "category": null,
+      "category": "Developer Tools",
       "keywords": [
         "sql formatter",
         "sql beautifier",
@@ -4634,7 +4634,7 @@
       "name": "Square Feet to Square Meters Converter",
       "url": "https://easyworktools.online/tools/square-feet-to-square-meters/",
       "description": "Free square feet to square meters converter. Convert 10000 sq ft to acres, sqr ft to sq m and square metres to square feet instantly.",
-      "category": null,
+      "category": "Converter Tools",
       "keywords": [
         "square feet to square meters",
         "sqr ft to sq m",
@@ -4656,7 +4656,7 @@
       "name": "SVG Optimizer",
       "url": "https://easyworktools.online/tools/svg-optimizer/",
       "description": "Optimize and minify SVG files online for free. Strip comments, metadata and excess whitespace, shrink file size and preview the result before downloading.",
-      "category": null,
+      "category": "Image Tools",
       "keywords": [
         "svg optimizer",
         "compress svg",
@@ -4678,7 +4678,7 @@
       "name": "TB to GB Converter",
       "url": "https://easyworktools.online/tools/tb-to-gb/",
       "description": "Free TB to GB converter. Convert 1 TB to GB, GB to TB and see the difference between decimal TB/GB and binary TiB/GiB.",
-      "category": null,
+      "category": "Converter Tools",
       "keywords": [
         "tb to gb",
         "gb in tb",
@@ -4700,7 +4700,7 @@
       "name": "Text Cleaner",
       "url": "https://easyworktools.online/tools/text-cleaner/",
       "description": "Clean up messy text online for free: remove extra spaces, empty lines, duplicate lines, tabs, invisible characters, accents and fix smart quotes — all at once or one at a time.",
-      "category": null,
+      "category": "Text Tools",
       "keywords": [
         "text cleaner online",
         "remove extra spaces",
@@ -4722,7 +4722,7 @@
       "name": "Text Compare",
       "url": "https://easyworktools.online/tools/text-compare/",
       "description": "Compare two blocks of text online for free and see exactly which lines were added, removed or changed, with a similarity percentage — all processed in your browser.",
-      "category": null,
+      "category": "Text Tools",
       "keywords": [
         "text compare online",
         "diff checker free",
@@ -4744,7 +4744,7 @@
       "name": "Text Extractor",
       "url": "https://easyworktools.online/tools/text-extractor/",
       "description": "Extract emails, URLs, phone numbers, hashtags, mentions, numbers, dates and IP addresses from any block of text online for free, with one click per category.",
-      "category": null,
+      "category": "Text Tools",
       "keywords": [
         "extract emails from text",
         "extract urls from text",
@@ -4766,7 +4766,7 @@
       "name": "Text Sorter & Line Counter",
       "url": "https://easyworktools.online/tools/text-sorter-line-counter/",
       "description": "Sort lines of text alphabetically, numerically or by length online for free, with a live line count. Ascending or descending order, case-insensitive option included.",
-      "category": null,
+      "category": "Text Tools",
       "keywords": [
         "text sorter online",
         "sort lines alphabetically",
@@ -4788,7 +4788,7 @@
       "name": "TIFF to JPG Converter",
       "url": "https://easyworktools.online/tools/tiff-to-jpg/",
       "description": "Convert TIFF files to JPG online for free, with a chosen background for transparent areas.",
-      "category": null,
+      "category": "Image Tools",
       "keywords": [
         "tiff to jpg",
         "tif to jpg",
@@ -4809,7 +4809,7 @@
       "name": "TIFF to PNG Converter",
       "url": "https://easyworktools.online/tools/tiff-to-png/",
       "description": "Convert TIFF files to lossless PNG online for free, keeping transparency.",
-      "category": null,
+      "category": "Image Tools",
       "keywords": [
         "tiff to png",
         "tif to png",
@@ -4830,7 +4830,7 @@
       "name": "TIFF to SVG Converter",
       "url": "https://easyworktools.online/tools/tiff-to-svg/",
       "description": "Trace TIFF scans and artwork into real SVG vector shapes online, free and in your browser.",
-      "category": null,
+      "category": "Image Tools",
       "keywords": [
         "tiff to svg",
         "tif to svg",
@@ -4851,7 +4851,7 @@
       "name": "Time Converter",
       "url": "https://easyworktools.online/tools/time-converter/",
       "description": "Free time converter for seconds, minutes, hours, days, weeks and years. Convert 1200 seconds to minutes, 1000 seconds to minutes and more.",
-      "category": null,
+      "category": "Converter Tools",
       "keywords": [
         "seconds to minutes",
         "1200 seconds to minutes",
@@ -4874,7 +4874,7 @@
       "name": "Unit Converter",
       "url": "https://easyworktools.online/tools/unit-converter/",
       "description": "Convert length, weight, temperature, volume, area and speed online for free.",
-      "category": null,
+      "category": "Converter Tools",
       "keywords": [
         "unit converter",
         "metric to imperial",
@@ -4896,7 +4896,7 @@
       "name": "Unix Timestamp Converter",
       "url": "https://easyworktools.online/tools/unix-timestamp-converter/",
       "description": "Convert Unix timestamps to human-readable dates and back online for free. Supports seconds and milliseconds, your local timezone and UTC, plus a live current timestamp.",
-      "category": null,
+      "category": "Developer Tools",
       "keywords": [
         "unix timestamp converter",
         "epoch converter",
@@ -4918,7 +4918,7 @@
       "name": "URL Encoder & Decoder",
       "url": "https://easyworktools.online/tools/url-encoder-decoder/",
       "description": "Encode or decode URLs and query strings online for free. Percent-encode special characters or decode a URL-encoded string instantly in your browser.",
-      "category": null,
+      "category": "Developer Tools",
       "keywords": [
         "url encoder",
         "url decoder",
@@ -4940,7 +4940,7 @@
       "name": "URL Parser",
       "url": "https://easyworktools.online/tools/url-parser/",
       "description": "Parse any URL online for free into its protocol, host, port, path, query parameters and hash. Query string parameters are listed individually for easy inspection.",
-      "category": null,
+      "category": "Developer Tools",
       "keywords": [
         "url parser online",
         "parse url free",
@@ -4962,7 +4962,7 @@
       "name": "URL Slug Generator",
       "url": "https://easyworktools.online/tools/url-slug-generator/",
       "description": "Turn any title or sentence into a clean, SEO-friendly URL slug online for free. Choose hyphen or underscore separators, lowercase output and live preview.",
-      "category": null,
+      "category": "SEO Tools",
       "keywords": [
         "url slug generator",
         "slug generator online",
@@ -4984,7 +4984,7 @@
       "name": "UTM Campaign URL Builder",
       "url": "https://easyworktools.online/tools/utm-builder/",
       "description": "Free UTM link builder for Google Analytics 4. Generate campaign tracking URLs with utm_source, utm_medium, utm_campaign, and export to CSV.",
-      "category": null,
+      "category": "SEO Tools",
       "keywords": [
         "utm builder",
         "campaign url",
@@ -5005,7 +5005,7 @@
       "name": "UUID Generator",
       "url": "https://easyworktools.online/tools/uuid-generator/",
       "description": "Generate UUID/GUID v4 and v1 identifiers online for free, in bulk. Validate an existing UUID and inspect its version and variant.",
-      "category": null,
+      "category": "Developer Tools",
       "keywords": [
         "uuid generator",
         "guid generator",
@@ -5028,7 +5028,7 @@
       "name": "Video Compressor",
       "url": "https://easyworktools.online/tools/video-compressor/",
       "description": "Compress and resize MP4 or WebM videos directly in your browser. Adjust resolution, bitrate, and mute audio with before/after size stats—zero uploads.",
-      "category": null,
+      "category": "Video & Audio Tools",
       "keywords": [
         "video compressor",
         "video resizer",
@@ -5049,7 +5049,7 @@
       "name": "Video Thumbnail Extractor",
       "url": "https://easyworktools.online/tools/video-thumbnail-extractor/",
       "description": "Extract high-resolution thumbnails and video frames from MP4, WebM, or MOV files in your browser. Download PNG, JPG, or a batch ZIP with zero uploads.",
-      "category": null,
+      "category": "Video & Audio Tools",
       "keywords": [
         "video thumbnail extractor",
         "video frame extractor",
@@ -5070,7 +5070,7 @@
       "name": "Video Trimmer & Muter",
       "url": "https://easyworktools.online/tools/video-trimmer/",
       "description": "Trim start and end times or mute audio on MP4 and WebM videos directly in your browser. Preview and download trimmed clips with zero server uploads.",
-      "category": null,
+      "category": "Video & Audio Tools",
       "keywords": [
         "video trimmer",
         "video cutter",
@@ -5091,7 +5091,7 @@
       "name": "Watts to Amps Converter",
       "url": "https://easyworktools.online/tools/watts-to-amps/",
       "description": "Free watts to amps calculator. Convert 1200 W at 120 V to amps, include kilowatts and see why voltage is required.",
-      "category": null,
+      "category": "Converter Tools",
       "keywords": [
         "watts to amps",
         "w to a calculator",
@@ -5113,7 +5113,7 @@
       "name": "WEBP to AVIF Converter",
       "url": "https://easyworktools.online/tools/webp-to-avif/",
       "description": "Convert WebP images to the even smaller AVIF format. Free, private, in your browser.",
-      "category": null,
+      "category": "Image Tools",
       "keywords": [
         "webp to avif",
         "convert webp to avif",
@@ -5134,7 +5134,7 @@
       "name": "WebP to PDF",
       "url": "https://easyworktools.online/tools/webp-to-pdf/",
       "description": "Convert WebP images into one PDF, one picture per page. Each WebP is decoded in your browser and placed on its own page, free and private",
-      "category": null,
+      "category": "PDF Tools",
       "keywords": [
         "webp to pdf",
         "convert webp to pdf online",
@@ -5154,7 +5154,7 @@
       "name": "Word & Character Counter",
       "url": "https://easyworktools.online/tools/word-character-counter/",
       "description": "Count words, characters, sentences, paragraphs, reading time, speaking time and unique words online for free, plus quick checks against common character limits.",
-      "category": null,
+      "category": "Text Tools",
       "keywords": [
         "word counter",
         "character counter",
@@ -5179,7 +5179,7 @@
       "name": "XML Formatter & Validator",
       "url": "https://easyworktools.online/tools/xml-formatter/",
       "description": "Format, beautify, minify, and validate XML online free. Convert XML to JSON cleanly in your browser with customizable indentation.",
-      "category": null,
+      "category": "Developer Tools",
       "keywords": [
         "xml formatter",
         "xml validator",
@@ -5200,7 +5200,7 @@
       "name": "XML Sitemap Generator & Validator",
       "url": "https://easyworktools.online/tools/xml-sitemap-generator/",
       "description": "Generate a valid XML sitemap from a list of URLs, or paste an existing sitemap to validate its structure, find duplicate URLs and check size limits, online for free.",
-      "category": null,
+      "category": "SEO Tools",
       "keywords": [
         "xml sitemap generator",
         "sitemap validator",
@@ -5222,7 +5222,7 @@
       "name": "YAML to JSON & JSON to YAML Converter",
       "url": "https://easyworktools.online/tools/yaml-json-converter/",
       "description": "Free online YAML to JSON and JSON to YAML converter. Validate syntax, convert indentation-based YAML to JSON, and download cleanly.",
-      "category": null,
+      "category": "Developer Tools",
       "keywords": [
         "yaml to json",
         "json to yaml",
@@ -5243,7 +5243,7 @@
       "name": "YouTube Tag Generator",
       "url": "https://easyworktools.online/tools/youtube-tag-generator/",
       "description": "Generate structured, ready-to-paste YouTube video tags online for free.",
-      "category": null,
+      "category": "SEO Tools",
       "keywords": [
         "youtube tag generator",
         "youtube tags",

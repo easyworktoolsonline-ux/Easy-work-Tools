@@ -1,12 +1,12 @@
 {
-    "title":  "Content Brief Generator",
-    "description":  "Generate content briefs online for free. Define goals, audience, keywords, and structure so writers can produce focused, high-quality content faster.",
-    "iconKey":  "blog",
-    "tags":  [
-                 "ai write",
-                 "content brief generator",
-                 "ai writing",
-                 "ai tool"
-             ],
-    "category":  "AI Write"
+  "title": "Content Brief Generator",
+  "description": "Build a content brief covering goals, audience, keywords and structure. Runs locally in your browser.",
+  "iconKey": "blog",
+  "tags": [
+    "ai write",
+    "content brief generator",
+    "ai writing",
+    "ai tool"
+  ],
+  "category": "AI Write"
 }
