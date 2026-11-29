@@ -1,12 +1,12 @@
 {
-    "title":  "Paragraph Rewriter",
-    "description":  "Rewrite paragraphs online for free with this AI paragraph rewriter. Improve clarity, tone, and flow while keeping the original meaning of your text.",
-    "iconKey":  "text-sort",
-    "tags":  [
-                 "ai write",
-                 "paragraph rewriter",
-                 "ai writing",
-                 "ai tool"
-             ],
-    "category":  "AI Write"
+  "title": "Paragraph Rewriter",
+  "description": "Rework a paragraph’s wording with rule-based transforms and tone rules.",
+  "iconKey": "text-sort",
+  "tags": [
+    "ai write",
+    "paragraph rewriter",
+    "ai writing",
+    "ai tool"
+  ],
+  "category": "AI Write"
 }

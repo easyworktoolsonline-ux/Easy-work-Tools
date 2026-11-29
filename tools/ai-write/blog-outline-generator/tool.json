@@ -1,12 +1,12 @@
 {
-    "title":  "Blog Outline Generator",
-    "description":  "Generate a structured blog post outline online for free. Organize headings, sections, and key points so you can plan and write content faster with AI assistance.",
-    "iconKey":  "line-tools",
-    "tags":  [
-                 "ai write",
-                 "blog outline generator",
-                 "ai writing",
-                 "ai tool"
-             ],
-    "category":  "AI Write"
+  "title": "Blog Outline Generator",
+  "description": "Build a structured blog outline with headings and key points. Runs in your browser from a fixed template.",
+  "iconKey": "line-tools",
+  "tags": [
+    "ai write",
+    "blog outline generator",
+    "ai writing",
+    "ai tool"
+  ],
+  "category": "AI Write"
 }

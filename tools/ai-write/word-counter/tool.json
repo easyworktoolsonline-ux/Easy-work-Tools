@@ -1,12 +1,12 @@
 {
-    "title":  "Word Counter",
-    "description":  "Count words, characters, sentences, and reading time online for free. Analyze your text instantly with this simple browser-based word counter tool.",
-    "iconKey":  "word-count",
-    "tags":  [
-                 "ai write",
-                 "word counter",
-                 "ai writing",
-                 "ai tool"
-             ],
-    "category":  "AI Write"
+  "title": "Word Counter",
+  "description": "Paste text for live counts of words, characters, sentences, paragraphs, unique words, average lengths, reading time and speaking time.",
+  "iconKey": "word-count",
+  "tags": [
+    "ai write",
+    "word counter",
+    "ai writing",
+    "ai tool"
+  ],
+  "category": "AI Write"
 }

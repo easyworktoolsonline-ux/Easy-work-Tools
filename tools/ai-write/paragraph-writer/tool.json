@@ -1,12 +1,12 @@
 {
-    "title":  "Paragraph Writer",
-    "description":  "Write paragraphs online with this free AI paragraph writer. Generate clear, well-structured text from a prompt or topic directly in your browser.",
-    "iconKey":  "markdown",
-    "tags":  [
-                 "ai write",
-                 "paragraph writer",
-                 "ai writing",
-                 "ai tool"
-             ],
-    "category":  "AI Write"
+  "title": "Paragraph Writer",
+  "description": "Build a paragraph scaffold from a topic or prompt. You write the final text.",
+  "iconKey": "markdown",
+  "tags": [
+    "ai write",
+    "paragraph writer",
+    "ai writing",
+    "ai tool"
+  ],
+  "category": "AI Write"
 }

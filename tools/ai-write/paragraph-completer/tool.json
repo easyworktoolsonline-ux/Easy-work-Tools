@@ -1,12 +1,12 @@
 {
-    "title":  "Paragraph Completer",
-    "description":  "Complete paragraphs online for free with this AI writing tool. Continue your draft naturally and finish ideas with clear, relevant text in your browser.",
-    "iconKey":  "markdown",
-    "tags":  [
-                 "ai write",
-                 "paragraph completer",
-                 "ai writing",
-                 "ai tool"
-             ],
-    "category":  "AI Write"
+  "title": "Paragraph Completer",
+  "description": "Build a paragraph scaffold with rule-based continuation prompts. You write the final sentences.",
+  "iconKey": "markdown",
+  "tags": [
+    "ai write",
+    "paragraph completer",
+    "ai writing",
+    "ai tool"
+  ],
+  "category": "AI Write"
 }

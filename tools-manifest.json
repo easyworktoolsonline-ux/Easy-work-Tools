@@ -14,7 +14,7 @@
   },
   {
     "title": "AI Detector",
-    "description": "Detect AI-generated patterns in your text with this free AI content detector. Review writing authenticity, get quick insights, and improve content quality online in your browser.",
+    "description": "Check measurable writing-style signals such as sentence length and punctuation patterns. This is a style-signal checker, not an authorship detector.",
     "url": "tools/ai-write/ai-detector/",
     "iconKey": "seo-analyzer",
     "tags": [
@@ -27,7 +27,7 @@
   },
   {
     "title": "AI Humanizer",
-    "description": "Humanize AI-generated text to sound more natural and clear with this free AI humanizer. Refine tone, improve flow, and make content read like it was written by a person.",
+    "description": "Simplify wording and vary sentence structure with rule-based substitutions. A browser-based text editor, not a model-based humanizer.",
     "url": "tools/ai-write/ai-humanizer/",
     "iconKey": "text-clean",
     "tags": [
@@ -40,7 +40,7 @@
   },
   {
     "title": "AI Rephraser",
-    "description": "Rephrase sentences and paragraphs with this free AI rephraser. Improve clarity, vary wording, and keep your original meaning while rewriting text online in seconds.",
+    "description": "Reword sentences with rule-based substitutions and tone rules. Runs entirely in your browser; no language model is used.",
     "url": "tools/ai-write/ai-rephraser/",
     "iconKey": "text-sort",
     "tags": [
@@ -53,7 +53,7 @@
   },
   {
     "title": "Article Generator",
-    "description": "Generate SEO-friendly article drafts online with this free AI article generator. Turn a topic into structured, readable content you can edit and publish faster.",
+    "description": "Build an SEO article brief from a topic, with headings and key points to write from. Produces a brief, not publishable text.",
     "url": "tools/ai-write/article-generator/",
     "iconKey": "blog",
     "tags": [
@@ -66,7 +66,7 @@
   },
   {
     "title": "Article Rewriter",
-    "description": "Rewrite articles online for free with this AI article rewriter. Refresh wording, improve readability, and create a clearer version of your content in your browser.",
+    "description": "Rework an article’s wording with rule-based transforms. Edit the result yourself before publishing.",
     "url": "tools/ai-write/article-rewriter/",
     "iconKey": "text-sort",
     "tags": [
@@ -79,7 +79,7 @@
   },
   {
     "title": "Article Writer",
-    "description": "Write article drafts quickly with this free AI article writer. Create structured, informative content from your topic or brief directly in your browser.",
+    "description": "Build an article outline and section scaffold from a topic or brief. You write the final text.",
     "url": "tools/ai-write/article-writer/",
     "iconKey": "blog",
     "tags": [
@@ -92,7 +92,7 @@
   },
   {
     "title": "Bill of Sale",
-    "description": "Create a clear bill of sale draft with this free AI generator. Add buyer, seller, and item details to produce a simple document you can review before use.",
+    "description": "Fill in buyer, seller and item details to produce a simple bill-of-sale template you can review.",
     "url": "tools/ai-write/bill-of-sale/",
     "iconKey": "blog",
     "tags": [
@@ -105,7 +105,7 @@
   },
   {
     "title": "Blog Outline Generator",
-    "description": "Generate a structured blog post outline online for free. Organize headings, sections, and key points so you can plan and write content faster with AI assistance.",
+    "description": "Build a structured blog outline with headings and key points. Runs in your browser from a fixed template.",
     "url": "tools/ai-write/blog-outline-generator/",
     "iconKey": "line-tools",
     "tags": [
@@ -118,7 +118,7 @@
   },
   {
     "title": "Blog Post Generator",
-    "description": "Create blog post drafts with this free AI blog post generator. Turn ideas into readable articles with helpful structure, headings, and content in your browser.",
+    "description": "Build a blog post plan and SEO brief from your ideas. This is an outline, not a finished article.",
     "url": "tools/ai-write/blog-post-generator/",
     "iconKey": "blog",
     "tags": [
@@ -131,7 +131,7 @@
   },
   {
     "title": "Blog Post Ideas",
-    "description": "Generate blog post ideas online for free. Discover relevant topics, angles, and titles to plan your content calendar and overcome writer's block quickly.",
+    "description": "Generate topic and title ideas from keywords with a deterministic rule set. Plan a content calendar in your browser.",
     "url": "tools/ai-write/blog-post-ideas/",
     "iconKey": "lorem-ipsum",
     "tags": [
@@ -144,7 +144,7 @@
   },
   {
     "title": "Blog Post Rewriter",
-    "description": "Rewrite blog posts online with this free AI tool. Improve clarity, update phrasing, and make existing articles more engaging while preserving your message.",
+    "description": "Rework an existing blog post’s wording with rule-based transforms. Review the result before publishing.",
     "url": "tools/ai-write/blog-post-rewriter/",
     "iconKey": "text-sort",
     "tags": [
@@ -157,7 +157,7 @@
   },
   {
     "title": "Business Name Generator",
-    "description": "Generate creative business name ideas online for free. Explore brandable options for startups, products, and projects with this AI business name generator.",
+    "description": "Combine word lists into brandable business-name ideas. All generation happens in your browser.",
     "url": "tools/ai-write/business-name-generator/",
     "iconKey": "lorem-ipsum",
     "tags": [
@@ -170,7 +170,7 @@
   },
   {
     "title": "Business Plan Generator",
-    "description": "Create a business plan draft online with this free AI generator. Outline goals, strategy, and key sections to organize your business idea more clearly.",
+    "description": "Build a business-plan outline with goals, strategy and key sections. You complete the plan.",
     "url": "tools/ai-write/business-plan-generator/",
     "iconKey": "blog",
     "tags": [
@@ -183,7 +183,7 @@
   },
   {
     "title": "Business Slogan Generator",
-    "description": "Generate catchy business slogan ideas online for free. Create memorable taglines for brands, products, and campaigns with this AI slogan generator.",
+    "description": "Build short slogan and tagline ideas from a keyword using rule-based patterns.",
     "url": "tools/ai-write/business-slogan-generator/",
     "iconKey": "lorem-ipsum",
     "tags": [
@@ -196,7 +196,7 @@
   },
   {
     "title": "Cold Email Writer",
-    "description": "Write effective cold emails with this free AI cold email writer. Create clear, professional outreach messages tailored to your goal directly in your browser.",
+    "description": "Fill a cold-email template with your goal, recipient and context. A starting draft you edit yourself.",
     "url": "tools/ai-write/cold-email-writer/",
     "iconKey": "base64",
     "tags": [
@@ -209,7 +209,7 @@
   },
   {
     "title": "Content Brief Generator",
-    "description": "Generate content briefs online for free. Define goals, audience, keywords, and structure so writers can produce focused, high-quality content faster.",
+    "description": "Build a content brief covering goals, audience, keywords and structure. Runs locally in your browser.",
     "url": "tools/ai-write/content-brief-generator/",
     "iconKey": "blog",
     "tags": [
@@ -222,7 +222,7 @@
   },
   {
     "title": "Content Improver",
-    "description": "Improve your content with this free AI content improver. Enhance clarity, flow, and readability online while keeping your original intent and message.",
+    "description": "Run rule-based checks and substitutions to improve clarity and consistency. Edit the result yourself.",
     "url": "tools/ai-write/content-improver/",
     "iconKey": "find-replace",
     "tags": [
@@ -235,7 +235,7 @@
   },
   {
     "title": "Content Paraphraser",
-    "description": "Paraphrase content online for free with this AI paraphraser. Reword text clearly and naturally to avoid repetition while preserving meaning.",
+    "description": "Reword text with rule-based substitutions while keeping the original meaning. Browser-based only.",
     "url": "tools/ai-write/content-paraphraser/",
     "iconKey": "text-sort",
     "tags": [
@@ -248,7 +248,7 @@
   },
   {
     "title": "Content Planner",
-    "description": "Plan content online with this free AI content planner. Organize topics, formats, and publishing ideas to build a clear and consistent content strategy.",
+    "description": "Organize topics and formats into a simple content plan you can export. All work stays in your browser.",
     "url": "tools/ai-write/content-planner/",
     "iconKey": "timestamp",
     "tags": [
@@ -261,7 +261,7 @@
   },
   {
     "title": "Content Shortener",
-    "description": "Shorten content online for free with this AI text shortener. Condense long drafts into clearer, concise versions while keeping the key points intact.",
+    "description": "Condense text to a target length using rule-based trimming. Review the shortened result.",
     "url": "tools/ai-write/content-shortener/",
     "iconKey": "dedupe",
     "tags": [
@@ -274,7 +274,7 @@
   },
   {
     "title": "Content Summarizer",
-    "description": "Summarize content online for free with this AI summarizer. Turn long text into concise, easy-to-read summaries that highlight the main points quickly.",
+    "description": "Build an extractive or length-based summary from text you paste. No video or web fetch.",
     "url": "tools/ai-write/content-summarizer/",
     "iconKey": "word-count",
     "tags": [
@@ -287,7 +287,7 @@
   },
   {
     "title": "Essay Writer",
-    "description": "Draft essays online with this free AI essay writer. Organize ideas into a clear structure and generate readable content you can review and refine in your browser.",
+    "description": "Build an essay outline and planning scaffold. This is a structure to write from, not a finished essay.",
     "url": "tools/ai-write/essay-writer/",
     "iconKey": "markdown",
     "tags": [
@@ -300,7 +300,7 @@
   },
   {
     "title": "Explain It",
-    "description": "Explain complex topics in simple terms with this free AI tool. Paste text or a concept to get clearer, easier-to-understand explanations online instantly.",
+    "description": "Simplify pasted text with rule-based replacements and plain-language structure.",
     "url": "tools/ai-write/explain-it/",
     "iconKey": "lorem-ipsum",
     "tags": [
@@ -313,7 +313,7 @@
   },
   {
     "title": "FAQ Generator",
-    "description": "Generate FAQs online for free with this AI FAQ generator. Create relevant questions and clear answers for websites, products, services, or support pages.",
+    "description": "Build FAQ questions from your text and templates, with editable answer prompts. You supply the answers.",
     "url": "tools/ai-write/faq-generator/",
     "iconKey": "line-tools",
     "tags": [
@@ -326,7 +326,7 @@
   },
   {
     "title": "FB Headline Generator",
-    "description": "Generate Facebook headline ideas online for free. Create attention-grabbing headlines for posts and ads with this AI headline generator.",
+    "description": "Build Facebook headline variants from a topic using rule-based patterns.",
     "url": "tools/ai-write/fb-headline-generator/",
     "iconKey": "social-preview",
     "tags": [
@@ -339,7 +339,7 @@
   },
   {
     "title": "Grammar Fixer",
-    "description": "Fix grammar, spelling, and punctuation online for free. Improve sentence clarity and correctness quickly with this AI grammar fixer in your browser.",
+    "description": "Check common grammar and spacing issues such as repeated whitespace and it/its usage, with suggested corrections.",
     "url": "tools/ai-write/grammar-fixer/",
     "iconKey": "text-clean",
     "tags": [
@@ -352,7 +352,7 @@
   },
   {
     "title": "Instagram Caption Generator",
-    "description": "Generate Instagram captions online for free. Create engaging, on-brand caption ideas for posts and reels with this AI caption generator.",
+    "description": "Build Instagram caption and hashtag ideas from a topic using templates.",
     "url": "tools/ai-write/instagram-caption-generator/",
     "iconKey": "social-preview",
     "tags": [
@@ -365,7 +365,7 @@
   },
   {
     "title": "Instagram Story Idea",
-    "description": "Generate Instagram Story ideas online for free. Get creative prompts and content concepts to keep your audience engaged with this AI tool.",
+    "description": "Build Instagram Story prompts and concept ideas from a topic using rule-based templates.",
     "url": "tools/ai-write/instagram-story-idea/",
     "iconKey": "social-preview",
     "tags": [
@@ -378,7 +378,7 @@
   },
   {
     "title": "Landing Page Copy Generator",
-    "description": "Generate landing page copy online for free. Create clear headlines, benefits, and calls to action for marketing pages with this AI copy generator.",
+    "description": "Build a landing-page section template with headline, benefits and call to action.",
     "url": "tools/ai-write/landing-page-copy-generator/",
     "iconKey": "blog",
     "tags": [
@@ -391,7 +391,7 @@
   },
   {
     "title": "LinkedIn Post Generator",
-    "description": "Generate LinkedIn post ideas and drafts online for free. Create professional, engaging content for your profile or company page with this AI writing tool.",
+    "description": "Build a LinkedIn post draft from a topic using a fixed structure. Edit before publishing.",
     "url": "tools/ai-write/linkedin-post-generator/",
     "iconKey": "social-preview",
     "tags": [
@@ -404,7 +404,7 @@
   },
   {
     "title": "Meta Description Generator",
-    "description": "Generate SEO meta descriptions online for free. Create concise, compelling snippets for pages and articles with this AI meta description generator.",
+    "description": "Build SEO meta-description drafts to a target length from a topic or summary.",
     "url": "tools/ai-write/meta-description-generator/",
     "iconKey": "meta-tag",
     "tags": [
@@ -417,7 +417,7 @@
   },
   {
     "title": "NDA Generator",
-    "description": "Create an NDA draft online with this free AI generator. Outline key confidentiality terms and parties to produce a starting document you can review.",
+    "description": "Fill in parties and confidentiality terms to produce an NDA starting template for review.",
     "url": "tools/ai-write/nda-generator/",
     "iconKey": "blog",
     "tags": [
@@ -430,7 +430,7 @@
   },
   {
     "title": "Paragraph Completer",
-    "description": "Complete paragraphs online for free with this AI writing tool. Continue your draft naturally and finish ideas with clear, relevant text in your browser.",
+    "description": "Build a paragraph scaffold with rule-based continuation prompts. You write the final sentences.",
     "url": "tools/ai-write/paragraph-completer/",
     "iconKey": "markdown",
     "tags": [
@@ -443,7 +443,7 @@
   },
   {
     "title": "Paragraph Rewriter",
-    "description": "Rewrite paragraphs online for free with this AI paragraph rewriter. Improve clarity, tone, and flow while keeping the original meaning of your text.",
+    "description": "Rework a paragraph’s wording with rule-based transforms and tone rules.",
     "url": "tools/ai-write/paragraph-rewriter/",
     "iconKey": "text-sort",
     "tags": [
@@ -456,7 +456,7 @@
   },
   {
     "title": "Paragraph Writer",
-    "description": "Write paragraphs online with this free AI paragraph writer. Generate clear, well-structured text from a prompt or topic directly in your browser.",
+    "description": "Build a paragraph scaffold from a topic or prompt. You write the final text.",
     "url": "tools/ai-write/paragraph-writer/",
     "iconKey": "markdown",
     "tags": [
@@ -469,7 +469,7 @@
   },
   {
     "title": "Podcast Script Writer",
-    "description": "Generate podcast script drafts online for free. Create intros, segments, and talking points for episodes with this AI podcast script writer.",
+    "description": "Build a podcast script outline with intro, segments and talking points. You write the final script.",
     "url": "tools/ai-write/podcast-script-writer/",
     "iconKey": "ytags",
     "tags": [
@@ -482,7 +482,7 @@
   },
   {
     "title": "Poll Generator",
-    "description": "Generate poll questions and answer options online for free. Create engaging polls for social media, communities, or feedback with this AI poll generator.",
+    "description": "Build poll questions and answer options from your topic, ready to copy into a polling tool.",
     "url": "tools/ai-write/poll-generator/",
     "iconKey": "line-tools",
     "tags": [
@@ -495,7 +495,7 @@
   },
   {
     "title": "Post Writer",
-    "description": "Write social or blog posts online with this free AI post writer. Turn ideas into clear, ready-to-edit drafts quickly in your browser.",
+    "description": "Build a social or blog post scaffold from your topic using a fixed structure.",
     "url": "tools/ai-write/post-writer/",
     "iconKey": "blog",
     "tags": [
@@ -508,7 +508,7 @@
   },
   {
     "title": "Press Release Generator",
-    "description": "Generate press release drafts online for free. Create structured announcements with key details and professional wording using this AI writing tool.",
+    "description": "Build a press-release template with headline, key details and boilerplate sections.",
     "url": "tools/ai-write/press-release-generator/",
     "iconKey": "blog",
     "tags": [
@@ -521,7 +521,7 @@
   },
   {
     "title": "Privacy Policy Generator",
-    "description": "Create a privacy policy draft online with this free AI generator. Outline common sections and details to help you prepare a starting document for review.",
+    "description": "Fill in your site’s details to build a privacy-policy starting template for review.",
     "url": "tools/ai-write/privacy-policy-generator/",
     "iconKey": "blog",
     "tags": [
@@ -534,7 +534,7 @@
   },
   {
     "title": "Purchase Agreement",
-    "description": "Create a purchase agreement draft online with this free AI generator. Organize buyer, seller, and item terms into a clear starting document.",
+    "description": "Fill in buyer, seller and item terms to build a purchase-agreement starting template.",
     "url": "tools/ai-write/purchase-agreement/",
     "iconKey": "blog",
     "tags": [
@@ -547,7 +547,7 @@
   },
   {
     "title": "Real Estate Descriptions",
-    "description": "Generate real estate property descriptions online for free. Create clear, appealing listing copy from property details with this AI writing tool.",
+    "description": "Build property listing descriptions from details you enter using rule-based templates.",
     "url": "tools/ai-write/real-estate-descriptions/",
     "iconKey": "blog",
     "tags": [
@@ -560,7 +560,7 @@
   },
   {
     "title": "Search",
-    "description": "Use AI-powered writing search to explore topics and generate helpful content ideas online for free. Find inspiration and draft text quickly in your browser.",
+    "description": "Search inside text, HTML, code, CSV or logs you paste. Every match shows its line, column and context. This is a text finder, not a web search.",
     "url": "tools/ai-write/search/",
     "iconKey": "find-replace",
     "tags": [
@@ -573,7 +573,7 @@
   },
   {
     "title": "Sentence Rewriter",
-    "description": "Rewrite sentences online for free with this AI sentence rewriter. Improve clarity, tone, and readability while preserving your original meaning.",
+    "description": "Rework a sentence’s wording with rule-based transforms while keeping its meaning.",
     "url": "tools/ai-write/sentence-rewriter/",
     "iconKey": "text-sort",
     "tags": [
@@ -586,7 +586,7 @@
   },
   {
     "title": "Story Generator",
-    "description": "Generate story ideas and drafts online for free. Create creative narratives from prompts with this AI story generator in your browser.",
+    "description": "Build a story scaffold with characters, setting and plot prompts. You write the narrative.",
     "url": "tools/ai-write/story-generator/",
     "iconKey": "blog",
     "tags": [
@@ -599,7 +599,7 @@
   },
   {
     "title": "Summarize YouTube",
-    "description": "Summarize YouTube video content online with this free AI tool. Get key points and takeaways quickly to understand videos without watching everything.",
+    "description": "Build a video-summary template from information you paste. This tool does not fetch or watch YouTube videos.",
     "url": "tools/ai-write/summarize-youtube/",
     "iconKey": "ytags",
     "tags": [
@@ -612,7 +612,7 @@
   },
   {
     "title": "TikTok Script Writer",
-    "description": "Generate TikTok script ideas and drafts online for free. Plan hooks, scenes, and calls to action for short-form videos with this AI writing tool.",
+    "description": "Build a short-form script outline with hook, scenes and call to action.",
     "url": "tools/ai-write/tiktok-script-writer/",
     "iconKey": "ytags",
     "tags": [
@@ -625,7 +625,7 @@
   },
   {
     "title": "Title Rewriter",
-    "description": "Rewrite titles online for free with this AI title rewriter. Create clearer, more engaging headlines and titles while keeping the core topic intact.",
+    "description": "Rewrite titles with rule-based transforms to create clearer headline options.",
     "url": "tools/ai-write/title-rewriter/",
     "iconKey": "meta-tag",
     "tags": [
@@ -638,7 +638,7 @@
   },
   {
     "title": "Tone of Voice",
-    "description": "Adjust the tone of voice in your text online for free. Rewrite content to sound more formal, friendly, persuasive, or clear with this AI tool.",
+    "description": "Score your text against six tone targets and suggest rule-based adjustments.",
     "url": "tools/ai-write/tone-of-voice/",
     "iconKey": "text-case",
     "tags": [
@@ -651,7 +651,7 @@
   },
   {
     "title": "Translate",
-    "description": "Translate and rewrite text online for free with this AI writing tool. Convert content into clear language for different audiences quickly in your browser.",
+    "description": "Look up words and phrases in a built-in dictionary. This is a phrase dictionary, not a neural translator.",
     "url": "tools/ai-write/translate/",
     "iconKey": "url-parser",
     "tags": [
@@ -664,7 +664,7 @@
   },
   {
     "title": "Trivia Generator",
-    "description": "Generate trivia questions and answers online for free. Create fun quizzes for games, classes, or events with this AI trivia generator.",
+    "description": "Build a quiz shell with questions and option placeholders. You supply the correct answers.",
     "url": "tools/ai-write/trivia-generator/",
     "iconKey": "lorem-ipsum",
     "tags": [
@@ -677,7 +677,7 @@
   },
   {
     "title": "Twitter Generator",
-    "description": "Generate tweets and post ideas online for free. Create concise, engaging Twitter/X content from your topic with this AI writing tool.",
+    "description": "Build short post and tweet drafts from a topic using rule-based templates.",
     "url": "tools/ai-write/twitter-generator/",
     "iconKey": "social-preview",
     "tags": [
@@ -690,7 +690,7 @@
   },
   {
     "title": "Word Counter",
-    "description": "Count words, characters, sentences, and reading time online for free. Analyze your text instantly with this simple browser-based word counter tool.",
+    "description": "Paste text for live counts of words, characters, sentences, paragraphs, unique words, average lengths, reading time and speaking time.",
     "url": "tools/ai-write/word-counter/",
     "iconKey": "word-count",
     "tags": [
@@ -703,7 +703,7 @@
   },
   {
     "title": "YouTube Script Writer",
-    "description": "Generate YouTube video script drafts online for free. Plan intros, segments, and outros to create structured video content with this AI script writer.",
+    "description": "Build a YouTube script outline with intro, segments and outro. You write the final script.",
     "url": "tools/ai-write/youtube-script-writer/",
     "iconKey": "ytags",
     "tags": [

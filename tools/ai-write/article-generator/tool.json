@@ -1,12 +1,12 @@
 {
-    "title":  "Article Generator",
-    "description":  "Generate SEO-friendly article drafts online with this free AI article generator. Turn a topic into structured, readable content you can edit and publish faster.",
-    "iconKey":  "blog",
-    "tags":  [
-                 "ai write",
-                 "article generator",
-                 "ai writing",
-                 "ai tool"
-             ],
-    "category":  "AI Write"
+  "title": "Article Generator",
+  "description": "Build an SEO article brief from a topic, with headings and key points to write from. Produces a brief, not publishable text.",
+  "iconKey": "blog",
+  "tags": [
+    "ai write",
+    "article generator",
+    "ai writing",
+    "ai tool"
+  ],
+  "category": "AI Write"
 }

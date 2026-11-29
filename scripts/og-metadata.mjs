@@ -9,6 +9,8 @@
  * Rules:
  *   - operate only inside <head>...</head>
  *   - never change <title>, meta description, canonical, robots or JSON-LD
+ *   - keep og:description and twitter:description in sync with the curated
+ *     primary meta description, so social previews cannot drift stale
  *   - replace only the legacy default social image; leave page-specific images
  *   - add missing required OG/Twitter tags, de-duplicate managed tags
  *   - keep og:url aligned with the page's canonical URL
@@ -56,7 +58,8 @@ const escapeAttr = (value) => String(value)
 
 const decodeAttr = (value) => String(value)
   .replace(/&quot;/gi, '"')
-  .replace(/&#39;/gi, "'")
+  .replace(/&#(?:x27|39);/gi, "'")
+  .replace(/&apos;/gi, "'")
   .replace(/&lt;/gi, '<')
   .replace(/&gt;/gi, '>')
   .replace(/&amp;/gi, '&');
@@ -199,7 +202,7 @@ export function ensureOgMetadata(html) {
     ['og:type', current.get('og:type') || 'website'],
     ['og:site_name', current.get('og:site_name') || SITE_NAME],
     ['og:title', current.get('og:title') || title],
-    ['og:description', current.get('og:description') || description],
+    ['og:description', description],
     ['og:url', canonical || current.get('og:url') || ''],
     ['og:image', ogImage],
     ['og:image:secure_url', secure],
@@ -209,7 +212,7 @@ export function ensureOgMetadata(html) {
     ['og:image:alt', current.get('og:image:alt') || IMAGE_ALT],
     ['twitter:card', current.get('twitter:card') || 'summary_large_image'],
     ['twitter:title', current.get('twitter:title') || title],
-    ['twitter:description', current.get('twitter:description') || description],
+    ['twitter:description', description],
     ['twitter:image', imageUrl(current.get('twitter:image'))],
   ]);
 
