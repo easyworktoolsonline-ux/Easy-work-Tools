@@ -740,6 +740,51 @@ test('middleware: report paths and encoded private files are blocked', async () 
   assert.equal(traversal.status, 410);
 });
 
+test('middleware: permanently dead crawl paths answer 410, real pages still pass', async () => {
+  const deadPaths = [
+    '/tools/ai-write/content-planner/categories/developer/',
+    '/categories/text/categories/developer/',
+    '/docprops/app.xml',
+    '/word/document.xml'
+  ];
+  for (const deadPath of deadPaths) {
+    const response = await middleware({
+      request: new Request(`${ORIGIN}${deadPath}`),
+      next: () => { throw new Error(`next should not be called for ${deadPath}`); }
+    });
+    assert.equal(response.status, 410, deadPath);
+    assert.equal(response.headers.get('x-robots-tag'), 'noindex', deadPath);
+  }
+
+  // Real category landing pages are exactly one segment deep and must be served.
+  let reached = 0;
+  const live = ['/categories/text/', '/tools/ai-write/content-planner/', '/'];
+  for (const livePath of live) {
+    const response = await middleware({
+      request: new Request(`${ORIGIN}${livePath}`),
+      next: () => {
+        reached += 1;
+        return new Response('ok', { status: 200 });
+      }
+    });
+    assert.equal(response.status, 200, livePath);
+  }
+  assert.equal(reached, live.length);
+});
+
+test('structured data: homepage WebSite schema declares no unsupported SearchAction', () => {
+  const index = read('index.html');
+  assert.ok(!index.includes('search_term_string'));
+  assert.ok(!index.includes('SearchAction'));
+
+  const webSite = [...index.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
+    .map((match) => JSON.parse(match[1]))
+    .find((data) => data['@type'] === 'WebSite');
+  assert.ok(webSite, 'homepage must keep its WebSite entity');
+  assert.equal(webSite.url, 'https://easyworktools.online/');
+  assert.equal(webSite.potentialAction, undefined);
+});
+
 test('middleware: canonical redirect still preserves path and query', async () => {
   const response = await middleware({
     request: new Request('https://www.easyworktools.online/tools/age-calculator/?x=1'),
