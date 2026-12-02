@@ -132,8 +132,11 @@ function isInternalReport(pathname) {
 // repeated "categories" segment, can never be a real page. (Seen in the wild:
 // /tools/<tool>/categories/<slug>/, /blog/categories/<slug>/ and
 // /categories/<slug>/categories/<slug>/.)
-// Answering 410 instead of 404 tells crawlers to drop these URLs rather than
-// keep re-fetching them.
+//
+// The 410 is only applied when the asset server really answers 404. Some dead
+// shapes are covered by an explicit _redirects wildcard (for example
+// /tools/pdf-images-converter/* -> /tools/pdf-to-jpg/), and those redirects
+// must keep winning, so this check never runs before next().
 const OFFICE_INTERNAL_PREFIXES = ['/docprops/', '/word/'];
 
 function isDeadCrawlPath(pathname) {
@@ -181,8 +184,12 @@ export async function onRequest(context) {
     const path = normalizedPath(url.pathname);
     if (isInternalReport(path)) return reportNotFound();
     if (isPrivateFile(path)) return gone();
-    if (isDeadCrawlPath(path)) return gone();
-    return next();
+
+    // Only turn a genuine missing-asset 404 into 410, so _redirects wildcards
+    // and real pages keep their existing behaviour.
+    const response = await next();
+    if (response.status === 404 && isDeadCrawlPath(path)) return gone();
+    return response;
   }
 
   url.hostname = CANONICAL_HOST;

@@ -744,32 +744,45 @@ test('middleware: permanently dead crawl paths answer 410, real pages still pass
   const deadPaths = [
     '/tools/ai-write/content-planner/categories/developer/',
     '/categories/text/categories/developer/',
+    '/blog/categories/text/',
     '/docprops/app.xml',
     '/word/document.xml'
   ];
   for (const deadPath of deadPaths) {
+    let reached = 0;
     const response = await middleware({
       request: new Request(`${ORIGIN}${deadPath}`),
-      next: () => { throw new Error(`next should not be called for ${deadPath}`); }
+      next: () => {
+        reached += 1;
+        return new Response('404 Not Found', { status: 404 });
+      }
     });
+    assert.equal(reached, 1, deadPath);
     assert.equal(response.status, 410, deadPath);
     assert.equal(response.headers.get('x-robots-tag'), 'noindex', deadPath);
   }
 
-  // Real category landing pages are exactly one segment deep and must be served.
-  let reached = 0;
+  // A _redirects wildcard owns some dead-looking paths (for example
+  // /tools/pdf-images-converter/*) and must keep winning.
+  const redirected = await middleware({
+    request: new Request(`${ORIGIN}/tools/pdf-images-converter/categories/pdf/`),
+    next: () => new Response(null, {
+      status: 301,
+      headers: { Location: `${ORIGIN}/tools/pdf-to-jpg/` }
+    })
+  });
+  assert.equal(redirected.status, 301);
+  assert.equal(redirected.headers.get('location'), `${ORIGIN}/tools/pdf-to-jpg/`);
+
+  // Real pages are served untouched.
   const live = ['/categories/text/', '/tools/ai-write/content-planner/', '/'];
   for (const livePath of live) {
     const response = await middleware({
       request: new Request(`${ORIGIN}${livePath}`),
-      next: () => {
-        reached += 1;
-        return new Response('ok', { status: 200 });
-      }
+      next: () => new Response('ok', { status: 200 })
     });
     assert.equal(response.status, 200, livePath);
   }
-  assert.equal(reached, live.length);
 });
 
 test('structured data: homepage WebSite schema declares no unsupported SearchAction', () => {
