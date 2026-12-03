@@ -319,3 +319,58 @@ That pass recorded representative examples in `evidence/gsc-reason-examples-2026
 ### 10.3 Superseded wording
 
 The 27 Nov conclusion "no authorized local repair was required" is superseded for two items: the 410 handling of dead crawl paths and the removal of the unsupported `SearchAction`. The first revision's conclusion that the concentrated link equity and the six similar converter pages were content decisions "recorded rather than fixed" is superseded by section 3.4, where both were fixed without changing URLs or intent. Every other conclusion from those passes still holds.
+
+---
+
+## 11. Final pre-merge gate — 2026-12-03
+
+Verdict for owner merge authorisation: **READY**, subject to owner authorisation to merge.
+
+### 11.1 PR state (re-verified)
+
+- PR #12 open, draft: no, merged: no, mergeable: **clean**.
+- Head `539f429ba0f1e6ea1ac932b599e2b214885fd710`; base `main` @ `1d586bf`; merge-base `97598ea`.
+- Diff: **96 files, +1776/−186**.
+- Checks on head: Cloudflare Pages **success**, security **success**.
+- Local branch in sync with `origin/feature/gsc-index-coverage-410-and-schema`.
+
+### 11.2 Final 410 response safety review
+
+Verified by `tests/security-remediation.test.mjs` (suite green, 60/60 overall):
+
+| Case | URL | Expected response | Evidence |
+|---|---|---|---|
+| Nested category (dead) | `/tools/ai-write/content-planner/categories/developer/` | **410** + `X-Robots-Tag: noindex`, `next()` consulted once | test |
+| Repeated category (dead) | `/categories/text/categories/developer/` | **410** + noindex | test |
+| Blog category (dead) | `/blog/categories/text/` | **410** + noindex | test |
+| Office part (dead) | `/docprops/app.xml` | **410** + noindex | test |
+| Office part (dead) | `/word/document.xml` | **410** + noindex | test |
+| Redirect priority | `/tools/pdf-images-converter/categories/pdf/` | **301** → `/tools/pdf-to-jpg/` | test |
+| Valid live (200) | `/`, `/categories/text/`, `/tools/ai-write/content-planner/` | **200** | test |
+| Private/traversal (410) | `/%70ackage.json`, `/assets/%2e%2e/package.json` | **410** | test |
+| Canonical redirect | `https://www.easyworktools.online/tools/age-calculator/?x=1` | **301**, path + query preserved | test |
+
+Live HTTP status codes require the deployed function; the behaviour is source-reviewed and unit-verified here.
+
+### 11.3 Final SEO / indexing confirmation
+
+- 87 changed pages independently reviewed: 81 pure link insertions + 6 converter rewrites; metadata unchanged; 0 broken added links; 0 lost links; 28/107 guides now indexed-inbound; max converter similarity **0.841 → 0.130**, 0 pairs ≥0.50 now.
+- Register: `evidence/guide-internal-link-register-2026-12-03.csv`.
+
+### 11.4 Protected files and scope
+
+- `ads.txt` SHA-256 verified unchanged.
+- No robots/sitemap/canonical/ad change beyond the documented `SearchAction` removal; sitemap byte-identical after build.
+- No DNS/Cloudflare/production change in this PR.
+- Pre-existing dirty entries preserved (42) and not part of the PR.
+
+### 11.5 Remaining 79-guide opportunity — proposal only (not implemented)
+
+- Evidence: 79 of the 107 guides remain without inbound links from currently indexed pages; only 12 of the 107 showed any impressions and all 12 already received indexed inbound.
+- Proposal: small, curated "Helpful guides" block on the homepage or `/tools/`, owner-approved before implementation; **not added** in this PR.
+
+### 11.6 Final decision
+
+**READY FOR OWNER MERGE AUTHORIZATION.**
+
+Conditions satisfied: PR state clean, checks green, protected files intact, SEO/indexing work independently reviewed, 410 safety unit-verified, no merge/deploy performed.
