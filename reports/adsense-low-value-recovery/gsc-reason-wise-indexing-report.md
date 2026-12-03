@@ -263,7 +263,7 @@ Also not verified, and not claimed: that the added links cause Google to crawl o
 
 ## 8. Next steps
 
-1. Owner reviews PR #12 (94 files, +1576/−186) and authorises merge, then an authorised deploy (section 9).
+1. Owner reviews PR #12 (96 files, +1776/−186) and authorises merge, then an authorised deploy (section 9).
 2. After merge **and an authorised deploy**, confirm with `curl -I` that a nested-category URL returns 410 and a real page still returns 200.
 3. Wait for the next GSC crawl-stats refresh and check that the 404 share falls from 19% toward the residual typo traffic.
 4. Re-read Pages in 3–4 weeks; the expected outcome is more of the 323 discovered URLs moving to indexed as crawl demand shifts, not a step change. Separately, check whether the 28 guides given an indexed inbound link are crawled and indexed faster than the 79 that were not — that is the only measurable test of the link work.
@@ -277,7 +277,7 @@ Also not verified, and not claimed: that the added links cause Google to crawl o
 - Pull request: **#12** — https://github.com/easyworktoolsonline-ux/Easy-work-Tools/pull/12
 - State verified 2026-12-03: **open, draft: no, merged: no, mergeable: clean**
 - Base: `main` @ `1d586bf`; merge-base `97598ea`
-- PR size after this revision: 94 files, +1576/−186 (was 7 files, +1350/−23)
+- PR size after this revision: 96 files, +1776/−186 (was 7 files, +1350/−23)
 - Commits on the branch:
   - `eabae6e` — `fix(indexing): answer 410 for dead crawl paths and drop placeholder SearchAction`
   - `391d6ad` — `refine(indexing): only convert a real 404 to 410 so redirects keep priority`
