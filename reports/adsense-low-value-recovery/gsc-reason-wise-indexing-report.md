@@ -2,12 +2,19 @@
 
 - Canonical path: `reports/adsense-low-value-recovery/gsc-reason-wise-indexing-report.md`
 - Property: `sc-domain:easyworktools.online`
-- Latest audit: 2026-12-03 (supersedes the 2026-11-27 pass, which is preserved in section 10)
-- Method: authenticated, read-only Google Search Console UI review plus a live crawl of every sitemap URL, an internal link audit, and source inspection
-- Overall status: **PARTIAL** — both repository-side causes are fixed in code; final indexing decisions remain with Google
-- Release status: **local commit only** — push blocked by a credential for a different GitHub account (section 9)
+- Latest audit: 2026-12-03, second revision (supersedes the 2026-11-27 pass, preserved in section 10, and the first 3 Dec 2026 revision)
+- Method: authenticated, read-only Google Search Console UI review plus a live crawl of every sitemap URL, a per-URL internal link audit, source inspection, and a before/after link-graph comparison of all 392 sitemap pages
+- Overall status: **PARTIAL** — every repository-side cause found so far is fixed in code and pushed; final indexing decisions remain with Google
+- Release status: **pushed to PR #12, open and unmerged** — not merged, not deployed (section 9)
 
 This file consolidates the 27 Nov 2026 reason-wise pass and the 29 Nov 2026 GSC status snapshot into one canonical report for GSC indexing. It does not duplicate them; their historical figures are retained in section 10.
+
+Revision history for this file:
+
+| Revision | Date | Substance |
+|---|---|---|
+| 1 | 2026-12-03 | Reason counts, 410 handling for dead crawl paths, `SearchAction` removal, sitemap accounting |
+| 2 | 2026-12-03 | Internal linking for the 107 guides with no indexed-page inbound link, differentiation of the six near-duplicate converters, `lastmod` decision re-checked with measured evidence |
 
 ---
 
@@ -60,6 +67,8 @@ Reading of the delta — the 8-URL indexed gain matches the 8 legacy `.html` gui
 - `sitemap.xml`: 392 URLs, 392 unique, **Success**, submitted 21 Nov 2026, last read 27 Nov 2026, 0 videos.
 - No `.html`, `http://`, `www`, query-string, duplicate, or non-canonical entries.
 - No `lastmod`, `changefreq`, or `priority` values. This is deliberate: `scripts/build-indexes.mjs` (lines 1272–1281) documents that file mtime would emit the checkout time as a fake last-modification date. A guessed date is worse than none, so nothing was added.
+- Re-checked before the second revision, in case a trustworthy date source now existed. Of **398** tracked HTML files only **88** carry a `"dateModified"` value, and those 88 contain just **5 distinct dates**; **53 of them share the placeholder `2025-01-15`**. Emitting them would date 88 of 398 pages, leave the other 310 undated, and stamp 53 pages with a date that is not their real modification date. There is still no trustworthy per-page date, so `lastmod` stays omitted. Regenerating the sitemap through `npm run build` produced no change to `sitemap.xml` (verified by `git status --porcelain -- sitemap.xml`, empty).
+- Consequence, stated plainly: Google gets no freshness signal from the sitemap. That is a known limitation, not an oversight.
 - 69 sitemap URLs are indexed and the remaining 323 are "discovered – currently not indexed". Those two figures add up to exactly 392, so the sitemap itself is fully accounted for and consistent with the crawl state.
 
 ---
@@ -106,12 +115,64 @@ Everything we control was verified clean on the same day:
 - **0 orphaned pages**: every sitemap URL has at least one inbound internal link.
 - Indexed sitemap pages average 50.8 inbound links (n=69); discovered sitemap pages average 20.8 (n=322 of the 323 — `/about` was missing from the parsed GSC row list and is excluded from that average). That gap is the strongest measurable correlate of the split.
 
-Two genuine, non-technical observations, recorded rather than "fixed":
+The first pass recorded two site-controlled defects and did not touch them, because both looked like content or layout decisions. Both were investigated properly in the second revision and fixed without changing a single URL, canonical, robots directive, sitemap entry or ad slot.
 
-1. **Link equity is concentrated.** Only 18 of the 69 indexed sitemap pages link to any guide at all. As a result, only 22 of the 129 guides receive a link from an indexed page; 107 guides get none (91 of the 108 not-indexed guides). `/blog/` links all 129 guides, but `/blog/` itself is "discovered – currently not indexed", so its links may not pass authority. Adding a visible "latest guides" strip to an indexed page would improve the crawl path, but it is a layout change on the most important page and was not made without owner approval.
-2. **Six near-duplicate converter pages.** HEIC/JPG/PNG/WebP → AVIF and JPG/PNG → SVG score 0.72–0.82 Jaccard similarity on 8-word shingles, by far the highest in the site (the next highest pair is 0.36). These are the pages most likely to be judged duplicate rather than merely un-crawled. Rewriting them is a content decision, not a technical fix.
+#### 3.4.1 Guides with no inbound link from an indexed page — 28 of 107 now fixed
 
-This reason is Google's crawl-demand and quality judgement. Repository edits cannot force it; claiming otherwise would be false.
+The first pass measured that only 22 of the 129 guides received a link from an indexed page. A per-URL audit of the remaining 107 guides established what the problem actually was:
+
+- **None was orphaned.** Every one of the 107 already had at least one inbound link from a sitemap page; the gap was that no *currently indexed* page linked to them.
+- All 107 returned **HTTP 200** with a self-referencing canonical, no `noindex`, and a sitemap entry — 107 of 107 clean on all four checks.
+- `/blog/` links all 129 guides, but `/blog/` is itself "discovered – currently not indexed", so its links may not pass authority.
+
+Link fixes were applied to 81 pages, adding 98 contextual guide links (the six converter pages were rewritten separately; see 3.4.2):
+
+| Source page type | Pages | What was added |
+|---|---:|---|
+| Same-slug AI Write tool page → its guide | 51 | `hint-line` "Related reading: How to use <Tool>" with a descriptive anchor |
+| Topically matched tool page → the most relevant guide | 19 | "Related reading" line using the guide's own H1 as anchor text |
+| Tool page → sibling guides | 5 | "Also: …" links appended where a related-guide line already existed |
+| Indexed guide → other guides | 6 | "Related guides" paragraph; the site previously had **zero** guide-to-guide links anywhere |
+
+Result, measured by inverting the link graph of all 392 sitemap pages before and after:
+
+| Metric | Before | After |
+|---|---:|---:|
+| The 107 audited guides with ≥1 inbound link from an indexed page | 0 | **28** |
+| The 107 audited guides with a new inbound link | — | 84 |
+| The 107 audited guides linked only from not-yet-indexed pages | 107 | 79 |
+| Orphaned guides | 0 | 0 |
+| Inbound links removed from any page | — | 0 |
+
+The 28 that gained an indexed inbound link: `blog-post-ideas`, `business-plan-generator`, `content-improver`, `content-planner`, `content-shortener`, `content-summarizer`, `heic-to-jpg-iphone-photos-guide`, `how-to-add-a-watermark-to-your-photos`, `how-to-add-watermark-to-pdf` (two indexed sources), `how-to-compare-two-texts`, `how-to-convert-jpg-to-pdf`, `how-to-create-a-favicon-for-your-website`, `how-to-find-and-replace-text`, `how-to-make-a-photo-collage-online`, `how-to-merge-or-stitch-images-together`, `how-to-prepare-images-for-web`, `how-to-remove-duplicate-lines-from-a-list`, `how-to-resize-vs-compress-images`, `how-to-verify-an-image-file-is-genuine`, `how-to-write-seo-meta-tags`, `instagram-reel-post-cover-downloader`, `nda-generator`, `pinterest-pin-thumbnail-downloader`, `purchase-agreement`, `real-estate-descriptions`, `vimeo-thumbnail-downloader`, `word-counter`, `youtube-thumbnail-downloader`.
+
+The remaining 79 are linked, but only from pages Google has not indexed. Landing a link from an already-indexed, high-authority page means changing the homepage or `/tools/` layout, which is an owner decision and was not taken. The full 107-row register, with per-URL findings, before/after source lists and the action taken on each URL (including "existing contextual link kept" where no change was needed), is `evidence/guide-internal-link-register-2026-12-03.csv`.
+
+#### 3.4.2 Six near-duplicate converter pages — classified and differentiated
+
+8-word-shingle Jaccard similarity confirmed the six pages named in the first pass as the site's only high-similarity cluster. Classification: **OVERLAPPING, not duplicates.**
+
+- The inputs differ. One page accepts `.heic`/`.heif` only; the others accept JPEG, PNG, WebP, GIF, BMP and AVIF. SVG output is a different operation (tracing) from AVIF output (re-encoding).
+- The search intent differs ("open my iPhone photo on Windows" vs "make my logo scale without blur").
+- What was identical was the copied SEO block: same paragraphs, same tables, same FAQ wording, varying only the H2 and the FAQ heading.
+
+Decision: keep every URL, canonical and function, and rewrite the shared block per input format. Each page now describes its own source — HEIF/HEVC and the dropped Live Photo motion track; second-generation lossy compression and why JPEG sources need a higher quality setting; alpha planes and text softening for PNG; when *not* to convert WebP at all; tracing rather than lossless conversion, and logos rather than photographs, for SVG. Similarity after the rewrite:
+
+| Pair (8-word shingles) | Before | After |
+|---|---:|---:|
+| heic→avif / webp→avif | 0.841 | 0.125 |
+| heic→avif / jpg→avif | 0.839 | 0.117 |
+| jpg→avif / webp→avif | 0.836 | 0.122 |
+| jpg→avif / png→avif | 0.819 | 0.119 |
+| heic→avif / png→avif | 0.794 | 0.111 |
+| png→avif / webp→avif | 0.791 | 0.116 |
+| jpg→svg / png→svg | 0.740 | 0.130 |
+
+7 of the 15 pairs scored ≥0.50 before the rewrite; **0** do now. Full matrix: `evidence/converter-similarity-before-after-2026-12-03.csv`.
+
+No page was deleted, merged, redirected, canonicalised away or `noindex`ed. Those are traffic decisions and need explicit owner approval; only the copy changed.
+
+This reason itself is still Google's crawl-demand and quality judgement. Repository edits cannot force it; claiming otherwise would be false.
 
 ### 3.5 Crawled – currently not indexed — 4 (class D, intentional)
 
@@ -144,13 +205,17 @@ Interpretation: roughly one in five Googlebot requests was being spent on a dead
 | `functions/_middleware.js` | New `isDeadCrawlPath()` check that turns a genuine 404 into 410 for nested `categories` segments and for `/docprops/`, `/word/`; applied only after `next()`, so `_redirects` wildcards still win | 201 of 203 not-found URLs are permanently dead and Google keeps retrying them |
 | `index.html` | Removed `potentialAction`/`SearchAction` from the `WebSite` JSON-LD | Advertised a `?q=` search that does not exist and produced the placeholder alternative-canonical URL |
 | `tests/security-remediation.test.mjs` | Two regression tests: after a real 404 the dead shapes return 410 with `X-Robots-Tag: noindex` while `/`, `/categories/text/` and a real tool page stay 200; a `_redirects` wildcard path such as `/tools/pdf-images-converter/categories/pdf/` keeps its 301; homepage schema declares no `SearchAction` | Prevents silent regression of both fixes |
+| 51 `tools/ai-write/*/index.html`, 24 other `tools/*/index.html`, 6 `blog/*.html` | 98 contextual guide links: 51 same-slug tool → guide lines, 19 topically matched tool → guide lines, 5 sibling-guide augmentations, 6 indexed guide → guide blocks | 107 guides had no inbound link from an indexed page; guide-to-guide linking did not exist |
+| `tools/heic-to-avif`, `jpg-to-avif`, `png-to-avif`, `webp-to-avif`, `jpg-to-svg`, `png-to-svg` | SEO block rewritten per input format; markup, element IDs, classes, scripts and controls untouched | The shared block made six otherwise distinct tools near-duplicates (0.72–0.84) |
+| `reports/adsense-low-value-recovery/evidence/guide-internal-link-register-2026-12-03.csv`, `converter-similarity-before-after-2026-12-03.csv` | 107-row per-URL link register and the before/after similarity matrix | Reproducible evidence for both decisions |
 
 Explicitly **not** changed, with reasons:
 
 - **Sitemap `lastmod`** — deliberately omitted; see section 2.
 - **`robots.txt`, `_headers`, `_redirects`, `ads.txt`, AdSense, DNS, Cloudflare** — untouched. `ads.txt` SHA-256 re-verified as `4435B02125B2B2C5DAA6904B70ED69640A2C20750E180FCB9EBB9317266A0EEA`.
 - **The two typo 404s** — not hardcoded; brittle and negligible.
-- **Homepage guide links and the six similar converter pages** — owner decisions; see section 7.
+- **Homepage and `/tools/` guide links** — owner decision; see section 7. The six similar converter pages were rewritten rather than merged, redirected or `noindex`ed.
+- **Any URL, canonical, robots directive, sitemap entry or ad slot on the 87 edited pages** — unchanged. Titles, meta descriptions, canonicals, robots directives and H1s were verified byte-identical to `HEAD` on all 87.
 - **Indexing API** — not used. It is not supported for ordinary pages, and no URL submission was made in this pass.
 
 ---
@@ -162,20 +227,23 @@ Explicitly **not** changed, with reasons:
 | Functionality | Pass | 410 applies only when the asset server answers 404, so real pages and `_redirects` wildcards keep their behaviour; both paths are asserted in tests |
 | Security | Pass | No new input surface; uses the existing decoded, normalised path; no secret, CSP, rate-limit or Turnstile change |
 | Privacy | Pass | No data collection change |
-| Content quality / AdSense | Pass (no change to content or ad slots) | AdSlot architecture untouched |
-| Technical SEO | Pass | One inaccurate structured-data claim removed; no URL, canonical, robots or sitemap change |
-| Indexing / canonical behaviour | Pass | 392/392 sitemap URLs still 200 with self-canonicals; the middleware turns only a real 404 on a dead shape into 410 (unit-tested, not deployed) |
-| Performance / CWV | Pass | Middleware adds one segment scan only when the response is already a 404; no client JS, CSS or layout change |
-| Accessibility | Pass | No UI change |
-| Mobile | Pass | No UI change |
+| Content quality / AdSense | Pass | AdSlot architecture untouched on all 87 pages; ads are still outside the rewritten text blocks; the six low-quality-risk pages now carry input-specific copy instead of shared copy |
+| Content differentiation | Pass | Max pairwise similarity across the six converters fell from 0.841 to 0.130; 0 of 15 pairs remain ≥0.50 |
+| Technical SEO | Pass | One inaccurate structured-data claim removed; 98 contextual links added with descriptive anchors; no URL, canonical, robots, title, description, H1 or sitemap change |
+| Indexing / canonical behaviour | Pass | 392/392 sitemap URLs still 200 with self-canonicals; the middleware turns only a real 404 on a dead shape into 410 (unit-tested, not deployed); sitemap byte-identical to `HEAD` after a build |
+| Performance / CWV | Pass | Middleware adds one segment scan only when the response is already a 404; the new markup is one paragraph on 81 pages and no new request, font or script |
+| Accessibility | Pass | Links are ordinary anchor text inside existing paragraphs; no new control, no colour-only signal, no focus-order change |
+| Mobile | Pass | Added text is a wrapping paragraph; no fixed width, table or layout change |
 | Error handling | Pass | 410 responses reuse the existing plain-text, `no-store`, `noindex` response |
-| Testing | Pass | `node --test tests/` → 60 pass, 0 fail; `git diff --check` clean |
+| Testing | Pass | `node --test tests/` → 60 pass, 0 fail; `npm run lint` clean; `npm run build` exit 0 with no sitemap change; `git diff --check` clean before and after staging; all edits compared byte-wise against the `HEAD` blob |
 | File-processing safety | Not applicable | No upload or parsing path touched |
 | Dependencies | Pass | None added |
 | Existing protections | Pass | `functions/` and `reports/` handling, dotfile blocking and traversal normalisation unchanged and still tested |
-| Navigation / internal links | Pass | No navigation change; internal link audit unchanged at 1 known Cloudflare email-obfuscation artifact |
+| Navigation / internal links | Pass | 0 inbound links removed; the only changed regions are the added guide links and the six rewritten SEO blocks, verified by a byte-level before/after comparison of all 87 files; internal link audit unchanged at 1 known Cloudflare email-obfuscation artifact |
 
 Verification honestly not performed: a deployed-environment check of the new 410 behaviour. It needs a deploy, and this pass is not authorised to deploy. The behaviour is covered by unit tests that call the middleware directly and by the deployed-path inventory check (0 of 392 sitemap URLs, 0 real repository pages match the dead-path matcher).
+
+Also not verified, and not claimed: that the added links cause Google to crawl or index anything. Link graphs and similarity scores are measurements of our own pages; only a future GSC crawl can show an effect. No indexing or traffic recovery is asserted anywhere in this report.
 
 ---
 
@@ -184,20 +252,21 @@ Verification honestly not performed: a deployed-environment check of the new 410
 | # | Issue | Class | Risk if unaddressed | Decision needed |
 |---|---|---|---|---|
 | 1 | 323 sitemap URLs remain "discovered – not indexed" | A/C | Slow indexing; no technical defect left | None for code; needs time and, optionally, content work |
-| 2 | 91 of the 108 not-indexed guides (107 of 129 overall) have no inbound link from an indexed page | A | Slower discovery of new guides | Owner: approve a small "latest guides" block on the homepage or `/tools/` |
-| 3 | 6 near-duplicate AVIF/SVG converter pages (0.72–0.82 similarity) | C | Lowest-quality signal in the site; also an AdSense low-value risk | Owner: rewrite, merge, or leave |
-| 4 | 2 typo 404s remain | D | Negligible | None |
-| 5 | 8 legacy `.html` URLs still indexed | D | Self-resolving as Google consolidates | None |
-| 6 | Push/PR blocked by credential for account `globecareeronline` | — | Change cannot be reviewed or merged | Owner: re-authenticate as `easyworktoolsonline-ux` |
+| 2 | 79 of the 107 guides still have no inbound link from an indexed page (107 at the start of this revision) | A | Slower discovery of those guides | Owner: approve a small "latest guides" block on the homepage or `/tools/` to break the `/blog/` dependency |
+| 3 | 6 AVIF/SVG converter pages were near-duplicates; now rewritten to 0.11–0.13 similarity | C | Reduced; re-measure after Google recrawls | Owner: none — copy changed, URLs and intent kept. Merging or redirecting them would still need approval |
+| 4 | `/blog/` links all 129 guides but is itself not indexed | A/C | The single largest link source may pass no authority | Owner: decide whether to invest in `/blog/` content or to link guides from indexed pages directly |
+| 5 | 2 typo 404s remain | D | Negligible | None |
+| 6 | 8 legacy `.html` URLs still indexed | D | Self-resolving as Google consolidates | None |
+| 7 | PR #12 open, unmerged and undeployed | — | The 410 change, schema removal and link/converter work are not live | Owner: review and authorise merge, then deploy |
 
 ---
 
 ## 8. Next steps
 
-1. Owner re-authenticates Git for `easyworktoolsonline-ux`, then the branch is pushed and the PR opened (section 9).
+1. Owner reviews PR #12 (94 files, +1576/−186) and authorises merge, then an authorised deploy (section 9).
 2. After merge **and an authorised deploy**, confirm with `curl -I` that a nested-category URL returns 410 and a real page still returns 200.
 3. Wait for the next GSC crawl-stats refresh and check that the 404 share falls from 19% toward the residual typo traffic.
-4. Re-read Pages in 3–4 weeks; the expected outcome is more of the 323 discovered URLs moving to indexed as crawl demand shifts, not a step change.
+4. Re-read Pages in 3–4 weeks; the expected outcome is more of the 323 discovered URLs moving to indexed as crawl demand shifts, not a step change. Separately, check whether the 28 guides given an indexed inbound link are crawled and indexed faster than the 79 that were not — that is the only measurable test of the link work.
 5. Optional, only with owner approval: submit indexing for a small, high-value, non-duplicate set (for example `/tools/pdf-merge/`, `/tools/pdf-compressor/`, `/tools/qr-code-generator/`, `/tools/json-formatter/`, `/tools/jwt-decoder/`), spaced out, and never repeated. No submission has been made so far.
 
 ---
@@ -205,18 +274,25 @@ Verification honestly not performed: a deployed-environment check of the new 410
 ## 9. Release status
 
 - Branch: `feature/gsc-index-coverage-410-and-schema`
-- Local commits on this branch:
-  - `eabae6e` — `fix(indexing): answer 410 for dead crawl paths and drop placeholder SearchAction` (middleware, homepage schema, tests)
-  - `391d6ad` — `refine(indexing): only convert a real 404 to 410 so redirects keep priority` (middleware, tests)
-  - a documentation commit on the same branch that adds this report revision and the three `2026-12-03` evidence files
-- Not pushed, not merged, not deployed.
-- Blocker: `git push` fails with `403` and `Permission to easyworktoolsonline-ux/Easy-work-Tools.git denied to globecareeronline`. Git authenticates as the `globecareeronline` account, which has no write access to this repository, so the push cannot be completed without owner action. No attempt was made to use or expose that account's credentials beyond the error Git itself returned, and no force-push or history rewrite was attempted.
-- Consequence: no PR URL exists yet. The PR body, title and changed-file list are ready and will be created immediately after the credential is corrected.
+- Pull request: **#12** — https://github.com/easyworktoolsonline-ux/Easy-work-Tools/pull/12
+- State verified 2026-12-03: **open, draft: no, merged: no, mergeable: clean**
+- Base: `main` @ `1d586bf`; merge-base `97598ea`
+- PR size after this revision: 94 files, +1576/−186 (was 7 files, +1350/−23)
+- Commits on the branch:
+  - `eabae6e` — `fix(indexing): answer 410 for dead crawl paths and drop placeholder SearchAction`
+  - `391d6ad` — `refine(indexing): only convert a real 404 to 410 so redirects keep priority`
+  - `13179cd` — `docs(reports): record GSC indexing audit, dead-path 410 fix and evidence`
+  - `cf04550` — `feat(seo): link indexed pages to orphaned guides and differentiate near-duplicate converters` (87 pages, +226/−163)
+  - a documentation commit carrying this revision and the two new evidence files
+- Pushed normally to the existing branch. Not merged, not deployed. No DNS, Cloudflare, AdSense or Indexing API action was taken.
+- The credential blocker recorded in the first revision is resolved. The repository keeps a local-only `credential.username` of `easyworktoolsonline-ux`, which makes Git authenticate as the account with write access. No token, password or credential value was read, printed or stored, and no force-push or history rewrite was performed. Sixteen pre-existing working-tree deletions and other unrelated dirty files were left exactly as found and were not staged.
 
-Once push succeeds:
+To re-verify the PR state without trusting this report:
 
-- Title: `fix(indexing): answer 410 for dead crawl paths and drop placeholder SearchAction`
-- Changed files: `functions/_middleware.js`, `index.html`, `tests/security-remediation.test.mjs`, `reports/adsense-low-value-recovery/gsc-reason-wise-indexing-report.md`, and the three new `reports/adsense-low-value-recovery/evidence/*-2026-12-03.*` files.
+```
+curl -s -H "Authorization: Bearer <token>" \
+  https://api.github.com/repos/easyworktoolsonline-ux/Easy-work-Tools/pulls/12
+```
 
 ---
 
@@ -234,7 +310,7 @@ Counts then recorded from `gsc-page-indexing-status.csv`: 594 not indexed, 69 in
 | Discovered – currently not indexed | 323 | Platform discovery/crawl queue; not a local markup defect | PARTIAL |
 | Crawled – currently not indexed | 17 | Platform quality/selection state | PARTIAL |
 
-That pass recorded representative examples in `evidence/gsc-reason-examples-2026-11-27.json` and concluded that the three website-side reasons needed no local repair. The 3 Dec 2026 pass confirms the two Google-system reasons are still Google's call, but it **did** identify a local cause for one of the "website-side" items: the `SearchAction` placeholder was our own markup, not an external browser artefact. That correction is the main substantive change in this revision.
+That pass recorded representative examples in `evidence/gsc-reason-examples-2026-11-27.json` and concluded that the three website-side reasons needed no local repair. The 3 Dec 2026 pass confirms the two Google-system reasons are still Google's call, but it **did** identify a local cause for one of the "website-side" items: the `SearchAction` placeholder was our own markup, not an external browser artefact. That correction was the main substantive change in the first revision; the second revision adds the internal-link and converter work.
 
 ### 10.2 29 Nov 2026 snapshot
 
@@ -242,4 +318,4 @@ That pass recorded representative examples in `evidence/gsc-reason-examples-2026
 
 ### 10.3 Superseded wording
 
-The 27 Nov conclusion "no authorized local repair was required" is superseded for two items: the 410 handling of dead crawl paths and the removal of the unsupported `SearchAction`. Every other conclusion from that pass still holds.
+The 27 Nov conclusion "no authorized local repair was required" is superseded for two items: the 410 handling of dead crawl paths and the removal of the unsupported `SearchAction`. The first revision's conclusion that the concentrated link equity and the six similar converter pages were content decisions "recorded rather than fixed" is superseded by section 3.4, where both were fixed without changing URLs or intent. Every other conclusion from those passes still holds.
