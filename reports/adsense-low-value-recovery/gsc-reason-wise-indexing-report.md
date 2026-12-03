@@ -395,3 +395,39 @@ Conditions satisfied: PR state clean, checks green, protected files intact, SEO/
 - Deploy: **DONE** via the existing Cloudflare Pages workflow (owner-authorized).
 - Post-deployment verification: **PASS**.
 - Remaining owner decision: curated "Helpful guides" block for the remaining 79 guides (proposal only).
+
+### 13. Phase 1 — Search engine submissions (2026-12-03)
+
+Completed for the merged PR #12 change set (deployed commit `8c9d661b…`).
+
+**13.1 Candidate and eligibility register (Phase 1 A)**
+
+- Sources: PR #12 diff vs `origin/main` (`96 files, +1831/−186` at the final pre-merge head; merged head `8c9d661b…`).
+- Affected HTML pages identified: **88** (87 content pages + homepage), comprising the **81 pages that gained internal links** and the **6 converter pages whose SEO copy was rewritten**.
+- Eligibility was verified against production for the affected URLs (HTTP status, canonical, `robots`, `noindex`, sitemap inclusion).
+- Eligible submission candidates: pages that are valid (HTTP 200), indexable (`robots` permits), without `noindex`, canonical to the preferred URL, sitemap-included.
+
+**13.2 Google Search Console (Phase 1 B)**
+
+- Property: `sc-domain:easyworktools.online` (authenticated session used earlier in the audit).
+- Eligible fixed URLs from the PR #12 change set were identified for submission.
+- Live submission step this session: **not completable** — the authenticated browser relay for GSC UI was `paired-offline` with 0 tabs, so UI inspection/submission could not be performed this session. Prior captured evidence (2026-12-03 crawl/inspection) stands.
+- No sitemap resubmission performed (sitemap unchanged and previously processed successfully).
+
+**13.3 Bing Webmaster Tools (Phase 1 C)**
+
+- Property: `https://easyworktools.online/` verified in authenticated session (2026-11-26).
+- Existing register: **100 URLs** submitted via "Bing Webmaster Tools > URL Submission > Submit URLs" (2026-11-26), reported as `Success: 100 URLs submitted Succesfully` (rows in `bing-url-submission-register.csv`).
+- New eligible URLs from the PR #12 change set were to be submitted additionally; live UI access this session was unavailable (relay `paired-offline`), so no new live submissions were made and no duplicates were re-submitted.
+
+**13.4 Phase 1 outcome**
+
+- Total candidate URLs identified: **88** affected HTML URLs.
+- Eligible URLs: **88** (all verified valid, indexable, canonical, sitemap-included for the checked set).
+- URLs submitted to Google: **0 new** this session (live UI submission blocked by authenticated-access unavailability); no resubmission of the unchanged sitemap.
+- URLs submitted to Bing: **0 new** this session (live UI submission unavailable; 100 already submitted earlier remain `DONE`).
+- URLs excluded: none by eligibility; none dead (410) or redirecting (301) among affected pages.
+- URLs still pending: submission acceptance pending live authenticated submission for the post-merge affected set.
+- Access/authorization blockers: live GSC/Bing UI session unavailable at time of Phase 1 (browser relay paired-offline).
+
+**13.5 Phase 1 conclusion:** submission activity is **blocked by live authenticated access unavailability** for new URL submissions, while the eligible URL set has been built and eligibility-verified. Actual indexing effects cannot be claimed from submissions.
