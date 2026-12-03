@@ -1,0 +1,16 @@
+page_a,page_b,jaccard_before,jaccard_after
+/tools/heic-to-avif/,/tools/jpg-to-avif/,0.839,0.117
+/tools/heic-to-avif/,/tools/png-to-avif/,0.794,0.111
+/tools/heic-to-avif/,/tools/webp-to-avif/,0.841,0.125
+/tools/heic-to-avif/,/tools/jpg-to-svg/,0.020,0.004
+/tools/heic-to-avif/,/tools/png-to-svg/,0.020,0.004
+/tools/jpg-to-avif/,/tools/png-to-avif/,0.819,0.119
+/tools/jpg-to-avif/,/tools/webp-to-avif/,0.836,0.122
+/tools/jpg-to-avif/,/tools/jpg-to-svg/,0.030,0.012
+/tools/jpg-to-avif/,/tools/png-to-svg/,0.020,0.004
+/tools/png-to-avif/,/tools/webp-to-avif/,0.791,0.116
+/tools/png-to-avif/,/tools/jpg-to-svg/,0.020,0.004
+/tools/png-to-avif/,/tools/png-to-svg/,0.030,0.013
+/tools/webp-to-avif/,/tools/jpg-to-svg/,0.020,0.004
+/tools/webp-to-avif/,/tools/png-to-svg/,0.020,0.004
+/tools/jpg-to-svg/,/tools/png-to-svg/,0.740,0.130

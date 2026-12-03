@@ -476,34 +476,34 @@ html[data-theme=dark] .ewt-check input{accent-color:var(--cat-accent)}
     <!-- =================== PREVIEW =================== -->
     <section class="tool-seo-content" aria-labelledby="seoHeading">
     <div class="seo-inner">
-    <h2 id="seoHeading">Convert PNG to AVIF for Smaller Web Images</h2>
-    <p>AVIF is a modern image format that usually produces files far smaller than JPG or WebP at the same visible quality, and it supports transparency. Browsers cannot create AVIF through the canvas (they silently fall back to PNG), so this tool uses the browser's AV1 video encoder through the WebCodecs API and wraps the result in a standards-compliant AVIF file.</p>
-    <h3>Browser support for creating AVIF</h3>
+    <h2 id="seoHeading">Convert PNG Graphics to AVIF While Keeping Transparency</h2>
+    <p>PNG is lossless, which makes it the safe choice for screenshots, interface assets and logos with sharp edges or a transparent background. That safety often costs a lot of bytes. This converter re-encodes the pixels as AVIF, keeps the transparent areas, and trades a small amount of detail for a much smaller file.</p>
+    <h3>Where AVIF helps a PNG, and where it does not</h3>
     <table class="spec-table">
-      <thead><tr><th>Browser</th><th>Can create AVIF here?</th></tr></thead>
+      <thead><tr><th>Kind of PNG</th><th>Good candidate?</th><th>Why</th></tr></thead>
       <tbody>
-        <tr><td><b>Chrome, Edge, Opera, Brave (desktop)</b></td><td>Yes, tested</td></tr>
-        <tr><td><b>Firefox, Safari</b></td><td>Only if the browser exposes an AV1 encoder. The tool checks and tells you if it does not.</td></tr>
-        <tr><td><b>Opening AVIF files</b></td><td>Current versions of every major browser</td></tr>
+        <tr><td>Logo or icon with flat colours</td><td>Yes, at high quality</td><td>Few colours compress well; check thin strokes at 100%</td></tr>
+        <tr><td>Screenshot with small text</td><td>Test carefully</td><td>Lossy encoding softens anti-aliased text; raise quality or keep PNG</td></tr>
+        <tr><td>Photo exported as PNG</td><td>Yes</td><td>Large photographic PNGs shrink dramatically</td></tr>
+        <tr><td>Pixel art or one-pixel lines</td><td>Usually no</td><td>Any softening is immediately visible</td></tr>
       </tbody>
     </table>
+    <h3>How transparency is handled</h3>
+    <p>Fully opaque images are written as a single colour plane. Where any pixel is transparent, a second AVIF alpha image is encoded with a finer quantiser so cut-out edges do not turn blocky.</p>
     <h3>How to convert</h3>
     <ol>
-      <li>Drop your image into the box above.</li>
-      <li>Pick a quality. Around 50 to 65 is a good balance for photos.</li>
-      <li>Optionally limit the longest side to reduce memory use and time.</li>
-      <li>Download the AVIF and check the preview.</li>
+      <li>Select one or more PNG files.</li>
+      <li>For graphics use 75 to 85; for photographs 55 to 65 is usually enough.</li>
+      <li>Keep the slower "best compression" effort unless you are in a hurry.</li>
+      <li>Download the AVIF and compare edge quality at 100% before switching your site over.</li>
     </ol>
-    <p>Very large photos take longer and need more memory. If encoding fails, use the longest-side option to resize first.</p>
-
     <div class="faq">
-      <h3>PNG to AVIF Converter FAQ</h3>
-      <details><summary>Why does it only work in some browsers?</summary><p>Creating AVIF needs an AV1 encoder. Chromium-based desktop browsers provide one to web pages. If yours does not, the tool says so instead of producing a fake AVIF.</p></details>
-      <details><summary>Is the file really AVIF?</summary><p>Yes. It is an ISO/HEIF container holding an AV1 image item (and a second item for transparency when needed). It was checked with an independent AVIF decoder, and the preview is decoded by your browser from the finished file.</p></details>
-      <details><summary>What quality should I choose?</summary><p>AVIF reaches good quality at lower numbers than JPG. Start around 60 and lower it until you notice artefacts.</p></details>
-      <details><summary>Is my image uploaded?</summary><p>Nothing is uploaded: the file is processed inside this browser tab.</p></details>
+      <h3>PNG to AVIF questions</h3>
+      <details><summary>Does AVIF keep a transparent background?</summary><p>Yes. Transparency is stored as an auxiliary alpha image inside the AVIF container, so a cut-out logo keeps its empty background.</p></details>
+      <details><summary>Will small text stay sharp?</summary><p>AVIF is lossy at every quality setting. Text in screenshots can soften, so compare at 100% and raise the quality, or keep PNG for text-heavy captures.</p></details>
+      <details><summary>Can I convert several PNGs at once?</summary><p>Yes, you can select more than one file. Each image is encoded separately in the browser.</p></details>
+      <details><summary>Is anything uploaded?</summary><p>No. Decoding and encoding happen locally in this tab.</p></details>
     </div>
-
     <div class="related-block">
       <h2>More free tools on EasyWorkTools.online</h2>
       <div class="related-grid"><a class="related-card" href="../image-format-converter/"><h3>Image Format Converter</h3><p>Convert JPG, PNG, WebP, GIF, BMP and SVG images to JPG, PNG or WebP online for free.</p></a><a class="related-card" href="../free-image-compressor/"><h3>Free Image Compressor</h3><p>Compress JPG, PNG and WebP images online for free in your browser.</p></a><a class="related-card" href="../jpg-to-avif/"><h3>JPG to AVIF Converter</h3><p>Convert JPG photos to AVIF for much smaller web images. Free, private, in your browser.</p></a></div>

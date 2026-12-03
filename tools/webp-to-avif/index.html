@@ -476,34 +476,34 @@ html[data-theme=dark] .ewt-check input{accent-color:var(--cat-accent)}
     <!-- =================== PREVIEW =================== -->
     <section class="tool-seo-content" aria-labelledby="seoHeading">
     <div class="seo-inner">
-    <h2 id="seoHeading">Convert WEBP to AVIF for Smaller Web Images</h2>
-    <p>AVIF is a modern image format that usually produces files far smaller than JPG or WebP at the same visible quality, and it supports transparency. Browsers cannot create AVIF through the canvas (they silently fall back to PNG), so this tool uses the browser's AV1 video encoder through the WebCodecs API and wraps the result in a standards-compliant AVIF file.</p>
-    <h3>Browser support for creating AVIF</h3>
-    <table class="spec-table">
-      <thead><tr><th>Browser</th><th>Can create AVIF here?</th></tr></thead>
-      <tbody>
-        <tr><td><b>Chrome, Edge, Opera, Brave (desktop)</b></td><td>Yes, tested</td></tr>
-        <tr><td><b>Firefox, Safari</b></td><td>Only if the browser exposes an AV1 encoder. The tool checks and tells you if it does not.</td></tr>
-        <tr><td><b>Opening AVIF files</b></td><td>Current versions of every major browser</td></tr>
-      </tbody>
-    </table>
+    <h2 id="seoHeading">Should You Move WebP Images to AVIF?</h2>
+    <p>WebP is already a modern, widely supported format, so switching to AVIF is not automatically an improvement. AVIF often saves another 10 to 30% at the same visible quality, but it is a second lossy generation and some older software still cannot open it. Convert where the saving matters and you control how the files are delivered.</p>
+    <h3>When the switch is worth it</h3>
+    <ul>
+      <li>Large photographic images on a site that already serves modern formats to modern browsers.</li>
+      <li>A hero image or mobile landing page where every kilobyte affects loading.</li>
+      <li>Images with transparency that will be shown in current browsers.</li>
+    </ul>
+    <h3>When to keep the WebP</h3>
+    <ul>
+      <li>Small icons and thumbnails, where the saving amounts to a few kilobytes.</li>
+      <li>Animated images: this converter writes a single still AVIF, so animation is not preserved.</li>
+      <li>Pipelines that still open files in older editors or plugins that reject the <code>.avif</code> extension.</li>
+    </ul>
     <h3>How to convert</h3>
     <ol>
-      <li>Drop your image into the box above.</li>
-      <li>Pick a quality. Around 50 to 65 is a good balance for photos.</li>
-      <li>Optionally limit the longest side to reduce memory use and time.</li>
-      <li>Download the AVIF and check the preview.</li>
+      <li>Add your WebP files. The source is already compressed, so avoid pushing quality too low.</li>
+      <li>Start at 60 to 70 and compare the preview at 100%.</li>
+      <li>Cap the longest side if the image will be displayed smaller than its stored size.</li>
+      <li>Download the AVIF and compare its size with the WebP. If it is not clearly smaller, keep the WebP.</li>
     </ol>
-    <p>Very large photos take longer and need more memory. If encoding fails, use the longest-side option to resize first.</p>
-
     <div class="faq">
-      <h3>WEBP to AVIF Converter FAQ</h3>
-      <details><summary>Why does it only work in some browsers?</summary><p>Creating AVIF needs an AV1 encoder. Chromium-based desktop browsers provide one to web pages. If yours does not, the tool says so instead of producing a fake AVIF.</p></details>
-      <details><summary>Is the file really AVIF?</summary><p>Yes. It is an ISO/HEIF container holding an AV1 image item (and a second item for transparency when needed). It was checked with an independent AVIF decoder, and the preview is decoded by your browser from the finished file.</p></details>
-      <details><summary>What quality should I choose?</summary><p>AVIF reaches good quality at lower numbers than JPG. Start around 60 and lower it until you notice artefacts.</p></details>
-      <details><summary>Is my image uploaded?</summary><p>Nothing is uploaded: the file is processed inside this browser tab.</p></details>
+      <h3>WebP to AVIF questions</h3>
+      <details><summary>Is AVIF always smaller than WebP?</summary><p>No. For simple graphics or WebP files that were already compressed hard, the difference can be negligible, and a low quality setting can make the AVIF look worse at a similar size.</p></details>
+      <details><summary>Does it support animated WebP?</summary><p>No. The converter produces a still AVIF from a single frame; the animation is not carried over.</p></details>
+      <details><summary>Do browsers display AVIF?</summary><p>Current Chrome, Edge, Firefox and Safari do. Some older browsers and desktop viewers do not, so keep the WebP as a fallback when you cannot control the client.</p></details>
+      <details><summary>Where does the conversion happen?</summary><p>In your browser, using the WebCodecs AV1 encoder. The image is never uploaded.</p></details>
     </div>
-
     <div class="related-block">
       <h2>More free tools on EasyWorkTools.online</h2>
       <div class="related-grid"><a class="related-card" href="../image-format-converter/"><h3>Image Format Converter</h3><p>Convert JPG, PNG, WebP, GIF, BMP and SVG images to JPG, PNG or WebP online for free.</p></a><a class="related-card" href="../free-image-compressor/"><h3>Free Image Compressor</h3><p>Compress JPG, PNG and WebP images online for free in your browser.</p></a><a class="related-card" href="../png-to-avif/"><h3>PNG to AVIF Converter</h3><p>Convert PNG images to AVIF and keep transparency. Free, private, in your browser.</p></a></div>

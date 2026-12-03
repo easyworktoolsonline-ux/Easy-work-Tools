@@ -118,6 +118,40 @@ function isInternalReport(pathname) {
   return p === '/reports' || p.startsWith('/reports/');
 }
 
+// Permanently dead paths that Google still retries.
+//
+// Two shapes are pure crawl-waste artifacts and have never been served:
+//   * nested category links such as /tools/<tool>/categories/<slug>/ or
+//     /categories/<slug>/categories/<slug>/, produced by an older template
+//     that emitted a relative "categories/..." href from a nested page;
+//   * /docprops/... and /word/... parts of an Office document that some client
+//     unpacked and requested as if it were a website.
+//
+// Category landing pages exist only at /categories/<slug>/ - exactly one
+// "categories" segment, in the first position. Any other placement, or a
+// repeated "categories" segment, can never be a real page. (Seen in the wild:
+// /tools/<tool>/categories/<slug>/, /blog/categories/<slug>/ and
+// /categories/<slug>/categories/<slug>/.)
+//
+// The 410 is only applied when the asset server really answers 404. Some dead
+// shapes are covered by an explicit _redirects wildcard (for example
+// /tools/pdf-images-converter/* -> /tools/pdf-to-jpg/), and those redirects
+// must keep winning, so this check never runs before next().
+const OFFICE_INTERNAL_PREFIXES = ['/docprops/', '/word/'];
+
+function isDeadCrawlPath(pathname) {
+  if (pathname === null) return false;
+  const p = pathname.toLowerCase();
+  if (OFFICE_INTERNAL_PREFIXES.some(prefix => p.startsWith(prefix))) return true;
+  const segments = p.split('/').filter(Boolean);
+  const categoryPositions = [];
+  segments.forEach((segment, index) => {
+    if (segment === 'categories') categoryPositions.push(index);
+  });
+  if (categoryPositions.length === 0) return false;
+  return categoryPositions.length > 1 || categoryPositions[0] > 0;
+}
+
 function gone() {
   return new Response('410 Gone - this file is not part of the public website.', {
     status: 410,
@@ -150,7 +184,12 @@ export async function onRequest(context) {
     const path = normalizedPath(url.pathname);
     if (isInternalReport(path)) return reportNotFound();
     if (isPrivateFile(path)) return gone();
-    return next();
+
+    // Only turn a genuine missing-asset 404 into 410, so _redirects wildcards
+    // and real pages keep their existing behaviour.
+    const response = await next();
+    if (response.status === 404 && isDeadCrawlPath(path)) return gone();
+    return response;
   }
 
   url.hostname = CANONICAL_HOST;

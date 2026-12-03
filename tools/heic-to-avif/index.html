@@ -478,34 +478,30 @@ html[data-theme=dark] .ewt-check input{accent-color:var(--cat-accent)}
     <!-- =================== PREVIEW =================== -->
     <section class="tool-seo-content" aria-labelledby="seoHeading">
     <div class="seo-inner">
-    <h2 id="seoHeading">Convert HEIC to AVIF for Smaller Web Images</h2>
-    <p>AVIF is a modern image format that usually produces files far smaller than JPG or WebP at the same visible quality, and it supports transparency. Browsers cannot create AVIF through the canvas (they silently fall back to PNG), so this tool uses the browser's AV1 video encoder through the WebCodecs API and wraps the result in a standards-compliant AVIF file.</p>
-    <h3>Browser support for creating AVIF</h3>
-    <table class="spec-table">
-      <thead><tr><th>Browser</th><th>Can create AVIF here?</th></tr></thead>
-      <tbody>
-        <tr><td><b>Chrome, Edge, Opera, Brave (desktop)</b></td><td>Yes, tested</td></tr>
-        <tr><td><b>Firefox, Safari</b></td><td>Only if the browser exposes an AV1 encoder. The tool checks and tells you if it does not.</td></tr>
-        <tr><td><b>Opening AVIF files</b></td><td>Current versions of every major browser</td></tr>
-      </tbody>
-    </table>
+    <h2 id="seoHeading">Convert iPhone HEIC Photos to AVIF</h2>
+    <p>iPhones save photos as HEIC: HEVC-compressed images inside a HEIF container. macOS and iOS open them natively, but Windows photo viewers, older Android devices and plenty of upload forms still reject the extension. Converting to AVIF keeps the small-file advantage of HEVC while producing a format that every current browser can display.</p>
+    <h3>What changes when HEIC becomes AVIF</h3>
+    <ul>
+      <li><b>Size:</b> both formats use modern compression, so the AVIF is usually similar in size or slightly smaller at the same visual quality.</li>
+      <li><b>Compatibility:</b> AVIF displays in Chrome, Edge, Firefox and Safari without platform codecs.</li>
+      <li><b>Transparency:</b> if the source has an alpha channel, it is written as a separate AVIF alpha plane so edges stay clean.</li>
+      <li><b>Colour:</b> encoding works from an 8-bit frame, so 10-bit HDR or unusually wide-gamut captures are flattened to standard 8-bit colour.</li>
+    </ul>
     <h3>How to convert</h3>
     <ol>
-      <li>Drop your image into the box above.</li>
-      <li>Pick a quality. Around 50 to 65 is a good balance for photos.</li>
-      <li>Optionally limit the longest side to reduce memory use and time.</li>
-      <li>Download the AVIF and check the preview.</li>
+      <li>Select one or more <code>.heic</code> or <code>.heif</code> files. They are decoded in this tab and never uploaded.</li>
+      <li>Set a quality. For photos, 55 to 65 is a sensible starting point.</li>
+      <li>Use the longest-side limit if a 48-megapixel file is slow to encode or runs out of memory.</li>
+      <li>Download each <code>.avif</code> and check the preview before you delete the original.</li>
     </ol>
-    <p>Very large photos take longer and need more memory. If encoding fails, use the longest-side option to resize first.</p>
-
+    <p>A Live Photo becomes a still image: the motion component is a separate track and is not carried into the AVIF.</p>
     <div class="faq">
-      <h3>HEIC to AVIF Converter FAQ</h3>
-      <details><summary>Why does it only work in some browsers?</summary><p>Creating AVIF needs an AV1 encoder. Chromium-based desktop browsers provide one to web pages. If yours does not, the tool says so instead of producing a fake AVIF.</p></details>
-      <details><summary>Is the file really AVIF?</summary><p>Yes. It is an ISO/HEIF container holding an AV1 image item (and a second item for transparency when needed). It was checked with an independent AVIF decoder, and the preview is decoded by your browser from the finished file.</p></details>
-      <details><summary>What quality should I choose?</summary><p>AVIF reaches good quality at lower numbers than JPG. Start around 60 and lower it until you notice artefacts.</p></details>
-      <details><summary>Is my image uploaded?</summary><p>Nothing is uploaded: the file is processed inside this browser tab.</p></details>
+      <h3>HEIC to AVIF questions</h3>
+      <details><summary>Why not just convert HEIC to JPG?</summary><p>JPG is universally supported but larger and cannot store transparency. AVIF is smaller than JPG at the same visible quality and keeps an alpha channel, which makes it a better target for web delivery.</p></details>
+      <details><summary>Does this work in every browser?</summary><p>Encoding needs a WebCodecs AV1 encoder. Desktop Chromium browsers expose one today; Safari and Firefox may not. When the encoder is missing the tool says so instead of writing a file that will not open.</p></details>
+      <details><summary>Is camera metadata copied?</summary><p>No. Only pixels and transparency are encoded, so EXIF, GPS coordinates and camera settings are dropped. That is deliberate for photos published publicly.</p></details>
+      <details><summary>Is my photo uploaded?</summary><p>No. The file is decoded and re-encoded inside this browser tab; nothing is sent to a server.</p></details>
     </div>
-
     <div class="related-block">
       <h2>More free tools on EasyWorkTools.online</h2>
       <div class="related-grid"><a class="related-card" href="../image-format-converter/"><h3>Image Format Converter</h3><p>Convert JPG, PNG, WebP, GIF, BMP and SVG images to JPG, PNG or WebP online for free.</p></a><a class="related-card" href="../free-image-compressor/"><h3>Free Image Compressor</h3><p>Compress JPG, PNG and WebP images online for free in your browser.</p></a><a class="related-card" href="../png-to-avif/"><h3>PNG to AVIF Converter</h3><p>Convert PNG images to AVIF and keep transparency. Free, private, in your browser.</p></a></div>

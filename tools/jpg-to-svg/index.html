@@ -479,35 +479,35 @@ html[data-theme=dark] .ewt-check input{accent-color:var(--cat-accent)}
     <!-- =================== PREVIEW =================== -->
     <section class="tool-seo-content" aria-labelledby="seoHeading">
     <div class="seo-inner">
-    <h2 id="seoHeading">Turn a JPG into Scalable Vector Shapes</h2>
-    <p>An SVG describes shapes, so it stays sharp at any size. Converting a JPG to SVG means tracing: the image is reduced to a limited palette, the outline of each colour region is found, and every region is written as a filled path. Drop the result into Illustrator, Inkscape, Figma or a web page.</p>
-    <h3>What traces well</h3>
+    <h2 id="seoHeading">Turn a JPG Into an SVG, and What That Really Means</h2>
+    <p>SVG is a vector format: paths and shapes rather than a pixel grid. A JPG contains no shapes to recover, so this tool traces it — similar pixels are grouped into a small palette and each colour is drawn as a filled path. The result is a genuine, scalable SVG, but it is an approximation of the photo, not a lossless conversion.</p>
+    <h3>Good and bad candidates</h3>
     <table class="spec-table">
-      <thead><tr><th>Source</th><th>Result</th></tr></thead>
+      <thead><tr><th>JPG content</th><th>Typical result</th></tr></thead>
       <tbody>
-        <tr><td><b>Logos, icons, line art</b></td><td>Clean, compact SVG</td></tr>
-        <tr><td><b>Signatures and scanned drawings</b></td><td>Good with 2 to 4 colours</td></tr>
-        <tr><td><b>Flat illustrations</b></td><td>Good with 8 to 16 colours</td></tr>
-        <tr><td><b>Photographs</b></td><td>Large, posterised result - not recommended</td></tr>
+        <tr><td>Flat logo, sticker or simple diagram</td><td>Clean paths and a small file</td></tr>
+        <tr><td>Screenshot of a simple interface</td><td>Usable at a higher colour count</td></tr>
+        <tr><td>Portrait or landscape photo</td><td>Posterised and often larger than the JPG</td></tr>
+        <tr><td>Gradient-heavy artwork</td><td>Visible colour banding</td></tr>
       </tbody>
     </table>
-    <h3>How to convert JPG to SVG</h3>
+    <h3>How the trace works</h3>
+    <p>The image is reduced to a palette of up to 32 colours (8 by default), regions smaller than a few pixels are ignored, and every colour layer becomes one filled path. More colours give a closer match and a larger file.</p>
+    <h3>How to convert</h3>
     <ol>
-      <li>Drop your image into the box above.</li>
-      <li>Set the number of colours: 2 for black and white, 6 to 12 for a logo.</li>
-      <li>Raise the speck filter to remove noise and tune the simplification and smoothing.</li>
-      <li>Download the SVG or copy its code.</li>
+      <li>Add the JPG you want to trace.</li>
+      <li>Start with the default colour count, then raise it if flat areas lose detail.</li>
+      <li>Increase smoothing or the minimum area when edges look jagged or noisy.</li>
+      <li>Download the SVG and open it in a browser at two or three zoom levels to check it scales cleanly.</li>
     </ol>
-    <p>Images are traced at up to the resolution you choose (default 1600 px on the long side) and the SVG scales back to the original size. JPG artefacts and anti-aliasing create extra tiny shapes, which the speck filter removes.</p>
-
+    <p>Because the output is made of paths, it stays sharp at any size. Fine texture and photographic detail are gone, so keep the JPG as the original.</p>
     <div class="faq">
-      <h3>JPG to SVG Converter FAQ</h3>
-      <details><summary>Is it a real vector conversion?</summary><p>Yes. The SVG contains filled paths computed from the pixels and no embedded bitmap. Edges are approximations, and gradients become flat colour bands.</p></details>
-      <details><summary>Why does a photo give a huge file?</summary><p>A photograph has thousands of colour regions. Lower the number of colours, increase the speck filter, or use a smaller tracing resolution. Tracing is meant for flat artwork.</p></details>
-      <details><summary>Can I edit the result?</summary><p>Yes. Each colour is one path (with holes), so you can recolour or delete layers in any vector editor. Layers are stacked, so lower layers sit underneath without gaps.</p></details>
-      <details><summary>Is my image uploaded?</summary><p>Nothing is uploaded: the file is processed inside this browser tab.</p></details>
+      <h3>JPG to SVG questions</h3>
+      <details><summary>Is this a true vector conversion?</summary><p>No. Raster-to-vector always means tracing. The SVG holds paths that approximate the pixels; there is no hidden full-resolution bitmap inside it.</p></details>
+      <details><summary>Why does the result look posterised?</summary><p>The palette is deliberately limited. Raising the colour count helps, but gradients and soft shadows will still break into bands.</p></details>
+      <details><summary>Will the SVG be smaller than the JPG?</summary><p>Sometimes — for flat graphics with few colours. Detailed photographs usually produce a larger SVG than the original JPG.</p></details>
+      <details><summary>Can I edit the letters as text?</summary><p>No. Text becomes shapes, so it is not selectable or editable as type in the SVG.</p></details>
     </div>
-
     <div class="related-block">
       <h2>More free tools on EasyWorkTools.online</h2>
       <div class="related-grid"><a class="related-card" href="../png-to-svg/"><h3>PNG to SVG Converter</h3><p>Trace PNG images into real SVG vector shapes online, free and in your browser.</p></a><a class="related-card" href="../tiff-to-svg/"><h3>TIFF to SVG Converter</h3><p>Trace TIFF scans and artwork into real SVG vector shapes online, free and in your browser.</p></a><a class="related-card" href="../svg-optimizer/"><h3>SVG Optimizer</h3><p>Optimize and minify SVG files online for free. Strip comments, metadata and excess whitespace, shrink file size and preview the result before downloading.</p></a></div>

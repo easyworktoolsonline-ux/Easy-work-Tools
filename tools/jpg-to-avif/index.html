@@ -476,34 +476,31 @@ html[data-theme=dark] .ewt-check input{accent-color:var(--cat-accent)}
     <!-- =================== PREVIEW =================== -->
     <section class="tool-seo-content" aria-labelledby="seoHeading">
     <div class="seo-inner">
-    <h2 id="seoHeading">Convert JPG to AVIF for Smaller Web Images</h2>
-    <p>AVIF is a modern image format that usually produces files far smaller than JPG or WebP at the same visible quality, and it supports transparency. Browsers cannot create AVIF through the canvas (they silently fall back to PNG), so this tool uses the browser's AV1 video encoder through the WebCodecs API and wraps the result in a standards-compliant AVIF file.</p>
-    <h3>Browser support for creating AVIF</h3>
-    <table class="spec-table">
-      <thead><tr><th>Browser</th><th>Can create AVIF here?</th></tr></thead>
-      <tbody>
-        <tr><td><b>Chrome, Edge, Opera, Brave (desktop)</b></td><td>Yes, tested</td></tr>
-        <tr><td><b>Firefox, Safari</b></td><td>Only if the browser exposes an AV1 encoder. The tool checks and tells you if it does not.</td></tr>
-        <tr><td><b>Opening AVIF files</b></td><td>Current versions of every major browser</td></tr>
-      </tbody>
-    </table>
+    <h2 id="seoHeading">Convert JPG Photos to AVIF Without Stacking Compression</h2>
+    <p>A JPEG has already been compressed once. Changing format means encoding it a second time, so the aim is to lose as little as possible: convert once, at a quality high enough that the second pass does not add visible blocking, then keep the AVIF as the web version.</p>
+    <h3>Choosing a quality for an already-lossy source</h3>
+    <p>Every re-encode adds artefacts. For JPEG sources start around 70 to 80 rather than the 55 to 65 that suits a clean PNG, and compare the preview at 100% on a detailed area such as hair, foliage or small text. If the AVIF still looks soft, raise the quality before you reduce the longest side.</p>
+    <h3>What the converter does with your file</h3>
+    <ul>
+      <li>Encodes AV1 in quantiser mode, so the quality slider maps directly to image fidelity rather than a target bitrate.</li>
+      <li>Detects transparency automatically; a JPEG has none, so a single colour plane is written.</li>
+      <li>Optionally caps the longest side, which reduces both encoding time and the memory a very large photo needs.</li>
+    </ul>
     <h3>How to convert</h3>
     <ol>
-      <li>Drop your image into the box above.</li>
-      <li>Pick a quality. Around 50 to 65 is a good balance for photos.</li>
-      <li>Optionally limit the longest side to reduce memory use and time.</li>
-      <li>Download the AVIF and check the preview.</li>
+      <li>Add your <code>.jpg</code> or <code>.jpeg</code> files.</li>
+      <li>Set quality to 70 or above, then adjust while watching the preview.</li>
+      <li>Limit the longest side if the image is only going to be displayed at a few hundred pixels wide.</li>
+      <li>Download the AVIF and compare its size against the JPEG you started with.</li>
     </ol>
-    <p>Very large photos take longer and need more memory. If encoding fails, use the longest-side option to resize first.</p>
-
+    <p>Some older desktop viewers cannot open AVIF, so keep the original JPEG if you still need to edit it in an old application.</p>
     <div class="faq">
-      <h3>JPG to AVIF Converter FAQ</h3>
-      <details><summary>Why does it only work in some browsers?</summary><p>Creating AVIF needs an AV1 encoder. Chromium-based desktop browsers provide one to web pages. If yours does not, the tool says so instead of producing a fake AVIF.</p></details>
-      <details><summary>Is the file really AVIF?</summary><p>Yes. It is an ISO/HEIF container holding an AV1 image item (and a second item for transparency when needed). It was checked with an independent AVIF decoder, and the preview is decoded by your browser from the finished file.</p></details>
-      <details><summary>What quality should I choose?</summary><p>AVIF reaches good quality at lower numbers than JPG. Start around 60 and lower it until you notice artefacts.</p></details>
-      <details><summary>Is my image uploaded?</summary><p>Nothing is uploaded: the file is processed inside this browser tab.</p></details>
+      <h3>JPG to AVIF questions</h3>
+      <details><summary>Will the AVIF be smaller than the JPG?</summary><p>Usually yes, often by 30 to 50% at comparable quality. A JPEG that was already saved at a low quality setting can come out close to the same size, because it had little left to remove.</p></details>
+      <details><summary>Does converting restore lost detail?</summary><p>No. Detail removed by the original JPEG compression cannot be recovered; the converter only preserves what is still in the file.</p></details>
+      <details><summary>What happens to EXIF and GPS data?</summary><p>They are dropped, because only the pixel data is encoded. If you need to keep copyright or camera fields, record them before converting.</p></details>
+      <details><summary>Why does encoding require a modern desktop browser?</summary><p>Creating AVIF needs an AV1 encoder exposed through WebCodecs. Where that is unavailable the tool reports it instead of producing a file that only looks like an AVIF.</p></details>
     </div>
-
     <div class="related-block">
       <h2>More free tools on EasyWorkTools.online</h2>
       <div class="related-grid"><a class="related-card" href="../image-format-converter/"><h3>Image Format Converter</h3><p>Convert JPG, PNG, WebP, GIF, BMP and SVG images to JPG, PNG or WebP online for free.</p></a><a class="related-card" href="../free-image-compressor/"><h3>Free Image Compressor</h3><p>Compress JPG, PNG and WebP images online for free in your browser.</p></a><a class="related-card" href="../png-to-avif/"><h3>PNG to AVIF Converter</h3><p>Convert PNG images to AVIF and keep transparency. Free, private, in your browser.</p></a></div>

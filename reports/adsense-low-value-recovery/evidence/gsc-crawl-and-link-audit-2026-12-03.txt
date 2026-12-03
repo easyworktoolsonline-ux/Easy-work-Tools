@@ -1,0 +1,330 @@
+GSC indexing technical evidence — captured 2026-12-03
+Property: sc-domain:easyworktools.online
+Scope: live crawl of every sitemap URL, internal link graph, sitemap structure, crawl stats.
+
+== SITEMAP STRUCTURE ==
+sitemap urls: 392 unique: 392
+lastmod tags: 0
+changefreq tags: 0
+priority tags: 0
+http:// entries: 0
+www entries: 0
+.html entries: 0
+query entries: 0
+
+sitemap in indexed list: 69
+sitemap in discovered list: 322
+indexed NOT in sitemap: 8
+   idx* https://easyworktools.online/blog/landing-page-copy-generator.html
+   idx* https://easyworktools.online/blog/translate.html
+   idx* https://easyworktools.online/blog/business-slogan-generator.html
+   idx* https://easyworktools.online/blog/blog-post-generator.html
+   idx* https://easyworktools.online/blog/ai-rephraser.html
+   idx* https://easyworktools.online/blog/explain-it.html
+   idx* https://easyworktools.online/blog/tiktok-script-writer.html
+   idx* https://easyworktools.online/blog/title-rewriter.html
+discovered NOT in sitemap: 0
+
+sitemap URLs in NO gsc list: 1
+   ? https://easyworktools.online/about
+
+indexed by section: {"categories":5,"tools":41,"blog":29,"root":2}
+discovered by section: {"blog":109,"categories":5,"root":5,"resources":1,"tools":202}
+
+
+== LIVE CRAWL OF ALL 392 SITEMAP URLS ==
+status counts: {"200":392}
+errors: 0
+final URL differs: 0
+canonical mismatch: 0
+noindex: 0
+sitemap URLs with 0 inbound links from other sitemap pages: 0
+indexed: n=69 avgIn=50.8 median=6 p90=391
+discovered: n=322 avgIn=20.8 median=6 p90=12
+duplicate titles: 0 groups
+title === h1: 11
+pages < 45KB HTML: 0
+
+== INTERNAL LINK AUDIT ==
+unique internal link targets: 394
+by extension: {"html":393,"txt":1}
+
+non-HTML internal link targets: 1
+  1x https://easyworktools.online/.well-known/security.txt
+
+internal link targets not 200: 1 of 394
+statuses: {"404":1}
+  404 https://easyworktools.online/cdn-cgi/l/email-protection
+
+== 404 SHAPE BREAKDOWN (top 60 lines of 203) ==
+TOTAL 404: 203
+ 11  /tools/ai-write + categories/developer
+ 11  /tools/ai-write + categories/ai-write
+ 11  /tools/ai-write + categories/text
+ 11  /tools/ai-write + categories/utility
+ 11  /tools/ai-write + categories/seo
+ 11  /tools/ai-write + categories/pdf
+ 11  /tools/ai-write + categories/image
+ 11  /tools/ai-write + categories/converter
+ 11  /tools/ai-write + categories/calculator
+  1  /categories/image + categories/ai-write
+  1  /tools/serp-snippet-preview + categories/utility
+  1  /tools/serp-snippet-preview + categories/pdf
+  1  /tools/serp-snippet-preview + categories/converter
+  1  /categories/image + categories/utility
+  1  /categories/image + categories/seo
+  1  /tools/social-share-preview + categories/developer
+  1  /categories/image + categories/image
+  1  /categories/image + categories/converter
+  1  /categories/image + categories/pdf
+  1  /tools/serp-snippet-preview + categories/calculator
+  1  /tools/social-share-preview + categories/ai-write
+  1  /tools/lorem-ipsum-generator + categories/text
+  1  /tools/serp-snippet-preview + categories/image
+  1  /tools/social-share-preview + categories/seo
+  1  /categories/image + categories/developer
+  1  /categories/image + categories/calculator
+  1  /categories/image + categories/text
+  1  /tools/lorem-ipsum-generator + categories/converter
+  1  /tools/serp-snippet-preview + categories/ai-write
+  1  /tools/serp-snippet-preview + categories/text
+  1  /tools/serp-snippet-preview + categories/developer
+  1  /tools/lorem-ipsum-generator + categories/seo
+  1  /tools/lorem-ipsum-generator + categories/image
+  1  /tools/lorem-ipsum-generator + categories/ai-write
+  1  /blog + categories/calculator
+  1  /blog + categories/utility
+  1  /tools/image-border-rounded + categories/seo
+  1  /blog + categories/pdf
+  1  /categories/calculator + categories/pdf
+  1  /blog + categories/developer
+  1  /blog + categories/seo
+  1  /blog + categories/converter
+  1  /tools/image-border-rounded + categories/calculator
+  1  /docprops/core.xml
+  1  /word/document.xml
+  1  /docprops/app.xml
+  1  /word/styles.xml
+  1  /tools/image-border-rounded + categories/text
+  1  /tools/image-border-rounded + categories/ai-write
+  1  /tools/image-border-rounded + categories/developer
+  1  /tools/image-border-rounded + categories/converter
+  1  /categories/ai-write + categories/calculator
+  1  /categories/ai-write + categories/text
+  1  /categories/ai-write + categories/image
+  1  /categories/ai-write + categories/converter
+  1  /categories/ai-write + categories/developer
+  1  /categories/calculator + categories/image
+  1  /categories/calculator + categories/converter
+  1  /categories/calculator + categories/developer
+
+== GSC CRAWL STATS (last update 29 Nov 2026) ==
+help_outline
+Help
+manage_accounts
+User settings
+
+notifications
+Messages
+
+home
+Overview
+lightbulb_2
+Insights
+trending_up
+Performance
+keyboard_arrow_down
+search
+URL inspection
+Indexing
+keyboard_arrow_up
+file_copy
+Pages
+account_tree
+Sitemaps
+visibility_off
+Removals
+Experience
+keyboard_arrow_up
+speed
+Core web vitals
+lock
+HTTPS
+Enhancements
+keyboard_arrow_up
+layers
+Breadcrumbs
+Security & Manual Actions
+keyboard_arrow_down
+link_2
+Links
+trophy
+Achievements
+settings
+Settings
+feedback
+Submit feedback
+info
+About Search Console
+PrivacyTerms
+Settings
+
+Crawl stats
+
+EXPORT
+Last updated: 29/11/2026
+
+Total crawl requests
+2.3k
+
+Total download size (bytes)
+39.4m
+
+Average response time (ms)
+160
+
+Crawl requests
+18/09/2026
+27/09/2026
+06/10/2026
+15/10/2026
+24/10/2026
+02/11/2026
+11/11/2026
+20/11/2026
+29/11/2026
+600
+400
+200
+0
+Hosts
+
+
+Host
+
+Crawl requests	Trend	Status
+
+easyworktools.online	2,218
+
+No problems
+
+www.easyworktools.online	86
+
+No problems
+Rows per page:
+5
+10
+25
+50
+100
+250
+500
+1-2 of 2
+
+Crawl requests breakdown
+By response
+OK (200)	71%
+Not found (404)	19%
+Moved permanently (301)	10%
+Rows per page:
+5
+10
+25
+50
+100
+250
+500
+1-3 of 3
+
+By purpose
+Refresh	75%
+Discovery	25%
+Rows per page:
+5
+10
+25
+50
+100
+250
+500
+1-2 of 2
+
+By file type
+HTML	35%
+JSON	16%
+JavaScript	14%
+Other file type	10%
+Image	4%
+Rows per page:
+5
+10
+25
+50
+100
+250
+500
+1-5 of 8
+
+By Googlebot type
+Smartphone	61%
+Page resource load	33%
+Image	4%
+Desktop	2%
+AdsBot	< 1%
+Rows per page:
+5
+10
+25
+50
+100
+250
+500
+1-5 of 5
+
+
+== SITEMAP REPORT (GSC) ==
+{
+ "href": "https://search.google.com/search-console/sitemaps?resource_id=sc-domain%3Aeasyworktools.online",
+ "title": "Sitemaps",
+ "text": "help_outline\nHelp\nmanage_accounts\nUser settings\n\t\nnotifications\nMessages\n\nhome\nOverview\nlightbulb_2\nInsights\ntrending_up\nPerformance\nkeyboard_arrow_down\nsearch\nURL inspection\nIndexing\nkeyboard_arrow_up\nfile_copy\nPages\naccount_tree\nSitemaps\nvisibility_off\nRemovals\nExperience\nkeyboard_arrow_up\nspeed\nCore web vitals\nlock\nHTTPS\nEnhancements\nkeyboard_arrow_up\nlayers\nBreadcrumbs\nSecurity & Manual Actions\nkeyboard_arrow_down\nlink_2\nLinks\ntrophy\nAchievements\nsettings\nSettings\nfeedback\nSubmit feedback\ninfo\nAbout Search Console\nPrivacyTerms\nSitemaps\nAdd a new sitemap\nEnter sitemap URL\nSUBMIT\nSubmitted sitemaps\n\nSitemap\n\tType\n\tSubmitted\n\tLast read\n\tStatus\n\t\nDiscovered pages\t\nDiscovered videos\t\nhttps://easyworktools.online/sitemap.xml\tSitemap\t21 Nov 2026\t27 Nov 2026\tSuccess\t392\t0\t\nRows per page:\n5\n10\n25\n50\n100\n250\n500\n1-1 of 1\n"
+}
+
+== MANUAL ACTIONS / SECURITY ISSUES ==
+tmp/gsc-manual.json: No issues
+tmp/gsc-security.json: No issues
+
+== INDEXED PAGES WITH ZERO INBOUND LINKS FROM OTHER INDEXED PAGES ==
+indexed pages: 77
+sitemap URLs NOT indexed: 323
+not-indexed pages with ZERO inbound links from indexed pages: 91
+zero-indexed-inbound by section: {"blog":91}
+
+sample zero-inbound not-indexed pages:
+  /blog/article-generator
+  /blog/article-writer
+  /blog/bill-of-sale
+  /blog/blog-outline-generator
+  /blog/blog-post-ideas
+  /blog/blog-post-rewriter
+  /blog/business-name-generator
+  /blog/business-plan-generator
+  /blog/cold-email-writer
+  /blog/content-brief-generator
+  /blog/content-planner
+  /blog/content-shortener
+  /blog/content-summarizer
+  /blog/does-minifying-code-improve-page-speed
+  /blog/essay-writer
+  /blog/faq-generator
+  /blog/fb-headline-generator
+  /blog/grammar-fixer
+  /blog/heic-to-jpg-iphone-photos-guide
+  /blog/hex-rgb-hsl-color-conversion-guide
+  /blog/how-to-compare-two-images-online
+  /blog/how-to-compare-two-texts
+  /blog/how-to-compress-jpeg-to-target-size
+  /blog/how-to-compress-pdf-file-size
+  /blog/how-to-convert-image-to-base64
+
+indexed pages and their outbound link counts:
+  55 /
