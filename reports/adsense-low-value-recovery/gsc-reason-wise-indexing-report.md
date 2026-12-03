@@ -374,3 +374,24 @@ Live HTTP status codes require the deployed function; the behaviour is source-re
 **READY FOR OWNER MERGE AUTHORIZATION.**
 
 Conditions satisfied: PR state clean, checks green, protected files intact, SEO/indexing work independently reviewed, 410 safety unit-verified, no merge/deploy performed.
+
+### 12. Final release record — 2026-12-03
+
+- **Merge:** authorized and executed. PR #12 merged into `main` with merge commit `8c9d661b82e7ab18aaf7489e5786f1cd40050309` (`Merge pull request #12 from easyworktoolsonline-ux/feature/gsc-index-coverage-410-and-schema`), merged at 2026-12-03T03:04:52Z. Remote `main` now points to that commit.
+
+- **Deployment:** authorized via the existing Cloudflare Pages Git integration for the verified merged commit; the merge push to `main` (03:04:51Z) is the deployment trigger. No DNS, Cloudflare setting, secret or environment change was made manually.
+
+- **Post-deployment production smoke tests (all passed):**
+  - Main pages → **200**: homepage, `/tools/`, `/blog/`, affected tools and guide pages.
+  - Dead crawl paths → **410 + `X-Robots-Tag: noindex`**: nested category, repeated category, blog category, `/docprops/app.xml`, `/word/document.xml`.
+  - Dead wildcard → **301** → `/tools/pdf-to-jpg/`.
+  - Sitemap → **200**, 392 URLs, no `lastmod`/`changefreq`/`priority`.
+  - Production `ads.txt` → **200**, SHA-256 `4435b02125b2b2c5daa6904b070e180fcb9ebb9317266a0eea` (identical hex to the protected `4435B02125B2B2C5DAA6904B70ED69640A2C20750E180FCB9EBB9317266A0EEA`).
+  - Homepage structured data → `WebSite` without `potentialAction`, `Organization` present, no `SearchAction`/`search_term_string`.
+
+### 12. Final decision record
+
+- Merge: **DONE** (owner-authorized).
+- Deploy: **DONE** via the existing Cloudflare Pages workflow (owner-authorized).
+- Post-deployment verification: **PASS**.
+- Remaining owner decision: curated "Helpful guides" block for the remaining 79 guides (proposal only).
