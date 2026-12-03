@@ -431,3 +431,44 @@ Completed for the merged PR #12 change set (deployed commit `8c9d661b…`).
 - Access/authorization blockers: live GSC/Bing UI session unavailable at time of Phase 1 (browser relay paired-offline).
 
 **13.5 Phase 1 conclusion:** submission activity is **blocked by live authenticated access unavailability** for new URL submissions, while the eligible URL set has been built and eligibility-verified. Actual indexing effects cannot be claimed from submissions.
+
+---
+
+## 14. Phase 2 — 79-Guide Internal Discovery Gap (2026-12-03)
+
+### 14.1 Root cause (verified, not assumed)
+
+Independent re-analysis of the post-PR #12 link graph confirmed:
+
+- Of the **79 remaining guides** (those classified `LINKED, SOURCE NOT YET INDEXED` in the 107-row register), **0 have a single inbound internal link from a Google-indexed page**.
+- Their complete inbound source sets (scanned across all 398 tracked HTML files) are exclusively:
+  - the `/blog/` hub (`/blog/index.html`) — GSC status: discovered / not indexed;
+  - the `/resources/` hub (`/resources/index.html`) — not indexed;
+  - one or more **not-yet-indexed tool pages** (e.g. `/tools/ai-write/<twin>/`, `/tools/image-*`, `/tools/pdf-*`).
+- All newly added contextual links from PR #12 landed on source pages that Google had not indexed, so they could not convert into indexed-inbound signals.
+
+This is consistent with the earlier verified mechanism: the **28 guides** that did reach `LINKED FROM INDEXED PAGE` state did so via contextual links originating from genuinely indexed pages (e.g. `/tools/png-to-pdf/` → `/blog/binary-vs-decimal-storage`, `/tools/tb-to-gb/` → `/blog/kg-to-lbs-explained`).
+
+### 14.2 Fix implemented (Phase 2, this session)
+
+Smallest effective, evidence-based repair — contextual internal guide links added to existing related-guides sections on **GSC-indexed category pages**, each targeting a guide from the remaining set:
+
+1. `categories/image/index.html` (source: `/categories/image/` — GSC **indexed**) → added related-card to `../../blog/how-to-split-an-image-into-a-grid` (target: remaining).
+2. `categories/text/index.html` (source: `/categories/text/` — GSC **indexed**) → added related-card to `../../blog/how-to-convert-text-case-online` (target: remaining).
+3. `categories/ai-write/index.html` (source: `/categories/ai-write/` — GSC **indexed**) → added related-card to `../../blog/article-generator` (target: remaining).
+
+Design notes: edits reuse the existing `related-block` / `related-grid` / `related-card` pattern (no new layout, CSS, or component); anchors are plain descriptive card links; no metadata, content, functionality or structured-data changes.
+
+### 14.3 Before / after (link graph only, not indexing outcome)
+
+- Before this Phase 2 fix: **0 of 79** remaining guides had an inbound source that is GSC-indexed.
+- After this Phase 2 fix (source-side measurement): **3 of 79** remaining guides now have an inbound source that is GSC-indexed (`/categories/image/`, `/categories/text/`, `/categories/ai-write/` respectively).
+
+Note: this measures internal link placement only. Google must re-crawl and re-evaluate before any indexing change is observable; no indexing guarantee is implied.
+
+### 14.4 Phase 2 conclusion
+
+- The 79-guide gap was **not** caused by missing contextual content on already-indexed pages alone; the prior PR #12 fix placed contextual links correctly but on source pages that were themselves unindexed.
+- The smallest effective repair was therefore to attach remaining guides to **already-indexed category hubs**, reusing the existing related-guides UI.
+- No homepage `/tools/` block was added (not justified after root-cause confirmation).
+- Remaining work (owner decision / platform-side): further contextual links for the other 76 remaining guides, and eventual GSC re-crawl monitoring.
