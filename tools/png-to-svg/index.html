@@ -479,35 +479,35 @@ html[data-theme=dark] .ewt-check input{accent-color:var(--cat-accent)}
     <!-- =================== PREVIEW =================== -->
     <section class="tool-seo-content" aria-labelledby="seoHeading">
     <div class="seo-inner">
-    <h2 id="seoHeading">Turn a PNG into Scalable Vector Shapes</h2>
-    <p>An SVG describes shapes, so it stays sharp at any size. Converting a PNG to SVG means tracing: the image is reduced to a limited palette, the outline of each colour region is found, and every region is written as a filled path. Drop the result into Illustrator, Inkscape, Figma or a web page.</p>
+    <h2 id="seoHeading">Convert PNG Icons and Logos to SVG</h2>
+    <p>PNG is a pixel grid with optional transparency. For icons, logos and flat illustrations, tracing that grid into SVG gives a file that stays sharp at any size and can be recoloured with CSS. For photographic PNGs the same process produces heavy, posterised artwork, so check the preview before replacing anything.</p>
     <h3>What traces well</h3>
-    <table class="spec-table">
-      <thead><tr><th>Source</th><th>Result</th></tr></thead>
-      <tbody>
-        <tr><td><b>Logos, icons, line art</b></td><td>Clean, compact SVG</td></tr>
-        <tr><td><b>Signatures and scanned drawings</b></td><td>Good with 2 to 4 colours</td></tr>
-        <tr><td><b>Flat illustrations</b></td><td>Good with 8 to 16 colours</td></tr>
-        <tr><td><b>Photographs</b></td><td>Large, posterised result - not recommended</td></tr>
-      </tbody>
-    </table>
-    <h3>How to convert PNG to SVG</h3>
+    <ul>
+      <li>Icons and logos with solid fills and clean edges.</li>
+      <li>Line art and stickers with a limited palette.</li>
+      <li>Images with transparent backgrounds: mostly transparent pixels are left out of the trace.</li>
+    </ul>
+    <h3>What to watch for</h3>
+    <ul>
+      <li>Anti-aliased edges turn into many thin shapes; raise the minimum area to drop noise.</li>
+      <li>Gradients and drop shadows are replaced by flat colour bands.</li>
+      <li>A photo saved as PNG usually becomes a much larger SVG than the PNG itself.</li>
+    </ul>
+    <h3>How to convert</h3>
     <ol>
-      <li>Drop your image into the box above.</li>
-      <li>Set the number of colours: 2 for black and white, 6 to 12 for a logo.</li>
-      <li>Raise the speck filter to remove noise and tune the simplification and smoothing.</li>
-      <li>Download the SVG or copy its code.</li>
+      <li>Add one or more PNG files.</li>
+      <li>Use fewer colours for flat art and more for detailed icons.</li>
+      <li>Adjust smoothing and the minimum area if the result looks speckled.</li>
+      <li>Download the SVG and inspect it at 2x and 4x zoom before using it in a layout.</li>
     </ol>
-    <p>Images are traced at up to the resolution you choose (default 1600 px on the long side) and the SVG scales back to the original size. JPG artefacts and anti-aliasing create extra tiny shapes, which the speck filter removes.</p>
-
+    <p>The SVG keeps the original pixel dimensions in its width and height attributes and uses a viewBox, so it scales cleanly inside a responsive container.</p>
     <div class="faq">
-      <h3>PNG to SVG Converter FAQ</h3>
-      <details><summary>Is it a real vector conversion?</summary><p>Yes. The SVG contains filled paths computed from the pixels and no embedded bitmap. Edges are approximations, and gradients become flat colour bands.</p></details>
-      <details><summary>Why does a photo give a huge file?</summary><p>A photograph has thousands of colour regions. Lower the number of colours, increase the speck filter, or use a smaller tracing resolution. Tracing is meant for flat artwork.</p></details>
-      <details><summary>Can I edit the result?</summary><p>Yes. Each colour is one path (with holes), so you can recolour or delete layers in any vector editor. Layers are stacked, so lower layers sit underneath without gaps.</p></details>
-      <details><summary>Is my image uploaded?</summary><p>Nothing is uploaded: the file is processed inside this browser tab.</p></details>
+      <h3>PNG to SVG questions</h3>
+      <details><summary>Does transparency survive the conversion?</summary><p>Yes. Transparent regions are not traced, so the SVG has no background where the PNG was empty.</p></details>
+      <details><summary>Why are there so many tiny paths?</summary><p>Anti-aliasing and compression noise create small regions. Reduce the colour count or raise the minimum area to simplify the output.</p></details>
+      <details><summary>Is the SVG smaller than the PNG?</summary><p>For flat icons, often yes. For detailed or photographic images it is usually larger, because every colour region needs its own path data.</p></details>
+      <details><summary>Can I edit the shapes afterwards?</summary><p>Yes. Each colour layer is a normal path, so you can edit or recolour it in any vector editor.</p></details>
     </div>
-
     <div class="related-block">
       <h2>More free tools on EasyWorkTools.online</h2>
       <div class="related-grid"><a class="related-card" href="../jpg-to-svg/"><h3>JPG to SVG Converter</h3><p>Trace JPG images into real SVG vector shapes online, free and in your browser.</p></a><a class="related-card" href="../tiff-to-svg/"><h3>TIFF to SVG Converter</h3><p>Trace TIFF scans and artwork into real SVG vector shapes online, free and in your browser.</p></a><a class="related-card" href="../svg-optimizer/"><h3>SVG Optimizer</h3><p>Optimize and minify SVG files online for free. Strip comments, metadata and excess whitespace, shrink file size and preview the result before downloading.</p></a></div>
