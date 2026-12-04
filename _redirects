@@ -24,3 +24,11 @@
 /tools/diff-checker /tools/text-compare/ 301
 /tools/thumbnail-downloader /tools/easy-thumbnail-downloader/ 301
 /tools/youtube-thumbnail-downloader /tools/easy-thumbnail-downloader/ 301
+
+# Legacy malformed category links (relative-link bug, since fixed at the source).
+# Google still holds these historical URLs; resolve them to the real category page.
+/blog/categories/* /categories/:splat 301
+
+# Junk Office-package paths crawled from a sample .docx; never real pages.
+/word/* / 301
+/docprops/* / 301
