@@ -4830,3 +4830,12 @@ body[data-tool-cat] input:not([type="button"]):not([type="submit"]):not([type="r
 body[data-tool-cat] select{
   text-align:left!important;
 }
+
+/* Footer social icons */
+.site-footer-social{display:flex;gap:12px;align-items:center;margin-top:10px}
+.site-footer-social a,.site-footer-col .site-footer-social a{display:inline-flex;flex:0 0 auto;align-items:center;justify-content:center;width:24px;height:24px;min-height:24px;padding:2px;margin:0;box-sizing:border-box;color:#000;border-radius:4px;line-height:1}
+.site-footer-social a svg{display:block;width:20px;height:20px;flex:0 0 auto}
+.site-footer-social a:hover{color:#000}
+.site-footer-social a:focus-visible{outline:2px solid #1d4ed8;outline-offset:2px}
+html[data-theme=dark] .site-footer-social a,html[data-theme=dark] .site-footer-col .site-footer-social a{color:#fff}
+html[data-theme=dark] .site-footer-social a:hover{color:#fff}
