@@ -1,1 +1,2 @@
 /ads.txt -text
+tests/tool-fixtures/*.pdf binary
