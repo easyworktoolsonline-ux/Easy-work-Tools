@@ -4,12 +4,10 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "tsx server.ts",
-    "start": "tsx server.ts",
     "build": "node scripts/build-indexes.mjs",
     "build:assets": "node scripts/minify-assets.mjs",
     "indexnow": "node scripts/indexnow-submit.mjs",
-    "lint": "tsc --noEmit --ignoreConfig --target es2022 --module nodenext --moduleResolution nodenext --esModuleInterop server.ts",
+    "lint": "node --check scripts/build-indexes.mjs && node --check scripts/minify-assets.mjs && node --check functions/_middleware.js",
     "test:security": "node --test tests/security-remediation.test.mjs",
     "test": "node --test tests/"
   },

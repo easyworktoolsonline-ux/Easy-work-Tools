@@ -2,6 +2,7 @@ import { promises as fs, readdirSync, readFileSync, writeFileSync } from 'node:f
 import path from 'node:path';
 import { cleanAll, dirtyShell } from './clean-urls.mjs';
 import { ensureOgMetadata } from './og-metadata.mjs';
+import { meta } from './meta-tag.mjs';
 import {
   validateCategories, toolCardAttrs, renderCarousel, renderFilter,
   renderCategoryPageBody, renderCategorySchema,
@@ -218,11 +219,6 @@ function relUrl(file) {
   // Keep directory indexes clean in generated manifests/sitemap.
   if (r.toLowerCase().endsWith('/index.html')) return r.slice(0, -'index.html'.length);
   return r;
-}
-
-function meta(text, tag) {
-  const m = text.match(new RegExp(`<meta\\s+name=["']${tag}["']\\s+content=["']([^"']*)["']`, 'i'));
-  return m?.[1] || '';
 }
 
 function title(text) {
