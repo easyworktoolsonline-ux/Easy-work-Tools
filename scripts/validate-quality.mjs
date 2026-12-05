@@ -129,7 +129,7 @@ for (const [d, c] of Object.entries(descs)) if (c > 1) errors.push(`duplicate me
 // repeated boilerplate warnings
 for (const [s, set] of Object.entries(sentPages)) if (set.size >= 8) warnings.push(`repeated sentence on ${set.size} pages: ${s.slice(0, 70)}`);
 
-// tool functional coverage
+// tool functional coverage (optional external register; absent in a bare checkout)
 const regPath = 'Reports/GSC/evidence/r2-tool-functional-final-2026-12-05.csv';
 const regAbs = path.join(ROOT, '..', regPath);
 try {
@@ -138,11 +138,28 @@ try {
     const m = line.match(/^"([^"]+)","([^"]+)"/);
     if (m && m[2] === 'FAIL') errors.push(`tool FAIL in register: ${m[1]}`);
   }
-} catch {}
+} catch (e) {
+  // Optional cross-check only: never fail the gate, but emit a clear diagnostic
+  // (project page checks above are still fully enforced).
+  console.error(`DIAGNOSTIC: optional tool functional register not readable at ${regAbs} (${e.code || e.message}); skipping tool-FAIL cross-check.`);
+}
 
-// report
+// report (write evidence; must never crash when the external Reports/ tree is absent)
 const out = { generated: new Date().toISOString(), stats, errorCount: errors.length, warningCount: warnings.length, errors: errors.slice(0, 200), warnings: warnings.slice(0, 120) };
-fs.writeFileSync(path.join(ROOT, '..', 'Reports/GSC/evidence/r2-quality-gate-latest.json'), JSON.stringify(out, null, 2));
+const json = JSON.stringify(out, null, 2);
+const outPath = path.join(ROOT, '..', 'Reports/GSC/evidence/r2-quality-gate-latest.json');
+try {
+  fs.mkdirSync(path.dirname(outPath), { recursive: true });
+  fs.writeFileSync(outPath, json);
+} catch (e) {
+  const local = path.join(ROOT, 'r2-quality-gate-latest.json');
+  try {
+    fs.writeFileSync(local, json);
+    console.error(`DIAGNOSTIC: could not write external evidence to ${outPath} (${e.code || e.message}); wrote repository-local fallback ${local}.`);
+  } catch (e2) {
+    console.error(`DIAGNOSTIC: could not write evidence externally (${e.code || e.message}) or to repository-local fallback (${e2.code || e2.message}); gate result is unaffected.`);
+  }
+}
 console.log(`Quality gate: ${stats.pages} pages (${stats.tools} tools, ${stats.blog} posts), ${stats.jsonldBlocks} JSON-LD blocks.`);
 console.log(`ERRORS: ${errors.length}`);
 errors.slice(0, 30).forEach((e) => console.log('  ✗ ' + e));
