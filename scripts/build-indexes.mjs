@@ -346,6 +346,21 @@ const shareButton = '<button class="share-button" id="shareButton" type="button"
   + '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.7 10.6 6.6-4.2m-6.6 7 6.6 4.2"/></svg>'
   + '</button>';
 
+/* Skip-to-main-content link, injected site-wide. The link is visually hidden
+   until focused (see .skip-link in assets/styles.css) and targets the page's
+   <main> element, giving keyboard users a way past the shared header. */
+function addSkipLink(html) {
+  if (/class="skip-link"/.test(html)) return html;
+  const mainMatch = html.match(/<main([^>]*)>/i);
+  if (!mainMatch) return html;
+  let target = 'main-content';
+  const idMatch = mainMatch[1].match(/\bid="([^"]+)"/);
+  if (idMatch) target = idMatch[1];
+  else html = html.replace(/<main([^>]*)>/i, '<main id="main-content"$1>');
+  html = html.replace(/<body([^>]*)>/i, '<body$1>\n<a class="skip-link" href="#' + target + '">Skip to main content</a>');
+  return html;
+}
+
 function addHeaderActions(html) {
   if (!html.includes('id="navSearch"')) return html;
 
@@ -508,7 +523,9 @@ function updateFooter(html, prefix, relFile) {
    in-memory copy; the clean pass at the end of the build puts the clean forms back. */
 const shellSource = dirtyShell(await fs.readFile(path.join(root, 'tools', 'index.html'), 'utf8'));
 const shellHeadEnd = shellSource.indexOf('</head>') + 7;
-const shellMainStart = shellSource.indexOf('<main>');
+// <main> may carry attributes (e.g. id="main-content" added by addSkipLink), so match the whole opening tag.
+const shellMainOpen = shellSource.match(/<main\b[^>]*>/i);
+const shellMainStart = shellMainOpen ? shellMainOpen.index : -1;
 const shellMainEnd = shellSource.indexOf('</main>') + 7;
 if (shellHeadEnd < 7 || shellMainStart < 0 || shellMainEnd < 7 || shellMainEnd < shellMainStart) {
   console.error('Could not locate the page shell in tools/index.html; category pages were not written.');
@@ -516,10 +533,10 @@ if (shellHeadEnd < 7 || shellMainStart < 0 || shellMainEnd < 7 || shellMainEnd <
 }
 
 const shellHead = shellSource.slice(0, shellHeadEnd);
-// shellMainStart is the index OF "<main>", and slice() is end-exclusive, so
+// shellMainStart is the index OF the "<main ...>" opening tag, and slice() is end-exclusive, so
 // including it would drop the opening <main> tag and leave the page with a
-// stray </main> and no main landmark at all. Take it explicitly.
-const shellChrome = shellSource.slice(shellHeadEnd, shellMainStart + 6); // <body> .. <main>
+// stray </main> and no main landmark at all. Take it explicitly (whole tag, attributes included).
+const shellChrome = shellSource.slice(shellHeadEnd, shellMainStart + shellMainOpen[0].length); // <body> .. <main ...>
 const shellFoot = shellSource.slice(shellMainEnd);                       // </main> .. </html>
 
 /* /categories/<slug>/ is one level deeper than /tools/, so every relative asset
@@ -606,6 +623,7 @@ for (const f of allHtml) {
   const blogManifest = `${prefix}blog-manifest.json`;
 
   text = addHeaderActions(text);
+  text = addSkipLink(text);
   text = updateFooter(text, prefix, relFile);
   const breadcrumbItems = breadcrumbItemsForPage(text, relFile);
   text = injectBreadcrumbSchema(text, relFile, breadcrumbItems);

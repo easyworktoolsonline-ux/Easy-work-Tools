@@ -4839,3 +4839,5 @@ body[data-tool-cat] select{
 .site-footer-social a:focus-visible{outline:2px solid #1d4ed8;outline-offset:2px}
 html[data-theme=dark] .site-footer-social a,html[data-theme=dark] .site-footer-col .site-footer-social a{color:#fff}
 html[data-theme=dark] .site-footer-social a:hover{color:#fff}
+
+.skip-link{position:absolute;left:-9999px;top:0;z-index:1000;background:#0f172a;color:#fff;padding:10px 16px;border-radius:0 0 8px 0;font-weight:700;text-decoration:none}.skip-link:focus{position:fixed;left:0}
