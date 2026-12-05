@@ -34,6 +34,9 @@
 # redirect to the homepage for URLs that were never real pages.
 
 # Truncated tool slugs (first character dropped by a bad internal link).
-# Both targets are real, live tool pages.
+# Both targets are real, live tool pages. Google holds the trailing-slash
+# forms, so both the bare and trailing-slash sources must redirect.
 /tools/nline-text-case-converter /tools/online-text-case-converter/ 301
+/tools/nline-text-case-converter/ /tools/online-text-case-converter/ 301
 /tools/vg-optimizer /tools/svg-optimizer/ 301
+/tools/vg-optimizer/ /tools/svg-optimizer/ 301
