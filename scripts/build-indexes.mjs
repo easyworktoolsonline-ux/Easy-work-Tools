@@ -703,7 +703,7 @@ const tabsSrc = `${prefix}assets/tool-tabs.js`;
   const adContent = { top: cleanAd(adTop), mid: cleanAd(adMid), bottom: cleanAd(adBottom) };
 
   if (cleanAd(adHead)) {
-    text = text.replace(/<!-- EASYWORKTOOLS_AD_HEAD_START -->[\s\S]*?<!-- EASYWORKTOOLS_AD_HEAD_END -->/gi, '');
+    text = text.replace(/<!-- EASYWORKTOOLS_AD_HEAD_START -->[\s\S]*?<!-- EASYWORKTOOLS_AD_HEAD_END -->\r?\n?/gi, '');
     text = text.replace(/<\/head>/i, `<!-- EASYWORKTOOLS_AD_HEAD_START -->\n${adHead}\n<!-- EASYWORKTOOLS_AD_HEAD_END -->\n</head>`);
   }
 
