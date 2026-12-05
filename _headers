@@ -61,14 +61,25 @@
 # policy is enforced and the site is HTTPS-only. Roll back by restoring the
 # previous report-only block; do not add wildcard sources to silence failures.
 #
-# COEP: `require-corp` is enabled after staged CDP testing of the homepage,
-# a representative tool page, a blog post and the contact page with both
-# `require-corp` and `credentialless`. Both policies made the document
-# cross-origin isolated; neither produced failed requests, console errors,
-# broken ad frames, broken analytics scripts or a missing Turnstile widget on
-# the baseline-compared pages. `require-corp` is the stronger compatible policy.
-# Roll back by removing the header below if a future third-party resource
-# requires a policy relaxation; do not weaken CSP or other headers to compensate.
+# COEP: the header is intentionally NOT set (default `unsafe-none`).
+# Round 4 CDP evidence showed `require-corp` blocks the actual AdSense ad
+# iframes (googleads.g.doubleclick.net/pagead/ads, zrt_lookup.html) and the
+# ep2.adtrafficquality.google sodar runner with
+# `coep-frame-resource-needs-coep-header`, i.e. real ad delivery was blocked.
+# `credentialless` was evaluated as an alternative and REJECTED: empirical
+# Chrome 158 testing (local cross-site origin, no-CORP iframe response) proved
+# the `credentialless` *header* does NOT unblock a plain cross-origin no-cors
+# iframe — the request still fails with
+# `ERR_BLOCKED_BY_RESPONSE / corp-not-same-origin-after-defaulted-to-same-origin-by-coep`.
+# Only the per-element `<iframe credentialless>` attribute lifts the embedding
+# rule, and that attribute cannot be added to the third-party iframes that the
+# AdSense loader injects. Because the application uses no crossOriginIsolated-
+# only APIs (verified: no SharedArrayBuffer / crossOriginIsolated usage in the
+# repo), the isolation guarantee is not functionally required, so COEP is
+# removed entirely to restore ad delivery. COOP (`same-origin`), CSP, HSTS,
+# CORP and all other headers are unchanged; removing COEP does not weaken them.
+# Roll back by restoring `require-corp` only if a future requirement needs
+# strict CORP; do not weaken CSP or other headers to compensate.
 
 /*
   X-Content-Type-Options: nosniff
@@ -76,7 +87,6 @@
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: geolocation=(), microphone=(), camera=(), payment=(), usb=(), midi=(), browsing-topics=()
   Cross-Origin-Opener-Policy: same-origin
-  Cross-Origin-Embedder-Policy: require-corp
   Strict-Transport-Security: max-age=15552000; includeSubDomains
   Access-Control-Allow-Origin: https://easyworktools.online
   Vary: Origin
