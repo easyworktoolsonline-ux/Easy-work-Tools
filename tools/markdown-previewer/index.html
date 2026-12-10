@@ -313,7 +313,7 @@ html[data-theme="dark"] .tiff-preview-wrap{background:#0b1220;border-color:#3341
     function renderMd(src) {
       let s = src.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
       s = s.replace(/```([\s\S]*?)```/g, '<pre style="background:#111827;color:#F9FAFB;padding:10px;border-radius:8px;overflow:auto"><code>$1</code></pre>');
-      s = s.replace(/^### (.*)$/gm,'<h3>$1</h3>').replace(/^## (.*)$/gm,'<h2>$1</h2>').replace(/^# (.*)$/gm,'<h1>$1</h1>');
+      s = s.replace(/^### (.*)$/gm,'<h3>$1</h3>').replace(/^## (.*)$/gm,'<h2>$1</h2>').replace(/^# (.*)$/gm,'<h2>$1</h2>');
       s = s.replace(/^&gt; (.*)$/gm,'<blockquote style="border-left:3px solid var(--cat-accent);margin:8px 0;padding:4px 12px;color:var(--text-muted)">$1</blockquote>');
       s = s.replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/\*(.+?)\*/g,'<em>$1</em>').replace(/`([^`]+)`/g,'<code style="background:#F3F4F6;padding:2px 5px;border-radius:4px">$1</code>');
       s = s.replace(/\[([^\]]+)\]\(([^)]+)\)/g,function(_m,label,href){

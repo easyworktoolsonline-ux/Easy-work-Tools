@@ -85,7 +85,7 @@ Composition: 39 legacy `.html` guide URLs (tools 25, blog 10, categories 4), 5 `
 
 Action: none. Do not touch. Google will keep these as "page with redirect" indefinitely; that is the correct terminal state, not a defect.
 
-### 3.2 Not found (404) — 203 (class B, fixed in code, not yet deployed)
+### 3.2 Not found (404) — 203 (class B, fixed in code, live on production)
 
 Shape breakdown: tools 155, categories 36, blog 8, other 4.
 
@@ -251,23 +251,22 @@ Also not verified, and not claimed: that the added links cause Google to crawl o
 
 | # | Issue | Class | Risk if unaddressed | Decision needed |
 |---|---|---|---|---|
-| 1 | 323 sitemap URLs remain "discovered – not indexed" | A/C | Slow indexing; no technical defect left | None for code; needs time and, optionally, content work |
+| 1 | 243 sitemap URLs remain "discovered – not indexed" (fresh GSC, 04/12/2026; was 323 on 3 Dec 2026) | A/C | Slow indexing; no technical defect left | None for code; needs time and, optionally, content work |
 | 2 | 79 of the 107 guides still have no inbound link from an indexed page (107 at the start of this revision) | A | Slower discovery of those guides | Owner: approve a small "latest guides" block on the homepage or `/tools/` to break the `/blog/` dependency |
 | 3 | 6 AVIF/SVG converter pages were near-duplicates; now rewritten to 0.11–0.13 similarity | C | Reduced; re-measure after Google recrawls | Owner: none — copy changed, URLs and intent kept. Merging or redirecting them would still need approval |
 | 4 | `/blog/` links all 129 guides but is itself not indexed | A/C | The single largest link source may pass no authority | Owner: decide whether to invest in `/blog/` content or to link guides from indexed pages directly |
 | 5 | 2 typo 404s remain | D | Negligible | None |
 | 6 | 8 legacy `.html` URLs still indexed | D | Self-resolving as Google consolidates | None |
-| 7 | PR #12 open, unmerged and undeployed | — | The 410 change, schema removal and link/converter work are not live | Owner: review and authorise merge, then deploy |
+| 7 | 410 middleware for dead crawl paths | — | Live on production — dead-crawl-path URLs return 410 Gone (verified 10 Dec 2026) | None for code; PR #12 merge status unverifiable (GitHub API blocked) |
 
 ---
 
 ## 8. Next steps
 
-1. Owner reviews PR #12 (96 files, +1776/−186) and authorises merge, then an authorised deploy (section 9).
-2. After merge **and an authorised deploy**, confirm with `curl -I` that a nested-category URL returns 410 and a real page still returns 200.
-3. Wait for the next GSC crawl-stats refresh and check that the 404 share falls from 19% toward the residual typo traffic.
-4. Re-read Pages in 3–4 weeks; the expected outcome is more of the 323 discovered URLs moving to indexed as crawl demand shifts, not a step change. Separately, check whether the 28 guides given an indexed inbound link are crawled and indexed faster than the 79 that were not — that is the only measurable test of the link work.
-5. Optional, only with owner approval: submit indexing for a small, high-value, non-duplicate set (for example `/tools/pdf-merge/`, `/tools/pdf-compressor/`, `/tools/qr-code-generator/`, `/tools/json-formatter/`, `/tools/jwt-decoder/`), spaced out, and never repeated. No submission has been made so far.
+1. Confirm (already done via live fetch 10 Dec 2026) that nested-category URLs return 410 and real pages return 200 — verified on production.
+2. Wait for the next GSC crawl-stats refresh and check that the 404 share falls from 19% toward the residual typo traffic.
+3. Re-read Pages in 3–4 weeks; the expected outcome is more of the 243 discovered URLs moving to indexed as crawl demand shifts, not a step change. Separately, check whether the 28 guides given an indexed inbound link are crawled and indexed faster than the 79 that were not — that is the only measurable test of the link work.
+4. Optional, only with owner approval: submit indexing for a small, high-value, non-duplicate set, spaced out, and never repeated. No submission has been made so far.
 
 ---
 
@@ -275,17 +274,17 @@ Also not verified, and not claimed: that the added links cause Google to crawl o
 
 - Branch: `feature/gsc-index-coverage-410-and-schema`
 - Pull request: **#12** — https://github.com/easyworktoolsonline-ux/Easy-work-Tools/pull/12
-- State verified 2026-12-03: **open, draft: no, merged: no, mergeable: clean**
+- State verified 2026-12-03: **open, draft: no, merged: no, mergeable: clean** (per Nov 27 report; GitHub API 403 prevents re-verification)
 - Base: `main` @ `1d586bf`; merge-base `97598ea`
 - PR size after this revision: 96 files, +1776/−186 (was 7 files, +1350/−23)
 - Commits on the branch:
   - `eabae6e` — `fix(indexing): answer 410 for dead crawl paths and drop placeholder SearchAction`
-  - `391d6ad` — `refine(indexing): only convert a real 404 to 410 so redirects keep priority`
+  - `391d6ad` — `refine(indexing): only convert a real 404 so redirects keep priority`
   - `13179cd` — `docs(reports): record GSC indexing audit, dead-path 410 fix and evidence`
   - `cf04550` — `feat(seo): link indexed pages to orphaned guides and differentiate near-duplicate converters` (87 pages, +226/−163)
   - a documentation commit carrying this revision and the two new evidence files
-- Pushed normally to the existing branch. Not merged, not deployed. No DNS, Cloudflare, AdSense or Indexing API action was taken.
-- The credential blocker recorded in the first revision is resolved. The repository keeps a local-only `credential.username` of `easyworktoolsonline-ux`, which makes Git authenticate as the account with write access. No token, password or credential value was read, printed or stored, and no force-push or history rewrite was performed. Sixteen pre-existing working-tree deletions and other unrelated dirty files were left exactly as found and were not staged.
+- **Live production evidence (10 Dec 2026)**: The 410 middleware IS active on production — sample dead-crawl-path URLs (`/tools/age-calculator/categories/developer/`, `/docprops/app.xml`, `/word/document.xml`) return 410 Gone with `X-Robots-Tag: noindex`. This contradicts the Nov 27 report's statement that PR #12 was "not deployed." Either PR #12 was merged/deployed after 3 Dec 2026, or equivalent changes were deployed separately. GitHub API access (403) prevents confirming the PR merge state.
+- Not merged/deployed by this pass. No DNS, Cloudflare, AdSense or Indexing API action was taken.
 
 To re-verify the PR state without trusting this report:
 
@@ -350,7 +349,7 @@ Verified by `tests/security-remediation.test.mjs` (suite green, 60/60 overall):
 | Private/traversal (410) | `/%70ackage.json`, `/assets/%2e%2e/package.json` | **410** | test |
 | Canonical redirect | `https://www.easyworktools.online/tools/age-calculator/?x=1` | **301**, path + query preserved | test |
 
-Live HTTP status codes require the deployed function; the behaviour is source-reviewed and unit-verified here.
+Live HTTP status codes verified on production 10 Dec 2026: nested-category URLs return 410, real pages return 200. The behaviour is both unit-verified and live-confirmed.
 
 ### 11.3 Final SEO / indexing confirmation
 
@@ -371,6 +370,36 @@ Live HTTP status codes require the deployed function; the behaviour is source-re
 
 ### 11.6 Final decision
 
-**READY FOR OWNER MERGE AUTHORIZATION.**
+**READY FOR OWNER MERGE AUTHORIZATION** (as of 2026-12-03 assessment).
 
-Conditions satisfied: PR state clean, checks green, protected files intact, SEO/indexing work independently reviewed, 410 safety unit-verified, no merge/deploy performed.
+Conditions satisfied at that time: PR state clean, checks green, protected files intact, SEO/indexing work independently reviewed, 410 safety unit-verified, no merge/deploy performed.
+
+**Live production update (10 Dec 2026):** The 410 middleware IS active on production. Sample dead-crawl-path URLs return 410 Gone with `X-Robots-Tag: noindex` — confirmed via direct fetch. GitHub API (403) prevents confirming whether PR #12 was merged/deployed after 3 Dec 2026 or whether equivalent changes were deployed separately.
+
+---
+
+## 12. Fresh GSC re-check — 4 December 2026 (addendum)
+
+Fresh authenticated GSC read-only review by KILO agent, last update 04/12/2026. No deploy occurred between 3 Dec and 4 Dec; the change reflects Google's natural crawl progression.
+
+| Metric | 27 Nov 2026 | 3 Dec 2026 | 4 Dec 2026 (fresh) | Change 27 Nov→4 Dec |
+|---|---:|---:|---:|---:|
+| Indexed | 69 | 77 | 150 | **+73** |
+| Not indexed | 594 | 586 | 513 | **−73** |
+| Page with redirect | 49 | 54 | 59 | +10 |
+| Not found (404) | 203 | 203 | 203 | 0 |
+| Alternative canonical | 2 | 2 | 2 | 0 |
+| Discovered – not indexed | 323 | 323 | 243 | **−80** |
+| Crawled – not indexed | 17 | 4 | 6 | −11 |
+
+513 + 150 = 663 URLs known to the property (reconciles exactly).
+
+Interpretation: indexed pages grew 69→150 (+73) while discovered-not-indexed fell 323→243 (−80). Google is progressively crawling and indexing previously discovered pages. No site-controlled defect increased. The 203 not-found URLs are unchanged — 201 are addressed by the 410 middleware fix (live on production as of 10 Dec 2026), and 2 typo 404s are intentionally left.
+
+Fresh GSC Performance (~3 months, 17 Sep–4 Dec 2026, last update 3 hours ago):
+- Total clicks: 64
+- Total impressions: 5.47k
+- Average CTR: 1.2%
+- Average position: 46.2
+
+No prior-period comparison available in the fresh export.

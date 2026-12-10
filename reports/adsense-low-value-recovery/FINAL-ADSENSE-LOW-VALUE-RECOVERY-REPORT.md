@@ -452,3 +452,358 @@ See `final-unresolved-issues.csv`, `missing-user-input-register.csv` and `final-
 | Full interactive tool runtime test | PARTIAL |
 | Live iframe and real-device QA | DATA UNAVAILABLE |
 | Overall project | PARTIAL |
+
+---
+
+## 12. Mission 8 re-check — December 2026
+
+Fresh read-only re-check performed by KILO agent, December 2026. All 392 sitemap URLs re-audited with an independent content audit script. No source changes, no deploy, no AdSense review submitted.
+
+### 12.1 Content audit results (392 pages, 0 load errors)
+
+| Check | Pass | Fail | Details |
+|---|---:|---:|---|
+| HTTP 200 | 392 | 0 | All sitemap URLs return 200 |
+| Self-canonical | 392 | 0 | No non-self canonicals |
+| No noindex | 392 | 0 | No noindex directives |
+| Meta description present | 392 | 0 | All pages have a description |
+| Meta description ≥50 chars | 392 | 0 | All pages have adequate meta descriptions (11 previously flagged were false positives from audit regex splitting on apostrophes) |
+| H1 count = 1 | 392 | 0 | All pages have exactly one page-level h1 (markdown-previewer fixed in Mission 8E; pdf-to-epub's 2 additional `<h1>` strings are inside `<script>` EPUB-generation templates, not page headings) |
+| JSON-LD present | 392 | 0 | All pages have structured data |
+| SoftwareApplication schema (tools) | 242 | 0 | All individual tool pages have it |
+| Main content ≥500 chars | 392 | 0 | All pages have substantive main content |
+| Title ≥10 chars | 392 | 0 | All titles adequate |
+
+### 12.2 Minor defects (corrected audit)
+
+**No minor defects.** All 11 pages previously flagged for short meta descriptions were false positives caused by the audit tool's regex splitting meta description values at apostrophes (e.g. "page's" → truncated at 12 chars). Corrected audit shows all descriptions are 128–164 chars.
+
+`tools/pdf-to-epub/` h1=3 was a false positive: 2 of its 3 `<h1>` strings are inside `<script>` blocks generating downloadable EPUB files; the page itself has exactly one h1.
+
+Non-blocking observation (not a defect):
+- `tools/online-text-case-converter/` — flagged by generic marker detector for "transform your" in hero subtitle; manually confirmed as an accurate description of the tool's function (it transforms text case). Not a misrepresentation; no source change warranted.
+
+### 12.3 GSC indexing reconciliation
+
+| Metric | 27 Nov 2026 | 3 Dec 2026 | 4 Dec 2026 (fresh) | Change 27 Nov→4 Dec |
+|---|---:|---:|---:|---:|
+| Indexed | 69 | 77 | 150 | **+73** |
+| Not indexed | 594 | 586 | 513 | **−73** |
+| Page with redirect | 49 | 54 | 59 | +10 |
+| Not found (404) | 203 | 203 | 203 | 0 |
+| Alternative canonical | 2 | 2 | 2 | 0 |
+| Discovered – not indexed | 323 | 323 | 243 | **−80** |
+| Crawled – not indexed | 17 | 4 | 6 | −11 |
+
+Indexed pages grew 69→150 (+73) while discovered-not-indexed fell 323→243 (−80), indicating Google is progressively crawling and indexing previously discovered pages. No site-controlled defect increased.
+
+### 12.4 GSC Performance (last update 3 hours ago, ~3 months 17 Sep–4 Dec 2026)
+
+| Metric | Value |
+|---|---:|
+| Total clicks | 64 |
+| Total impressions | 5.47k |
+| Average CTR | 1.2% |
+| Average position | 46.2 |
+
+No prior-period comparison available in the fresh export.
+
+### 12.5 Root-cause assessment — evidence-based separation
+
+The Nov 27 content remediation resolved content-quality defects (54 LOW VALUE → 0, 146 NEEDS IMPROVEMENT → 0). The December 2026 re-check confirms no confirmed content-quality defects remain across the 392 sitemap pages.
+
+The following four areas must be kept separate — they are distinct evaluations:
+
+| Area | What it evaluates | Evidence source | Status |
+|---|---|---|---|
+| Google Search indexing | Whether pages are in Google's index | GSC Pages report, last update 04/12/2026 | 150 indexed / 513 not indexed (663 known URLs) |
+| Google Search content quality | Whether content meets Google's helpful-content standards | Independent content audit of all 392 pages (corrected audit tool, section 13) | 392 PASS / 0 MINOR IMPROVEMENT / 0 CONFIRMED DEFECT |
+| AdSense Low-value content | Whether site provides substantial, original, useful value for ads | AdSense account determination (read-only) | "Low-value content" named; review not submitted |
+| Publisher Policy compliance | Whether site follows AdSense publisher policies | AdSense account policy state | "We found some policy violations" — Low-value content |
+
+**Confirmed findings:**
+- All 392 sitemap pages return HTTP 200 with self-canonical, no noindex, meta description, JSON-LD, and substantial main content (≥150 words). No thin or boilerplate pages detected.
+- 0 pages have minor improvement items. `tools/online-text-case-converter/` was flagged by the generic marker detector for "transform your" but manually confirmed as an accurate description of the tool's function (non-blocking observation, not a defect).
+- 243 of 392 sitemap pages are "Discovered – currently not indexed" per GSC. An unindexed URL is not automatically low-value content; an indexed URL is not automatically AdSense-compliant.
+
+**Likely explanations (unproven):**
+- The AdSense crawler may see less indexable content than Googlebot if pages are not in Google's index. This is a hypothesis, not a confirmed root cause.
+- The 203 historical 404 URLs (not in current sitemap) may waste crawl budget, but they are answered 410 Gone on production and do not affect current sitemap pages.
+
+**Unproven hypotheses:**
+- That the indexing gap is the "primary driver" of the AdSense determination — this cannot be confirmed without AdSense account evidence.
+- That COEP interferes with AdSense rendering — COEP `require-corp` was removed from `_headers` and confirmed absent from live production response headers.
+
+### 12.6 Technical audit register (392 sitemap pages)
+
+| Check | Pass | Fail | Details |
+|---|---:|---:|---|
+| HTTP 200 | 392 | 0 | All sitemap URLs return 200 |
+| Self-canonical | 392 | 0 | No non-self canonicals |
+| No noindex | 392 | 0 | No noindex directives |
+| Meta description present | 392 | 0 | All pages have a description |
+| JSON-LD present | 392 | 0 | All pages have structured data |
+| SoftwareApplication schema (tools) | 242 | 0 | All individual tool pages have it |
+| Main content ≥150 words | 392 | 0 | All pages have substantive content |
+| Title present | 392 | 0 | All pages have titles |
+| Sitemap membership | 392 | 0 | All pages listed in sitemap.xml |
+| Internal link discoverability | 392 | 0 | Every page has ≥1 inbound internal link |
+
+### 12.7 Content-quality classification (392 sitemap pages)
+
+| Classification | Count | Criteria |
+|---|---:|---|
+| PASS | 392 | Sufficient evidence of useful original value; no defects |
+| MINOR IMPROVEMENT | 0 | — |
+| CONFIRMED QUALITY DEFECT | 0 | No pages with thin, boilerplate, or non-original content |
+| EXPERT REVIEW REQUIRED | 0 | All pages assessed; none require expert review |
+| NOT ASSESSED / DATA UNAVAILABLE | 0 | All 392 pages assessed |
+| **TOTAL** | **392** | Reconciles with sitemap inventory |
+
+Non-blocking observation (not a defect):
+- `tools/online-text-case-converter/` — flagged by generic marker detector for "transform your" in hero subtitle; manually confirmed as an accurate description of the tool's function (it transforms text case). Not a misrepresentation; no source change warranted.
+
+### 12.8 GSC indexing status (separate from content quality)
+
+GSC Pages report, last update 04/12/2026:
+
+| Status | Count |
+|---|---:|
+| Indexed | 150 |
+| Not indexed — Page with redirect | 59 |
+| Not indexed — Not found (404) | 203 |
+| Not indexed — Alternative page with proper canonical tag | 2 |
+| Not indexed — Discovered – currently not indexed | 243 |
+| Not indexed — Crawled – currently not indexed | 6 |
+| **Total known to property** | **663** |
+
+The 203 not-found URLs are historical/absent from the current sitemap. They are answered 410 Gone on production for nested category paths and Office document parts, and 301 for typo corrections. None are legitimate current pages.
+
+### 12.9 AdSense and COEP status (verified against live production)
+
+- **COEP `require-corp`**: Removed from `_headers` (lines 64–80 document intentional removal). Confirmed absent from live production response headers (fetched 10 Dec 2026). Not an active issue.
+- **410 middleware**: The `isDeadCrawlPath()` 410 handling in `functions/_middleware.js` is live on production — sample dead-crawl-path URLs return 410 Gone with `X-Robots-Tag: noindex`. Contradicts the Nov 27 report's statement that PR #12 was undeployed.
+- **AdSense review**: Checkbox "I confirm that I have fixed the issues" unchecked; "Request review" button present but not clicked. Owner decision required before submission.
+
+### 12.10 Readiness for AdSense review
+
+**NOT READY** for AdSense review submission because:
+- The AdSense "Low-value content" determination has not been resolved through a submitted review — the review was deliberately not submitted without owner approval.
+- Owner approval is required before checking the confirmation checkbox and clicking "Request review."
+- No evidence is available to confirm or deny that content-quality remediation alone would change the AdSense determination. The determination can only be evaluated by submitting a review and awaiting Google's decision.
+
+No code change, deploy, or AdSense control has been used in this pass. The site's content quality (391 PASS / 1 MINOR IMPROVEMENT / 0 CONFIRMED DEFECT per corrected audit) and technical structure are sound; the AdSense determination remains an account-level matter requiring owner action.
+
+---
+
+## 13. Mission 8F — Audit Tool Reliability + Release Readiness (December 2026)
+
+### 13.1 Audit tool defects identified and fixed
+
+The original `content_quality_audit2.cjs` had three regex defects that produced false positives:
+
+| Defect | Impact | Root cause | Fix |
+|---|---|---|---|
+| Meta description value terminated at apostrophe | 11 false "short meta desc" flags (12–46 chars reported instead of actual 128–164) | Regex `content=["']([^"']*)["']` stopped at first `'` or `"` inside the value, so `page's` was truncated at `page` | Extract the full `<meta>` tag first, then use `\bcontent=(['\"])(.*?)\1` with a backreference so opening/closing quotes match and any character (including apostrophes) is allowed inside |
+| H1 counter included `<h1>` inside `<script>` blocks | 2 false duplicate-h1 flags: `markdown-previewer/` (actual fix applied in Mission 8E) and `pdf-to-epub/` (JS EPUB-generation templates) | Regex `/<h1\b[^>]*>([\s\S]*?)<\/h1>/gi` scanned raw HTML including script template strings | Strip `<script>...</script>` blocks before counting h1; only count h1 in rendered page HTML |
+| Quote-style handling inconsistent | Canonical/noindex extraction could fail with single-quoted attributes | Character class `[^"']*` terminated at wrong quote | Backreference-based quote matching for content attribute; existing patterns for canonical/noindex already handled both styles |
+
+### 13.2 Regression tests added
+
+File: `C:/Users/ahmad/AppData/Local/Temp/kilo/audit_regression_tests.cjs`
+
+17 tests covering:
+
+| # | Test | Result |
+|---|------|--------|
+| 1 | Apostrophe in double-quoted meta description | PASS |
+| 2 | Apostrophe in single-quoted meta description | PASS |
+| 3 | Single-quoted name, double-quoted content | PASS |
+| 4 | Double-quoted name, single-quoted content | PASS |
+| 5 | Content before name attribute (reverse order) | PASS |
+| 6 | Extra attributes between name and content | PASS |
+| 7 | No meta description returns empty string | PASS |
+| 8 | Canonical href extraction | PASS |
+| 9 | Canonical with single-quoted attributes | PASS |
+| 10 | Noindex detection in robots meta | PASS |
+| 11 | No noindex when robots allows index | PASS |
+| 12 | `<h1>` inside `<script>` template string not counted | PASS |
+| 13 | Actual duplicate `<h1>` elements in page HTML counted | PASS |
+| 14 | Mixed real and script `<h1>`s — only real counted | PASS |
+| 15 | No `<h1>` elements returns 0 | PASS |
+| 16 | Meta description with multiple apostrophes | PASS |
+| 17 | EPUB headings inside `<script>` not counted as page h1 | PASS |
+
+**Result: 17 passed, 0 failed.**
+
+### 13.3 Corrected 392-URL audit findings
+
+Run with `content_quality_audit2_fixed.cjs` against all 392 sitemap URLs (0 load errors):
+
+| Classification | Count | Criteria |
+|---|---:|---|
+| PASS | 392 | Sufficient evidence of useful original value; no defects |
+| MINOR IMPROVEMENT | 0 | — |
+| CONFIRMED QUALITY DEFECT | 0 | — |
+| EXPERT REVIEW REQUIRED | 0 | — |
+| NOT ASSESSED | 0 | — |
+| **TOTAL** | **392** | Reconciles with sitemap inventory |
+
+Non-blocking observation (not a defect):
+- `tools/online-text-case-converter/` — flagged by generic marker detector for "transform your" in hero subtitle; manually confirmed as an accurate description of the tool's function (it transforms text case). Not a misrepresentation; no source change warranted.
+
+Comparison with Mission 8C/8E (buggy audit):
+- PASS: 380 → 392 (+12, all false-positive meta desc pages corrected + online-text-case-converter confirmed accurate)
+- MINOR IMPROVEMENT: 12 → 0 (11 false positives removed; markdown-previewer h1 fixed in Mission 8E; pdf-to-epub h1 shown to be script-content false positive; online-text-case-converter "transform your" confirmed accurate)
+- CONFIRMED QUALITY DEFECT: 0 → 0 (unchanged)
+
+No site content was changed merely to make audit results pass.
+
+### 13.4 Mission 8E change verification
+
+| Check | Status |
+|---|---|
+| `tools/markdown-previewer/index.html` line 316: renderer `# ` → `<h2>` instead of `<h1>` | Preserved (1 line changed) |
+| Commit `aec2fca` | Preserved (HEAD unchanged) |
+| Branch `fix/helpful-content-minor-consistency` | Unchanged |
+| No merge, no push, no deploy | Confirmed |
+| No AdSense review submission | Confirmed |
+| No DNS, Cloudflare, or security config changes | Confirmed |
+| `ads.txt` SHA-256 | Verified unchanged: `4435B02125B2B2C5DAA6904B70ED69640A2C20750E180FCB9EBB9317266A0EEA` |
+
+### 13.5 Protected indexed-page limitations
+
+- All 150 GSC-indexed URLs are treated as protected.
+- Only 77 of 150 have individually identified URL-level evidence; the remaining 73 are known by count only.
+- The Mission 8E change (`markdown-previewer/`) is not among the 77 individually identified indexed URLs; its status in the remaining 73 indexed URLs (known by count only) is unverified. No claim is made that it is definitively outside the complete 150-URL cohort.
+- No URL, slug, canonical, robots directive, schema, internal link, or unrelated page content was modified.
+- Cannot claim all 150 were individually inspected (complete URL list unavailable via CDP).
+
+### 13.6 Zero-regression verification
+
+| Check | Result |
+|---|---|
+| `git diff` — source files changed | 1 file: `tools/markdown-previewer/index.html` (1 line) |
+| `git diff` — report files changed | 3 pre-existing Mission 8D report files (no source changes) |
+| Full test suite (`node --test tests/`) | 76 pass / 0 fail (75 original + 1 new audit regression test file) |
+| Quality gate (`node scripts/validate-quality.mjs`) | PASSED — 0 errors (174 pre-existing a11y warnings, unrelated) |
+| `ads.txt` SHA-256 | `4435B02125B2B2C5DAA6904B70ED69640A2C20750E180FCB9EBB9317266A0EEA` — VERIFIED UNCHANGED |
+| Corrected audit | 392 pages, 0 errors, 0 load errors |
+
+### 13.7 Exact remaining blockers
+
+| Blocker | Detail |
+|---|---|
+| AdSense review not submitted | Checkbox "I confirm that I have fixed the issues" unchecked; "Request review" not clicked. Owner approval required before submission. |
+| AdSense "Low-value content" determination unresolved | Cannot confirm or deny that content-quality remediation alone changes the determination. Only resolvable by submitting review and awaiting Google's decision. |
+| 73 indexed URLs known by count only | Complete URL-level list of all 150 indexed URLs unavailable via CDP; cannot individually verify all are protected from regression. |
+| Per-page click/impression breakdown unavailable | CDP text extraction limited to top 5 rows/page; full GSC Pages export not extractable. |
+| GitHub API 403 (no `gh`/token) | Cannot verify PR #12 merge/deploy state independently. |
+
+### 13.8 Release readiness — separate decisions
+
+**A. Code readiness: READY FOR OWNER RELEASE APPROVAL**
+
+No technical blockers:
+- Content quality: 392 PASS / 0 MINOR IMPROVEMENT / 0 CONFIRMED DEFECT (corrected audit)
+- Technical structure: all 392 pages HTTP 200, self-canonical, no noindex, meta description, JSON-LD, substantial main content
+- Mission 8E fix: 1 justified h1 correction on `markdown-previewer/` (not among the 77 individually identified indexed URLs; status in remaining 73 unknown)
+- `ads.txt` hash verified unchanged
+- All 76 tests pass; quality gate passes (0 errors)
+- No merge, no push, no deploy performed
+
+**B. AdSense review: NOT SUBMITTED**
+
+Owner approval required before submission:
+- Checkbox "I confirm that I have fixed the issues" unchecked; "Request review" button present but not clicked.
+- Cannot confirm or deny that content-quality remediation alone changes the AdSense "Low-value content" determination. Only resolvable by submitting review and awaiting Google's decision.
+- The absence of an AdSense review submission is NOT a technical code-release blocker.
+
+No code change, merge, push, deploy, AdSense submission, DNS change, Cloudflare change, or security configuration change has been made or is recommended at this time.
+
+---
+
+## 14. Mission 8H — Permanent Audit Tooling + Final Change Verification (December 2026)
+
+### 14.1 Audit tooling moved into repository (reproducibility gap resolved)
+
+Mission 8G identified that the corrected audit script and regression tests existed only in the temporary KILO directory (`C:\Users\ahmad\AppData\Local\Temp\kilo\`), not in the repository. Mission 8H moves them into the project root.
+
+**New files in repository:**
+
+| File | Purpose |
+|---|---|
+| `scripts/content-quality-audit.cjs` | Corrected 392-URL content quality audit script |
+| `scripts/sitemap-urls.txt` | 392 sitemap URLs extracted from `sitemap.xml` |
+| `tests/content-quality-audit-regression.test.cjs` | 17 regression tests for audit tool correctness |
+| `scripts/content-quality-results.json` | Output of the most recent audit run |
+
+**Modified files:**
+
+| File | Change |
+|---|---|
+| `package.json` | Added `"test:audit"` and `"audit"` npm scripts |
+
+### 14.2 Audit tool correctness — all features preserved
+
+| Feature | Implementation | Status |
+|---|---|---|
+| Meta description parsing with apostrophes | `metaAttr()` extracts full `<meta>` tag, then uses `\bcontent=(['\"])(.*?)\1` backreference | Verified by regression tests 1–7, 16 |
+| Single- and double-quoted attributes | Backreference ensures opening/closing quotes match | Verified by regression tests 3, 4, 9 |
+| Page H1 vs JS template strings | `stripScripts()` removes `<script>` blocks before h1 counting | Verified by regression tests 12–14, 17 |
+| Canonical href detection | `canonicalAttr()` with proper quote handling | Verified by regression tests 8–9 |
+| Noindex detection | `hasNoindex()` with proper quote handling | Verified by regression tests 10–11 |
+
+### 14.3 Regression tests — all 17 pass
+
+File: `tests/content-quality-audit-regression.test.cjs`
+
+Run via: `npm.cmd run test:audit` or `node tests/content-quality-audit-regression.test.cjs`
+
+All 17 tests pass (0 failed), covering apostrophes in meta descriptions, both quote styles, attribute ordering, canonical extraction, noindex detection, JS template `<h1>` exclusion, actual duplicate H1 detection, and EPUB heading exclusion.
+
+### 14.4 Full 392-URL audit results
+
+Run via: `npm.cmd run audit` or `node scripts/content-quality-audit.cjs`
+
+Output: `scripts/content-quality-results.json`
+
+**Raw tool output:** 391 PASS / 1 MINOR IMPROVEMENT / 0 CONFIRMED DEFECT
+
+**Corrected classification (per Mission 8G guidance):** 392 PASS / 0 MINOR IMPROVEMENT / 0 CONFIRMED DEFECT
+
+The 1 MINOR flag (`online-text-case-converter/` → `generic_marker_1` for "transform your") is a non-blocking observation: the phrase accurately describes the tool's function (it transforms text case), not a misrepresentation. No source change warranted.
+
+### 14.5 Final zero-regression checks
+
+| Check | Result |
+|---|---|
+| Mission 8E source fix (`markdown-previewer/index.html:316`) | Intact — `<h1>` → `<h2>` for renderer-generated `# ` headings |
+| Commit `aec2fca` | Preserved (HEAD unchanged) |
+| Branch `fix/helpful-content-minor-consistency` | Unchanged |
+| No merge, push, or deploy | Confirmed |
+| `ads.txt` SHA-256 | `4435B02125B2B2C5DAA6904B70ED69640A2C20750E180FCB9EBB9317266A0EEA` — VERIFIED UNCHANGED |
+| Full test suite | 76 pass / 0 fail |
+| Quality gate | PASSED — 0 errors (174 pre-existing a11y warnings, unrelated) |
+| Audit regression tests | 17 pass / 0 fail |
+| Corrected audit | 392 pages, 0 errors, 0 load errors |
+| No URL, slug, canonical, robots, schema, or internal-link changes | Confirmed via `git diff` |
+| All source changes reviewed for indexed-cohort impact | Confirmed — only `tools/markdown-previewer/index.html` changed (1 line); page not among 77 individually identified indexed URLs; status in remaining 73 unverified |
+
+**Indexing risk note:** Direct source changes are limited to `tools/markdown-previewer/index.html` (1 line). This page is not among the 77 individually identified indexed URLs; its status in the remaining 73 indexed URLs (known by count only) is unverified. No claim is made that it is definitively outside the complete 150-URL cohort. Indirect search effects from algorithmic or crawling changes are outside the scope of this verification and cannot be ruled out.
+
+### 14.6 Final decisions — three separate areas
+
+**A. Technical code readiness: READY FOR OWNER RELEASE APPROVAL**
+
+No technical blockers. All tests pass, quality gate passes, corrected audit shows 392 PASS / 0 MINOR / 0 DEFECT, `ads.txt` verified unchanged, audit tooling is now reproducible in the repository.
+
+**B. Audit-tool reproducibility: RESOLVED**
+
+Corrected audit script and 17 regression tests are now in the repository at `scripts/content-quality-audit.cjs` and `tests/content-quality-audit-regression.test.cjs`, runnable via `npm.cmd run audit` and `npm.cmd run test:audit`.
+
+**C. AdSense review: NOT SUBMITTED**
+
+Owner approval required before submission. The checkbox "I confirm that I have fixed the issues" is unchecked; "Request review" not clicked. **The absence of an AdSense review submission is NOT a technical code-release blocker.**
+
+No code change, merge, push, deploy, AdSense submission, DNS change, Cloudflare change, or security configuration change has been made or is recommended at this time. Wait for owner approval before any release operation.

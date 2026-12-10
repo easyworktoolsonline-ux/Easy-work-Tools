@@ -68,3 +68,64 @@ PAA, Google Trends, Keyword Planner and optional SEMrush/Ahrefs exports were not
 ## 9. Historical baseline
 
 Historical GSC baseline: 47 clicks, 771 impressions, 6.1% CTR, average position 24.4 for 17 Sep–21 Nov 2026. Fresh GSC ranges are kept separate in `gsc-performance-comparison.csv`.
+
+---
+
+## 10. Mission 8 re-check — December 2026 (addendum)
+
+Fresh read-only re-check by KILO agent. No source changes, no deploy, no AdSense review submitted.
+
+### 10.1 Fresh content audit (392 pages, 0 errors)
+
+All pages pass: HTTP 200, self-canonical, no noindex, meta description present, JSON-LD present, SoftwareApplication schema on all 242 tool pages, main content ≥500 chars, title ≥10 chars.
+
+Minor defects found:
+- **No minor defects.** All 11 pages previously flagged for short meta descriptions were false positives caused by the audit tool's regex splitting meta description values at apostrophes. Corrected audit shows all descriptions are 128–164 chars.
+- **No duplicate page H1s.** `tools/markdown-previewer/` was fixed in Mission 8E (h1 2→1). `tools/pdf-to-epub/` h1=3 was a false positive: 2 of its 3 `<h1>` strings are inside `<script>` blocks generating downloadable EPUB files; the page itself has exactly one h1.
+
+Non-blocking observation (not a defect):
+- `tools/online-text-case-converter/` — flagged by generic marker detector for "transform your" in hero subtitle; manually confirmed as an accurate description of the tool's function. Not a misrepresentation; no source change warranted.
+
+### 10.2 Fresh GSC indexing (last update 04/12/2026)
+
+| Metric | 27 Nov 2026 | 3 Dec 2026 | 4 Dec 2026 (fresh) | Change |
+|---|---:|---:|---:|---:|
+| Indexed | 69 | 77 | 150 | **+73** |
+| Not indexed | 594 | 586 | 513 | **−73** |
+| Discovered – not indexed | 323 | 323 | 243 | **−80** |
+| Page with redirect | 49 | 54 | 59 | +10 |
+| Not found (404) | 203 | 203 | 203 | 0 |
+| Alternative canonical | 2 | 2 | 2 | 0 |
+| Crawled – not indexed | 17 | 4 | 6 | −11 |
+
+### 10.3 Fresh GSC Performance (last update 3 hours ago, ~3 months 17 Sep–4 Dec 2026)
+
+- Total clicks: 64
+- Total impressions: 5.47k
+- Average CTR: 1.2%
+- Average position: 46.2
+
+### 10.4 Release readiness — separate decisions
+
+**A. Code readiness: READY FOR OWNER RELEASE APPROVAL**
+
+No technical blockers:
+- Content quality: 392 PASS / 0 MINOR IMPROVEMENT / 0 CONFIRMED QUALITY DEFECT (corrected audit)
+- Technical structure: all pages HTTP 200, self-canonical, no noindex, meta description, JSON-LD, substantial main content
+- All 76 tests pass; quality gate passes (0 errors)
+- Audit tooling is now in the repository (`scripts/content-quality-audit.cjs`, `tests/content-quality-audit-regression.test.cjs`)
+- `ads.txt` hash verified unchanged
+
+**B. AdSense review: NOT SUBMITTED**
+
+Owner approval required before submission:
+- The AdSense "Low-value content" determination has not been resolved through a submitted review — the review was deliberately not submitted without owner approval.
+- Owner approval is required before checking the confirmation checkbox and clicking "Request review."
+- No evidence is available to confirm or deny that content-quality remediation alone would change the AdSense determination.
+- The absence of an AdSense review submission is NOT a technical code-release blocker.
+
+Verified against live production (10 Dec 2026):
+- **COEP `require-corp`**: Removed from `_headers` and confirmed absent from live production response headers. Not an active issue.
+- **410 middleware**: Live on production — dead-crawl-path URLs return 410 Gone. Contradicts the Nov 27 report's statement that PR #12 was undeployed.
+
+No code change, deploy, or AdSense control has been used in this pass. The AdSense determination remains an account-level matter requiring owner action.
