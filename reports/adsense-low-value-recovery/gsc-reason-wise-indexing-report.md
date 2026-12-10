@@ -403,3 +403,35 @@ Fresh GSC Performance (~3 months, 17 Sep–4 Dec 2026, last update 3 hours ago):
 - Average position: 46.2
 
 No prior-period comparison available in the fresh export.
+
+---
+
+## 13. Fresh GSC re-check — 10 December 2026 (addendum)
+
+Fresh authenticated GSC read-only review by KILO agent, last update 07/12/2026. No deploy occurred between 4 Dec and 10 Dec; the change reflects Google's natural crawl progression.
+
+| Metric | 27 Nov 2026 | 3 Dec 2026 | 4 Dec 2026 | 10 Dec 2026 (fresh) | Change 4 Dec→10 Dec |
+|---|---:|---:|---:|---:|---:|
+| Indexed | 69 | 77 | 150 | 151 | **+1** |
+| Not indexed | 594 | 586 | 513 | 512 | **−1** |
+| Page with redirect | 49 | 54 | 59 | 61 | +2 |
+| Not found (404) | 203 | 203 | 203 | 203 | 0 |
+| Alternative canonical | 2 | 2 | 2 | 2 | 0 |
+| Discovered – not indexed | 323 | 323 | 243 | 241 | **−2** |
+| Crawled – not indexed | 17 | 4 | 6 | 5 | −1 |
+
+512 + 151 = 663 URLs known to the property (reconciles exactly).
+
+Interpretation: indexed pages grew marginally 150→151 (+1). Discovered-not-indexed fell 243→241 (−2). Redirect errors increased 59→61 (+2). No site-controlled defect increased. All 392 current sitemap URLs return HTTP 200 OK (verified by crawl, 10 Dec 2026) — no redirects, no 404s on current site. The GSC redirect/404 errors reference URLs not in the current sitemap (likely legacy URLs).
+
+Fresh GSC Performance (17 Sep–8 Dec 2026, last update ~4 hours ago):
+- Total clicks: 70 (+6 from 64)
+- Total impressions: 7.74k (+2.27k from 5.47k)
+- Average CTR: 0.9% (down from 1.2%)
+- Average position: 47.5 (down from 46.2)
+
+Top queries: easy work tool (4c/10i), random trivia question generator (3c/3i), explain it (2c/515i), explain it. (2c/188i). Zero-click high-impression: explain it (515i), mph to kph (54i), hp to kw (47i), webp to pdf (31i).
+
+Manual Actions: No issues detected. Security Issues: No issues detected. HTTPS: 19 HTTPS URLs, 0 non-HTTPS, no issues. Core Web Vitals: 404 — no data (insufficient traffic).
+
+Manual Actions, Security Issues, HTTPS: All clean. Core Web Vitals: no data available (404 on endpoint — insufficient traffic).

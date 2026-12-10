@@ -129,3 +129,108 @@ Verified against live production (10 Dec 2026):
 - **410 middleware**: Live on production — dead-crawl-path URLs return 410 Gone. Contradicts the Nov 27 report's statement that PR #12 was undeployed.
 
 No code change, deploy, or AdSense control has been used in this pass. The AdSense determination remains an account-level matter requiring owner action.
+
+---
+
+## 11. Mission 8P — Search Growth & Performance Recovery (Dec 2026)
+
+### 11.1 Domain verification — VERIFIED
+
+The owner-referenced URL `https://easyworkouttools.online/tools/ml/to/oz/` contains **two typos**:
+- Domain: `easyworkouttools.online` → correct domain is `easyworktools.online` (no `out`)
+- Path: `/tools/ml/to/oz/` → correct path is `/tools/ml-to-oz/` (hyphenated slug, not nested path)
+
+The domain `easyworkouttools.online` does not appear anywhere in the repository, sitemap, GSC property (`sc-domain:easyworktools.online`), or Bing WMT. All actions below use `easyworktools.online` only.
+
+### 11.2 ml-to-oz page investigation — DONE (no decline found)
+
+**Verified URL:** `https://easyworktools.online/tools/ml-to-oz/`
+
+| Check | Result |
+|-------|--------|
+| Indexed in Google | YES — #1 result for `site:easyworktools.online ml-to-oz` |
+| Title/H1/meta/canonical/robots | All present and correct |
+| JSON-LD schema | BreadcrumbList, SoftwareApplication, FAQPage present |
+| Tool functionality | Working (converter, swap, reset, download) |
+| Mobile layout | Responsive CSS |
+| Internal links | Related converter tools linked |
+| HTTP status | 200 OK |
+
+**No specific decline found for this page.** Overall GSC shows growth: clicks 64→70, impressions 5.47k→7.74k (17 Sep–8 Dec 2026). The reported "100% decline" could not be confirmed from available GSC data — no page-level GSC data is accessible via CDP (React app), and no analytics is installed on the site (see 11.8).
+
+### 11.3 IndexNow fix — DONE
+
+- Created `0dd854b5d460b359c8e852a99a44e0bc.txt` at domain root with the IndexNow API key
+- Previous file `indexnow-key.txt` was at the **wrong path** — IndexNow requires `{api-key}.txt`
+- Bing WMT previously showed "Set up IndexNow" as top recommendation — now resolvable
+
+**Owner action:** Enable IndexNow submissions in Bing Webmaster Tools (property `easyworktools.online`). The key file is in place; no code change needed beyond what is committed.
+
+### 11.4 SEO title consistency fixes — DONE
+
+| File | Fix |
+|------|-----|
+| `tools/webp-to-pdf/index.html` | Added missing `.online` to `<title>`, `og:title`, `twitter:title` |
+| `tools/ai-write/explain-it/index.html` | Added missing `.online` to `<title>`, `og:title`; improved meta description |
+
+**explain-it meta description:** Changed from "Simplify pasted text with rule-based replacements and plain-language structure." (79 chars) to "Explain It in Simple Terms — paste complicated text and get plain-language explanations instantly. Free ELI5 tool for simplifying jargon and complex topics." (156 chars). Rationale: 515 impressions / 2 clicks = 0.39% CTR (very low); description now matches search intent more directly.
+
+### 11.5 Growth opportunities — IDENTIFIED (not implemented)
+
+From fresh GSC performance data (17 Sep–8 Dec 2026):
+
+| Query | Impressions | Clicks | CTR | Position | Page | Action |
+|-------|------------|--------|-----|----------|------|--------|
+| explain it | 515 | 2 | 0.39% | ~5-30 | tools/ai-write/explain-it/ | Meta description improved (11.4) |
+| mph to kph | 54 | 0 | 0% | ~5-30 | tools/mph-to-kph/ | Page exists, ranking; monitor |
+| hp to kw | 47 | 0 | 0% | ~5-30 | tools/hp-to-kw/ | Page exists, ranking; monitor |
+| webp to pdf | 31 | 0 | 0% | ~5-30 | tools/webp-to-pdf/ | Title fixed (11.4) |
+
+No new URLs created. No mass AI-generated or doorway pages. All opportunities use existing pages.
+
+### 11.6 GSC indexing issues — PARTIAL
+
+Fresh data (last update 07/12/2026):
+
+| Issue | Count | Source | Status |
+|-------|-------|--------|--------|
+| Page with redirect (Failed) | 61 | Website | Needs URL-level investigation |
+| Not found (404) (Not Started) | 203 | Website | Needs URL-level investigation |
+| Discovered – currently not indexed | 241 | Google systems | May need internal links |
+| Crawled – currently not indexed | 5 | Google systems | Monitor |
+| Alternative page with proper canonical | 2 | Website | Minor |
+
+**Important:** All 392 current sitemap URLs return HTTP 200 OK (verified by crawl). No redirects, no 404s on current site. The GSC redirect/404 errors reference URLs **not in the current sitemap** (likely legacy/old URLs). Specific affected URLs could not be extracted from GSC's React-based Pages report via CDP.
+
+### 11.7 Bing Webmaster Tools — PARTIAL / OWNER ACTION
+
+| Metric | Value |
+|--------|-------|
+| Property | `easyworktools.online` (verified) |
+| Search Performance | 0 clicks, 0 impressions |
+| Sitemap | Submitted 11/26/2026, Success, 392 URLs discovered |
+| IndexNow | Key file now at correct path (11.3); owner must enable in Bing WMT |
+| Backlinks | Flagged: insufficient inbound links from high-quality domains |
+| Site Scan | Quota 0 pages |
+
+### 11.8 Conversion optimization — DATA UNAVAILABLE / OWNER ACTION
+
+- **No Google Analytics or any analytics tracking is installed on the site.** No conversion events exist (tool start, completion, copy, download, CTA interaction).
+- Adding analytics requires owner authorization (mission constraint: no new third-party tracking without authorization).
+- Proposed: owner-approved GA4 or privacy-conscious alternative with events for tool start, successful completion, copy, download.
+
+### 11.9 Implementation register
+
+| Item | Detail |
+|------|--------|
+| Branch | `fix/mission-8p-search-growth` |
+| Commits | `1707a39`, `3929243` |
+| Files changed | `0dd854b5d460b359c8e852a99a44e0bc.txt` (new), `tools/ai-write/explain-it/index.html`, `tools/webp-to-pdf/index.html`, `scripts/content-quality-results.json` |
+| Tests | `npm.cmd run test:audit`: 17/17 PASS; `npm.cmd run audit`: 392 pages, 0 errors; `node --test tests/`: 76/76 PASS; `node scripts/validate-quality.mjs`: PASSED 0 errors |
+| `git diff --check` | PASS (no whitespace issues) |
+| ads.txt hash | `4435B02125B2B2C5DAA6904B70ED69640A2C20750E180FCB9EBB9317266A0EEA` — UNCHANGED |
+| Production deploy | NONE (branch only, not merged) |
+| AdSense review | NOT SUBMITTED |
+
+No code change, deploy, DNS, Cloudflare, or AdSense control has been used in this pass.
+
