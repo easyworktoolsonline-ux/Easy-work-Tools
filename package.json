@@ -10,6 +10,8 @@
     "check": "node scripts/build-indexes.mjs && node scripts/validate-quality.mjs",
     "indexnow": "node scripts/indexnow-submit.mjs",
     "lint": "node --check scripts/build-indexes.mjs && node --check scripts/minify-assets.mjs && node --check scripts/validate-quality.mjs && node --check functions/_middleware.js",
+    "test:audit": "node tests/content-quality-audit-regression.test.cjs",
+    "audit": "node scripts/content-quality-audit.cjs",
     "test:security": "node --test tests/security-remediation.test.mjs",
     "test": "node --test tests/"
   },
