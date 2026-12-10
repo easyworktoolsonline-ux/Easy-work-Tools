@@ -82,29 +82,29 @@ function extractSignals(html, rel, url) {
   const mainSec = html.match(/<main[\s\S]*?<\/main>/i) || html.match(/<div[^>]*id=["\']main-content["\'][\s\S]*?<\/div>/i);
   const mainText = mainSec ? stripTags(mainSec[0]) : '';
   const mainWordCount = mainText.split(/\s+/).filter(Boolean).length;
-  
+
   const isTool = rel.startsWith('/tools/');
   const isIndex = rel === '/' || rel === '/tools/' || rel === '/blog/';
   const isCategory = rel.startsWith('/categories/');
   const isBlog = rel.startsWith('/blog/');
-  
+
   const hasInput = /<input\b/i.test(html) || /<textarea\b/i.test(html) || /<select\b/i.test(html);
   const hasButton = /<button\b/i.test(html) || /<input[^>]*\btype=["\'](?:button|submit)["\']/i.test(html);
   const hasOutput = /(?:id|class)=["'][^"']*(?:output|result|answer|converted|formatted|preview|display)[^"']*["']/i.test(html);
   const faqSection = /<h[23][^>]*>.*\bFAQ\b/i.test(html) || /"@type"\s*:\s*"FAQPage"/i.test(html);
   const instructions = /<h[23][^>]*>.*\b(step|how.?to|instruction|usage|example)\b/i.test(html);
-  
+
   const genericMarkers = ['advanced language models','cutting-edge ai','state-of-the-art','revolutionary','game-changing','unlock your potential','take your','elevate your','transform your'];
   let genericCount = 0;
   const lowerHtml = html.toLowerCase();
   for (const gm of genericMarkers) {
     if (lowerHtml.includes(gm)) genericCount++;
   }
-  
+
   const bodyText = stripTags(html);
   const bodyWordCount = bodyText.split(/\s+/).filter(Boolean).length;
   const internalLinks = (html.match(/<a[^>]*\bhref=["']\/[^"']*["']/gi)||[]).length;
-  
+
   return {
     url, rel, title, titleLen: title.length,
     metaDescLen: metaDesc.length,
