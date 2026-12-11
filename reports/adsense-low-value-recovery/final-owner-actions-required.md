@@ -241,4 +241,3 @@ Owner action: To enable event forwarding to a backend endpoint, set `window.FORW
 | AdSense review | NOT SUBMITTED |
 
 No code change, deploy, DNS, Cloudflare, or AdSense control has been used in this pass.
-

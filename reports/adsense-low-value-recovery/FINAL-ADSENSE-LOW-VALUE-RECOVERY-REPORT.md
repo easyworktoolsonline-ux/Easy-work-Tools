@@ -931,4 +931,3 @@ Owner action: To enable event forwarding to a backend endpoint, set `window.FORW
 5. **Investigate GSC redirect/404 URLs** — 61 redirect + 203 404 errors reference URLs not in current sitemap; specific URLs not extractable from GSC React app
 
 No code change, merge, push, deploy, AdSense submission, DNS change, Cloudflare change, or security configuration change has been made or is recommended at this time.
-
