@@ -591,6 +591,39 @@ if(reset)reset.addEventListener('click',function(){
   render();setStatus('');input.focus();
 });
 populate();input.value=cfg.defaultValue!==undefined?cfg.defaultValue:'1';render();
+
+  /* Conversion tracking: non-noisy. Fires tool_complete only when the
+     rendered result actually changes (not on every keystroke), tool_swap
+     on unit swap, tool_clear on reset. */
+  var lastTrackedOutput = '';
+  var trackTimer = null;
+  function trackComplete(){
+    var cur = out.textContent || '';
+    if(cur && cur !== '—' && cur !== lastTrackedOutput){
+      lastTrackedOutput = cur;
+      if(window.ewtConvert){
+        window.ewtConvert.record('tool_complete',{
+          tool:'ml-to-oz',
+          action:'convert',
+          result_chars:cur.length,
+          input_chars:(input.value||'').length
+        });
+      }
+    }
+  }
+  var origCompute = compute;
+  compute = function(){
+    var r = origCompute.apply(this,arguments);
+    if(trackTimer) clearTimeout(trackTimer);
+    trackTimer = setTimeout(trackComplete,400);
+    return r;
+  };
+  if(swap)swap.addEventListener('click',function(){
+    if(window.ewtConvert) window.ewtConvert.record('tool_swap',{tool:'ml-to-oz'});
+  });
+  if(reset)reset.addEventListener('click',function(){
+    if(window.ewtConvert) window.ewtConvert.record('tool_clear',{tool:'ml-to-oz'});
+  });
 })();
 
 </script>
