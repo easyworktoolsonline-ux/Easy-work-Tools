@@ -880,7 +880,7 @@ Created `0dd854b5d460b359c8e852a99a44e0bc.txt` at domain root with IndexNow API 
 | File | Change |
 |------|--------|
 | `tools/webp-to-pdf/index.html` | Added missing `.online` to `<title>`, `og:title`, `twitter:title` |
-| `tools/ai-write/explain-it/index.html` | Added missing `.online` to `<title>`, `og:title`; improved meta description |
+| `tools/ai-write/explain-it/index.html` | Added missing `.online` to `<title>`, `og:title`; improved meta description; expanded FAQPage JSON-LD (5 questions) and added HowTo JSON-LD (5 steps) matching visible content |
 
 explain-it CTR was 0.39% (515 impressions, 2 clicks). Meta description improved to better match search intent.
 
@@ -914,8 +914,8 @@ Owner action: To enable event forwarding to a backend endpoint, set `window.FORW
 | Item | Detail |
 |------|--------|
 | Branch | `fix/mission-8p-search-growth` |
-| Commits | `1707a39`, `3929243`, `dc5e54d`, `77bb530` |
-| Files | `0dd854b5d460b359c8e852a99a44e0bc.txt` (new), `tools/ai-write/explain-it/index.html`, `tools/webp-to-pdf/index.html`, `scripts/content-quality-results.json`, `assets/conversion-tracking.js` (new), `assets/ai-write-runner.js`, `assets/feedback-form.js`, `functions/_middleware.js`, `tests/conversion-tracking.test.mjs` (new), `indexnow_verify.mjs` (new) |
+| Commits | `1707a39`, `3929243`, `dc5e54d`, `77bb530`, `1a7f537` |
+| Files | `0dd854b5d460b359c8e852a99a44e0bc.txt` (new), `tools/ai-write/explain-it/index.html`, `tools/webp-to-pdf/index.html`, `tools/ml-to-oz/index.html`, `scripts/content-quality-results.json`, `assets/conversion-tracking.js` (new), `assets/ai-write-runner.js`, `assets/feedback-form.js`, `functions/_middleware.js`, `tests/conversion-tracking.test.mjs` (new), `indexnow_verify.mjs` (new) |
 | Tests | test:audit 17/17 PASS; audit 392 pages 0 errors; node --test 105/105 PASS; validate-quality PASSED 0 errors |
 | git diff --check | PASS |
 | ads.txt hash | `4435B02125B2B2C5DAA6904B70ED69640A2C20750E180FCB9EBB9317266A0EEA` — UNCHANGED |

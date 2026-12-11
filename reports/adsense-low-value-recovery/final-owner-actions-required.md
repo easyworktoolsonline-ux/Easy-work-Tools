@@ -232,8 +232,8 @@ Owner action: To enable event forwarding to a backend endpoint, set `window.FORW
 | Item | Detail |
 |------|--------|
 | Branch | `fix/mission-8p-search-growth` |
-| Commits | `1707a39`, `3929243`, `dc5e54d`, `77bb530` |
-| Files changed | `0dd854b5d460b359c8e852a99a44e0bc.txt` (new), `tools/ai-write/explain-it/index.html`, `tools/webp-to-pdf/index.html`, `scripts/content-quality-results.json`, `assets/conversion-tracking.js` (new), `assets/ai-write-runner.js`, `assets/feedback-form.js`, `functions/_middleware.js`, `tests/conversion-tracking.test.mjs` (new), `indexnow_verify.mjs` (new) |
+| Commits | `1707a39`, `3929243`, `dc5e54d`, `77bb530`, `1a7f537` |
+| Files changed | `0dd854b5d460b359c8e852a99a44e0bc.txt` (new), `tools/ai-write/explain-it/index.html`, `tools/webp-to-pdf/index.html`, `tools/ml-to-oz/index.html`, `scripts/content-quality-results.json`, `assets/conversion-tracking.js` (new), `assets/ai-write-runner.js`, `assets/feedback-form.js`, `functions/_middleware.js`, `tests/conversion-tracking.test.mjs` (new), `indexnow_verify.mjs` (new) |
 | Tests | `npm.cmd run test:audit`: 17/17 PASS; `npm.cmd run audit`: 392 pages, 0 errors; `node --test tests/`: 105/105 PASS; `node scripts/validate-quality.mjs`: PASSED 0 errors |
 | `git diff --check` | PASS (no whitespace issues) |
 | ads.txt hash | `4435B02125B2B2C5DAA6904B70ED69640A2C20750E180FCB9EBB9317266A0EEA` — UNCHANGED |

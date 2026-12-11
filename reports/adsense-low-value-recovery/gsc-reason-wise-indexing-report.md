@@ -523,7 +523,7 @@ The `isDeadCrawlPath()` check in `functions/_middleware.js` converts a genuine 4
 | Meta description | 156 chars, intent-matched (improved in Mission 8P) |
 | Canonical | `https://easyworktools.online/tools/ai-write/explain-it/` — self-referencing |
 | Robots | `index,follow,max-image-preview:large` |
-| JSON-LD | SoftwareApplication, FAQPage, BreadcrumbList |
+| JSON-LD | SoftwareApplication, FAQPage, BreadcrumbList, HowTo |
 | h1 | Single `Explain It` h1 |
 | Tool functionality | Converter, swap, copy, download, clear all present |
 | Instrumented | YES — `data-aiwrite="explain-it"`, all 7 conversion events fire |
@@ -531,6 +531,8 @@ The `isDeadCrawlPath()` check in `functions/_middleware.js` converts a genuine 4
 | Related tools | 3 AI Write tools in related grid |
 
 **GSC performance (17 Sep–8 Dec 2026):** `explain it` query — 515 impressions, 2 clicks, 0.39% CTR (zero-click high-impression query). Meta description was already improved to better match search intent. No further on-page changes justified at this time; the page is technically sound and content is accurate.
+
+**Structured data note:** HowTo and FAQPage JSON-LD markup is present on this page for semantic accuracy (it matches visible content: the 5-step "How to use it" process and the visible FAQ details). Google discontinued HowTo rich results (September 2023) and FAQ rich results (May 7, 2026), so this markup does not produce rich-result visibility and no CTR improvement is claimed from it.
 
 ---
 
@@ -546,7 +548,7 @@ The `isDeadCrawlPath()` check in `functions/_middleware.js` converts a genuine 4
 | Robots | `index,follow` |
 | JSON-LD | SoftwareApplication, FAQPage, BreadcrumbList |
 | Tool functionality | Converter, swap, reset — working |
-| Instrumented | NO — `data-tool-cat="converter"` (not `data-aiwrite`); inline converter script; no `window.ewtConvert` calls |
+| Instrumented | YES — `window.ewtConvert.record('tool_complete', ...)` fires on genuine result change (debounced 400ms, not per-keystroke; `—` results skipped); `tool_swap` on unit swap; `tool_clear` on reset. No PII, input values only as char-length counts. Forwarding disabled by default (`FORWARD_EVENTS=false`). |
 | Indexed | YES — #1 for `site:easyworktools.online ml-to-oz` |
 
 **GSC performance:** No page-level GSC performance data accessible via CDP (React app). No analytics installed on the site. The previously reported "100% decline" **cannot be confirmed or denied** from available evidence. No decline diagnosis is asserted.
@@ -577,8 +579,8 @@ No new URLs created. No mass AI-generated or doorway pages.
 ## 20. Release status
 
 - Branch: `fix/mission-8p-search-growth`
-- HEAD: `dc5e54d` (pushed to origin)
-- Working tree: 2 report files modified, uncommitted (this pass)
+- HEAD: `1a7f537` (pushed to origin)
+- Working tree: clean
 - Production deploy: NONE
 - AdSense review: NOT SUBMITTED
 - No merge, deploy, DNS, Cloudflare, or account changes made
