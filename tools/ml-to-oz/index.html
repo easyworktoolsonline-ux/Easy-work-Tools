@@ -620,9 +620,11 @@ populate();input.value=cfg.defaultValue!==undefined?cfg.defaultValue:'1';render(
   };
   if(swap)swap.addEventListener('click',function(){
     if(window.ewtConvert) window.ewtConvert.record('tool_swap',{tool:'ml-to-oz'});
+    if(trackTimer) clearTimeout(trackTimer);
   });
   if(reset)reset.addEventListener('click',function(){
     if(window.ewtConvert) window.ewtConvert.record('tool_clear',{tool:'ml-to-oz'});
+    if(trackTimer) clearTimeout(trackTimer);
   });
 })();
 

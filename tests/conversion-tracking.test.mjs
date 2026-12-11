@@ -378,3 +378,269 @@ test('middleware: private files return 410', async () => {
   const response = await onRequest(context);
   assert.equal(response.status, 410);
 });
+
+// ---------------------------------------------------------------------------
+// ML-to-OZ conversion tracking regression tests
+//
+// Simulates the ML-to-OZ page's inline conversion tracking logic:
+//
+//   var lastTrackedOutput = '';
+//   var trackTimer = null;
+//   function trackComplete(){...}
+//   compute = function(){ clearTimeout(trackTimer); trackTimer = setTimeout(trackComplete,400); ... }
+//   swap handler: record tool_swap, clear timer
+//   reset handler: record tool_clear, clear timer
+//
+// The tracking block in tools/ml-to-oz/index.html is exercised through a
+// sandboxed replica that shares window.ewtConvert from conversion-tracking.js.
+// Timer management uses sandbox._timer directly (the setTimeout/clearTimeout
+// stubs) rather than real Node.js timers.
+// ---------------------------------------------------------------------------
+
+function createMlToOzEnv() {
+  let storage = {};
+  const storageOps = {
+    getItem: (k) => storage[k] || null,
+    setItem: (k, v) => { storage[k] = v; },
+    removeItem: (k) => { delete storage[k]; },
+    clear: () => { storage = {}; }
+  };
+
+  const elements = {
+    input: { value: '400' },
+    out: { textContent: '' },
+    swap: { addEventListener: () => {} },
+    reset: { addEventListener: () => {} }
+  };
+
+  const sandbox = {
+    window: {
+      location: { hostname: 'easyworktools.online', protocol: 'https:', pathname: '/tools/ml-to-oz/', search: '', href: 'https://easyworktools.online/tools/ml-to-oz/' },
+      addEventListener: () => {},
+      ewtConvert: null,
+      FORWARD_EVENTS: false,
+      setTimeout: (fn, ms) => { sandbox._timer = { fn, ms }; return 1; },
+      clearTimeout: (id) => { sandbox._timer = null; },
+      fetch: async () => new Response('ok', { status: 200 }),
+      document: {
+        title: 'ML to OZ Converter (US & UK) | EasyWorkTools.online',
+        referrer: '',
+        addEventListener: () => {},
+        visibilityState: 'visible',
+        getElementById: (id) => elements[id] || null,
+        body: { getAttribute: () => null }
+      },
+      _elements: elements,
+      _timer: null
+    },
+    document: {
+      title: 'ML to OZ Converter (US & UK) | EasyWorkTools.online',
+      referrer: '',
+      addEventListener: () => {},
+      visibilityState: 'visible',
+      getElementById: (id) => elements[id] || null,
+      body: { getAttribute: () => null }
+    },
+    navigator: { userAgent: 'test-agent/1.0', doNotTrack: undefined },
+    MutationObserver: function () { this.observe = function () {}; },
+    sessionStorage: storageOps,
+    setTimeout: (fn, ms) => { sandbox._timer = { fn, ms }; return 1; },
+    clearTimeout: (id) => { sandbox._timer = null; },
+    fetch: async () => new Response('ok', { status: 200 }),
+    Response,
+    console: { log: () => {}, error: () => {} }
+  };
+
+  const source = fs.readFileSync(new URL('../assets/conversion-tracking.js', import.meta.url), 'utf8');
+  vm.runInNewContext(source, sandbox);
+
+  // Replica of the ML-to-OZ inline tracking block (lines 595-627 of index.html).
+  let lastTrackedOutput = '';
+
+  function trackComplete() {
+    var cur = elements.out.textContent || '';
+    if (cur && cur !== '—' && cur !== lastTrackedOutput) {
+      lastTrackedOutput = cur;
+      if (sandbox.window.ewtConvert) {
+        sandbox.window.ewtConvert.record('tool_complete', {
+          tool: 'ml-to-oz',
+          action: 'convert',
+          result_chars: cur.length,
+          input_chars: (elements.input.value || '').length
+        });
+      }
+    }
+  }
+
+  // wrappedCompute mirrors the wrapped compute() in index.html:
+  // clear any pending debounce, update output, schedule trackComplete after 400ms.
+  function wrappedCompute(newOutput) {
+    sandbox._timer = null;                 // clearTimeout(trackTimer)
+    elements.out.textContent = newOutput;
+    sandbox._timer = { fn: trackComplete, ms: 400 };   // setTimeout(trackComplete, 400)
+  }
+
+  function fireSwap() {
+    if (sandbox.window.ewtConvert) sandbox.window.ewtConvert.record('tool_swap', { tool: 'ml-to-oz' });
+    sandbox._timer = null;                 // clearTimeout(trackTimer)
+  }
+
+  function fireReset() {
+    if (sandbox.window.ewtConvert) sandbox.window.ewtConvert.record('tool_clear', { tool: 'ml-to-oz' });
+    sandbox._timer = null;                 // clearTimeout(trackTimer)
+  }
+
+  function fireTimer() {
+    if (sandbox._timer) {
+      sandbox._timer.fn();
+      sandbox._timer = null;
+    }
+  }
+
+  return {
+    global: sandbox.window,
+    getEvents: () => {
+      if (!sandbox.window.ewtConvert) return [];
+      try {
+        return JSON.parse(sandbox.sessionStorage.getItem('ewt_conversion_events') || '[]');
+      } catch (_) { return []; }
+    },
+    wrappedCompute,
+    fireSwap,
+    fireReset,
+    fireTimer,
+    clearTimer: () => { sandbox._timer = null; },
+    getTimer: () => sandbox._timer,
+    setOutput: (val) => { elements.out.textContent = val; },
+    setInput: (val) => { elements.input.value = val; },
+    getOutput: () => elements.out.textContent,
+    getInput: () => elements.input.value
+  };
+}
+
+// 1. Genuine conversion: valid new result emits exactly one tool_complete.
+test('ml-to-oz: genuine conversion emits exactly one tool_complete', async () => {
+  const env = createMlToOzEnv();
+  const initial = env.getEvents().length;
+  env.setInput('800');
+  env.wrappedCompute('27.0512181615');
+  assert.equal(env.getTimer() !== null, true, 'debounce timer should be pending');
+  assert.equal(env.getEvents().length, initial, 'no tool_complete before debounce fires');
+  env.fireTimer();
+  const events = env.getEvents();
+  const completes = events.filter((e) => e.name === 'tool_complete');
+  assert.equal(completes.length, 1, 'exactly one tool_complete after debounce');
+  assert.equal(completes[0].params.tool, 'ml-to-oz');
+  assert.equal(completes[0].params.action, 'convert');
+  assert.equal(completes[0].params.result_chars, '27.0512181615'.length);
+});
+
+// 2. Repeated input changes: only the last pending debounce produces one event.
+test('ml-to-oz: repeated rapid changes do not duplicate tool_complete', async () => {
+  const env = createMlToOzEnv();
+  const initial = env.getEvents().length;
+  env.setInput('400'); env.wrappedCompute('13.5256090807');
+  env.setInput('800'); env.wrappedCompute('27.0512181615');
+  env.setInput('100'); env.wrappedCompute('3.3814022702');
+  assert.equal(env.getEvents().length, initial, 'no tool_complete while debounce pending');
+  env.fireTimer();
+  const events = env.getEvents();
+  const completes = events.filter((e) => e.name === 'tool_complete');
+  assert.equal(completes.length, 1, 'exactly one tool_complete for the last change');
+  assert.equal(completes[0].params.result_chars, '3.3814022702'.length);
+});
+
+// 3. Stale output: unchanged result must not be reported as a new conversion.
+test('ml-to-oz: stale output does not emit tool_complete', async () => {
+  const env = createMlToOzEnv();
+  const initial = env.getEvents().length;
+  env.setInput('400'); env.wrappedCompute('13.5256090807');
+  env.fireTimer();
+  let events = env.getEvents();
+  let completes = events.filter((e) => e.name === 'tool_complete');
+  assert.equal(completes.length, 1, 'first conversion recorded');
+  // Same output again: must not produce another completion.
+  env.wrappedCompute('13.5256090807');
+  env.fireTimer();
+  events = env.getEvents();
+  completes = events.filter((e) => e.name === 'tool_complete');
+  assert.equal(completes.length, 1, 'stale output does not emit duplicate tool_complete');
+});
+
+// 4. Swap: emits tool_swap, clears debounce, does not falsely report conversion.
+test('ml-to-oz: swap emits tool_swap and prevents false tool_complete', async () => {
+  const env = createMlToOzEnv();
+  const initial = env.getEvents().length;
+  env.setInput('400'); env.wrappedCompute('13.5256090807');
+  assert.equal(env.getTimer() !== null, true, 'timer pending after compute');
+  env.fireSwap();
+  const events = env.getEvents();
+  const swaps = events.filter((e) => e.name === 'tool_swap');
+  const completes = events.filter((e) => e.name === 'tool_complete');
+  assert.equal(swaps.length, 1, 'exactly one tool_swap');
+  assert.equal(completes.length, 0, 'no tool_complete after swap');
+  assert.equal(env.getTimer(), null, 'debounce timer cleared by swap');
+});
+
+// 5. Reset: emits tool_clear, clears debounce, does not falsely report conversion.
+test('ml-to-oz: reset emits tool_clear and prevents false tool_complete', async () => {
+  const env = createMlToOzEnv();
+  const initial = env.getEvents().length;
+  env.setInput('800'); env.wrappedCompute('27.0512181615');
+  assert.equal(env.getTimer() !== null, true, 'timer pending after compute');
+  env.fireReset();
+  const events = env.getEvents();
+  const clears = events.filter((e) => e.name === 'tool_clear');
+  const completes = events.filter((e) => e.name === 'tool_complete');
+  assert.equal(clears.length, 1, 'exactly one tool_clear');
+  assert.equal(completes.length, 0, 'no tool_complete after reset');
+  assert.equal(env.getTimer(), null, 'debounce timer cleared by reset');
+});
+
+// 6. Empty/invalid input: no successful conversion event.
+test('ml-to-oz: empty or invalid input emits no tool_complete', async () => {
+  const env = createMlToOzEnv();
+  const initial = env.getEvents().length;
+  env.setInput(''); env.wrappedCompute('—');
+  env.fireTimer();
+  env.setInput('abc'); env.wrappedCompute('—');
+  env.fireTimer();
+  const events = env.getEvents();
+  const completes = events.filter((e) => e.name === 'tool_complete');
+  assert.equal(completes.length, 0, 'empty/invalid input produces no tool_complete');
+});
+
+// 7. Debounce: pending callback must not fire before the interval elapses.
+test('ml-to-oz: debounce interval must elapse before tool_complete fires', async () => {
+  const env = createMlToOzEnv();
+  const initial = env.getEvents().length;
+  env.setInput('400'); env.wrappedCompute('13.5256090807');
+  assert.equal(env.getEvents().length, initial, 'no event immediately after compute');
+  assert.equal(env.getTimer() !== null, true, 'timer is pending');
+  env.fireTimer();
+  const events = env.getEvents();
+  const completes = events.filter((e) => e.name === 'tool_complete');
+  assert.equal(completes.length, 1, 'tool_complete fires only after timer elapses');
+});
+
+// 8. No duplicate events: one genuine conversion produces exactly one completion.
+test('ml-to-oz: one genuine conversion produces exactly one tool_complete event', async () => {
+  const env = createMlToOzEnv();
+  const initial = env.getEvents().length;
+  env.setInput('400'); env.wrappedCompute('13.5256090807');
+  env.fireTimer();
+  let events = env.getEvents();
+  let completes = events.filter((e) => e.name === 'tool_complete');
+  assert.equal(completes.length, 1, 'one conversion = one tool_complete');
+  // Second genuine conversion with different output: exactly one more.
+  env.setInput('800'); env.wrappedCompute('27.0512181615');
+  env.fireTimer();
+  events = env.getEvents();
+  completes = events.filter((e) => e.name === 'tool_complete');
+  assert.equal(completes.length, 2, 'two conversions = two tool_complete events');
+  // Verify no PII or input values are collected.
+  assert.ok(!completes[1].params.user_input, 'no user_input in params');
+  assert.ok(!completes[1].params.email, 'no email in params');
+  assert.equal(typeof completes[1].params.input_chars, 'number', 'only char-length count recorded');
+  assert.equal(completes[1].params.result_chars, '27.0512181615'.length);
+});
