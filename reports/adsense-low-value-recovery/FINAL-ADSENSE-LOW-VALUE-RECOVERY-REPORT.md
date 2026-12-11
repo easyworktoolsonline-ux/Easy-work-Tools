@@ -978,17 +978,33 @@ Last authenticated inspection (27 Nov 2026): **Needs attention — "Your site is
 | Item | Detail |
 |------|--------|
 | Branch | `fix/mission-9-growth` |
-| Commit | `3181c2b` |
+| Commits | `3181c2b`, `d57e6cc` |
+| Merge commit | `abb40a8` (PR #26 merged into `main`) |
+| Remote origin/main | `abb40a8` |
 | Files changed | `tools/ai-write/explain-it/index.html` (3 lines: meta description ×3) |
 | Tests | lint PASS; test:security 33/33 PASS; test:audit 17/17 PASS; git diff --check PASS |
 | ads.txt hash | `4435B02125B2B2C5DAA6904B70ED69640A2C20750E180FCB9EBB9317266A0EEA` — UNCHANGED |
-| Production deploy | NONE (branch only, not merged) |
+| Production deploy | Cloudflare Pages production deployment succeeded (served from `main`) |
 | AdSense review | NOT SUBMITTED |
 
 ### 16.6 Remaining Owner Actions
 
-1. **Review and merge PR #26** (`fix/mission-9-growth` → `main`) — Explain It meta description CTR improvement
-2. **Configure IndexNow in Bing WMT** — key file is live on production (HTTP 200 verified) but not submitted to Bing WMT
-3. **AdSense review submission** — NOT submitted, owner approval required
-4. **Enable event forwarding** (optional) — set `window.FORWARD_EVENTS = true` and implement `/api/conversion-events`
-5. **Investigate GSC redirect/404 URLs** — specific URLs not extractable from GSC React app (DATA UNAVAILABLE)
+1. **Configure IndexNow in Bing WMT** — key file is live on production (HTTP 200 verified) but not submitted to Bing WMT
+2. **AdSense review submission** — NOT submitted, owner approval required
+3. **Enable event forwarding** (optional) — set `window.FORWARD_EVENTS = true` and implement `/api/conversion-events`
+4. **Investigate GSC redirect/404 URLs** — specific URLs not extractable from GSC React app (DATA UNAVAILABLE)
+
+### 16.7 Production Verification (Mission 9C)
+
+| Verification | Status | Evidence |
+|--------------|--------|----------|
+| PR #26 merge | PASS | Merge commit `abb40a8`; "2 checks passed" on GitHub |
+| Main branch | PASS | `origin/main` at `abb40a8` |
+| Cloudflare production | PASS | Production deployment served from `main` |
+| Explain It page | PASS | HTTP 200; updated meta description; matching OG/Twitter descriptions; correct canonical and robots |
+| ML-to-OZ page | PASS | HTTP 200; swap and reset intact |
+| WebP to PDF page | PASS | HTTP 200 |
+| MPH to KPH page | PASS | HTTP 200 |
+| HP to KW page | PASS | HTTP 200 |
+| Homepage | PASS | HTTP 200 |
+| Production ads.txt hash | PASS | `4435B0...0EEA` — MATCH |

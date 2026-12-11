@@ -256,7 +256,6 @@ No code change, deploy, DNS, Cloudflare, or AdSense control has been used in thi
 
 | Priority | Action | Evidence | Status |
 |----------|--------|----------|--------|
-| P1 | Review and merge PR #26 (`fix/mission-9-growth` → `main`) | Explain It: 515 impressions, 2 clicks, 0.39% CTR; meta description rewritten | Pending — branch pushed at `3181c2b` |
 | P2 | Configure IndexNow in Bing WMT | Key file live on production (HTTP 200 verified) but not submitted to Bing WMT | Pending — owner action |
 | P3 | AdSense review submission | Last inspection: "Needs attention — Low-value content" (27 Nov 2026) | Pending — owner approval required |
 | P3 | Enable event forwarding (optional) | `window.FORWARD_EVENTS` defaults to false; `/api/conversion-events` not implemented | Pending — owner action |
@@ -267,9 +266,13 @@ No code change, deploy, DNS, Cloudflare, or AdSense control has been used in thi
 | Item | Detail |
 |------|--------|
 | Branch | `fix/mission-9-growth` |
-| Commit | `3181c2b` |
+| Commits | `3181c2b`, `d57e6cc` |
+| Merge commit | `abb40a8` (PR #26 merged into `main`) |
+| Remote origin/main | `abb40a8` |
 | Files changed | `tools/ai-write/explain-it/index.html` (3 lines: meta description ×3) |
 | Tests | lint PASS; test:security 33/33 PASS; test:audit 17/17 PASS; git diff --check PASS |
 | ads.txt hash | `4435B02125B2B2C5DAA6904B70ED69640A2C20750E180FCB9EBB9317266A0EEA` — UNCHANGED |
-| Production deploy | NONE (branch only, not merged) |
+| Production deploy | Cloudflare Pages production deployment succeeded (served from `main`) |
 | AdSense review | NOT SUBMITTED |
+
+Branch `fix/mission-9-growth` merged into `main` via PR #26 (merge commit `abb40a8`). No code change, deploy, DNS, Cloudflare settings, or AdSense control has been used beyond the merged PR content.

@@ -654,24 +654,28 @@ New description: "Free ELI5 tool — paste complicated text, get plain English e
 
 Applied to: `<meta name="description">`, `<meta property="og:description">`, `<meta name="twitter:description">`
 
-### 21.7 Tests Performed
+### 21.7 Production Verification (Mission 9C)
 
-| Test | Result |
-|------|--------|
-| npm.cmd run lint | PASS |
-| npm.cmd run test:security | 33/33 PASS |
-| npm.cmd run test:audit | 17/17 PASS |
-| git diff --check HEAD^ HEAD | PASS |
-| git diff --check | PASS |
-| ads.txt SHA-256 | MATCH `4435B0...0EEA` |
+| Verification | Status | Evidence |
+|--------------|--------|----------|
+| PR #26 merge | PASS | Merge commit `abb40a8`; "2 checks passed" on GitHub |
+| Main branch | PASS | `origin/main` at `abb40a8` |
+| Cloudflare production | PASS | Production deployment served from `main` |
+| Explain It page | PASS | HTTP 200; updated meta description; matching OG/Twitter descriptions; correct canonical and robots |
+| ML-to-OZ page | PASS | HTTP 200; swap and reset intact |
+| WebP to PDF page | PASS | HTTP 200 |
+| MPH to KPH page | PASS | HTTP 200 |
+| HP to KW page | PASS | HTTP 200 |
+| Homepage | PASS | HTTP 200 |
+| Production ads.txt hash | PASS | `4435B0...0EEA` — MATCH |
 
 ### 21.8 PR Details
 
 - Branch: `fix/mission-9-growth`
-- Commit: `3181c2b`
-- PR: Not yet opened (awaiting owner review)
+- Commits: `3181c2b`, `d57e6cc`
+- Merge commit: `abb40a8` (PR #26 merged into `main`)
 - Base: `main` (82c5fe4)
-- No merge, deploy, DNS, Cloudflare, ads.txt, or AdSense changes made
+- No deploy, DNS, Cloudflare settings changes, ads.txt modifications, or AdSense submission made
 
 ### 21.9 DATA UNAVAILABLE Items
 
