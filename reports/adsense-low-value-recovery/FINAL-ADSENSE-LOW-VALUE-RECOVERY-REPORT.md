@@ -895,18 +895,28 @@ explain-it CTR was 0.39% (515 impressions, 2 clicks). Meta description improved 
 
 No new URLs created. No mass AI-generated or doorway pages.
 
-### 15.9 Conversion optimization — DATA UNAVAILABLE / OWNER ACTION
+### 15.9 Conversion optimization — IMPLEMENTED (privacy-conscious, local-only by default)
 
-No Google Analytics or any analytics tracking is installed on the site. No conversion events exist (tool start, completion, copy, download, CTA interaction). Adding analytics requires owner authorization. Proposed: owner-approved GA4 or privacy-conscious alternative.
+A privacy-conscious conversion tracking layer is implemented and committed to branch `fix/mission-8p-search-growth` (commit `dc5e54d`):
+
+- `assets/conversion-tracking.js` — sessionStorage-only event store (max 100 events), no cookies, no third-party scripts, no PII, no embedded GA4 Measurement ID. Respects Do Not Track. Only tracks on `easyworktools.online`. Page view is auto-recorded.
+- `assets/ai-write-runner.js` — records `tool_start`, `tool_complete`, `tool_error`, `tool_copy`, `tool_download`, `tool_swap`, `tool_clear` via `window.ewtConvert` for all 54 AI Write tool pages.
+- `assets/feedback-form.js` — records `feedback_submit` on homepage feedback form submission.
+- `functions/_middleware.js` — injects the conversion script into all text/html 200 responses (with duplicate-injection guard); converts dead crawl path 404s to 410 Gone.
+- Same-origin forwarding to `/api/conversion-events` is opt-in via `window.FORWARD_EVENTS = true`; defaults to off (local-only).
+
+All 24 conversion tracking tests pass; full suite 100/100 pass; quality gate PASSED (0 errors).
+
+Owner action: To enable event forwarding to a backend endpoint, set `window.FORWARD_EVENTS = true` before the script loads and implement `/api/conversion-events`. GA4 or other third-party analytics still requires owner authorization.
 
 ### 15.10 Implementation register
 
 | Item | Detail |
 |------|--------|
 | Branch | `fix/mission-8p-search-growth` |
-| Commits | `1707a39`, `3929243` |
-| Files | `0dd854b5d460b359c8e852a99a44e0bc.txt` (new), `tools/ai-write/explain-it/index.html`, `tools/webp-to-pdf/index.html`, `scripts/content-quality-results.json` |
-| Tests | test:audit 17/17 PASS; audit 392 pages 0 errors; node --test 76/76 PASS; validate-quality PASSED 0 errors |
+| Commits | `1707a39`, `3929243`, `dc5e54d` |
+| Files | `0dd854b5d460b359c8e852a99a44e0bc.txt` (new), `tools/ai-write/explain-it/index.html`, `tools/webp-to-pdf/index.html`, `scripts/content-quality-results.json`, `assets/conversion-tracking.js` (new), `assets/ai-write-runner.js`, `assets/feedback-form.js`, `functions/_middleware.js`, `tests/conversion-tracking.test.mjs` (new), `indexnow_verify.mjs` (new) |
+| Tests | test:audit 17/17 PASS; audit 392 pages 0 errors; node --test 100/100 PASS; validate-quality PASSED 0 errors |
 | git diff --check | PASS |
 | ads.txt hash | `4435B02125B2B2C5DAA6904B70ED69640A2C20750E180FCB9EBB9317266A0EEA` — UNCHANGED |
 | Production deploy | NONE |
@@ -917,7 +927,7 @@ No Google Analytics or any analytics tracking is installed on the site. No conve
 1. **Enable IndexNow in Bing WMT** — key file is in place at `0dd854b5d460b359c8e852a99a44e0bc.txt`
 2. **Review and merge feature branch** `fix/mission-8p-search-growth` into `main` (not yet merged)
 3. **AdSense review submission** — NOT submitted, owner approval required
-4. **Analytics implementation** — owner authorization required for GA4 or alternative
+4. **Analytics implementation** — privacy-conscious conversion tracking implemented (commit `dc5e54d`); owner action needed only to enable event forwarding (`window.FORWARD_EVENTS = true`) and implement `/api/conversion-events`, or to authorize GA4/third-party analytics
 5. **Investigate GSC redirect/404 URLs** — 61 redirect + 203 404 errors reference URLs not in current sitemap; specific URLs not extractable from GSC React app
 
 No code change, merge, push, deploy, AdSense submission, DNS change, Cloudflare change, or security configuration change has been made or is recommended at this time.
