@@ -174,6 +174,18 @@ function reportNotFound() {
   });
 }
 
+const CONVERSION_SCRIPT = '<script src="/assets/conversion-tracking.js" defer></script>';
+const CONVERSION_SCRIPT_MARKER = 'conversion-tracking.js';
+
+function injectConversionScript(html) {
+  // Avoid duplicate injection if the page already references the script.
+  if (html.indexOf(CONVERSION_SCRIPT_MARKER) !== -1) return html;
+  const lower = html.toLowerCase();
+  const bodyClose = lower.lastIndexOf('</body>');
+  if (bodyClose === -1) return html;
+  return html.slice(0, bodyClose) + CONVERSION_SCRIPT + html.slice(bodyClose);
+}
+
 export async function onRequest(context) {
   const { request, next } = context;
   const url = new URL(request.url);
@@ -189,6 +201,20 @@ export async function onRequest(context) {
     // and real pages keep their existing behaviour.
     const response = await next();
     if (response.status === 404 && isDeadCrawlPath(path)) return gone();
+
+    // Inject privacy-conscious conversion tracking into HTML responses.
+    if (response.status === 200) {
+      const ct = response.headers.get('content-type') || '';
+      if (ct.includes('text/html')) {
+        const html = await response.text();
+        const modified = injectConversionScript(html);
+        return new Response(modified, {
+          status: response.status,
+          statusText: response.statusText,
+          headers: response.headers
+        });
+      }
+    }
     return response;
   }
 

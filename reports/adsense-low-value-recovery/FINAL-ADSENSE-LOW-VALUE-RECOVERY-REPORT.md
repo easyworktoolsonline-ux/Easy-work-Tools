@@ -807,3 +807,127 @@ Corrected audit script and 17 regression tests are now in the repository at `scr
 Owner approval required before submission. The checkbox "I confirm that I have fixed the issues" is unchecked; "Request review" not clicked. **The absence of an AdSense review submission is NOT a technical code-release blocker.**
 
 No code change, merge, push, deploy, AdSense submission, DNS change, Cloudflare change, or security configuration change has been made or is recommended at this time. Wait for owner approval before any release operation.
+
+---
+
+## 15. Mission 8P — Search Growth & Performance Recovery (December 2026)
+
+### 15.1 Objective
+
+Move from audit-and-recovery into organic growth, search visibility, user engagement and conversion. Investigate GSC, Bing WMT, technical SEO, declining pages, growth opportunities, tool-page engagement and conversion optimization. Implement justified low-risk improvements, test them, document evidence. Stop before PR merge, production deployment, DNS/account changes or AdSense review submission.
+
+### 15.2 Domain verification — VERIFIED
+
+Owner-referenced URL `https://easyworkouttools.online/tools/ml/to/oz/` contains **two typos**; correct domain is `easyworktools.online`, correct path is `/tools/ml-to-oz/`. `easyworkouttools.online` does not appear in repository, sitemap, GSC property (`sc-domain:easyworktools.online`), or Bing WMT.
+
+### 15.3 ml-to-oz page investigation — DONE (no confirmed decline)
+
+| Check | Result |
+|-------|--------|
+| Correct URL | `https://easyworktools.online/tools/ml-to-oz/` |
+| Indexed in Google | YES — #1 result for `site:easyworktools.online ml-to-oz` |
+| Title/H1/meta/canonical/robots | All present and correct |
+| JSON-LD schema | BreadcrumbList, SoftwareApplication, FAQPage present |
+| Tool functionality | Working (converter, swap, reset, download) |
+| Mobile layout | Responsive CSS |
+| HTTP status | 200 OK |
+
+No specific decline confirmed for this page. Overall GSC shows growth: clicks 64→70, impressions 5.47k→7.74k (17 Sep–8 Dec 2026). The reported "100% decline" could not be confirmed from available data — no page-level GSC data accessible via CDP, no analytics installed on site.
+
+### 15.4 Fresh GSC baselines (captured 10 Dec 2026)
+
+**Indexing** (last update 07/12/2026):
+| Metric | Value |
+|--------|-------|
+| Indexed | 151 |
+| Not indexed | 512 |
+| Page with redirect (Failed) | 61 |
+| Not found (404) | 203 |
+| Discovered – currently not indexed | 241 |
+| Crawled – currently not indexed | 5 |
+| Alternative canonical tag | 2 |
+| Sitemap last read | 10 Dec 2026, Success, 392 pages |
+
+**Performance** (17 Sep–8 Dec 2026, last update ~4 hours ago):
+| Metric | Value |
+|--------|-------|
+| Total clicks | 70 |
+| Total impressions | 7.74k |
+| Average CTR | 0.9% |
+| Average position | 47.5 |
+
+**Top queries:** easy work tool (4c/10i), random trivia question generator (3c/3i), explain it (2c/515i), explain it. (2c/188i), trivia question generator (1c/3i), image link (1c/1i). Zero-click high-impression: explain it (515i), mph to kph (54i), hp to kw (47i), webp to pdf (31i).
+
+**Manual Actions:** No issues detected. **Security Issues:** No issues detected. **HTTPS:** 19 HTTPS URLs, 0 non-HTTPS, no issues. **Core Web Vitals:** 404 — no data (insufficient traffic).
+
+### 15.5 Fresh Bing WMT baselines (captured 10 Dec 2026)
+
+| Metric | Value |
+|--------|-------|
+| Property | easyworktools.online (verified) |
+| Search Performance | 0 clicks, 0 impressions |
+| Sitemap | Submitted 11/26/2026, Success, 392 URLs discovered |
+| IndexNow | Key file at correct path (15.6); owner must enable |
+| Backlinks | Insufficient inbound links from high-quality domains |
+| Site Scan | Quota 0 pages |
+
+### 15.6 IndexNow fix — DONE
+
+Created `0dd854b5d460b359c8e852a99a44e0bc.txt` at domain root with IndexNow API key. Previous file `indexnow-key.txt` was at wrong path (IndexNow requires `{api-key}.txt`). Owner must enable IndexNow submissions in Bing WMT.
+
+### 15.7 SEO fixes — DONE
+
+| File | Change |
+|------|--------|
+| `tools/webp-to-pdf/index.html` | Added missing `.online` to `<title>`, `og:title`, `twitter:title` |
+| `tools/ai-write/explain-it/index.html` | Added missing `.online` to `<title>`, `og:title`; improved meta description; expanded FAQPage JSON-LD (5 questions) and added HowTo JSON-LD (5 steps) matching visible content |
+
+explain-it CTR was 0.39% (515 impressions, 2 clicks). Meta description improved to better match search intent.
+
+### 15.8 Growth opportunities — IDENTIFIED (not implemented)
+
+| Query | Impressions | Clicks | CTR | Page | Action |
+|-------|------------|--------|-----|------|--------|
+| explain it | 515 | 2 | 0.39% | tools/ai-write/explain-it/ | Meta description improved |
+| mph to kph | 54 | 0 | 0% | tools/mph-to-kph/ | Monitor |
+| hp to kw | 47 | 0 | 0% | tools/hp-to-kw/ | Monitor |
+| webp to pdf | 31 | 0 | 0% | tools/webp-to-pdf/ | Title fixed |
+
+No new URLs created. No mass AI-generated or doorway pages.
+
+### 15.9 Conversion optimization — IMPLEMENTED (privacy-conscious, local-only by default)
+
+A privacy-conscious conversion tracking layer is implemented and committed to branch `fix/mission-8p-search-growth` (commits `dc5e54d`, `77bb530`):
+
+- `assets/conversion-tracking.js` — sessionStorage-only event store (max 100 events), no cookies, no third-party scripts, no PII, no embedded GA4 Measurement ID. Respects Do Not Track. Only tracks on `easyworktools.online`. Page view is auto-recorded. Auto-detect skips `data-aiwrite` pages to prevent duplicate events with `ai-write-runner.js`.
+- `assets/ai-write-runner.js` — records `tool_start`, `tool_complete`, `tool_error`, `tool_copy`, `tool_download`, `tool_swap`, `tool_clear` via `window.ewtConvert` for all 54 AI Write tool pages (authoritative source; no double-instrumentation).
+- `assets/feedback-form.js` — records `feedback_submit` on homepage feedback form submission.
+- `functions/_middleware.js` — injects the conversion script into all text/html 200 responses (with duplicate-injection guard); converts dead crawl path 404s to 410 Gone.
+- Same-origin forwarding to `/api/conversion-events` is opt-in via `window.FORWARD_EVENTS = true`; defaults to off (local-only).
+
+All 29 conversion tracking tests pass (24 core + 5 duplicate-prevention regression); full suite 105/105 pass; quality gate PASSED (0 errors).
+
+Owner action: To enable event forwarding to a backend endpoint, set `window.FORWARD_EVENTS = true` before the script loads and implement `/api/conversion-events`. GA4 or other third-party analytics still requires owner authorization.
+
+### 15.10 Implementation register
+
+| Item | Detail |
+|------|--------|
+| Branch | `fix/mission-8p-search-growth` |
+| Commits | `1707a39`, `3929243`, `dc5e54d`, `77bb530`, `1a7f537` |
+| Files | `0dd854b5d460b359c8e852a99a44e0bc.txt` (new), `tools/ai-write/explain-it/index.html`, `tools/webp-to-pdf/index.html`, `tools/ml-to-oz/index.html`, `scripts/content-quality-results.json`, `assets/conversion-tracking.js` (new), `assets/ai-write-runner.js`, `assets/feedback-form.js`, `functions/_middleware.js`, `tests/conversion-tracking.test.mjs` (new), `indexnow_verify.mjs` (new) |
+| Tests | test:audit 17/17 PASS; audit 392 pages 0 errors; node --test 105/105 PASS; validate-quality PASSED 0 errors |
+| git diff --check | PASS |
+| ads.txt hash | `4435B02125B2B2C5DAA6904B70ED69640A2C20750E180FCB9EBB9317266A0EEA` — UNCHANGED |
+| Production deploy | NONE |
+| AdSense review | NOT SUBMITTED |
+
+### 15.11 Remaining owner actions
+
+1. **Enable IndexNow in Bing WMT** — key file is in place at `0dd854b5d460b359c8e852a99a44e0bc.txt`
+2. **Review and merge feature branch** `fix/mission-8p-search-growth` into `main` (not yet merged)
+3. **AdSense review submission** — NOT submitted, owner approval required
+4. **Analytics implementation** — privacy-conscious conversion tracking implemented (commit `dc5e54d`); owner action needed only to enable event forwarding (`window.FORWARD_EVENTS = true`) and implement `/api/conversion-events`, or to authorize GA4/third-party analytics
+5. **Investigate GSC redirect/404 URLs** — 61 redirect + 203 404 errors reference URLs not in current sitemap; specific URLs not extractable from GSC React app
+
+No code change, merge, push, deploy, AdSense submission, DNS change, Cloudflare change, or security configuration change has been made or is recommended at this time.

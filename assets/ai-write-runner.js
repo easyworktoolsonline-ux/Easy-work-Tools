@@ -181,10 +181,21 @@
       output.value = result;
       setStatus('Done · ' + result.length.toLocaleString() + ' characters', 'ok');
       toast((def.label || 'Result') + ' ready');
+      if (window.ewtConvert) window.ewtConvert.record('tool_complete', {
+        tool: slug,
+        action: def.action || 'process',
+        result_chars: result.length,
+        input_chars: (input.value || '').length
+      });
     } catch (err) {
       var msg = (err && err.message) ? err.message : 'Something went wrong. Please try again.';
       setStatus(msg, 'error');
       toast(msg, 'error');
+      if (window.ewtConvert) window.ewtConvert.record('tool_error', {
+        tool: slug,
+        action: def.action || 'process',
+        message: msg.slice(0, 200)
+      });
     } finally {
       if (processBtn) {
         processBtn.disabled = false;
@@ -212,6 +223,10 @@
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(text).then(function () {
         toast('Copied to clipboard');
+        if (window.ewtConvert) window.ewtConvert.record('tool_copy', {
+          tool: slug,
+          result_chars: text.length
+        });
       })['catch'](fallback);
     } else {
       fallback();
@@ -235,6 +250,11 @@
       document.body.removeChild(a);
       setTimeout(function () { URL.revokeObjectURL(url); }, 1500);
       toast('Downloaded ' + a.download);
+      if (window.ewtConvert) window.ewtConvert.record('tool_download', {
+        tool: slug,
+        result_chars: text.length,
+        filename: a.download
+      });
     } catch (e) {
       toast('Download failed in this browser. Use Copy instead.', 'error');
     }
@@ -252,6 +272,7 @@
     countUpdate();
     setStatus('Result moved into the input box');
     input.focus();
+    if (window.ewtConvert) window.ewtConvert.record('tool_swap', { tool: slug });
   }
 
   function clearAll() {
@@ -262,11 +283,15 @@
     setStatus('');
     toast('Cleared');
     input.focus();
+    if (window.ewtConvert) window.ewtConvert.record('tool_clear', { tool: slug });
   }
 
   if (processBtn) {
     processBtn.textContent = def.action || 'Process';
-    processBtn.addEventListener('click', run);
+    processBtn.addEventListener('click', function () {
+      if (window.ewtConvert) window.ewtConvert.record('tool_start', { tool: slug });
+      run();
+    });
   }
   if (clearBtn) clearBtn.addEventListener('click', clearAll);
   if (copyBtn) copyBtn.addEventListener('click', copyResult);
@@ -279,6 +304,7 @@
   input.addEventListener('keydown', function (e) {
     if ((e.ctrlKey || e.metaKey) && e.key === 'Enter') {
       e.preventDefault();
+      if (window.ewtConvert) window.ewtConvert.record('tool_start', { tool: slug });
       run();
     }
   });

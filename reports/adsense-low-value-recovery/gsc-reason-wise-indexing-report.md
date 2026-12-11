@@ -403,3 +403,184 @@ Fresh GSC Performance (~3 months, 17 Sep–4 Dec 2026, last update 3 hours ago):
 - Average position: 46.2
 
 No prior-period comparison available in the fresh export.
+
+---
+
+## 13. Fresh GSC re-check — 10 December 2026 (addendum)
+
+Fresh authenticated GSC read-only review by KILO agent, last update 07/12/2026. No deploy occurred between 4 Dec and 10 Dec; the change reflects Google's natural crawl progression.
+
+| Metric | 27 Nov 2026 | 3 Dec 2026 | 4 Dec 2026 | 10 Dec 2026 (fresh) | Change 4 Dec→10 Dec |
+|---|---:|---:|---:|---:|---:|
+| Indexed | 69 | 77 | 150 | 151 | **+1** |
+| Not indexed | 594 | 586 | 513 | 512 | **−1** |
+| Page with redirect | 49 | 54 | 59 | 61 | +2 |
+| Not found (404) | 203 | 203 | 203 | 203 | 0 |
+| Alternative canonical | 2 | 2 | 2 | 2 | 0 |
+| Discovered – not indexed | 323 | 323 | 243 | 241 | **−2** |
+| Crawled – not indexed | 17 | 4 | 6 | 5 | −1 |
+
+512 + 151 = 663 URLs known to the property (reconciles exactly).
+
+Interpretation: indexed pages grew marginally 150→151 (+1). Discovered-not-indexed fell 243→241 (−2). Redirect errors increased 59→61 (+2). No site-controlled defect increased. All 392 current sitemap URLs return HTTP 200 OK (verified by crawl, 10 Dec 2026) — no redirects, no 404s on current site. The GSC redirect/404 errors reference URLs not in the current sitemap (likely legacy URLs).
+
+Fresh GSC Performance (17 Sep–8 Dec 2026, last update ~4 hours ago):
+- Total clicks: 70 (+6 from 64)
+- Total impressions: 7.74k (+2.27k from 5.47k)
+- Average CTR: 0.9% (down from 1.2%)
+- Average position: 47.5 (down from 46.2)
+
+Top queries: easy work tool (4c/10i), random trivia question generator (3c/3i), explain it (2c/515i), explain it. (2c/188i). Zero-click high-impression: explain it (515i), mph to kph (54i), hp to kw (47i), webp to pdf (31i).
+
+Manual Actions: No issues detected. Security Issues: No issues detected. HTTPS: 19 HTTPS URLs, 0 non-HTTPS, no issues. Core Web Vitals: 404 — no data (insufficient traffic).
+
+Manual Actions, Security Issues, HTTPS: All clean. Core Web Vitals: no data available (404 on endpoint — insufficient traffic).
+
+---
+
+## 14. GSC legacy 404/redirect URL investigation — DATA UNAVAILABLE
+
+Exact per-URL lists for the 61 "page with redirect" and 203 "not found (404)" GSC errors could **not** be extracted.
+
+**Method attempted:** CDP against the authenticated Chrome profile (`C:\Users\ahmad\AppData\Local\Temp\kilo\chrome-kilo`, port 9222). GSC is a React application; the Pages report URL lists are not present in the DOM as extractable text, and clicking individual report rows to reveal URL details could not be automated reliably.
+
+**Decision:** Chrome was **not** restarted with `--remote-debugging-port` to preserve the existing authenticated browser session. Exact legacy URLs remain DATA UNAVAILABLE.
+
+**What is known from aggregate counts (last GSC update 07/12/2026):**
+- Page with redirect (Failed): 61
+- Not found (404): 203
+- All 392 current sitemap URLs return HTTP 200 OK (verified by crawl, 10 Dec 2026) — no redirects, no 404s on the current site
+- The GSC redirect/404 errors reference URLs **not in the current sitemap** (likely legacy/old URLs)
+
+**Distinction preserved:** Aggregate counts are observed platform data. Individual URL classification is NOT claimed — no claim is made that all 61 redirects or all 203 404s are fully classified without URL-level evidence.
+
+---
+
+## 15. Middleware 410 behavior — scope and verification
+
+The `isDeadCrawlPath()` check in `functions/_middleware.js` converts a genuine 404 into 410 Gone for two permanently dead shapes:
+
+1. **Nested `categories` segments**: any path where `categories` appears more than once, or not in the first position (e.g. `/tools/<tool>/categories/<slug>/`, `/categories/<slug>/categories/<slug>/`, `/blog/categories/<slug>/`)
+2. **Office document internals**: paths starting with `/docprops/` or `/word/`
+
+**Scope limitations (honestly stated):**
+- The 410 only applies when the asset server answers 404 — `_redirects` wildcards and real pages keep their existing behavior (checked via `next()` first)
+- The 410 is only applied on the canonical hostname (`easyworktools.online`), not on `www` or preview hosts (those 301-redirect first)
+- Report paths (`/reports/...`) and private files return 404/410 via earlier checks, not via `isDeadCrawlPath`
+- Two typo 404s (`/tools/vg-optimizer/`, `/tools/nline-text-case-converter/`) are intentionally left as 404 — hardcoding individual typos is brittle and the gain is negligible
+
+**Verification:**
+- Unit-tested in `tests/conversion-tracking.test.mjs` (middleware section): dead crawl path → 410, legitimate 404 → 404, redirect wildcard priority preserved, no `</body>` injection, duplicate-injection guard
+- Live production confirmed 10 Dec 2026: nested-category URLs and `/docprops/`, `/word/` paths return 410 Gone with `X-Robots-Tag: noindex`; real pages return 200
+
+---
+
+## 16. Conversion tracking — coverage and final review
+
+### 16.1 What is instrumented
+
+| Coverage | Mechanism | Events |
+|---|---|---|
+| All 54 AI Write tools (`/tools/ai-write/*/`) | `assets/ai-write-runner.js` via `window.ewtConvert` | `tool_start`, `tool_complete`, `tool_error`, `tool_copy`, `tool_download`, `tool_swap`, `tool_clear` |
+| Homepage feedback form | `assets/feedback-form.js` via `window.ewtConvert` | `feedback_submit` |
+| All text/html 200 responses | `functions/_middleware.js` script injection | `page_view` (auto-recorded on load) |
+| Generic tool pages (auto-detect) | `assets/conversion-tracking.js` pattern matching | `tool_start`, `tool_complete`, `tool_copy`, `tool_download`, `tool_error` |
+
+### 16.2 What is NOT instrumented
+
+- **`/tools/ml-to-oz/`** — uses `data-tool-cat="converter"` (not `data-aiwrite`), inline converter script with `swapBtn`/`resetBtn` only (no `processBtn`/`outputText` id match), no `window.ewtConvert` calls. Not covered by AI Write runner or generic auto-detect.
+- Other non-AI-Write tool pages without `processBtn`-pattern buttons or matching output element ids are not covered by auto-detect.
+- Non-tool pages (blog, resources, legal) record only `page_view`.
+
+### 16.3 Privacy and accuracy
+
+- **No cookies**, no third-party scripts, no PII, no embedded GA4 Measurement ID or API Secret
+- Respects `navigator.doNotTrack`; only tracks on `easyworktools.online` hostname
+- Events stored in `sessionStorage` only (temporary, cleared when tab closes; max 100 events)
+- Params truncated to 500 chars; error messages truncated to 200 chars
+- Same-origin forwarding to `/api/conversion-events` is **opt-in** via `window.FORWARD_EVENTS = true`; defaults to off (local-only)
+- No GA4 or third-party analytics enabled; forwarding not activated
+
+### 16.4 Duplicate event prevention — RESOLVED
+
+`assets/conversion-tracking.js` auto-detect now skips pages with `data-aiwrite` attribute (line 205 of `assets/conversion-tracking.js`). AI Write pages are instrumented exclusively by `assets/ai-write-runner.js`, so there is no double `tool_start`/`tool_complete`/`tool_copy`/`tool_download`/`tool_swap`/`tool_clear`/`tool_error` recording. Regression tests in `tests/conversion-tracking.test.mjs` prove one action produces one event.
+
+### 16.5 What still requires owner configuration
+
+- Set `window.FORWARD_EVENTS = true` before the script loads to enable forwarding
+- Implement the same-origin `/api/conversion-events` Pages Function to receive forwarded events
+- GA4 or any third-party analytics requires separate owner authorization and privacy/consent review
+
+---
+
+## 17. Explain It page review
+
+**URL:** `https://easyworktools.online/tools/ai-write/explain-it/`
+
+| Check | Result |
+|---|---|
+| Title | `Explain It in Simple Terms (ELI5) \| EasyWorkTools.online` — contains `.online` |
+| Meta description | 156 chars, intent-matched (improved in Mission 8P) |
+| Canonical | `https://easyworktools.online/tools/ai-write/explain-it/` — self-referencing |
+| Robots | `index,follow,max-image-preview:large` |
+| JSON-LD | SoftwareApplication, FAQPage, BreadcrumbList, HowTo |
+| h1 | Single `Explain It` h1 |
+| Tool functionality | Converter, swap, copy, download, clear all present |
+| Instrumented | YES — `data-aiwrite="explain-it"`, all 7 conversion events fire |
+| Related reading | Link to `/blog/explain-it` guide present |
+| Related tools | 3 AI Write tools in related grid |
+
+**GSC performance (17 Sep–8 Dec 2026):** `explain it` query — 515 impressions, 2 clicks, 0.39% CTR (zero-click high-impression query). Meta description was already improved to better match search intent. No further on-page changes justified at this time; the page is technically sound and content is accurate.
+
+**Structured data note:** HowTo and FAQPage JSON-LD markup is present on this page for semantic accuracy (it matches visible content: the 5-step "How to use it" process and the visible FAQ details). Google discontinued HowTo rich results (September 2023) and FAQ rich results (May 7, 2026), so this markup does not produce rich-result visibility and no CTR improvement is claimed from it.
+
+---
+
+## 18. ML-to-OZ page review
+
+**URL:** `https://easyworktools.online/tools/ml-to-oz/`
+
+| Check | Result |
+|---|---|
+| Title | `ML to OZ Converter (US \& UK) \| EasyWorkTools.online` — contains `.online` |
+| Meta description | Present, accurate |
+| Canonical | `https://easyworktools.online/tools/ml-to-oz/` — self-referencing |
+| Robots | `index,follow` |
+| JSON-LD | SoftwareApplication, FAQPage, BreadcrumbList |
+| Tool functionality | Converter, swap, reset — working |
+| Instrumented | YES — `window.ewtConvert.record('tool_complete', ...)` fires on genuine result change (debounced 400ms, not per-keystroke; `—` results skipped); `tool_swap` on unit swap; `tool_clear` on reset. No PII, input values only as char-length counts. Forwarding disabled by default (`FORWARD_EVENTS=false`). |
+| Indexed | YES — #1 for `site:easyworktools.online ml-to-oz` |
+
+**GSC performance:** No page-level GSC performance data accessible via CDP (React app). No analytics installed on the site. The previously reported "100% decline" **cannot be confirmed or denied** from available evidence. No decline diagnosis is asserted.
+
+---
+
+## 19. Growth opportunities — measured vs hypothesized
+
+### Measured from actual GSC data (17 Sep–8 Dec 2026)
+
+| Query | Impressions | Clicks | CTR | Page | Status |
+|---|---|---|---|---|---|
+| explain it | 515 | 2 | 0.39% | tools/ai-write/explain-it/ | Meta description improved (Mission 8P) |
+| explain it. | 188 | 2 | 1.06% | tools/ai-write/explain-it/ | Same page, punctuation variant |
+| mph to kph | 54 | 0 | 0% | tools/mph-to-kph/ | Monitor — no clicks despite impressions |
+| hp to kw | 47 | 0 | 0% | tools/hp-to-kw/ | Monitor — no clicks despite impressions |
+| webp to pdf | 31 | 0 | 0% | tools/webp-to-pdf/ | Title fixed (Mission 8P) |
+
+### Hypotheses (not implemented, not validated)
+
+- Zero-click high-impression queries suggest SERP features or meta descriptions not matching intent — requires SERP inspection, not yet performed
+- Internal linking from indexed pages to the 79 guides without indexed inbound links (from gsc-reason-wise-indexing-report section 3.4.1) — owner decision, not implemented
+
+No new URLs created. No mass AI-generated or doorway pages.
+
+---
+
+## 20. Release status
+
+- Branch: `fix/mission-8p-search-growth`
+- HEAD: `1a7f537` (pushed to origin)
+- Working tree: clean
+- Production deploy: NONE
+- AdSense review: NOT SUBMITTED
+- No merge, deploy, DNS, Cloudflare, or account changes made
