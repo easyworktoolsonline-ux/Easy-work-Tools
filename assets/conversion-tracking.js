@@ -203,6 +203,11 @@
   }
 
   function autoDetectTool() {
+    // AI Write pages are instrumented authoritatively by assets/ai-write-runner.js
+    // (data-aiwrite attribute). Skip them here to avoid duplicate tool_start,
+    // tool_complete, tool_copy, tool_download, tool_swap, tool_clear, tool_error events.
+    if (document.body && document.body.getAttribute('data-aiwrite')) return;
+
     var processBtn = findByIdPattern([
       'processBtn', 'generateBtn', 'convertBtn', 'calculateBtn', 'submitBtn',
       'runBtn', 'executeBtn', 'computeBtn'

@@ -897,15 +897,15 @@ No new URLs created. No mass AI-generated or doorway pages.
 
 ### 15.9 Conversion optimization — IMPLEMENTED (privacy-conscious, local-only by default)
 
-A privacy-conscious conversion tracking layer is implemented and committed to branch `fix/mission-8p-search-growth` (commit `dc5e54d`):
+A privacy-conscious conversion tracking layer is implemented and committed to branch `fix/mission-8p-search-growth` (commits `dc5e54d`, `77bb530`):
 
-- `assets/conversion-tracking.js` — sessionStorage-only event store (max 100 events), no cookies, no third-party scripts, no PII, no embedded GA4 Measurement ID. Respects Do Not Track. Only tracks on `easyworktools.online`. Page view is auto-recorded.
-- `assets/ai-write-runner.js` — records `tool_start`, `tool_complete`, `tool_error`, `tool_copy`, `tool_download`, `tool_swap`, `tool_clear` via `window.ewtConvert` for all 54 AI Write tool pages.
+- `assets/conversion-tracking.js` — sessionStorage-only event store (max 100 events), no cookies, no third-party scripts, no PII, no embedded GA4 Measurement ID. Respects Do Not Track. Only tracks on `easyworktools.online`. Page view is auto-recorded. Auto-detect skips `data-aiwrite` pages to prevent duplicate events with `ai-write-runner.js`.
+- `assets/ai-write-runner.js` — records `tool_start`, `tool_complete`, `tool_error`, `tool_copy`, `tool_download`, `tool_swap`, `tool_clear` via `window.ewtConvert` for all 54 AI Write tool pages (authoritative source; no double-instrumentation).
 - `assets/feedback-form.js` — records `feedback_submit` on homepage feedback form submission.
 - `functions/_middleware.js` — injects the conversion script into all text/html 200 responses (with duplicate-injection guard); converts dead crawl path 404s to 410 Gone.
 - Same-origin forwarding to `/api/conversion-events` is opt-in via `window.FORWARD_EVENTS = true`; defaults to off (local-only).
 
-All 24 conversion tracking tests pass; full suite 100/100 pass; quality gate PASSED (0 errors).
+All 29 conversion tracking tests pass (24 core + 5 duplicate-prevention regression); full suite 105/105 pass; quality gate PASSED (0 errors).
 
 Owner action: To enable event forwarding to a backend endpoint, set `window.FORWARD_EVENTS = true` before the script loads and implement `/api/conversion-events`. GA4 or other third-party analytics still requires owner authorization.
 
@@ -914,9 +914,9 @@ Owner action: To enable event forwarding to a backend endpoint, set `window.FORW
 | Item | Detail |
 |------|--------|
 | Branch | `fix/mission-8p-search-growth` |
-| Commits | `1707a39`, `3929243`, `dc5e54d` |
+| Commits | `1707a39`, `3929243`, `dc5e54d`, `77bb530` |
 | Files | `0dd854b5d460b359c8e852a99a44e0bc.txt` (new), `tools/ai-write/explain-it/index.html`, `tools/webp-to-pdf/index.html`, `scripts/content-quality-results.json`, `assets/conversion-tracking.js` (new), `assets/ai-write-runner.js`, `assets/feedback-form.js`, `functions/_middleware.js`, `tests/conversion-tracking.test.mjs` (new), `indexnow_verify.mjs` (new) |
-| Tests | test:audit 17/17 PASS; audit 392 pages 0 errors; node --test 100/100 PASS; validate-quality PASSED 0 errors |
+| Tests | test:audit 17/17 PASS; audit 392 pages 0 errors; node --test 105/105 PASS; validate-quality PASSED 0 errors |
 | git diff --check | PASS |
 | ads.txt hash | `4435B02125B2B2C5DAA6904B70ED69640A2C20750E180FCB9EBB9317266A0EEA` — UNCHANGED |
 | Production deploy | NONE |

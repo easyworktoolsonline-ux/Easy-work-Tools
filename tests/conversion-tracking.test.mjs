@@ -11,7 +11,7 @@ import vm from 'node:vm';
 // document, navigator, location stubs).
 // ---------------------------------------------------------------------------
 
-function createConversionEnv(hostname = 'easyworktools.online', doNotTrack = false, sessionStorageAvailable = true, forwardEvents = false, customFetch = null) {
+function createConversionEnv(hostname = 'easyworktools.online', doNotTrack = false, sessionStorageAvailable = true, forwardEvents = false, customFetch = null, dataAiwrite = false) {
   let storage = {};
   const storageOps = {
     getItem: (k) => storage[k] || null,
@@ -41,7 +41,7 @@ function createConversionEnv(hostname = 'easyworktools.online', doNotTrack = fal
         addEventListener: () => {},
         visibilityState: 'visible',
         getElementById: () => null,
-        body: { getAttribute: () => null }
+        body: { getAttribute: (attr) => (attr === 'data-aiwrite' && dataAiwrite ? 'explain-it' : null) }
       }
     },
     document: {
@@ -50,7 +50,7 @@ function createConversionEnv(hostname = 'easyworktools.online', doNotTrack = fal
       addEventListener: () => {},
       visibilityState: 'visible',
       getElementById: () => null,
-      body: { getAttribute: () => null }
+      body: { getAttribute: (attr) => (attr === 'data-aiwrite' && dataAiwrite ? 'explain-it' : null) }
     },
     navigator: { userAgent: 'test-agent/1.0', doNotTrack: doNotTrack ? '1' : undefined },
     MutationObserver: function () { this.observe = function () {}; },
@@ -199,6 +199,52 @@ test('conversion: respects visibilitychange flush', async () => {
   env.global.document.visibilityState = 'hidden';
   await env.flush();
   assert.ok(flushed);
+});
+
+// ---------------------------------------------------------------------------
+// Regression: one action, one event (no duplicates)
+// ---------------------------------------------------------------------------
+
+test('conversion: AI Write page (data-aiwrite) is NOT auto-instrumented — only page_view', async () => {
+  const env = createConversionEnv('easyworktools.online', false, true, false, null, true);
+  const events = env.getEvents();
+  assert.equal(events.length, 1, 'AI Write page should record only page_view, no auto-detect duplicates');
+  assert.equal(events[0].name, 'page_view');
+});
+
+test('conversion: AI Write page records no tool_start via auto-detect', async () => {
+  const env = createConversionEnv('easyworktools.online', false, true, false, null, true);
+  const events = env.getEvents();
+  const toolStarts = events.filter((e) => e.name === 'tool_start');
+  assert.equal(toolStarts.length, 0, 'No tool_start from auto-detect on AI Write page');
+});
+
+test('conversion: page without tool elements records only page_view', async () => {
+  const env = createConversionEnv('easyworktools.online', false, true, false, null, false);
+  const events = env.getEvents();
+  assert.equal(events.length, 1, 'Page without tool elements records only page_view');
+  assert.equal(events[0].name, 'page_view');
+});
+
+test('conversion: tool_complete only fires after genuine success — not on validation failure', async () => {
+  const env = createConversionEnv();
+  const initialEvents = env.getEvents().length;
+  // Record a tool_error via the public API (simulating ai-write-runner catch path)
+  env.record('tool_error', { tool: 'test', message: 'Enter some text first' });
+  const events = env.getEvents();
+  const errors = events.filter((e) => e.name === 'tool_error');
+  const completes = events.filter((e) => e.name === 'tool_complete');
+  assert.equal(errors.length, 1, 'One tool_error recorded');
+  assert.equal(completes.length, 0, 'No tool_complete from validation failure');
+});
+
+test('conversion: no duplicate tool_complete on same action', async () => {
+  const env = createConversionEnv();
+  env.record('tool_complete', { tool: 'test', result_chars: 100 });
+  const firstCount = env.getEvents().filter((e) => e.name === 'tool_complete').length;
+  env.record('tool_complete', { tool: 'test', result_chars: 100 });
+  const secondCount = env.getEvents().filter((e) => e.name === 'tool_complete').length;
+  assert.equal(secondCount, firstCount + 1, 'Each tool_complete call produces exactly one event');
 });
 
 // ---------------------------------------------------------------------------

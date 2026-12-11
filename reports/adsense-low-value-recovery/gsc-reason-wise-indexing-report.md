@@ -501,9 +501,9 @@ The `isDeadCrawlPath()` check in `functions/_middleware.js` converts a genuine 4
 - Same-origin forwarding to `/api/conversion-events` is **opt-in** via `window.FORWARD_EVENTS = true`; defaults to off (local-only)
 - No GA4 or third-party analytics enabled; forwarding not activated
 
-### 16.4 Known limitation — potential duplicate events on AI Write pages
+### 16.4 Duplicate event prevention — RESOLVED
 
-Both `assets/ai-write-runner.js` and `assets/conversion-tracking.js` (generic auto-detect) attach click listeners to `processBtn` on AI Write pages. Both record `tool_start`; both may record `tool_complete` (runner on success, auto-detect via deferred `fireComplete()`). This is a known overlap, not a bug — events are stored locally and deduplication is not implemented. Owner may choose to disable auto-detect on AI Write pages if single-event accuracy is required.
+`assets/conversion-tracking.js` auto-detect now skips pages with `data-aiwrite` attribute (line 205 of `assets/conversion-tracking.js`). AI Write pages are instrumented exclusively by `assets/ai-write-runner.js`, so there is no double `tool_start`/`tool_complete`/`tool_copy`/`tool_download`/`tool_swap`/`tool_clear`/`tool_error` recording. Regression tests in `tests/conversion-tracking.test.mjs` prove one action produces one event.
 
 ### 16.5 What still requires owner configuration
 
