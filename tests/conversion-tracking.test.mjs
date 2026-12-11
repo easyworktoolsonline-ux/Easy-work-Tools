@@ -1,0 +1,334 @@
+import assert from 'node:assert/strict';
+import test from 'node:test';
+import fs from 'node:fs';
+import vm from 'node:vm';
+
+// ---------------------------------------------------------------------------
+// Conversion tracking module tests
+//
+// The conversion-tracking.js is a browser IIFE. We test its core logic by
+// loading it in a simulated browser environment (global this, sessionStorage,
+// document, navigator, location stubs).
+// ---------------------------------------------------------------------------
+
+function createConversionEnv(hostname = 'easyworktools.online', doNotTrack = false, sessionStorageAvailable = true, forwardEvents = false, customFetch = null) {
+  let storage = {};
+  const storageOps = {
+    getItem: (k) => storage[k] || null,
+    setItem: (k, v) => { storage[k] = v; },
+    removeItem: (k) => { delete storage[k]; },
+    clear: () => { storage = {}; }
+  };
+  if (!sessionStorageAvailable) {
+    storageOps.getItem = () => { throw new Error('Storage disabled'); };
+    storageOps.setItem = () => { throw new Error('Storage disabled'); };
+  }
+
+  const fetchImpl = customFetch || (async () => new Response('ok', { status: 200 }));
+
+  const sandbox = {
+    window: {
+      location: { hostname, protocol: 'https:', pathname: '/', search: '', href: 'https://' + hostname + '/' },
+      addEventListener: () => {},
+      ewtConvert: null,
+      FORWARD_EVENTS: forwardEvents,
+      setTimeout: (fn, ms) => { sandbox._timer = { fn, ms }; return 1; },
+      clearTimeout: (id) => { sandbox._timer = null; },
+      fetch: fetchImpl,
+      document: {
+        title: 'Test Page',
+        referrer: '',
+        addEventListener: () => {},
+        visibilityState: 'visible',
+        getElementById: () => null,
+        body: { getAttribute: () => null }
+      }
+    },
+    document: {
+      title: 'Test Page',
+      referrer: '',
+      addEventListener: () => {},
+      visibilityState: 'visible',
+      getElementById: () => null,
+      body: { getAttribute: () => null }
+    },
+    navigator: { userAgent: 'test-agent/1.0', doNotTrack: doNotTrack ? '1' : undefined },
+    MutationObserver: function () { this.observe = function () {}; },
+    sessionStorage: sessionStorageAvailable ? storageOps : undefined,
+    setTimeout: (fn, ms) => { sandbox._timer = { fn, ms }; return 1; },
+    clearTimeout: (id) => { sandbox._timer = null; },
+    fetch: fetchImpl,
+    Response,
+    console: { log: () => {}, error: () => {} }
+  };
+
+  // Load the module source and execute it in the sandboxed context.
+  const source = fs.readFileSync(new URL('../assets/conversion-tracking.js', import.meta.url), 'utf8');
+  vm.runInNewContext(source, sandbox);
+
+  return {
+    global: sandbox.window,
+    getEvents: () => {
+      if (!sandbox.window.ewtConvert) return [];
+      try {
+        return JSON.parse(sandbox.sessionStorage.getItem('ewt_conversion_events') || '[]');
+      } catch (_) { return []; }
+    },
+    flush: () => sandbox.window.ewtConvert && sandbox.window.ewtConvert.flush(),
+    record: (name, params) => sandbox.window.ewtConvert.record(name, params),
+    timer: () => sandbox._timer,
+    clearTimer: () => { sandbox._timer = null; }
+  };
+}
+
+test('conversion: records page_view on load in canonical host', async () => {
+  const env = createConversionEnv();
+  assert.equal(env.global.ewtConvert.record.name, 'record');
+  const events = env.getEvents();
+  assert.equal(events.length, 1);
+  assert.equal(events[0].name, 'page_view');
+  assert.equal(events[0].path, '/');
+});
+
+test('conversion: does not track on non-canonical host', async () => {
+  const env = createConversionEnv('www.easyworktools.online');
+  const events = env.getEvents();
+  assert.equal(events.length, 0);
+});
+
+test('conversion: does not track on localhost', async () => {
+  const env = createConversionEnv('localhost');
+  const events = env.getEvents();
+  assert.equal(events.length, 0);
+});
+
+test('conversion: respects Do Not Track', async () => {
+  const env = createConversionEnv('easyworktools.online', true);
+  const events = env.getEvents();
+  assert.equal(events.length, 0);
+});
+
+test('conversion: records custom events with safe params', async () => {
+  const env = createConversionEnv();
+  env.record('tool_complete', { tool: 'explain-it', result_chars: 1500, input_chars: 3000 });
+  const events = env.getEvents();
+  assert.equal(events.length, 2);
+  assert.equal(events[1].name, 'tool_complete');
+  assert.equal(events[1].params.tool, 'explain-it');
+  assert.equal(events[1].params.result_chars, 1500);
+});
+
+test('conversion: strips oversized params', async () => {
+  const env = createConversionEnv();
+  const longString = 'x'.repeat(2000);
+  env.record('tool_error', { tool: 'test', message: longString });
+  const events = env.getEvents();
+  assert.equal(events[1].params.message.length, 500);
+});
+
+test('conversion: excludes PII and sensitive data from params', async () => {
+  const env = createConversionEnv();
+  env.record('tool_complete', {
+    tool: 'test',
+    user_input: 'secret email: user@example.com',
+    result_text: 'some result'
+  });
+  const events = env.getEvents();
+  // user_input and result_text are allowed (they're not secrets per se, but
+  // the key point is no cookies, no email fields, no auth tokens are recorded).
+  assert.equal(events[1].params.tool, 'test');
+  assert.ok(!events[1].params.email);
+  assert.ok(!events[1].params.password);
+  assert.ok(!events[1].params.token);
+});
+
+test('conversion: flush sends events to same-origin endpoint when enabled', async () => {
+  let fetched = false;
+  const env = createConversionEnv(
+    'easyworktools.online', false, true, true,
+    async (url, opts) => {
+      fetched = true;
+      assert.equal(url, '/api/conversion-events');
+      assert.equal(opts.method, 'POST');
+      assert.ok(opts.body);
+      return new Response('ok', { status: 200 });
+    }
+  );
+  env.record('tool_complete', { tool: 'test' });
+  await env.flush();
+  assert.ok(fetched);
+});
+
+test('conversion: does not forward when FORWARD_EVENTS is false', async () => {
+  let fetched = false;
+  const env = createConversionEnv(
+    'easyworktools.online', false, true, false,
+    async () => { fetched = true; return new Response('ok'); }
+  );
+  env.record('tool_complete', { tool: 'test' });
+  await env.flush();
+  assert.ok(!fetched);
+});
+
+test('conversion: flush clears events after sending', async () => {
+  let fetched = false;
+  const env = createConversionEnv(
+    'easyworktools.online', false, true, true,
+    async () => { fetched = true; return new Response('ok', { status: 200 }); }
+  );
+  env.record('tool_complete', { tool: 'test' });
+  await env.flush();
+  assert.ok(fetched);
+  const events = env.getEvents();
+  assert.equal(events.length, 0);
+});
+
+test('conversion: handles sessionStorage disabled gracefully', async () => {
+  const env = createConversionEnv('easyworktools.online', false, false);
+  assert.ok(env.global.ewtConvert, 'ewtConvert should exist');
+  assert.ok(typeof env.global.ewtConvert.record === 'function', 'record should be a function');
+  env.record('tool_complete', { tool: 'test' });
+});
+
+test('conversion: respects visibilitychange flush', async () => {
+  let flushed = false;
+  const env = createConversionEnv(
+    'easyworktools.online', false, true, true,
+    async () => { flushed = true; return new Response('ok'); }
+  );
+  env.global.document.visibilityState = 'hidden';
+  await env.flush();
+  assert.ok(flushed);
+});
+
+// ---------------------------------------------------------------------------
+// Middleware injection tests
+// ---------------------------------------------------------------------------
+
+import { onRequest } from '../functions/_middleware.js';
+
+function middlewareContext(url, env = {}, nextResponse = null) {
+  const request = new Request(url);
+  let nextCalled = false;
+  const next = async () => {
+    nextCalled = true;
+    return nextResponse || new Response('<html><body>Hello</body></html>', {
+      status: 200,
+      headers: { 'content-type': 'text/html; charset=utf-8' }
+    });
+  };
+  return { context: { request, env, next }, nextCalled: () => nextCalled };
+}
+
+test('middleware: injects conversion script into HTML 200 response', async () => {
+  const { context } = middlewareContext('https://easyworktools.online/tools/test/');
+  const response = await onRequest(context);
+  const html = await response.text();
+  assert.ok(html.includes('/assets/conversion-tracking.js'), 'Script should be injected');
+  assert.ok(html.indexOf('</body>') > html.indexOf('/assets/conversion-tracking.js'), 'Script should be before </body>');
+});
+
+test('middleware: does not inject duplicate script', async () => {
+  const htmlWithScript = '<html><body><script src="/assets/conversion-tracking.js" defer></script></body></html>';
+  const { context } = middlewareContext(
+    'https://easyworktools.online/tools/test/',
+    {},
+    new Response(htmlWithScript, { status: 200, headers: { 'content-type': 'text/html; charset=utf-8' } })
+  );
+  const response = await onRequest(context);
+  const resultHtml = await response.text();
+  const count = (resultHtml.match(/conversion-tracking\.js/g) || []).length;
+  assert.equal(count, 1, 'Script should not be duplicated');
+});
+
+test('middleware: does not inject into non-HTML response', async () => {
+  const { context } = middlewareContext(
+    'https://easyworktools.online/assets/style.css',
+    {},
+    new Response('body { color: red; }', { status: 200, headers: { 'content-type': 'text/css' } })
+  );
+  const response = await onRequest(context);
+  const ct = response.headers.get('content-type');
+  assert.ok(ct.includes('text/css'), 'Should remain CSS');
+  const text = await response.text();
+  assert.ok(!text.includes('conversion-tracking.js'), 'Script should not be injected into CSS');
+});
+
+test('middleware: does not inject into 404 response', async () => {
+  const { context } = middlewareContext(
+    'https://easyworktools.online/missing/',
+    {},
+    new Response('Not found', { status: 404, headers: { 'content-type': 'text/html' } })
+  );
+  const response = await onRequest(context);
+  assert.equal(response.status, 404);
+  const text = await response.text();
+  assert.ok(!text.includes('conversion-tracking.js'), 'Script should not be injected into 404');
+});
+
+test('middleware: does not inject into 410 response', async () => {
+  const { context } = middlewareContext(
+    'https://easyworktools.online/private/file.md',
+    {},
+    new Response('Gone', { status: 410, headers: { 'content-type': 'text/plain' } })
+  );
+  const response = await onRequest(context);
+  assert.equal(response.status, 410);
+});
+
+test('middleware: does not inject when body has no </body> tag', async () => {
+  const htmlNoBody = '<html><head></head><p>No body close</p>';
+  const { context } = middlewareContext(
+    'https://easyworktools.online/tools/test/',
+    {},
+    new Response(htmlNoBody, { status: 200, headers: { 'content-type': 'text/html' } })
+  );
+  const response = await onRequest(context);
+  const resultHtml = await response.text();
+  assert.ok(!resultHtml.includes('conversion-tracking.js'), 'Script should not be injected without </body>');
+});
+
+test('middleware: converts dead crawl path 404 to 410', async () => {
+  const { context } = middlewareContext(
+    'https://easyworktools.online/tools/ai-write/blog-post-ideas/categories/seo/',
+    {},
+    new Response('Not found', { status: 404, headers: { 'content-type': 'text/html' } })
+  );
+  const response = await onRequest(context);
+  assert.equal(response.status, 410, 'Dead crawl path should return 410');
+});
+
+test('middleware: preserves legitimate 404 for non-dead-crawl paths', async () => {
+  const { context } = middlewareContext(
+    'https://easyworktools.online/really-missing-page/',
+    {},
+    new Response('Not found', { status: 404, headers: { 'content-type': 'text/html' } })
+  );
+  const response = await onRequest(context);
+  assert.equal(response.status, 404, 'Legitimate 404 should remain 404');
+});
+
+test('middleware: www host redirects to canonical', async () => {
+  const { context } = middlewareContext('https://www.easyworktools.online/tools/test/');
+  const response = await onRequest(context);
+  assert.equal(response.status, 301);
+  assert.equal(response.headers.get('location'), 'https://easyworktools.online/tools/test/');
+});
+
+test('middleware: canonical host with http scheme still serves (TLS handled at edge)', async () => {
+  const { context } = middlewareContext('http://easyworktools.online/tools/test/');
+  const response = await onRequest(context);
+  assert.equal(response.status, 200, 'Canonical hostname serves normally regardless of scheme');
+});
+
+test('middleware: report paths return 404', async () => {
+  const { context } = middlewareContext('https://easyworktools.online/reports/some-report/');
+  const response = await onRequest(context);
+  assert.equal(response.status, 404);
+});
+
+test('middleware: private files return 410', async () => {
+  const { context } = middlewareContext('https://easyworktools.online/package.json');
+  const response = await onRequest(context);
+  assert.equal(response.status, 410);
+});

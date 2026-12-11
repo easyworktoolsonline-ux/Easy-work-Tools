@@ -258,6 +258,10 @@
         setStatus('Request sent successfully. Thank you!', 'success');
         form.reset();
         resetTurnstile();
+        if (window.ewtConvert) window.ewtConvert.record('feedback_submit', {
+          request_type: checked.payload.requestType,
+          tool_name: checked.payload.toolName || ''
+        });
       })
       .catch(function (error) {
         var message = error && error.message === 'Failed to fetch'
