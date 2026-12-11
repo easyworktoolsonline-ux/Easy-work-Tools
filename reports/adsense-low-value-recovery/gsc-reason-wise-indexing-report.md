@@ -576,11 +576,107 @@ No new URLs created. No mass AI-generated or doorway pages.
 
 ---
 
-## 20. Release status
+## 21. Mission 9 — Fresh GSC Baseline and Growth Opportunities (Dec 2026)
 
-- Branch: `fix/mission-8p-search-growth`
-- HEAD: `1a7f537` (pushed to origin)
-- Working tree: clean
-- Production deploy: NONE
-- AdSense review: NOT SUBMITTED
-- No merge, deploy, DNS, Cloudflare, or account changes made
+### 21.1 Fresh GSC Performance Baseline
+
+Data retrieved via authenticated CDP session on 11 Dec 2026 (last GSC update ~4 hours ago).
+
+| Metric | Value | Period |
+|--------|-------|--------|
+| Total clicks | 70 | 17 Sep – 8 Dec 2026 |
+| Total impressions | 7.74k | 17 Sep – 8 Dec 2026 |
+| Average CTR | 0.9% | 17 Sep – 8 Dec 2026 |
+| Average position | 47.5 | 17 Sep – 8 Dec 2026 |
+| Last GSC update | ~4 hours before capture | — |
+
+Comparison with Mission 8Q baseline (17 Sep – 8 Dec 2026): **No change**. Clicks, impressions, CTR, and position are identical. The site is stagnant in GSC performance.
+
+### 21.2 Fresh Top Queries (first 10 of 1000)
+
+| Query | Clicks | Impressions | CTR | Opportunity |
+|-------|--------|-------------|-----|-------------|
+| easy work tool | 4 | 10 | 40.0% | Performing well |
+| random trivia question generator | 3 | 3 | 100.0% | Performing well |
+| explain it | 2 | 515 | 0.39% | **P1 — High impressions, very low CTR** |
+| explain it. | 2 | 188 | 1.06% | **P1 — Same page, punctuation variant** |
+| trivia question generator | 1 | 3 | 33.3% | Performing well |
+| image link | 1 | 1 | 100.0% | Performing well |
+| mph to kph | 0 | 54 | 0% | **P2 — Zero clicks despite impressions** |
+| hp to kw | 0 | 47 | 0% | **P2 — Zero clicks despite impressions** |
+| horsepower to kw | 0 | 44 | 0% | **P2 — Zero clicks despite impressions** |
+| webp to pdf | 0 | 31 | 0% | **P2 — Zero clicks despite impressions** |
+
+### 21.3 Fresh Bing WMT Baseline
+
+Data retrieved via authenticated CDP session on 11 Dec 2026.
+
+| Metric | Value |
+|--------|-------|
+| Total clicks | 0 |
+| Total impressions | 0 |
+| Period | 28 Nov – 9 Dec 2026 |
+| IndexNow | **NOT configured** (key file live on production but not submitted to Bing WMT) |
+| Inbound links | **Insufficient** ("Your site does not have enough inbound links from high quality domains") |
+| Sitemap | Processing (submitted 26 Nov 2026, 100 URLs) |
+
+Comparison with Mission 8Q baseline: **No change**. Bing WMT remains at 0 clicks/impressions with IndexNow unconfigured.
+
+### 21.4 IndexNow Key Production Verification
+
+- URL: `https://easyworktools.online/0dd854b5d460b359c8e852a99a44e0bc.txt`
+- HTTP status: 200
+- Content-Type: text/plain; charset=utf-8
+- Body: `0dd854b5d460b359c8e852a99a44e0bc` (exact match)
+- **Status: LIVE on production, NOT configured in Bing WMT**
+
+### 21.5 Growth Opportunities Register
+
+| Priority | Query | Page | Impressions | Clicks | CTR | Problem | Proposed Improvement |
+|----------|-------|------|-------------|--------|-----|---------|---------------------|
+| P1 | explain it | /tools/ai-write/explain-it/ | 515 | 2 | 0.39% | Meta description repeats title, low click incentive | Rewrite meta description to be benefit-focused (implemented in PR #26) |
+| P1 | explain it. | /tools/ai-write/explain-it/ | 188 | 2 | 1.06% | Same as above | Same fix applies |
+| P2 | mph to kph | /tools/mph-to-kph/ | 54 | 0 | 0% | Zero clicks despite impressions | Review title/description; SERP position unknown |
+| P2 | hp to kw | /tools/hp-to-kw/ | 47 | 0 | 0% | Zero clicks despite impressions | Review title/description; SERP position unknown |
+| P2 | webp to pdf | /tools/webp-to-pdf/ | 31 | 0 | 0% | Zero clicks despite impressions | Review title/description; SERP position unknown |
+| P3 | IndexNow | — | — | — | — | Key live but not configured in Bing WMT | Owner action: configure IndexNow key in Bing WMT |
+| P3 | Inbound links | — | — | — | — | Bing: insufficient high-quality inbound links | Owner action: link building outreach |
+
+### 21.6 Changes Implemented (Mission 9)
+
+| Change | Page | Evidence | Branch | Commit |
+|--------|------|----------|--------|--------|
+| Explain It meta description rewritten | /tools/ai-write/explain-it/ | 515 impressions, 0.39% CTR | fix/mission-9-growth | 3181c2b |
+
+Old description: "Explain It in Simple Terms — paste complicated text and get plain-language explanations instantly. Free ELI5 tool for simplifying jargon and complex topics."
+
+New description: "Free ELI5 tool — paste complicated text, get plain English explanations instantly. Simplifies jargon and breaks ideas into steps. Private — no upload."
+
+Applied to: `<meta name="description">`, `<meta property="og:description">`, `<meta name="twitter:description">`
+
+### 21.7 Tests Performed
+
+| Test | Result |
+|------|--------|
+| npm.cmd run lint | PASS |
+| npm.cmd run test:security | 33/33 PASS |
+| npm.cmd run test:audit | 17/17 PASS |
+| git diff --check HEAD^ HEAD | PASS |
+| git diff --check | PASS |
+| ads.txt SHA-256 | MATCH `4435B0...0EEA` |
+
+### 21.8 PR Details
+
+- Branch: `fix/mission-9-growth`
+- Commit: `3181c2b`
+- PR: Not yet opened (awaiting owner review)
+- Base: `main` (82c5fe4)
+- No merge, deploy, DNS, Cloudflare, ads.txt, or AdSense changes made
+
+### 21.9 DATA UNAVAILABLE Items
+
+- GSC indexing counts (indexed/not-indexed by reason): CDP navigation to GSC Indexing page returns 404; URL-level data not extractable
+- GSC page-level performance data: PAGES tab not accessible via CDP DOM automation
+- Bing WMT IndexNow key recognition: Cannot verify without Bing API access
+- SERP inspection for zero-click queries: Not performed (would require manual SERP review)
+- AdSense account status: Last known "Needs attention — Low-value content" (27 Nov 2026); no fresh inspection performed

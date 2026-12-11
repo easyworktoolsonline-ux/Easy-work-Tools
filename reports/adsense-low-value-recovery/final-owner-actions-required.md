@@ -241,3 +241,35 @@ Owner action: To enable event forwarding to a backend endpoint, set `window.FORW
 | AdSense review | NOT SUBMITTED |
 
 No code change, deploy, DNS, Cloudflare, or AdSense control has been used in this pass.
+
+---
+
+## 12. Mission 9 — Owner Actions (Dec 2026)
+
+### 12.1 Fresh Baselines
+
+**GSC Performance (17 Sep – 8 Dec 2026):** 70 clicks, 7.74k impressions, 0.9% CTR, position 47.5 — no change from Mission 8Q baseline.
+
+**Bing WMT (28 Nov – 9 Dec 2026):** 0 clicks, 0 impressions. IndexNow NOT configured. Inbound links insufficient.
+
+### 12.2 Owner Actions
+
+| Priority | Action | Evidence | Status |
+|----------|--------|----------|--------|
+| P1 | Review and merge PR #26 (`fix/mission-9-growth` → `main`) | Explain It: 515 impressions, 2 clicks, 0.39% CTR; meta description rewritten | Pending — branch pushed at `3181c2b` |
+| P2 | Configure IndexNow in Bing WMT | Key file live on production (HTTP 200 verified) but not submitted to Bing WMT | Pending — owner action |
+| P3 | AdSense review submission | Last inspection: "Needs attention — Low-value content" (27 Nov 2026) | Pending — owner approval required |
+| P3 | Enable event forwarding (optional) | `window.FORWARD_EVENTS` defaults to false; `/api/conversion-events` not implemented | Pending — owner action |
+| P3 | Investigate GSC redirect/404 URLs | 61 redirects + 203 404s; specific URLs not extractable via CDP | DATA UNAVAILABLE |
+
+### 12.3 Implementation Register
+
+| Item | Detail |
+|------|--------|
+| Branch | `fix/mission-9-growth` |
+| Commit | `3181c2b` |
+| Files changed | `tools/ai-write/explain-it/index.html` (3 lines: meta description ×3) |
+| Tests | lint PASS; test:security 33/33 PASS; test:audit 17/17 PASS; git diff --check PASS |
+| ads.txt hash | `4435B02125B2B2C5DAA6904B70ED69640A2C20750E180FCB9EBB9317266A0EEA` — UNCHANGED |
+| Production deploy | NONE (branch only, not merged) |
+| AdSense review | NOT SUBMITTED |
