@@ -931,3 +931,64 @@ Owner action: To enable event forwarding to a backend endpoint, set `window.FORW
 5. **Investigate GSC redirect/404 URLs** — 61 redirect + 203 404 errors reference URLs not in current sitemap; specific URLs not extractable from GSC React app
 
 No code change, merge, push, deploy, AdSense submission, DNS change, Cloudflare change, or security configuration change has been made or is recommended at this time.
+
+---
+
+## 16. Mission 9 — Fresh Baseline and Growth Opportunities (Dec 2026)
+
+### 16.1 Fresh GSC Performance Baseline (11 Dec 2026)
+
+Data retrieved via authenticated CDP session. Last GSC update ~4 hours before capture.
+
+| Metric | Value | Period |
+|--------|-------|--------|
+| Total clicks | 70 | 17 Sep – 8 Dec 2026 |
+| Total impressions | 7.74k | 17 Sep – 8 Dec 2026 |
+| Average CTR | 0.9% | 17 Sep – 8 Dec 2026 |
+| Average position | 47.5 | 17 Sep – 8 Dec 2026 |
+
+**Comparison with Mission 8Q baseline: No change.** Site is stagnant in GSC performance.
+
+### 16.2 Fresh Bing WMT Baseline (11 Dec 2026)
+
+| Metric | Value |
+|--------|-------|
+| Total clicks | 0 |
+| Total impressions | 0 |
+| Period | 28 Nov – 9 Dec 2026 |
+| IndexNow | NOT configured |
+| Inbound links | Insufficient |
+
+### 16.3 AdSense Status
+
+Last authenticated inspection (27 Nov 2026): **Needs attention — "Your site isn't ready to show ads" — Low-value content**. No fresh AdSense inspection performed in Mission 9. Review not submitted (owner approval required).
+
+### 16.4 Growth Opportunities (Top 5)
+
+| Priority | Query | Page | Impressions | Clicks | CTR | Proposed Improvement | Status |
+|----------|-------|------|-------------|--------|-----|---------------------|--------|
+| P1 | explain it | /tools/ai-write/explain-it/ | 515 | 2 | 0.39% | Meta description rewritten (benefit-focused) | Implemented — PR #26 |
+| P1 | explain it. | /tools/ai-write/explain-it/ | 188 | 2 | 1.06% | Same fix applies | Implemented — PR #26 |
+| P2 | mph to kph | /tools/mph-to-kph/ | 54 | 0 | 0% | Review title/description | Not implemented |
+| P2 | hp to kw | /tools/hp-to-kw/ | 47 | 0 | 0% | Review title/description | Not implemented |
+| P2 | webp to pdf | /tools/webp-to-pdf/ | 31 | 0 | 0% | Review title/description | Not implemented |
+
+### 16.5 Implementation Register
+
+| Item | Detail |
+|------|--------|
+| Branch | `fix/mission-9-growth` |
+| Commit | `3181c2b` |
+| Files changed | `tools/ai-write/explain-it/index.html` (3 lines: meta description ×3) |
+| Tests | lint PASS; test:security 33/33 PASS; test:audit 17/17 PASS; git diff --check PASS |
+| ads.txt hash | `4435B02125B2B2C5DAA6904B70ED69640A2C20750E180FCB9EBB9317266A0EEA` — UNCHANGED |
+| Production deploy | NONE (branch only, not merged) |
+| AdSense review | NOT SUBMITTED |
+
+### 16.6 Remaining Owner Actions
+
+1. **Review and merge PR #26** (`fix/mission-9-growth` → `main`) — Explain It meta description CTR improvement
+2. **Configure IndexNow in Bing WMT** — key file is live on production (HTTP 200 verified) but not submitted to Bing WMT
+3. **AdSense review submission** — NOT submitted, owner approval required
+4. **Enable event forwarding** (optional) — set `window.FORWARD_EVENTS = true` and implement `/api/conversion-events`
+5. **Investigate GSC redirect/404 URLs** — specific URLs not extractable from GSC React app (DATA UNAVAILABLE)
