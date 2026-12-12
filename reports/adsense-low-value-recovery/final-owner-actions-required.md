@@ -271,5 +271,134 @@ No code change, deploy, DNS, Cloudflare, or AdSense control has been used in thi
 | Files changed | `tools/ai-write/explain-it/index.html` (3 lines: meta description ×3) |
 | Tests | lint PASS; test:security 33/33 PASS; test:audit 17/17 PASS; git diff --check PASS |
 | ads.txt hash | `4435B02125B2B2C5DAA6904B70ED69640A2C20750E180FCB9EBB9317266A0EEA` — UNCHANGED |
-| Production deploy | NONE (branch only, not merged) |
+| Production deploy | Cloudflare Pages production deployment succeeded (served from `main`) |
 | AdSense review | NOT SUBMITTED |
+
+### 12.4 Production Verification (Mission 9C)
+
+| Verification | Status | Evidence |
+|--------------|--------|----------|
+| PR #26 merge | PASS | Merge commit `abb40a8`; "2 checks passed" on GitHub |
+| Main branch | PASS | `origin/main` at `abb40a8` |
+| Cloudflare production | PASS | Production deployment served from `main` |
+| Explain It page | PASS | HTTP 200; updated meta description; matching OG/Twitter descriptions; correct canonical and robots |
+| ML-to-OZ page | PASS | HTTP 200; swap and reset intact |
+| WebP to PDF page | PASS | HTTP 200 |
+| MPH to KPH page | PASS | HTTP 200 |
+| HP to KW page | PASS | HTTP 200 |
+| Homepage | PASS | HTTP 200 |
+| Production ads.txt hash | PASS | `4435B0...0EEA` — MATCH |
+
+### 12.5 Mission 10 — Organic Search Growth & AdSense Recovery (Dec 2026)
+
+#### 12.5.1 Fresh Baselines (11 Dec 2026)
+
+**GSC Performance** (authenticated CDP session):
+
+| Metric | Value | Period | Change vs Mission 9 |
+|--------|-------|--------|---------------------|
+| Total clicks | 70 | 17 Sep – 8 Dec 2026 | No change |
+| Total impressions | 7.74k | 17 Sep – 8 Dec 2026 | No change |
+| Average CTR | 0.9% | 17 Sep – 8 Dec 2026 | No change |
+| Average position | 47.5 | 17 Sep – 8 Dec 2026 | No change |
+
+**GSC Indexing:** Indexed: 151 | Not indexed: 512 | Change: None
+
+**Bing WMT:** Clicks: 0 | Impressions: 0 | IndexNow: NOT configured | Period: 28 Nov – 9 Dec 2026 | Change: None
+
+**AdSense:** easyworktools.online — Needs attention, Low-value content, Ads.txt Not found (stale, last crawled 23 Nov 2026)
+
+#### 12.5.2 Growth Opportunities (Prioritised)
+
+| Priority | Query | Page | Impressions | Clicks | CTR | Status |
+|----------|-------|------|-------------|--------|-----|--------|
+| P1 | explain it | /tools/ai-write/explain-it/ | 515 | 2 | 0.39% | Deployed — PR #26, awaiting GSC data |
+| P1 | explain it. | /tools/ai-write/explain-it/ | 188 | 2 | 1.06% | Deployed — PR #26 |
+| P2 | mph to kph | /tools/mph-to-kph/ | 54 | 0 | 0% | SERP review needed |
+| P2 | hp to kw | /tools/hp-to-kw/ | 47 | 0 | 0% | SERP review needed |
+| P2 | webp to pdf | /tools/webp-to-pdf/ | 31 | 0 | 0% | SERP review needed |
+| P3 | IndexNow | — | — | — | — | Owner action — configure in Bing WMT |
+| P3 | Inbound links | — | — | — | — | Owner action — link building outreach |
+| P3 | Ads.txt AdSense status | — | — | — | — | Will resolve on AdSense recrawl |
+
+#### 12.5.3 Remaining Owner Actions
+
+1. **Configure IndexNow in Bing WMT** — key file is live on production (HTTP 200 verified) but not submitted to Bing WMT
+2. **AdSense review submission** — NOT submitted, owner approval required
+3. **Enable event forwarding** (optional) — set `window.FORWARD_EVENTS = true` and implement `/api/conversion-events`
+4. **Investigate GSC redirect/404 URLs** — specific URLs not extractable from GSC React app (DATA UNAVAILABLE)
+5. **SERP review for zero-click queries** — manual inspection needed to determine position vs CTR issue
+
+#### 12.5.4 DATA UNAVAILABLE Items
+
+- GSC indexing counts by reason: CDP navigation to GSC Indexing page returns 404
+- GSC page-level performance data: PAGES tab not reliably accessible via CDP DOM automation
+- Bing WMT IndexNow key recognition: Cannot verify without Bing API access
+- SERP position for zero-click queries: Not available from GSC via CDP
+- AdSense fresh inspection: Only Sites page accessible; site-specific detail page not reachable via CDP
+---
+
+## Mission 11 — Final Pending Work Closure, Regression Testing & Organic Growth Execution (Dec 2026)
+
+### Mission 11.1 Mission 8Q ML-to-OZ Regression Tests
+
+All eight dedicated scenarios exist in `tests/conversion-tracking.test.mjs`. The tests previously used a hand-written replica of the tracking block; they now extract the real block from `tools/ml-to-oz/index.html` (between the "Conversion tracking" comment and the end of its IIFE) and execute it in a sandbox with stubbed page elements. The page's `compute()` is replaced by a deterministic test double that renders an output from the input value; the tracking block under test is the actual production code.
+
+| # | Scenario | Result |
+|---|----------|--------|
+| 1 | Genuine conversion emits exactly one `tool_complete` | PASS |
+| 2 | Rapid repeated inputs trigger only the final debounced conversion | PASS |
+| 3 | Unchanged or stale output does not emit duplicate completion | PASS |
+| 4 | Swap cancels the pending timer and does not generate false completion | PASS |
+| 5 | Reset cancels the pending timer and does not generate false completion | PASS |
+| 6 | Empty or invalid input does not emit completion | PASS |
+| 7 | Debounce timing behaves correctly | PASS |
+| 8 | No duplicate events and no PII/input values are collected | PASS |
+
+Full conversion-tracking suite: 37/37 PASS. Browser/DOM integration limitation: DOM elements and timers are stubbed; the real page `compute()` logic is not exercised.
+
+### Mission 11.2 ads.txt Discrepancy Resolution
+
+- Production `https://easyworktools.online/ads.txt`: HTTP 200, Content-Type `text/plain; charset=utf-8`.
+- LF-normalized SHA-256: `4435B02125B2B2C5DAA6904B70ED69640A2C20750E180FCB9EBB9317266A0EEA` — MATCH with the protected expected value.
+- Publisher record present: `google.com, pub-3298442828407277, DIRECT, f08c47fec0942fa0`.
+- The AdSense dashboard "Ads.txt: Not found" status is stale (dashboard last crawled 23 Nov 2026); the file is live and correct.
+- ads.txt was not modified (hash UNCHANGED).
+
+### Mission 11.3 IndexNow Key File Verification
+
+- `https://easyworktools.online/0dd854b5d460b359c8e852a99a44e0bc.txt`: HTTP 200.
+- Body: `0dd854b5d460b359c8e852a99a44e0bc` plus a trailing line terminator; matches the local key file content (local file uses CRLF, production serves LF).
+- Key not configured in Bing Webmaster Tools (owner action remains).
+
+### Mission 11.4 GSC Legacy 404/Redirect Investigation (summary)
+
+- 61 "page with redirect" — all intentional (legacy scheme/host/index.html variants and old nested paths); no local redirect defect.
+- 203 "not found (404)" — 201 are permanently dead nested-category/tool URL shapes, now converted to 410 Gone by the middleware `isDeadCrawlPath()` check (live on production); 2 typo URLs (`/tools/vg-optimizer/`, `/tools/nline-text-case-converter/`) intentionally left as 404.
+- 2 alternative-canonical URLs; 323 discovered – not indexed; 4 crawled – not indexed.
+- Per-URL lists: DATA UNAVAILABLE (could not be extracted).
+
+### Mission 11.5 Privacy Conversion Tracking Assessment
+
+- `window.FORWARD_EVENTS` defaults to false.
+- No PII or actual user input is collected; params are sanitized (strings truncated to 500 chars; numbers/booleans preserved).
+- No cookies; events stored in sessionStorage only.
+- DNT respected.
+- Event buffer limit MAX_EVENTS=100 enforced.
+- No third-party scripts; the only fetch is the optional same-origin `/api/conversion-events` forward, disabled unless FORWARD_EVENTS is explicitly enabled.
+- No false tool_complete: trackComplete fires only when the rendered output actually changes; ai-write-runner records tool_complete only on success.
+
+Recommendation: sessionStorage-only tracking provides useful diagnostic value, but not reliable long-term measurement. Reliable long-term measurement requires the owner to enable the same-origin forward (set `window.FORWARD_EVENTS = true` and implement `/api/conversion-events`) or use a privacy-compliant analytics provider — both require separate owner authorization.
+
+### Mission 11.6 Organic Growth Opportunity Register (top opportunities)
+
+| # | Page URL | Query | Impressions | Clicks | CTR | Avg position | Evidence & search intent | Identified issue | Proposed change |
+|---|----------|-------|-------------|--------|-----|--------------|--------------------------|-----------------|----------------|
+| 1 | /tools/ai-write/explain-it/ | explain it | 515 | 2 | 0.39% | DATA UNAVAILABLE | GSC query data (17 Sep–8 Dec 2026) | Meta description rewritten (PR #26) | Deployed — PR #26; measure CTR after next GSC update |
+| 2 | /tools/ai-write/explain-it/ | explain it. | 188 | 2 | 1.06% | DATA UNAVAILABLE | GSC query data | Same fix applies | Deployed — PR #26 |
+| 3 | /tools/mph-to-kph/ | mph to kph | 54 | 0 | 0% | DATA UNAVAILABLE | GSC query data | Zero clicks despite impressions | Position unknown — SERP review needed |
+| 4 | /tools/hp-to-kw/ | hp to kw | 47 | 0 | 0% | DATA UNAVAILABLE | GSC query data | Zero clicks despite impressions | Position unknown — SERP review needed |
+| 5 | /tools/webp-to-pdf/ | webp to pdf | 31 | 0 | 0% | DATA UNAVAILABLE | GSC query data | Zero clicks despite impressions | Position unknown — SERP review needed |
+| 6 | — | horsepower to kw | 44 | 0 | 0% | DATA UNAVAILABLE | GSC query data | Zero clicks despite impressions | Position unknown — SERP review needed |
+
+Positions and query-to-page attribution: DATA UNAVAILABLE (no fresh GSC page-level data accessible in this pass).
