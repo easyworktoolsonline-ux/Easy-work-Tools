@@ -237,7 +237,7 @@ Owner action: To enable event forwarding to a backend endpoint, set `window.FORW
 | Tests | `npm.cmd run test:audit`: 17/17 PASS; `npm.cmd run audit`: 392 pages, 0 errors; `node --test tests/`: 105/105 PASS; `node scripts/validate-quality.mjs`: PASSED 0 errors |
 | `git diff --check` | PASS (no whitespace issues) |
 | ads.txt hash | `4435B02125B2B2C5DAA6904B70ED69640A2C20750E180FCB9EBB9317266A0EEA` — UNCHANGED |
-| Production deploy | Cloudflare Pages production deployment succeeded (served from main) |
+| Production deploy | Cloudflare Pages production deployment succeeded (served from `main`) |
 | AdSense review | NOT SUBMITTED |
 
 No code change, deploy, DNS, Cloudflare, or AdSense control has been used in this pass.
