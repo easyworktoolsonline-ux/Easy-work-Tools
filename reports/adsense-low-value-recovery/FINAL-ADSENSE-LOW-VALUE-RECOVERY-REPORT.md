@@ -914,7 +914,7 @@ Owner action: To enable event forwarding to a backend endpoint, set `window.FORW
 | Item | Detail |
 |------|--------|
 | Branch | `fix/mission-8p-search-growth` |
-| Commits | `1707a39`, `3929243`, `dc5e54d`, `77bb530`, `1a7f537` |
+| Commits | `1707a39`, `3929243`, `dc5e54d`, `77bb530`, `1a7f537`, `88b6a8a`, `870dbb6`, `9026faf` |
 | Files | `0dd854b5d460b359c8e852a99a44e0bc.txt` (new), `tools/ai-write/explain-it/index.html`, `tools/webp-to-pdf/index.html`, `tools/ml-to-oz/index.html`, `scripts/content-quality-results.json`, `assets/conversion-tracking.js` (new), `assets/ai-write-runner.js`, `assets/feedback-form.js`, `functions/_middleware.js`, `tests/conversion-tracking.test.mjs` (new), `indexnow_verify.mjs` (new) |
 | Tests | test:audit 17/17 PASS; audit 392 pages 0 errors; node --test 105/105 PASS; validate-quality PASSED 0 errors |
 | git diff --check | PASS |
@@ -925,10 +925,9 @@ Owner action: To enable event forwarding to a backend endpoint, set `window.FORW
 ### 15.11 Remaining owner actions
 
 1. **Enable IndexNow in Bing WMT** — key file is in place at `0dd854b5d460b359c8e852a99a44e0bc.txt`
-2. **Review and merge feature branch** `fix/mission-8p-search-growth` into `main` (not yet merged)
-3. **AdSense review submission** — NOT submitted, owner approval required
-4. **Analytics implementation** — privacy-conscious conversion tracking implemented (commit `dc5e54d`); owner action needed only to enable event forwarding (`window.FORWARD_EVENTS = true`) and implement `/api/conversion-events`, or to authorize GA4/third-party analytics
-5. **Investigate GSC redirect/404 URLs** — 61 redirect + 203 404 errors reference URLs not in current sitemap; specific URLs not extractable from GSC React app
+2. **AdSense review submission** — NOT submitted, owner approval required
+3. **Analytics implementation** — privacy-conscious conversion tracking implemented (commit `dc5e54d`); owner action needed only to enable event forwarding (`window.FORWARD_EVENTS = true`) and implement `/api/conversion-events`, or to authorize GA4/third-party analytics
+4. **Investigate GSC redirect/404 URLs** — 61 redirect + 203 404 errors reference URLs not in current sitemap; specific URLs not extractable from GSC React app
 
 No code change, merge, push, deploy, AdSense submission, DNS change, Cloudflare change, or security configuration change has been made or is recommended at this time.
 
@@ -978,7 +977,9 @@ Last authenticated inspection (27 Nov 2026): **Needs attention — "Your site is
 | Item | Detail |
 |------|--------|
 | Branch | `fix/mission-9-growth` |
-| Commit | `3181c2b` |
+| Commits | `3181c2b`, `d57e6cc` |
+| Merge commit | `abb40a8` (PR #26 merged into `main`) |
+| Remote origin/main | `abb40a8` |
 | Files changed | `tools/ai-write/explain-it/index.html` (3 lines: meta description ×3) |
 | Tests | lint PASS; test:security 33/33 PASS; test:audit 17/17 PASS; git diff --check PASS |
 | ads.txt hash | `4435B02125B2B2C5DAA6904B70ED69640A2C20750E180FCB9EBB9317266A0EEA` — UNCHANGED |

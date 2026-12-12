@@ -232,7 +232,7 @@ Owner action: To enable event forwarding to a backend endpoint, set `window.FORW
 | Item | Detail |
 |------|--------|
 | Branch | `fix/mission-8p-search-growth` |
-| Commits | `1707a39`, `3929243`, `dc5e54d`, `77bb530`, `1a7f537` |
+| Commits | `1707a39`, `3929243`, `dc5e54d`, `77bb530`, `1a7f537`, `88b6a8a`, `870dbb6`, `9026faf` |
 | Files changed | `0dd854b5d460b359c8e852a99a44e0bc.txt` (new), `tools/ai-write/explain-it/index.html`, `tools/webp-to-pdf/index.html`, `tools/ml-to-oz/index.html`, `scripts/content-quality-results.json`, `assets/conversion-tracking.js` (new), `assets/ai-write-runner.js`, `assets/feedback-form.js`, `functions/_middleware.js`, `tests/conversion-tracking.test.mjs` (new), `indexnow_verify.mjs` (new) |
 | Tests | `npm.cmd run test:audit`: 17/17 PASS; `npm.cmd run audit`: 392 pages, 0 errors; `node --test tests/`: 105/105 PASS; `node scripts/validate-quality.mjs`: PASSED 0 errors |
 | `git diff --check` | PASS (no whitespace issues) |
@@ -256,7 +256,6 @@ No code change, deploy, DNS, Cloudflare, or AdSense control has been used in thi
 
 | Priority | Action | Evidence | Status |
 |----------|--------|----------|--------|
-| P1 | Review and merge PR #26 (`fix/mission-9-growth` → `main`) | Explain It: 515 impressions, 2 clicks, 0.39% CTR; meta description rewritten | Pending — branch pushed at `3181c2b` |
 | P2 | Configure IndexNow in Bing WMT | Key file live on production (HTTP 200 verified) but not submitted to Bing WMT | Pending — owner action |
 | P3 | AdSense review submission | Last inspection: "Needs attention — Low-value content" (27 Nov 2026) | Pending — owner approval required |
 | P3 | Enable event forwarding (optional) | `window.FORWARD_EVENTS` defaults to false; `/api/conversion-events` not implemented | Pending — owner action |
@@ -267,7 +266,9 @@ No code change, deploy, DNS, Cloudflare, or AdSense control has been used in thi
 | Item | Detail |
 |------|--------|
 | Branch | `fix/mission-9-growth` |
-| Commit | `3181c2b` |
+| Commits | `3181c2b`, `d57e6cc` |
+| Merge commit | `abb40a8` (PR #26 merged into `main`) |
+| Remote origin/main | `abb40a8` |
 | Files changed | `tools/ai-write/explain-it/index.html` (3 lines: meta description ×3) |
 | Tests | lint PASS; test:security 33/33 PASS; test:audit 17/17 PASS; git diff --check PASS |
 | ads.txt hash | `4435B02125B2B2C5DAA6904B70ED69640A2C20750E180FCB9EBB9317266A0EEA` — UNCHANGED |
