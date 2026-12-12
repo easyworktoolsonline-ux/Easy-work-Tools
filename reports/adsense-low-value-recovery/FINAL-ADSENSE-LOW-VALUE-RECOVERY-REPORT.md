@@ -919,7 +919,7 @@ Owner action: To enable event forwarding to a backend endpoint, set `window.FORW
 | Tests | test:audit 17/17 PASS; audit 392 pages 0 errors; node --test 105/105 PASS; validate-quality PASSED 0 errors |
 | git diff --check | PASS |
 | ads.txt hash | `4435B02125B2B2C5DAA6904B70ED69640A2C20750E180FCB9EBB9317266A0EEA` — UNCHANGED |
-| Production deploy | NONE |
+| Production deploy | Cloudflare Pages production deployment succeeded (served from main) |
 | AdSense review | NOT SUBMITTED |
 
 ### 15.11 Remaining owner actions
