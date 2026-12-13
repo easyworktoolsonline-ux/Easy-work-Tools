@@ -433,7 +433,7 @@ BLOCKED
 
 OWNER ACTION REQUIRED
 - AdSense review submission (status remains "Needs attention / Low-value content").
-- IndexNow key submission to Bing Webmaster Tools.
+- IndexNow key submission to Bing Webmaster Tools: in Bing Webmaster Tools for `easyworktools.online`, open the IndexNow information page (https://www.bing.com/webmasters/indexnow?siteUrl=https://easyworktools.online/), paste the key `0dd854b5d460b359c8e852a99a44e0bc` (key file: `0dd854b5d460b359c8e852a99a44e0bc.txt`), and submit. No configuration has been done.
 - Enable conversion event forwarding (window.FORWARD_EVENTS = true plus /api/conversion-events implementation).
 - Full interactive runtime pass for 242 tools.
 - Live HTTPS rendered QA; real-device mobile QA.
