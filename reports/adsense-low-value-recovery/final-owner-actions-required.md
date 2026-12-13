@@ -461,6 +461,8 @@ Existing tools improved
 
 New tools built and QA-passed: none.
 New tools not published: none.
+- 242-tool verification register: `reports/adsense-low-value-recovery/tool-verification-register-242.csv` (242 rows: 226 PASS; 7 FIXED+retested; 8 FALSE POSITIVE; 1 INVALID EXPECTATION).
+- Outstanding content gaps (exact URL lists): `reports/adsense-low-value-recovery/content-gaps-limitations-missing-urls.csv` (151), `content-gaps-privacy-missing-guides.csv` (50), `content-gaps-faq-missing-pages.csv` (21).
 
 Keyword research evidence (deduplicated, from GSC exports + MD tables)
 - Measured tier: explain it, mph to kph, article rewrite, cm to feet, webp to pdf, social share/link preview, nda generator, newton to pounds force, pixels to inches, tiktok thumbnail downloader (blog-served only), blog post generator, pdf to tiff, business plan generator, fraction to mm, easy work tool, landing page copy generator, how to create favicon (guide), pdf to editable word (variant of pdf-to-word), business slogan generator, content improver.
