@@ -403,3 +403,68 @@ Recommendation: sessionStorage-only tracking provides useful diagnostic value, b
 | 6 | — | horsepower to kw | 44 | 0 | 0% | DATA UNAVAILABLE | GSC query data | Zero clicks despite impressions | Position unknown — SERP review needed |
 
 Positions and query-to-page attribution: DATA UNAVAILABLE (no fresh GSC page-level data accessible in this pass).
+
+## 14. Final Closure Report — Consolidated Mission Closure (13 Dec 2026)
+
+Status: PARTIAL — repository-side closure is complete; the 30-day organic growth mission is not yet executed; owner-side actions remain.
+
+VERIFIED
+- Repository root: F:\My Website\EasyWorkTools.online\Website; remote origin https://github.com/easyworktoolsonline-ux/Easy-work-Tools.git; production branch main @ a9964bb.
+- Branch fix/report-production-deploy-format @ 2ee6d7c; pushed to origin; in sync with origin; working tree clean.
+- PR #28 OPEN (not merged), base main, head fix/report-production-deploy-format; diff scope: AGENTS.md, the three canonical AdSense/GSC reports, tests/ads-txt-protection.test.mjs.
+
+FIXED
+- gsc report: PR #12 release status corrected (merged; merge commit 8c9d661b82e7ab18aaf7489e5786f1cd40050309); duplicate "21.9 Production Verification (Mission 9C)" consolidated into "21.7 Production Verification (Mission 9C)" (tests + production verification tables merged, unique test evidence preserved).
+- Mission 11 headings renumbered per report convention (FINAL: 18.x; final-owner: 13.x; gsc: 22.x); gsc Mission 10 subsection renumbered 21.9 (21.9.1–21.9.4).
+- Permanent safeguard added: tests/ads-txt-protection.test.mjs (ads.txt SHA-256 must equal 4435B02125B2B2C5DAA6904B70ED69640A2C20750E180FCB9EBB9317266A0EEA; protected paths absent from the branch diff vs origin/main). AGENTS.md §8 now records this enforcement.
+
+PASS
+- Full suite: 115/115 PASS (113 pre-existing + 2 new).
+- test:security: 33/33 PASS; test:audit: 17/17 PASS; lint (node --check) clean; git diff --check clean.
+
+PARTIAL
+- Runtime coverage of 238/242 tools not interactively tested (U03).
+- 151 pages lack verified Limitations; 50 guides lack verified Privacy notes; 21 pages lack FAQs (residual signal gaps).
+
+BLOCKED
+- PAA/Trends/Keyword Planner exports (U02).
+- Per-URL lists for 61 redirects and 203 "not found (404)" entries (DATA UNAVAILABLE).
+- Google/Bing indexing outcomes, Bing performance (U08/U09).
+
+OWNER ACTION REQUIRED
+- AdSense review submission (status remains "Needs attention / Low-value content").
+- IndexNow key submission to Bing Webmaster Tools.
+- Enable conversion event forwarding (window.FORWARD_EVENTS = true plus /api/conversion-events implementation).
+- Full interactive runtime pass for 242 tools.
+- Live HTTPS rendered QA; real-device mobile QA.
+- Fresh GSC pull for per-URL redirect/404 classification.
+- Provide M04–M06 (PAA/Trends/Keyword Planner) exports if required.
+
+DATA UNAVAILABLE
+- AdSense account status; positions/attribution for growth queries; cause/position for zero-click queries; live browser QA data.
+
+NOT VERIFIED
+- No claim that all pages are indexed; no claim that AdSense will approve; no claim of 1,000 tools.
+
+Indexing classification (latest refresh 10 Dec 2026)
+- Indexed: 151; not indexed: 512 (241 discovered-not-indexed; 5 crawled-not-indexed); redirect: 61 (legacy www/index.html variants); not found (404): 203 (201 dead crawl paths now 410 Gone via isDeadCrawlPath(); 2 intentional typos remain 404); alternative canonical: 2; all 392 sitemap URLs return HTTP 200 (verified by crawl).
+
+AdSense content-quality findings
+- 392-page audit: 55 HIGH VALUE, 337 ACCEPTABLE, 0 NEEDS IMPROVEMENT, 0 LOW VALUE, 0 DUPLICATIVE.
+
+Protected files
+- ads.txt SHA-256: 4435B02125B2B2C5DAA6904B70ED69640A2C20750E180FCB9EBB9317266A0EEA — MATCH (unchanged).
+- IndexNow key file: 0dd854b5d460b359c8e852a99a44e0bc — HTTP 200, body matches.
+
+Existing tools improved
+- explain it meta description rewrite (PR #26); conversion-tracking tests rewritten (Mission 8Q); Mission 8P/Mission 9 report reconciliation.
+
+New tools built and QA-passed: none.
+New tools not published: none.
+
+Keyword research evidence (deduplicated, from GSC exports + MD tables)
+- Measured tier: explain it, mph to kph, article rewrite, cm to feet, webp to pdf, social share/link preview, nda generator, newton to pounds force, pixels to inches, tiktok thumbnail downloader (blog-served only), blog post generator, pdf to tiff, business plan generator, fraction to mm, easy work tool, landing page copy generator, how to create favicon (guide), pdf to editable word (variant of pdf-to-word), business slogan generator, content improver.
+- Additional: hp to kw (slug /tools/hp-to-kw/); autocomplete-only candidates: pdf-to-excel, jpg-to-png, jpg-to-word, jpg-to-webp, jpg-to-excel.
+
+Organic growth baseline (17 Sep–8 Dec 2026): 70 clicks, 7.74k impressions, CTR 0.9%, avg position 47.5.
+One-month target progress: 0 of 1,000+ new tools (target not started).
