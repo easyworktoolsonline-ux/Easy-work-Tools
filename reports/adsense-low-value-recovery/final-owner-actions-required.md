@@ -462,6 +462,7 @@ Existing tools improved
 New tools built and QA-passed: none.
 New tools not published: none.
 - 242-tool verification register: `reports/adsense-low-value-recovery/tool-verification-register-242.csv` (242 rows: 226 PASS; 7 FIXED+retested; 8 FALSE POSITIVE; 1 INVALID EXPECTATION).
+- Content remediation register: `reports/adsense-low-value-recovery/content-remediation-register.csv` (193 unique URLs; 151 Limitations, 50 Privacy, 21 FAQ gaps deduplicated).
 - Outstanding content gaps (exact URL lists): `reports/adsense-low-value-recovery/content-gaps-limitations-missing-urls.csv` (151), `content-gaps-privacy-missing-guides.csv` (50), `content-gaps-faq-missing-pages.csv` (21).
 
 Keyword research evidence (deduplicated, from GSC exports + MD tables)
