@@ -339,9 +339,9 @@ No code change, deploy, DNS, Cloudflare, or AdSense control has been used in thi
 - AdSense fresh inspection: Only Sites page accessible; site-specific detail page not reachable via CDP
 ---
 
-## Mission 11 — Final Pending Work Closure, Regression Testing & Organic Growth Execution (Dec 2026)
+## 13. Mission 11 — Final Pending Work Closure, Regression Testing & Organic Growth Execution (Dec 2026)
 
-### Mission 11.1 Mission 8Q ML-to-OZ Regression Tests
+### 13.1 Mission 8Q ML-to-OZ Regression Tests
 
 All eight dedicated scenarios exist in `tests/conversion-tracking.test.mjs`. The tests previously used a hand-written replica of the tracking block; they now extract the real block from `tools/ml-to-oz/index.html` (between the "Conversion tracking" comment and the end of its IIFE) and execute it in a sandbox with stubbed page elements. The page's `compute()` is replaced by a deterministic test double that renders an output from the input value; the tracking block under test is the actual production code.
 
@@ -358,7 +358,7 @@ All eight dedicated scenarios exist in `tests/conversion-tracking.test.mjs`. The
 
 Full conversion-tracking suite: 37/37 PASS. Browser/DOM integration limitation: DOM elements and timers are stubbed; the real page `compute()` logic is not exercised.
 
-### Mission 11.2 ads.txt Discrepancy Resolution
+### 13.2 ads.txt Discrepancy Resolution
 
 - Production `https://easyworktools.online/ads.txt`: HTTP 200, Content-Type `text/plain; charset=utf-8`.
 - LF-normalized SHA-256: `4435B02125B2B2C5DAA6904B70ED69640A2C20750E180FCB9EBB9317266A0EEA` — MATCH with the protected expected value.
@@ -366,20 +366,20 @@ Full conversion-tracking suite: 37/37 PASS. Browser/DOM integration limitation: 
 - The AdSense dashboard "Ads.txt: Not found" status is stale (dashboard last crawled 23 Nov 2026); the file is live and correct.
 - ads.txt was not modified (hash UNCHANGED).
 
-### Mission 11.3 IndexNow Key File Verification
+### 13.3 IndexNow Key File Verification
 
 - `https://easyworktools.online/0dd854b5d460b359c8e852a99a44e0bc.txt`: HTTP 200.
 - Body: `0dd854b5d460b359c8e852a99a44e0bc` plus a trailing line terminator; matches the local key file content (local file uses CRLF, production serves LF).
 - Key not configured in Bing Webmaster Tools (owner action remains).
 
-### Mission 11.4 GSC Legacy 404/Redirect Investigation (summary)
+### 13.4 GSC Legacy 404/Redirect Investigation (summary)
 
 - 61 "page with redirect" — all intentional (legacy scheme/host/index.html variants and old nested paths); no local redirect defect.
 - 203 "not found (404)" — 201 are permanently dead nested-category/tool URL shapes, now converted to 410 Gone by the middleware `isDeadCrawlPath()` check (live on production); 2 typo URLs (`/tools/vg-optimizer/`, `/tools/nline-text-case-converter/`) intentionally left as 404.
 - 2 alternative-canonical URLs; 323 discovered – not indexed; 4 crawled – not indexed.
 - Per-URL lists: DATA UNAVAILABLE (could not be extracted).
 
-### Mission 11.5 Privacy Conversion Tracking Assessment
+### 13.5 Privacy Conversion Tracking Assessment
 
 - `window.FORWARD_EVENTS` defaults to false.
 - No PII or actual user input is collected; params are sanitized (strings truncated to 500 chars; numbers/booleans preserved).
@@ -391,7 +391,7 @@ Full conversion-tracking suite: 37/37 PASS. Browser/DOM integration limitation: 
 
 Recommendation: sessionStorage-only tracking provides useful diagnostic value, but not reliable long-term measurement. Reliable long-term measurement requires the owner to enable the same-origin forward (set `window.FORWARD_EVENTS = true` and implement `/api/conversion-events`) or use a privacy-compliant analytics provider — both require separate owner authorization.
 
-### Mission 11.6 Organic Growth Opportunity Register (top opportunities)
+### 13.6 Organic Growth Opportunity Register (top opportunities)
 
 | # | Page URL | Query | Impressions | Clicks | CTR | Avg position | Evidence & search intent | Identified issue | Proposed change |
 |---|----------|-------|-------------|--------|-----|--------------|--------------------------|-----------------|----------------|

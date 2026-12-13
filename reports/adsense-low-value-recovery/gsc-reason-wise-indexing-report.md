@@ -5,7 +5,7 @@
 - Latest audit: 2026-12-03, second revision (supersedes the 2026-11-27 pass, preserved in section 10, and the first 3 Dec 2026 revision)
 - Method: authenticated, read-only Google Search Console UI review plus a live crawl of every sitemap URL, a per-URL internal link audit, source inspection, and a before/after link-graph comparison of all 392 sitemap pages
 - Overall status: **PARTIAL** — every repository-side cause found so far is fixed in code and pushed; final indexing decisions remain with Google
-- Release status: **pushed to PR #12, open and unmerged** — not merged, not deployed (section 9)
+- Release status: **pushed to PR #12 and merged** (merge commit `8c9d661b82e7ab18aaf7489e5786f1cd40050309`) — production live (section 9)
 
 This file consolidates the 27 Nov 2026 reason-wise pass and the 29 Nov 2026 GSC status snapshot into one canonical report for GSC indexing. It does not duplicate them; their historical figures are retained in section 10.
 
@@ -257,7 +257,7 @@ Also not verified, and not claimed: that the added links cause Google to crawl o
 | 4 | `/blog/` links all 129 guides but is itself not indexed | A/C | The single largest link source may pass no authority | Owner: decide whether to invest in `/blog/` content or to link guides from indexed pages directly |
 | 5 | 2 typo 404s remain | D | Negligible | None |
 | 6 | 8 legacy `.html` URLs still indexed | D | Self-resolving as Google consolidates | None |
-| 7 | 410 middleware for dead crawl paths | — | Live on production — dead-crawl-path URLs return 410 Gone (verified 10 Dec 2026) | None for code; PR #12 merge status unverifiable (GitHub API blocked) |
+| 7 | 410 middleware for dead crawl paths | — | Live on production — dead-crawl-path URLs return 410 Gone (verified 10 Dec 2026) | None for code; PR #12 merge confirmed (merge commit `8c9d661b82e7ab18aaf7489e5786f1cd40050309`, merged 2026-12-03) |
 
 ---
 
@@ -274,7 +274,7 @@ Also not verified, and not claimed: that the added links cause Google to crawl o
 
 - Branch: `feature/gsc-index-coverage-410-and-schema`
 - Pull request: **#12** — https://github.com/easyworktoolsonline-ux/Easy-work-Tools/pull/12
-- State verified 2026-12-03: **open, draft: no, merged: no, mergeable: clean** (per Nov 27 report; GitHub API 403 prevents re-verification)
+- State verified 2026-12-13: **merged** (merge commit `8c9d661b82e7ab18aaf7489e5786f1cd40050309`; merged 2026-12-03)
 - Base: `main` @ `1d586bf`; merge-base `97598ea`
 - PR size after this revision: 96 files, +1776/−186 (was 7 files, +1350/−23)
 - Commits on the branch:
@@ -283,15 +283,8 @@ Also not verified, and not claimed: that the added links cause Google to crawl o
   - `13179cd` — `docs(reports): record GSC indexing audit, dead-path 410 fix and evidence`
   - `cf04550` — `feat(seo): link indexed pages to orphaned guides and differentiate near-duplicate converters` (87 pages, +226/−163)
   - a documentation commit carrying this revision and the two new evidence files
-- **Live production evidence (10 Dec 2026)**: The 410 middleware IS active on production — sample dead-crawl-path URLs (`/tools/age-calculator/categories/developer/`, `/docprops/app.xml`, `/word/document.xml`) return 410 Gone with `X-Robots-Tag: noindex`. This contradicts the Nov 27 report's statement that PR #12 was "not deployed." Either PR #12 was merged/deployed after 3 Dec 2026, or equivalent changes were deployed separately. GitHub API access (403) prevents confirming the PR merge state.
-- Not merged/deployed by this pass. No DNS, Cloudflare, AdSense or Indexing API action was taken.
-
-To re-verify the PR state without trusting this report:
-
-```
-curl -s -H "Authorization: Bearer <token>" \
-  https://api.github.com/repos/easyworktoolsonline-ux/Easy-work-Tools/pulls/12
-```
+- **Live production evidence (10 Dec 2026)**: The 410 middleware IS active on production — sample dead-crawl-path URLs (`/tools/age-calculator/categories/developer/`, `/docprops/app.xml`, `/word/document.xml`) return 410 Gone with `X-Robots-Tag: noindex`. Confirmed via direct fetch.
+- No DNS, Cloudflare, AdSense or Indexing API action was taken in this pass.
 
 ---
 
@@ -327,7 +320,7 @@ Verdict for owner merge authorisation: **READY**, subject to owner authorisation
 
 ### 11.1 PR state (re-verified)
 
-- PR #12 open, draft: no, merged: no, mergeable: **clean**.
+- PR #12 merged (merge commit `8c9d661b82e7ab18aaf7489e5786f1cd40050309`), draft: no.
 - Head `539f429ba0f1e6ea1ac932b599e2b214885fd710`; base `main` @ `1d586bf`; merge-base `97598ea`.
 - Diff: **96 files, +1776/−186**.
 - Checks on head: Cloudflare Pages **success**, security **success**.
@@ -374,7 +367,7 @@ Live HTTP status codes verified on production 10 Dec 2026: nested-category URLs 
 
 Conditions satisfied at that time: PR state clean, checks green, protected files intact, SEO/indexing work independently reviewed, 410 safety unit-verified, no merge/deploy performed.
 
-**Live production update (10 Dec 2026):** The 410 middleware IS active on production. Sample dead-crawl-path URLs return 410 Gone with `X-Robots-Tag: noindex` — confirmed via direct fetch. GitHub API (403) prevents confirming whether PR #12 was merged/deployed after 3 Dec 2026 or whether equivalent changes were deployed separately.
+**Live production update (10 Dec 2026):** The 410 middleware IS active on production. Sample dead-crawl-path URLs return 410 Gone with `X-Robots-Tag: noindex` — confirmed via direct fetch. PR #12 merge state confirmed via the GitHub API (merge commit `8c9d661b82e7ab18aaf7489e5786f1cd40050309`, merged 2026-12-03).
 
 ---
 
@@ -654,7 +647,9 @@ New description: "Free ELI5 tool — paste complicated text, get plain English e
 
 Applied to: `<meta name="description">`, `<meta property="og:description">`, `<meta name="twitter:description">`
 
-### 21.7 Tests Performed
+### 21.7 Production Verification (Mission 9C)
+
+Tests performed:
 
 | Test | Result |
 |------|--------|
@@ -665,15 +660,7 @@ Applied to: `<meta name="description">`, `<meta property="og:description">`, `<m
 | git diff --check | PASS |
 | ads.txt SHA-256 | MATCH `4435B0...0EEA` |
 
-### 21.8 PR Details
-
-- Branch: `fix/mission-9-growth`
-- Commit: `3181c2b`
-- PR #26: MERGED — merge commit `abb40a8`; "2 checks passed" on GitHub
-- Base: `main` (82c5fe4)
-- No DNS, Cloudflare, ads.txt, or AdSense changes made
-
-### 21.9 Production Verification (Mission 9C)
+Production verification:
 
 | Verification | Status | Evidence |
 |--------------|--------|----------|
@@ -688,9 +675,17 @@ Applied to: `<meta name="description">`, `<meta property="og:description">`, `<m
 | Homepage | PASS | HTTP 200 |
 | Production ads.txt hash | PASS | `4435B0...0EEA` — MATCH |
 
-### 21.10 Mission 10 — Organic Search Growth & AdSense Recovery (Dec 2026)
+### 21.8 PR Details
 
-#### 21.10.1 Fresh Baselines (11 Dec 2026)
+- Branch: `fix/mission-9-growth`
+- Commit: `3181c2b`
+- PR #26: MERGED — merge commit `abb40a8`; "2 checks passed" on GitHub
+- Base: `main` (82c5fe4)
+- No DNS, Cloudflare, ads.txt, or AdSense changes made
+
+### 21.9 Mission 10 — Organic Search Growth & AdSense Recovery (Dec 2026)
+
+#### 21.9.1 Fresh Baselines (11 Dec 2026)
 
 **GSC Performance** (authenticated CDP session):
 
@@ -707,7 +702,7 @@ Applied to: `<meta name="description">`, `<meta property="og:description">`, `<m
 
 **AdSense:** easyworktools.online — Needs attention, Low-value content, Ads.txt Not found (stale, last crawled 23 Nov 2026)
 
-#### 21.10.2 Growth Opportunities (Prioritised)
+#### 21.9.2 Growth Opportunities (Prioritised)
 
 | Priority | Query | Page | Impressions | Clicks | CTR | Status |
 |----------|-------|------|-------------|--------|-----|--------|
@@ -720,7 +715,7 @@ Applied to: `<meta name="description">`, `<meta property="og:description">`, `<m
 | P3 | Inbound links | — | — | — | — | Owner action — link building outreach |
 | P3 | Ads.txt AdSense status | — | — | — | — | Will resolve on AdSense recrawl |
 
-#### 21.10.3 Remaining Owner Actions
+#### 21.9.3 Remaining Owner Actions
 
 1. **Configure IndexNow in Bing WMT** — key file is live on production (HTTP 200 verified) but not submitted to Bing WMT
 2. **AdSense review submission** — NOT submitted, owner approval required
@@ -728,7 +723,7 @@ Applied to: `<meta name="description">`, `<meta property="og:description">`, `<m
 4. **Investigate GSC redirect/404 URLs** — specific URLs not extractable from GSC React app (DATA UNAVAILABLE)
 5. **SERP review for zero-click queries** — manual inspection needed to determine position vs CTR issue
 
-#### 21.10.4 DATA UNAVAILABLE Items
+#### 21.9.4 DATA UNAVAILABLE Items
 
 - GSC indexing counts by reason: CDP navigation to GSC Indexing page returns 404
 - GSC page-level performance data: PAGES tab not reliably accessible via CDP DOM automation
@@ -737,9 +732,9 @@ Applied to: `<meta name="description">`, `<meta property="og:description">`, `<m
 - AdSense fresh inspection: Only Sites page accessible; site-specific detail page not reachable via CDP
 ---
 
-## Mission 11 — Final Pending Work Closure, Regression Testing & Organic Growth Execution (Dec 2026)
+## 22. Mission 11 — Final Pending Work Closure, Regression Testing & Organic Growth Execution (Dec 2026)
 
-### Mission 11.1 Mission 8Q ML-to-OZ Regression Tests
+### 22.1 Mission 8Q ML-to-OZ Regression Tests
 
 All eight dedicated scenarios exist in `tests/conversion-tracking.test.mjs`. The tests previously used a hand-written replica of the tracking block; they now extract the real block from `tools/ml-to-oz/index.html` (between the "Conversion tracking" comment and the end of its IIFE) and execute it in a sandbox with stubbed page elements. The page's `compute()` is replaced by a deterministic test double that renders an output from the input value; the tracking block under test is the actual production code.
 
@@ -756,7 +751,7 @@ All eight dedicated scenarios exist in `tests/conversion-tracking.test.mjs`. The
 
 Full conversion-tracking suite: 37/37 PASS. Browser/DOM integration limitation: DOM elements and timers are stubbed; the real page `compute()` logic is not exercised.
 
-### Mission 11.2 ads.txt Discrepancy Resolution
+### 22.2 ads.txt Discrepancy Resolution
 
 - Production `https://easyworktools.online/ads.txt`: HTTP 200, Content-Type `text/plain; charset=utf-8`.
 - LF-normalized SHA-256: `4435B02125B2B2C5DAA6904B70ED69640A2C20750E180FCB9EBB9317266A0EEA` — MATCH with the protected expected value.
@@ -764,20 +759,20 @@ Full conversion-tracking suite: 37/37 PASS. Browser/DOM integration limitation: 
 - The AdSense dashboard "Ads.txt: Not found" status is stale (dashboard last crawled 23 Nov 2026); the file is live and correct.
 - ads.txt was not modified (hash UNCHANGED).
 
-### Mission 11.3 IndexNow Key File Verification
+### 22.3 IndexNow Key File Verification
 
 - `https://easyworktools.online/0dd854b5d460b359c8e852a99a44e0bc.txt`: HTTP 200.
 - Body: `0dd854b5d460b359c8e852a99a44e0bc` plus a trailing line terminator; matches the local key file content (local file uses CRLF, production serves LF).
 - Key not configured in Bing Webmaster Tools (owner action remains).
 
-### Mission 11.4 GSC Legacy 404/Redirect Investigation (summary)
+### 22.4 GSC Legacy 404/Redirect Investigation (summary)
 
 - 61 "page with redirect" — all intentional (legacy scheme/host/index.html variants and old nested paths); no local redirect defect.
 - 203 "not found (404)" — 201 are permanently dead nested-category/tool URL shapes, now converted to 410 Gone by the middleware `isDeadCrawlPath()` check (live on production); 2 typo URLs (`/tools/vg-optimizer/`, `/tools/nline-text-case-converter/`) intentionally left as 404.
 - 2 alternative-canonical URLs; 323 discovered – not indexed; 4 crawled – not indexed.
 - Per-URL lists: DATA UNAVAILABLE (could not be extracted).
 
-### Mission 11.5 Privacy Conversion Tracking Assessment
+### 22.5 Privacy Conversion Tracking Assessment
 
 - `window.FORWARD_EVENTS` defaults to false.
 - No PII or actual user input is collected; params are sanitized (strings truncated to 500 chars; numbers/booleans preserved).
@@ -789,7 +784,7 @@ Full conversion-tracking suite: 37/37 PASS. Browser/DOM integration limitation: 
 
 Recommendation: sessionStorage-only tracking provides useful diagnostic value, but not reliable long-term measurement. Reliable long-term measurement requires the owner to enable the same-origin forward (set `window.FORWARD_EVENTS = true` and implement `/api/conversion-events`) or use a privacy-compliant analytics provider — both require separate owner authorization.
 
-### Mission 11.6 Organic Growth Opportunity Register (top opportunities)
+### 22.6 Organic Growth Opportunity Register (top opportunities)
 
 | # | Page URL | Query | Impressions | Clicks | CTR | Avg position | Evidence & search intent | Identified issue | Proposed change |
 |---|----------|-------|-------------|--------|-----|--------------|--------------------------|-----------------|----------------|
