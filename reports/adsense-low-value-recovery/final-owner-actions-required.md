@@ -629,3 +629,13 @@ Status summary: DONE, PARTIAL, BLOCKED, DATA UNAVAILABLE, OWNER ACTION REQUIRED.
 - OWNER ACTION REQUIRED: review/merge PR #29 then this branch's stacked PR; deploy via normal flow; submit AdSense review when ready; configure/submit IndexNow in Bing Webmaster Tools; GSC URL Inspection/recrawl for prioritized URLs; provide GSC API/service-account access if fresh data is wanted programmatically; decide GA4/event-forwarding activation.
 - PARTIAL follow-ups: Limitations headings on remaining 193 tool pages and Privacy headings on remaining guides (per-page judgement, no boilerplate); deep per-tool computational browser tests; repeated-sentence boilerplate advisories (49).
 - DATA UNAVAILABLE: fresh GSC/Bing performance, keyword volumes, CrUX field CWV/INP, tool-usage analytics, backlink metrics.
+
+## Section 19 — Phase G owner actions (2026-12-14)
+
+OWNER ACTION REQUIRED items created by Phase G (no other action was taken on your behalf):
+1. Merge order (production adoption): PR #30 is already merged into the PR #29 branch. Merge PR #29 to main when ready; production currently still serves main@a96cd05, so none of the Phase G fixes (a11y labels, report formatting, Limitations batch 2, functional/matrix evidence) are live until this merge. Do not merge PR #29 from a stale head — confirm head is a432077 or newer including the Phase G commits.
+2. AdSense re-review: after production adoption, submit the site for re-review in AdSense and monitor the dashboard — AdSense status is not visible from this workspace. Keep ads.txt untouched; its hash is protected by test.
+3. GA4 activation decision: measurement events are coded and tested (page_view, tool_start, tool_complete, tool_swap; no PII/content sent). Activation needs your explicit approval, a GA4 measurement ID, and consent-mode settings. Not activated by this programme.
+4. Field performance data: PageSpeed API quota is exhausted on the shared consumer project (HTTP 429 on 2026-12-14). To obtain CrUX field Core Web Vitals, provide a PageSpeed API key with its own quota or check Search Console CrUX in the GSC UI. Until then field CWV = DATA UNAVAILABLE; lab timings are not field data.
+5. IndexNow: submission remains an owner action (no key/endpoint submission performed here).
+6. Known evidence limits to accept or resource later: 4 tools DATA_UNAVAILABLE in the functional matrix (kb-to-mb expectation design, heic-to-jpg-converter/pdf-to-text/pdf-merge fixture validity); 175 tool pages still lack a Limitations heading (many already carry the substance in body text); 127 blog posts lack a Privacy heading (deliberately not bulk-padded).
