@@ -407,3 +407,32 @@ Installation is verified, not assumed:
   proving the file reached the model context.
 
 **Load-check token (agent installation verification):** `EWT-AGENTS-LOADCHECK-7f3c9a`
+---
+
+## Permanent prevention rules (mandatory, auto-loaded)
+
+All future agents working on EasyWorkTools.online MUST read and obey:
+
+- docs/engineering/PERMANENT-PREVENTION-RULES.md � canonical prevention log with root causes, fixes, and recurrence prevention for every verified issue (SEO, sitemap, tool functionality, unit conversion, PDF/image processing, Limitations, accessibility, PageSpeed/CWV, CLS/LCP/JS, security headers, feedback forms, ads.txt, navigation/links, content quality/AdSense).
+
+Mandatory instructions (summary; full text in the file above):
+
+1. Never undo, overwrite, regress or casually modify a previously verified fix.
+2. Before changing an existing feature, inspect its current implementation and relevant prevention rules.
+3. Before creating a new tool, check existing tool architecture, shared components, SEO conventions, accessibility, testing patterns, security protections.
+4. Do not reintroduce previously identified bugs or repeat corrected mistakes.
+5. Follow the exact task assigned by the owner; make improvements only within requested scope.
+6. If the owner asks for a new tool, build it following established project standards.
+7. Do not introduce unrelated redesigns, refactors, feature changes or speculative modifications.
+8. Never change protected files, especially ads.txt.
+9. Never claim tests, audits, fixes or deployments completed without actual evidence.
+10. Run appropriate regression tests after changes.
+11. If a requested change conflicts with an existing safeguard, explain the conflict before proceeding.
+12. Keep all EasyWorkTools work within its dedicated project workspace.
+13. Preserve existing working functionality and avoid regressions.
+
+A document not loaded by the agent runtime must not be described as an active runtime instruction. AGENTS.md is auto-loaded by OpenCode and Kilo Code; the prevention file is referenced here and therefore loaded as part of the authoritative policy.
+
+## PageSpeed / website-based verification rule (mandatory)
+
+When an assigned task specifies a website-based verification method, do not silently replace it with an API-only check. If one method fails, attempt the explicitly required alternative before reporting the task blocked. Record the exact URLs attempted, dates, error evidence and steps that failed.
