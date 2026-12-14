@@ -1517,7 +1517,7 @@
         }
 
         function showToast(message) {
-            toastNotification.innerHTML = message;
+            toastNotification.textContent = message;
             toastNotification.classList.add('show');
             setTimeout(() => {
                 toastNotification.classList.remove('show');

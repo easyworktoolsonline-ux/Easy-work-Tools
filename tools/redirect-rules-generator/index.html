@@ -618,7 +618,7 @@ $("checkMapBtn").addEventListener("click",function(){
         var key=visited.slice().sort().join(">");
         if(!reportedLoop[key]){
           reportedLoop[key]=true;
-          issues.push({type:"err",msg:"Redirect loop detected: "+visited.concat([current]).join(" \u2192 ")});
+          issues.push({type:"err",msg:"Redirect loop detected: "+esc(visited.concat([current]).join(" \u2192 "))});
         }
         break;
       }
@@ -629,7 +629,7 @@ $("checkMapBtn").addEventListener("click",function(){
       var chainKey=p.from+">"+p.to;
       if(!reportedChain[chainKey] && hops<50){
         reportedChain[chainKey]=true;
-        issues.push({type:"warn",msg:"Redirect chain: "+[p.from].concat(visited.slice(1)).concat([current]).join(" \u2192 ")+" \u2014 point \""+esc(p.from)+"\" directly at the final destination instead."});
+        issues.push({type:"warn",msg:"Redirect chain: "+esc([p.from].concat(visited.slice(1)).concat([current]).join(" \u2192 "))+" \u2014 point \""+esc(p.from)+"\" directly at the final destination instead."});
       }
     }
   });

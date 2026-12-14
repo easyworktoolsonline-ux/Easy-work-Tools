@@ -524,7 +524,7 @@ function renderQueue(){
       +'<div class="name">'+item.file.name.replace(/[&<>]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;"}[c]})+'</div>'
       +'<div class="size">'+fmtBytes(item.file.size)+'</div>'
       +'<div class="state" id="state-'+i+'">'+(item.state||'Ready')+'</div>'
-      +(item.blobUrl?'<a class="btn-download" href="'+item.blobUrl+'" download="'+item.outName+'">Download JPG</a>':'')
+      +(item.blobUrl?'<a class="btn-download" href="'+item.blobUrl+'" download="'+String(item.outName).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})+'">Download JPG</a>':'')
       +'</div>';
   }).join('');
 }

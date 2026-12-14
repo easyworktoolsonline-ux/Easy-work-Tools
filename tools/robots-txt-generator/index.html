@@ -452,7 +452,7 @@ button{cursor:pointer}
 (function(){
 "use strict";
 function $(id){return document.getElementById(id)}
-function esc(s){return String(s==null?"":s)}
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
 function toast(msg){var t=$("toast");t.textContent=msg;t.classList.add("show");clearTimeout(window.__ewtToastT);window.__ewtToastT=setTimeout(function(){t.classList.remove("show")},2200)}
 
 /* ---------- Tabs ---------- */
