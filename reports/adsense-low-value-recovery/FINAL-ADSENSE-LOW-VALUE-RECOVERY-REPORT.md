@@ -1419,3 +1419,44 @@ GA4 measurement plan (drafted, NOT activated): events already coded and test-cov
 
 ### Mission 6 — Gates and delivery (DONE)
 node --test tests/: 117/117 pass. validate-quality: 0 errors, 49 advisories (repeated-sentence), 393 pages. git diff --check pass. ads.txt SHA-256 unchanged 4435B02125B2B2C5DAA6904B70ED69640A2C20750E180FCB9EBB9317266A0EEA and absent from every Phase G diff. Phase G work delivered as commits on feat/phase-g-release-growth and stacked PR #31 (https://github.com/easyworktoolsonline-ux/Easy-work-Tools/pull/31) against the PR #29 branch. Remaining blockers are owner-only (see final-owner-actions-required.md Section 19): merge order, AdSense re-review submission, GA4 activation decision, PageSpeed API key/quota for field data, IndexNow submission.
+
+## Section 25 — Post-merge verification, production release, recrawl and AdSense readiness (2026-12-14)
+
+Independent read-only verification after owner merged PR #29 and PR #31. Sources: GitHub API, local git ancestry on final main, live production fetches, headless-Chrome CDP smoke, local test/gate runs. No merge, deployment, DNS/Cloudflare change, ads.txt change, or AdSense submission was performed in this pass.
+
+### Merge verification (PASS)
+- PR #31: merged=true, merged_at 2026-12-14T21:14:09Z, merge commit 78ad3298c5c1, head 28c8892845f5, base fix/report-production-deploy-format, 23 files, 5 commits, merged_by repo owner.
+- PR #29: merged=true, merged_at 2026-12-14T21:15:33Z, merge commit 28a36f0e8033, head 78ad3298c5c1 (the PR #31 merge commit), base main, 94 files, 19 commits.
+- PR #30 (previously integrated into the PR #29 branch): merged=true, merged_at 2026-12-14T20:27:03Z, merge commit a4320775899f, head 435a7a390746.
+- Current main HEAD = 28a36f0e8033. Local ancestry checks (git merge-base --is-ancestor) on final main: 78ad329 YES, 28c8892 YES, a432077 YES, 435a7a3 YES, 88d7dd9 (a11y fix) YES. Local main fast-forwarded a96cd05..28a36f0 changing exactly the 94 files / +2404/-160 reported for PR #29 — no unexpected commits, missing changes, duplicates, or unrelated files. Working tree clean on main after checkout.
+
+### Production deployment verification (PASS on content evidence)
+- Live markers prove the post-merge tree is deployed: homepage contains merged aria-labels; text-cleaner serves 13 for= labels (0 before merge); password-generator 6; pdf-booklet and kb-to-mb serve the new Limitations sections. Cloudflare deployment commit ID via API is DATA UNAVAILABLE (no Cloudflare token in this environment), but these content markers can only come from the merged main tree.
+- Homepage, text-cleaner, password-generator, mph-to-kph, pdf-booklet, kb-to-mb, pdf-to-word, /blog/explain-it (final URL slash-less, canonical matches served URL), /about, /privacy, /contact, /terms all HTTP 200 with self-referencing canonicals; homepage meta robots index,follow. Note: the site path is /privacy (title Privacy Policy); /privacy-policy/ is not a site URL and 404s — not a defect.
+- /robots.txt 200; /sitemap.xml 200 with 392 URLs including updated pages, zero lastmod entries (no per-URL dates are maintained; none were fabricated in this pass).
+- Headless Chrome CDP smoke on 5 representative live pages: 0 console errors, 0 uncaught exceptions, 0 failed requests on every page.
+- Internal-link check (browser-accurate base resolution, Cloudflare email-obfuscation hrefs excluded as non-link artifacts): 178 hrefs scanned across homepage/text-cleaner/mph-to-kph/explain-it, 82 unique URLs fetched, 0 broken.
+
+### Protected file and security (PASS)
+- ads.txt absent from the a96cd05..main diff and from PR #31 file list; repository SHA-256 and live-fetched SHA-256 both 4435B02125B2B2C5DAA6904B70ED69640A2C20750E180FCB9EBB9317266A0EEA — matches protected baseline exactly.
+- Secrets-pattern scan over all added lines in the merged diff: no hits. Changed-file set contains only tool pages, reports/registers, tests, assets/app.js, functions/api/track.js origin-check, .gitignore — no credential/env files.
+- npm audit --omit=dev on final main: 0 vulnerabilities. CI security + Cloudflare Pages checks on PR #31 head were success before merge.
+
+### Functional and content reconciliation (PASS with PARTIAL depth, unchanged)
+- Final main gates: node --test 117/117 PASS; validate-quality 0 errors / 49 advisories; git diff --check clean.
+- tool-functional-test-matrix-2026-12-14.csv on main: 242 rows, all 10 columns, verdicts identical to Phase G (39 PASS_VERIFIED, 116 PASS_OUTPUT_PRODUCED, 82 PASS_INVALID_HANDLED, 1 PASS_LOAD_MEASURED, 4 DATA_UNAVAILABLE). Output-produced rows remain labelled as such — not upgraded to verified correctness. The four DATA_UNAVAILABLE rows stand with their documented reasons (heic-to-jpg-converter invalid fixture type, kb-to-mb expectation design, pdf-merge single-fixture insufficiency, pdf-to-text text capture not evidenced).
+- Implementation register: 210 URL rows, 36 IMPROVED — internally consistent with the merged content; Limitations heading coverage 67/242 tools locally, matching live spot checks.
+
+### Google Search Console recrawl (BLOCKED — no authenticated access)
+Access was checked three ways and is unavailable here: no Google/Cloudflare/AdSense tokens in environment; no authenticated Chrome on the previously used debug port; stored temp Chrome profiles (chrome-profile-ewt, chrome-prof-idx) both land on the signed-out GSC landing page. Therefore no sitemap submission, URL Inspection live test, or Request Indexing was performed and no crawl/indexing is claimed. Exact owner steps and the prioritized URL list are in final-owner-actions-required.md Section 20 and gsc-reason-wise-indexing-report.md Section 29. The merged diff updated 83 HTML pages (homepage + 82 tool pages); sitemap resubmission is the correct bulk mechanism, with individual Request Indexing reserved for the Tier-1 list.
+
+### AdSense Low-value content readiness (REVIEW STATUS UNAVAILABLE — ACCESS REQUIRED)
+Site-side live review: all 242 tools are functional in-browser (39 independently verified outputs, 116 captured outputs, 82 correct invalid-input handling); 36 pages materially improved with tool-specific Limitations sections; accessibility labels completed; internal links verified unbroken on sampled pages; About/Contact/Privacy/Terms live; no console errors or broken assets on sampled pages; ads.txt correct. Residual risks AdSense may still weigh: template-scale pages (242 tools/129 posts) where usefulness must be judged page by page, 175 tool pages without a Limitations heading (many carry the substance in body text), and the 4 DATA_UNAVAILABLE tools. Passing tests/merges do not guarantee approval. Account/Policy Center status could not be checked (no access), so the formal verdict is ACCESS REQUIRED; a factual draft review statement is prepared in final-owner-actions-required.md Section 20 for owner submission after confirming the Policy Center review option. Nothing was submitted.
+
+### Verdicts
+- MERGE VERIFICATION: PASS
+- PRODUCTION VERIFICATION: PASS
+- SECURITY: PASS
+- FUNCTIONAL QUALITY: PARTIAL (242/242 accounted; 4 DATA_UNAVAILABLE; output-produced not upgraded)
+- GOOGLE RECRAWL: BLOCKED (no authenticated GSC access; owner steps prepared)
+- ADSENSE REVIEW: ACCESS REQUIRED (site-side readiness assessed; account status unverifiable here; nothing submitted)

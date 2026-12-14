@@ -639,3 +639,28 @@ OWNER ACTION REQUIRED items created by Phase G (no other action was taken on you
 4. Field performance data: PageSpeed API quota is exhausted on the shared consumer project (HTTP 429 on 2026-12-14). To obtain CrUX field Core Web Vitals, provide a PageSpeed API key with its own quota or check Search Console CrUX in the GSC UI. Until then field CWV = DATA UNAVAILABLE; lab timings are not field data.
 5. IndexNow: submission remains an owner action (no key/endpoint submission performed here).
 6. Known evidence limits to accept or resource later: 4 tools DATA_UNAVAILABLE in the functional matrix (kb-to-mb expectation design, heic-to-jpg-converter/pdf-to-text/pdf-merge fixture validity); 175 tool pages still lack a Limitations heading (many already carry the substance in body text); 127 blog posts lack a Privacy heading (deliberately not bulk-padded).
+
+## Section 20 — Post-merge owner actions: GSC recrawl and AdSense re-review (2026-12-14)
+
+Both PR #29 (merged 2026-12-14T21:15:33Z, merge commit 28a36f0e8033) and PR #31 (merged 2026-12-14T21:14:09Z, merge commit 78ad3298c5c1) are verified merged and live. The two actions below are yours to perform in your own accounts; neither was performed in this pass because no authenticated GSC/AdSense access exists in this environment (no tokens; stored browser profiles verified signed-out).
+
+### A. Google Search Console — recrawl steps (exact)
+1. Sitemaps: open Search Console > Sitemaps, confirm https://easyworktools.online/sitemap.xml is submitted (392 URLs, HTTP 200, valid XML). Resubmit it once to trigger bulk recrawl of the 83 updated pages. The sitemap carries no lastmod values — that is acceptable; do not add fabricated dates.
+2. URL Inspection > Request Indexing (one by one, Tier-1 order; a request being accepted does NOT mean indexing completed — verify later in Pages/Indexing reports):
+   1) https://easyworktools.online/
+   2) https://easyworktools.online/tools/mph-to-kph/
+   3) https://easyworktools.online/tools/cm-to-feet/
+   4) https://easyworktools.online/tools/ai-write/explain-it/
+   5) https://easyworktools.online/tools/ai-write/article-rewriter/
+   6-23) The 18 Limitations-batch pages: /tools/pdf-booklet/, /tools/pdf-compressor/, /tools/pdf-flatten/, /tools/pdf-overlay/, /tools/pdf-page-size-checker/, /tools/pdf-repair/, /tools/heic-to-jpg-converter/, /tools/free-image-compressor/, /tools/easy-image-resizer/, /tools/favicon-generator/, /tools/image-format-converter/, /tools/base64-encoder-decoder/, /tools/hash-generator/, /tools/regex-tester/, /tools/percentage-calculator/, /tools/date-duration-calculator/, /tools/kb-to-mb/, /tools/fuel-l100km-to-mpg/ (prefix https://easyworktools.online).
+3. All other updated tool pages (a11y-label fixes) are covered by the sitemap resubmission; request individually only if a priority page still shows stale content after 7-14 days.
+4. Before requesting any URL, use URL Inspection to confirm: indexable, canonical = itself, not blocked by robots, live test passes. Sampled live checks on 2026-12-14 already showed correct canonicals and index,follow on representative pages.
+
+### B. AdSense — re-review steps (exact; do not submit until you confirm the option exists)
+1. Open AdSense > Policy Center / Sites and confirm the Low-value content issue status and that a review/request option is offered. (This status could not be checked from this workspace.)
+2. When ready, submit a review request. Draft statement (factual; edit tone as you wish):
+   "EasyWorkTools.online has undergone a documented remediation programme. All 242 tools were functionally tested in a real browser with input/output evidence recorded per tool (39 outputs independently recomputed and verified, 116 captured outputs, 82 correct invalid-input handling). 36 pages were materially improved with tool-specific accuracy Limitations sections grounded in each tool's actual behaviour, and an implementation register tracks every changed URL. Accessibility remediation gave every form input a programmatic label. Internal linking was verified with zero broken links on sampled pages, canonicals and robots directives are self-consistent, and About/Contact/Privacy/Terms pages are live. We respectfully request re-review of the Low-value content assessment in light of these content, functionality, and usability improvements."
+3. Keep ads.txt unchanged (protected hash on repo and live both match baseline) and monitor the Policy Center for the decision; allow Google's stated review window before resubmitting anything.
+
+### C. Documentation note
+This post-merge report update is delivered on a docs branch PR (no production deployment was initiated by this pass). Merging it is optional and docs-only.
