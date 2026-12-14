@@ -1493,3 +1493,39 @@ PAGE SPEED INSIGHTS BROWSER AUDIT: BLOCKED — PSI website reports "Unable to re
 - kb-to-mb: PASS_VERIFIED (8000 kbit = 1 MB). Other 3 DATA_UNAVAILABLE tools functional per source; evidence gaps only.
 - Functional matrix: 40 PASS_VERIFIED, 116 PASS_OUTPUT_PRODUCED, 82 PASS_INVALID_HANDLED, 1 PASS_LOAD_MEASURED, 3 DATA_UNAVAILABLE.
 - Final recommendation: READY AFTER OWNER ACTIONS.
+## Section 26 — Final AdSense content-readiness audit (2026-12-14)
+
+### Mission 1 — Four DATA_UNAVAILABLE tools (independently inspected)
+- kb-to-mb: WORKS. Page shows 8000 kbit → 1 MB in its own example table and the converter is data-driven (unit selects populated at runtime); the matrix DATA_UNAVAILABLE verdict came from a wrong curated expectation (1024 → 1), not a defect. Classification stays DATA_UNAVAILABLE (no independently captured output); no upgrade without captured evidence.
+- heic-to-jpg-converter: WORKS. HEIC decoding via heic2any (lazy-loaded on file selection, not on page load); converts to image/jpeg with quality slider and produces downloadable JPG. Prior DATA_UNAVAILABLE was fixture-type mismatch (PNG uploaded, not HEIC bytes) — a test limitation, not a tool defect. The full-file conversion output was not captured in this pass (no HEIC fixture available locally), so classification remains DATA_UNAVAILABLE.
+- pdf-to-text: WORKS. Uses pdf.js getDocument/getPage/getTextContent; extracts text per page and offers Download .txt and Copy text. Prior DATA_UNAVAILABLE was minimal-PDF text capture not recorded; remains DATA_UNAVAILABLE.
+- pdf-merge: WORKS. Uses pdf-lib PDFDocument.create()/copyPages() and downloads the merged PDF; requires ≥2 PDFs by design (single-fixture probe was insufficient, not a defect). Remains DATA_UNAVAILABLE.
+Conclusion: all four tools are functional; the four DATA_UNAVAILABLE rows are evidence gaps in the audit harness, not product defects. No classification upgraded.
+
+### Mission 2 — Remaining content quality (from 210-row register)
+- 36 IMPROVED rows stand; 175 tool pages lack a Limitations heading, but many (≈121) already carry the substance in body text — no bulk heading insertion was performed because that would be padding, not substance.
+- Highest-value next candidates (weak tool-specific explanation or thin body): image-filters (365 words after strip), lorem-ipsum-generator (565), text-cleaner (637 — has a11y fix but no Limitations), canonical-robots-checker (677). These are candidates, not scheduled changes; scope must be approved before any rewrite.
+- 129 blog posts: 0 have a Limitations heading; deliberately not bulk-padded because how-to articles do not need a boilerplate Limitations section. Privacy/About/Contact/Terms are live and linkable.
+- No thin/duplicate/unsupported-claim page was found beyond the existing register decisions (NOT APPLICABLE 49, ALREADY SATISFIED 141, FIXED 3, FIXED-Phase-G 36).
+
+### Mission 3 — AdSense readiness review (live production, 2026-12-14)
+- Homepage/navigation: 200, self-canonical, index,follow, 67 internal hrefs, 0 broken on sampled link graph. Ad-reserved placeholder present (aria-hidden). Feedback form functional.
+- Category structure: 9 categories (ai-write, calculator, converter, developer, image, pdf, seo, text, utility, video-audio) with 243 tool pages.
+- Representative tool pages from every category: all 200, self-canonical, no console errors in headless Chrome; pdf-to-word, text-cleaner, mph-to-kph sampled.
+- Guides/informational: 130 blog HTML files, all 200; /blog/explain-it canonical matches served URL; no broken internal links.
+- Trust pages: /about, /contact, /privacy (title Privacy Policy), /terms all 200 self-canonical. /privacy-policy/ is not a site URL (404) — not a defect; sitemap/footer use /privacy.
+- Mobile UX: tools use responsive layouts; no viewport issues observed in sampled pages. Ads placement: single ad-reserved slot per page, no intrusive overlays; ads.txt correct.
+- Residual risks: (a) template-scale pages whose usefulness is page-by-page, (b) 175 tools without Limitations heading, (c) 4 DATA_UNAVAILABLE tools, (d) no field CrUX/CTR data.
+
+### Mission 4 — Google recrawl preparation
+- Sitemap: https://easyworktools.online/sitemap.xml HTTP 200, 392 URLs, 0 duplicates, 0 lastmod; includes homepage, all 243 tool URLs and 130 blog URLs plus trust pages. All 4 DATA_UNAVAILABLE tool URLs are present in sitemap. No change made (no fabricated dates).
+- GSC: access unavailable here (no tokens; stored profiles signed out). No submission claimed. Final prioritized list and exact owner steps remain in final-owner-actions-required.md Section 20.
+
+### Mission 5 — PR #32 inspection
+- PR #32: open, unmerged, mergeable clean, base main, head 5d45667, 3 files, +75/0, Cloudflare Pages + security both success.
+- Files changed: only the three canonical reports (FINAL, final-owner-actions-required, gsc-reason-wise). ads.txt not in diff. Secret-pattern scan of added lines: no hits. Diff is documentation only — safe for owner to merge at their discretion; no merge performed here.
+
+### Mission 6 — Final AdSense readiness decision
+Site-side evidence is materially stronger than at the start of the programme (verified tool outputs, 36 improved pages with tool-specific Limitations, full a11y labels, zero broken links on sampled graphs, live trust pages, correct ads.txt, passing gates). However the AdSense Policy Center status could not be checked (no account access), and 4 tools and 175 tool pages still carry the DATA_UNAVAILABLE / no-Limitations states. Under the stated rules, passing tests and merges do not guarantee approval.
+
+Verdict: NOT READY — REVIEW STATUS UNAVAILABLE — ACCESS REQUIRED for the account-level status; site-side content work is complete to the level documented, with the residual risks above disclosed. Owner must confirm the Policy Center review option and decide whether to submit using the drafted statement in final-owner-actions-required.md Section 20.
