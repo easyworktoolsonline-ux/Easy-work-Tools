@@ -475,9 +475,9 @@ function addRule(agent,type,path){
   row.className="rule-row";
   row.dataset.id=ruleId;
   row.innerHTML=
-    '<input type="text" class="r-agent" placeholder="User-agent (e.g. *)" value="'+esc(agent||"*")+'">'+
+    '<input type="text" class="r-agent" placeholder="User-agent (e.g. *)" aria-label="User-agent" value="'+esc(agent||"*")+'">'+
     '<select class="r-type" aria-label="Rule type"><option value="Disallow"'+(type==="Allow"?"":" selected")+'>Disallow</option><option value="Allow"'+(type==="Allow"?" selected":"")+'>Allow</option></select>'+
-    '<input type="text" class="r-path" placeholder="/path/ (e.g. /admin/)" value="'+esc(path||"")+'">'+
+    '<input type="text" class="r-path" placeholder="/path/ (e.g. /admin/)" aria-label="Path, for example /admin/" value="'+esc(path||"")+'">'+
     '<button type="button" class="rule-del" title="Remove rule">✕</button>';
   row.querySelector(".r-agent").addEventListener("input",buildOutput);
   row.querySelector(".r-type").addEventListener("change",buildOutput);

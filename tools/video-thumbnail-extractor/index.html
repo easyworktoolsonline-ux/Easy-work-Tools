@@ -253,8 +253,8 @@ html[data-theme="dark"] .tiff-preview-wrap{background:#0b1220;border-color:#3341
       <video id="vid" controls style="width:100%;max-height:360px;border-radius:12px;background:#000"></video>
       <div class="opts-row" style="display:flex;flex-wrap:wrap;gap:12px;margin-top:14px">
         <label class="opts-field"><span>Format</span><select id="fmtSel"><option value="image/png" selected>PNG (Lossless)</option><option value="image/jpeg">JPG (Smaller)</option><option value="image/webp">WebP</option></select></label>
-        <label class="opts-field"><span>Batch Interval (sec)</span><input type="number" id="intervalInp" value="2" min="0.5" max="60" step="0.5" style="width:100px"></label>
-        <label class="opts-field"><span>Max Frames</span><input type="number" id="maxFramesInp" value="12" min="1" max="60" style="width:90px"></label>
+        <label class="opts-field" for="intervalInp"><span>Batch Interval (sec)</span><input type="number" id="intervalInp" value="2" min="0.5" max="60" step="0.5" style="width:100px"></label>
+        <label class="opts-field" for="maxFramesInp"><span>Max Frames</span><input type="number" id="maxFramesInp" value="12" min="1" max="60" style="width:90px"></label>
       </div>
       <div class="tool-actions" style="display:flex;flex-wrap:wrap;gap:10px;margin-top:12px">
         <button class="btn-primary" type="button" id="capCurrentBtn">Capture Current Frame</button>

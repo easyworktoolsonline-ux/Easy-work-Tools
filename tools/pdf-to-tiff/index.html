@@ -262,7 +262,7 @@ html[data-theme="dark"] .tiff-preview-wrap{background:#0b1220;border-color:#3341
         <label class="opts-field"><span>Output</span>
           <select id="modeSel"><option value="multi">Multi-page TIFF</option><option value="zip">One TIFF per page (ZIP)</option></select>
         </label>
-        <label class="opts-field"><span>Page Range (optional)</span>
+        <label class="opts-field" for="pageRange"><span>Page Range (optional)</span>
           <input type="text" id="pageRange" placeholder="All pages (e.g. 1-3, 5)" style="min-width:165px">
         </label>
       </div>
@@ -532,7 +532,7 @@ html[data-theme="dark"] .tiff-preview-wrap{background:#0b1220;border-color:#3341
     resetDict();
     if(input.length>0){
       var prefix=String.fromCharCode(input[0]);
-      for(var i=1;i<input.length;i++){
+      for(var i=1;i < input.length;i++){
         var ch=String.fromCharCode(input[i]);
         var combined=prefix+ch;
         if(dict.has(combined)){

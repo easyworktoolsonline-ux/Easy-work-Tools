@@ -503,8 +503,8 @@ function addRrRow(from,to,type){
   var row=document.createElement("div");
   row.className="rr-row";
   row.innerHTML=
-    '<input type="text" class="r-from" placeholder="/old-page" value="'+esc(from||"")+'">'+
-    '<input type="text" class="r-to" placeholder="/new-page" value="'+esc(to||"")+'">'+
+    '<input type="text" class="r-from" placeholder="/old-page" aria-label="Old URL path" value="'+esc(from||"")+'">'+
+    '<input type="text" class="r-to" placeholder="/new-page" aria-label="New URL path" value="'+esc(to||"")+'">'+
     '<select class="r-type" aria-label="Rule type"><option value="301"'+(type==="301"||!type?" selected":"")+'>301</option><option value="302"'+(type==="302"?" selected":"")+'>302</option><option value="307"'+(type==="307"?" selected":"")+'>307</option><option value="308"'+(type==="308"?" selected":"")+'>308</option></select>'+
     '<button type="button" class="rule-del" title="Remove">\u2715</button>';
   row.querySelector(".rule-del").addEventListener("click",function(){row.remove()});
