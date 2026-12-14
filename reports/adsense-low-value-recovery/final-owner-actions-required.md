@@ -409,9 +409,9 @@ Positions and query-to-page attribution: DATA UNAVAILABLE (no fresh GSC page-lev
 Status: PARTIAL — repository-side closure is complete; the 30-day organic growth mission is not yet executed; owner-side actions remain.
 
 VERIFIED
-- Repository root: F:\My Website\EasyWorkTools.online\Website; remote origin https://github.com/easyworktoolsonline-ux/Easy-work-Tools.git; production branch main @ a9964bb.
-- Branch fix/report-production-deploy-format @ 2ee6d7c; pushed to origin; in sync with origin; working tree clean.
-- PR #28 OPEN (not merged), base main, head fix/report-production-deploy-format; diff scope: AGENTS.md, the three canonical AdSense/GSC reports, tests/ads-txt-protection.test.mjs.
+- Repository root: F:\My Website\EasyWorkTools.online\Website; remote origin https://github.com/easyworktoolsonline-ux/Easy-work-Tools.git; production branch main @ a96cd05 (merge commit of PR #28).
+- Branch fix/report-production-deploy-format @ 749bbdd; pushed to origin; in sync with origin; working tree clean.
+- PR #28 merged (merge commit a96cd0540ec19889331a7755814c334d1a14a4ab), base main, head fix/report-production-deploy-format; diff scope: AGENTS.md, the three canonical AdSense/GSC reports, tests/ads-txt-protection.test.mjs.
 
 FIXED
 - gsc report: PR #12 release status corrected (merged; merge commit 8c9d661b82e7ab18aaf7489e5786f1cd40050309); duplicate "21.9 Production Verification (Mission 9C)" consolidated into "21.7 Production Verification (Mission 9C)" (tests + production verification tables merged, unique test evidence preserved).
