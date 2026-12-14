@@ -280,10 +280,10 @@ html[data-theme="dark"] .page-actions button{background:#0b1220;border-color:#33
           <button class="annot-toolbtn" type="button" data-tool="whiteout">White out</button>
           <button class="annot-toolbtn" type="button" data-tool="pen">Draw</button>
           <span class="annot-swatches" id="swatches"></span>
-          <label class="annot-width">Size <input type="range" id="strokeWidth" min="1" max="24" value="3"></label>
+          <label class="annot-width" for="strokeWidth">Size <input type="range" id="strokeWidth" min="1" max="24" value="3"></label>
           <span class="text-input-wrap" id="textWrap">
-            <input type="text" id="textInput" placeholder="Type text, then click the page">
-            <label class="annot-width">Font <input type="number" id="fontSize" value="18" min="6" max="144"></label>
+            <input type="text" id="textInput" placeholder="Type text, then click the page" aria-label="Text to place on the page">
+            <label class="annot-width" for="fontSize">Font <input type="number" id="fontSize" value="18" min="6" max="144"></label>
           </span>
           <button class="annot-toolbtn" type="button" id="undoBtn">Undo</button>
           <button class="annot-toolbtn" type="button" id="clearPageBtn">Clear page</button>

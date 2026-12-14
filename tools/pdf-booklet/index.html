@@ -267,7 +267,7 @@ html[data-theme="dark"] .tiff-preview-wrap{background:#0b1220;border-color:#3341
         <input type="number" id="gutterPt" value="12" min="0" max="72" style="width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:10px;font-size:14px;box-sizing:border-box">
       </div>
       <div style="display:flex;align-items:flex-end;padding-bottom:8px">
-        <label style="display:flex;align-items:center;gap:8px;font-size:14px;font-weight:600;cursor:pointer">
+        <label style="display:flex;align-items:center;gap:8px;font-size:14px;font-weight:600;cursor:pointer" for="foldLine">
           <input type="checkbox" id="foldLine"> Draw center fold line
         </label>
       </div>
@@ -293,7 +293,9 @@ html[data-theme="dark"] .tiff-preview-wrap{background:#0b1220;border-color:#3341
       <div class="seo-grid"><div><h3>True Saddle-Stitch Order</h3><p>Automatically pairs outer and inner spreads (e.g., 8 & 1, 2 & 7, 6 & 3, 4 & 5) for folding.</p></div><div><h3>Auto Blank-Page Padding</h3><p>Documents not divisible by 4 are padded cleanly so back covers and inner spreads align.</p></div><div><h3>Vector Scale-to-Fit</h3><p>Embeds original PDF pages as crisp vector XObjects centered in each half-sheet slot.</p></div></div>
       <h3>Related Tools &amp; Categories</h3>
       <div style="display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 20px"><a href="../../tools/pdf-merge/" style="display:inline-block;padding:6px 12px;border:1px solid var(--border);border-radius:8px;text-decoration:none;color:var(--black);font-weight:600;font-size:13px">PDF Merge</a> <a href="../../tools/pdf-page-size-checker/" style="display:inline-block;padding:6px 12px;border:1px solid var(--border);border-radius:8px;text-decoration:none;color:var(--black);font-weight:600;font-size:13px">PDF Page Size Checker</a> <a href="../../tools/pdf-rotate/" style="display:inline-block;padding:6px 12px;border:1px solid var(--border);border-radius:8px;text-decoration:none;color:var(--black);font-weight:600;font-size:13px">PDF Rotate</a> <a href="../../categories/pdf/" style="display:inline-block;padding:6px 12px;border:1px solid var(--border);border-radius:8px;text-decoration:none;color:var(--black);font-weight:600;font-size:13px">All PDF Tools</a></div>
-      <div class="faq">
+      <h3>Limitations</h3>
+<p>This tool imposes pages for a physical saddle-stitch booklet: 2-up printer spreads that you fold and staple, so on-screen order looks different from reading order. To make the fold work, the page count is padded with blank pages to a multiple of four, and the finished booklet may contain blanks you need to remove or accept. Pages larger than half the chosen sheet are scaled down to fit (vector scale-to-fit), which reduces text size. For a correct result, print double-sided with the flip setting your printer expects and check one physical copy before printing a full run.</p>
+<div class="faq">
         <h3>Frequently Asked Questions</h3>
         <details><summary>What happens if my PDF page count is not a multiple of 4?</summary><p>Blank padding pages are automatically placed at the end of the booklet so the saddle-stitch spreads align properly.</p></details>
 <details><summary>Which duplex setting should I select when printing?</summary><p>Select Double-Sided (Duplex) and "Flip on Short Edge" because the imposed sheets are in landscape orientation.</p></details>

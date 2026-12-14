@@ -57,6 +57,17 @@ export async function onRequest({ request, env }) {
     });
   }
 
+  // Reject cross-origin browser writes. Browsers always send Origin on POST,
+  // so a simple-request page-view flood from another site is refused here
+  // while same-origin and non-browser callers keep working.
+  const origin = request.headers.get('origin');
+  if (origin && origin !== 'https://easyworktools.online') {
+    return Response.json({ ok: false, error: 'Forbidden origin.' }, {
+      status: 403,
+      headers: { 'Cache-Control': 'no-store' }
+    });
+  }
+
   // Page-view counting is best-effort analytics. It must never surface on the page
   // as a failed network request (Chrome logs every 4xx/5xx to the console, which
   // costs a Best-Practices point in Lighthouse), so every "the write could not

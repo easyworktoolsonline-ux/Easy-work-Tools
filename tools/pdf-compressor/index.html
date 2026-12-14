@@ -400,7 +400,7 @@ input[type=file]{display:none}
           <option value="medium" selected>Medium compression (balanced)</option>
           <option value="low">Low compression (best quality)</option>
         </select>
-        <label style="display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;cursor:pointer;padding:6px 10px;border:1px solid var(--border);border-radius:10px;background:var(--card-bg);color:var(--text-main)"><input type="checkbox" id="grayscaleCheck"> Grayscale (Save Ink)</label>
+        <label style="display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;cursor:pointer;padding:6px 10px;border:1px solid var(--border);border-radius:10px;background:var(--card-bg);color:var(--text-main)" for="grayscaleCheck"><input type="checkbox" id="grayscaleCheck"> Grayscale (Save Ink)</label>
         <button class="btn-primary" type="button" id="compressBtn" disabled>Compress PDF</button>
         <button class="btn-ghost" type="button" id="clearBtn">Clear</button>
       </div>
@@ -435,7 +435,9 @@ input[type=file]{display:none}
       <div><h3>A trade-off with text PDFs</h3><p>Text-heavy PDFs (like a Word export with little imagery) may not shrink as much, and selectable text becomes a rendered image after compression — keep the original if you need to copy text later.</p></div>
     </div>
 
-    <div class="faq">
+    <h3>Limitations</h3>
+<p>Compression works page by page and mainly helps PDFs whose size comes from images. Text-heavy PDFs are already stored efficiently and may shrink very little at any setting, and an already-compressed file can occasionally come out slightly larger after re-encoding overhead. Higher compression trades image quality for size: check text and photos in the output at 100% zoom before deleting the original, especially if you need to copy text later or print the result.</p>
+<div class="faq">
       <h3>PDF Compressor FAQ</h3>
       <details><summary>Is my PDF uploaded to a server?</summary><p>No. The entire process — rendering, re-encoding and rebuilding the PDF — happens locally in your browser tab using JavaScript PDF libraries.</p></details>
       <details><summary>Will compressing make my text unselectable?</summary><p>Yes. Because each page is rendered as an image and re-saved, the compressed PDF is image-based, so text inside it is no longer selectable or searchable. Keep your original if you need that.</p></details>

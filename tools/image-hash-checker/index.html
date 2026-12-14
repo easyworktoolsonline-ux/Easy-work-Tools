@@ -504,6 +504,7 @@ var dropzone=$("dropzone"),fileInput=$("fileInput"),statusMsg=$("statusMsg"),res
 var sigTable=$("sigTable").querySelector("tbody");
 
 function showStatus(msg,type){statusMsg.textContent=msg;statusMsg.className="status-msg show "+(type||"info")}
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
 function bufToHex(buf){return Array.prototype.map.call(new Uint8Array(buf),function(b){return b.toString(16).padStart(2,"0")}).join("")}
 
 var SIGNATURES=[
@@ -588,7 +589,7 @@ function loadFile(file){
     sigTable.innerHTML="";
     var rows=[["File name",file.name],["Declared extension",ext||"(none)"],["Detected real format",detected],["File size",(file.size/1024).toFixed(1)+" KB"]];
     if(mismatch)rows.push(["Warning","Extension does not match the detected file signature"]);
-    rows.forEach(function(r){ var tr=document.createElement("tr"); tr.innerHTML="<td><b>"+r[0]+"</b></td><td>"+r[1]+"</td>"; sigTable.appendChild(tr); });
+    rows.forEach(function(r){ var tr=document.createElement("tr"); tr.innerHTML="<td><b>"+esc(r[0])+"</b></td><td>"+esc(r[1])+"</td>"; sigTable.appendChild(tr); });
 
     var sha256=bufToHex(await crypto.subtle.digest("SHA-256",buffer));
     var sha1=bufToHex(await crypto.subtle.digest("SHA-1",buffer));

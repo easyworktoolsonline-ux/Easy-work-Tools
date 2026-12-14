@@ -802,9 +802,9 @@ Positions and query-to-page attribution: DATA UNAVAILABLE (no fresh GSC page-lev
 Status: PARTIAL — repository-side closure is complete; the 30-day organic growth mission is not yet executed; owner-side actions remain.
 
 VERIFIED
-- Repository root: F:\My Website\EasyWorkTools.online\Website; remote origin https://github.com/easyworktoolsonline-ux/Easy-work-Tools.git; production branch main @ a9964bb.
-- Branch fix/report-production-deploy-format @ 2ee6d7c; pushed to origin; in sync with origin; working tree clean.
-- PR #28 OPEN (not merged), base main, head fix/report-production-deploy-format; diff scope: AGENTS.md, the three canonical AdSense/GSC reports, tests/ads-txt-protection.test.mjs.
+- Repository root: F:\My Website\EasyWorkTools.online\Website; remote origin https://github.com/easyworktoolsonline-ux/Easy-work-Tools.git; production branch main @ a96cd05 (merge commit of PR #28).
+- Branch fix/report-production-deploy-format @ 749bbdd; pushed to origin; in sync with origin; working tree clean.
+- PR #28 merged (merge commit a96cd0540ec19889331a7755814c334d1a14a4ab), base main, head fix/report-production-deploy-format; diff scope: AGENTS.md, the three canonical AdSense/GSC reports, tests/ads-txt-protection.test.mjs.
 
 FIXED
 - gsc report: PR #12 release status corrected (merged; merge commit 8c9d661b82e7ab18aaf7489e5786f1cd40050309); duplicate "21.9 Production Verification (Mission 9C)" consolidated into "21.7 Production Verification (Mission 9C)" (tests + production verification tables merged, unique test evidence preserved).
@@ -902,3 +902,132 @@ Not verifiable without owner access:
 - IndexNow key submission to Bing (owner action).
 - AdSense account status and review outcome.
 - Live rendered QA data.
+
+## 25. Mission 10 Continuation Verification (2026-12-14)
+
+Phase 1 — Post-merge verification:
+- PR #28 merged; merge commit a96cd0540ec19889331a7755814c334d1a14a4ab; 9 commits; head 749bbdd; all 9 commits present in main.
+- Local main fast-forwarded to origin/main (a96cd05).
+- Working tree clean.
+
+Phase 2 — Production verification (Cloudflare Pages):
+- Production domain serves the merged content: /tests/ads-txt-protection.test.mjs matches main byte-for-byte; /AGENTS.md matches main modulo line endings.
+- Production HTTP smoke: /, /robots.txt, /sitemap.xml, /ads.txt return 200; /BUILD_INFO.json returns 404 (not available).
+- Production ads.txt SHA-256: 4435B02125B2B2C5DAA6904B70ED69640A2C20750E180FCB9EBB9317266A0EEA (unchanged).
+
+Phase 3 — Report reconciliation:
+- Canonical reports updated: PR #28 recorded as merged with merge commit; stale branch/commit IDs corrected.
+
+Phase 4 — Content gaps:
+- Gap registers unchanged: 151 Limitations, 50 Privacy, 21 FAQ, 10 Steps (exact URL lists in reports/adsense-low-value-recovery/content-gaps-*.csv and content-remediation-register.csv).
+- Individual per-URL inspection was not completed in this pass; no sections were added or removed; no DONE claims without evidence.
+
+Phase 5 — Growth opportunities:
+- Tier A/B tool and guide pages verified present (e.g., cm-to-feet, fraction-to-mm, pixels-to-inches, webp-to-pdf, pdf-to-tiff, pdf-to-word, newtons-to-pounds-force, social-share-preview, article-rewriter, business-plan-generator, business-slogan-generator, content-improver, explain-it, mph-to-kph guides).
+- Metadata, canonical and internal-link validation passes (validate-quality gate).
+
+Phase 6 — Tool verification:
+- Static validation: 242/242 PASS (reports/adsense-low-value-recovery/tool-verification-register-242.csv).
+- Runtime: 4/242 PASS (sample); 238 DATA UNAVAILABLE (no browser automation available).
+
+Phase 7 — GSC/recrawl readiness:
+- Latest baseline (10 Dec): 151 indexed, 512 not indexed, 61 redirects, 203 notFound, 2 alt canonical, 241 discovered, 5 crawled (recorded in the GSC sections of this report).
+- Recrawl register prepared for eligible corrected URLs; no recrawl claimed without evidence.
+
+Phase 8 — Bing:
+- IndexNow key present but not configured in Bing; owner action required (see Bing readiness instructions in this report).
+
+Phase 9 — AdSense readiness:
+- Policy requirements recorded in the Policy Requirements Compliance Record section; AdSense status remains Needs attention / Low-value content.
+
+Quality gates (Phase 10):
+- lint PASS; full tests 115/115 PASS; security tests 33/33 PASS; audit regression 17/17 PASS.
+- Production build PASS (242 tools, 129 blog posts; 397 of 400 clean URLs).
+- validate-quality: QUALITY GATE PASSED (with a11y warnings for checkbox inputs without programmatic labels, e.g., tools/chart-maker/index.html).
+- ads.txt SHA-256 unchanged.
+- git diff --check: no whitespace errors.
+
+Remaining owner actions:
+- AdSense review submission.
+- Bing IndexNow key configuration.
+- GA4 event forwarding activation (not enabled).
+- Full runtime verification of the 238 tools (requires browser automation).
+- Individual content gap remediation (232 URLs) (requires page-level inspection).
+
+## 26. Mission Completion Verification (2026-12-14)
+
+Status summary: DONE, PARTIAL, BLOCKED, DATA UNAVAILABLE, OWNER ACTION REQUIRED.
+
+1. Repository and workspace verification — DONE (workspace `F:/My Website/EasyWorkTools.online/Website` verified; remote `origin` = `https://github.com/easyworktoolsonline-ux/Easy-work-Tools`; branch `fix/report-production-deploy-format`; working tree clean at last check).
+2. Agent workforce inventory — DONE (subagents: explore, general; skills: gepeto, pinokio, kilo-config; no project agent configs; Pinterest skills out of scope).
+3. Agent execution evidence — DONE (parallel tasks: chart-maker a11y fix, security audit, GSC/Bing investigation, content-gap decisions).
+4. Parallel workstream results — DONE (security hardening, a11y label fixes; GSC/Bing read-only).
+5. All 242 runtime testing outcomes — PARTIAL (static validation 242/242 PASS; runtime 4/242 PASS; 238 DATA UNAVAILABLE — no browser automation available).
+6. All 232 content-gap signals (193 unique URLs) — DONE (decisions: 141 ALREADY SATISFIED, 49 NOT APPLICABLE, 3 FIXED; recorded in `content-gap-remediation-decisions.csv`).
+7. GSC URL-level investigation — PARTIAL (robots.txt verified (Googlebot allowed; sitemap declared); sitemap 392/392 URLs; all sitemap URLs HTTP 200; recorded baseline: 151 indexed, 512 not indexed, 61 redirects, 203 notFound, 2 alt canonical, 241 discovered, 5 crawled).
+8. Indexing remediation and recrawl status — PARTIAL (no recrawl claimed; recrawl register prepared).
+9. Bing Webmaster Tools investigation — PARTIAL (100-URL batch accepted, zero errors; sitemap submitted, status Processing; performance data unavailable).
+10. IndexNow configuration and submission evidence — PARTIAL (key file verified live and matching; submission unproven).
+11. Accessibility corrections — PARTIAL (chart-maker + index.html, audio-trimmer, canonical-robots-checker, color-contrast-checker: remaining "input without programmatic label" warnings fixed; 154 warnings remain across other files).
+12. Security findings and remediation — DONE (XSS sink fixes in robots-txt-generator, redirect-rules-generator, image-hash-checker, heic-to-jpg-converter, easy-image-resizer, serp-snippet-preview; track.js cross-origin POST rejection; siteUrl javascript:/data:/vbscript: rejection; .gitignore secrets patterns; 2 new security tests; CSP 'unsafe-inline' accepted trade-off).
+13. AdSense readiness assessment — PARTIAL (policy requirements record added; status remains Needs attention / Low-value content).
+14. Performance results — DATA UNAVAILABLE (no Lighthouse/PageSpeed Insights access).
+15. Technical SEO results — DONE (quality gate PASS; 393 pages, 242 tools, 129 posts, 1146 JSON-LD blocks; all sitemap URLs 200; self-referencing canonical; no noindex on content pages).
+16. Build and test results — DONE (lint PASS; tests 117/117 PASS; security 35/35 PASS; audit regression 17/17 PASS; build PASS; validate-quality PASS with a11y warnings remaining; git diff --check clean; ads.txt SHA-256 unchanged).
+17. PRs and commit references — PARTIAL (PR #28 merged (a96cd0540ec19889331a7755814c334d1a14a4ab); branch `fix/report-production-deploy-format` ahead by `3e28b89`, `544eb13`, `d13afa5`; pushed; new PR not opened — no GitHub token).
+18. Remaining blockers — BLOCKED (browser automation for 238 tools; remaining a11y warnings; GSC API access; AdSense review; Bing IndexNow submission).
+19. Owner actions required — OWNER ACTION REQUIRED (AdSense review submission; Bing IndexNow submission; GSC API service account; browser automation setup for runtime tests; resolve remaining a11y warnings).
+20. Final production-readiness decision — NOT READY (runtime verification incomplete; a11y warnings remain; AdSense status poor).
+
+## 27. Master Growth Execution Programme — Missions 1–6 (2026-12-14)
+
+Status summary: DONE, PARTIAL, BLOCKED, DATA UNAVAILABLE, OWNER ACTION REQUIRED. This section supersedes earlier status lines where they conflict; historical evidence above is preserved.
+
+### Fresh baseline (independently re-verified 2026-12-14)
+- Repo `https://github.com/easyworktoolsonline-ux/Easy-work-Tools.git`; `main` = `a96cd0540ec19889331a7755814c334d1a14a4ab` (PR #28 merge). PR #29 open, unmerged, `mergeable: clean`, head `5f2f823bd7bc5ae339b33bef0e8207b38939cad7`, 22 files / 5 commits; only open PR. PR checks: `security` success, `Cloudflare Pages` success.
+- New work branch: `feat/growth-missions-1-6`, stacked on PR #29's branch `fix/report-production-deploy-format` (commits `88d7dd9`, `de0620e`, `3b61b21`, `d240257`, `2ed5906`, `03e8694`, plus this report update). Its PR targets base branch `fix/report-production-deploy-format` so PR #29's scope stays intact. Neither PR merged; nothing deployed.
+- `ads.txt` SHA-256 `4435B02125B2B2C5DAA6904B70ED69640A2C20750E180FCB9EBB9317266A0EEA` — MATCH; absent from all diffs. Production read-only: `/` 200, `/ads.txt` 200 (hash matches), `/robots.txt` 200, `/sitemap.xml` 200 (392 `<loc>`, same as local), `/package.json` 410, `/BUILD_INFO.json` 404 — production still serves `main`, not PR #29 or this branch; no deployment-commit identity is exposed, so deployed-content vs deployment-commit remain separate claims.
+
+### Mission 1 — PR #29 review & release readiness: DONE (review) / OWNER ACTION REQUIRED (merge+deploy)
+- Original finding: PR #29 open with security/a11y/report changes, gates recorded in the previous session. Action: independent re-inspection (diff 22 files, no `ads.txt`, no unrelated files), fresh API state, fresh production checks. Evidence: this section + gates below. Result: **READY FOR OWNER REVIEW**. Risk: low-to-moderate — changes are escaping/label/report-only plus content sections; main residual risks are the deliberate CSP `unsafe-inline` trade-off and untested-in-browser tool computations (now smoke-tested, see Mission 5D). Remaining: owner merges PR #29, then this branch's PR, then deploys via the normal Cloudflare Pages flow. Final status: DONE for review; merge/deploy OWNER ACTION REQUIRED.
+
+### Mission 2 — AdSense low-value content recovery: PARTIAL
+- Original finding: 193-URL remediation register / 232 signals; decisions CSV existed (141 ALREADY SATISFIED, 49 NOT APPLICABLE, 3 FIXED) but no page edits beyond the 3 calculators. Action taken: heading-level re-scan (tools with a Limitations heading 34/242 → 49/242 after edits); added tool-specific **Limitations** sections to 15 priority pages grounded in each page's own scope: `mph-to-kph`, `hp-to-kw`, `newtons-to-pounds-force`, `cm-to-feet`, `fraction-to-mm`, `pixels-to-inches` (CSS 96px/in reference-density caveat), `age-calculator`, and AI-write `explain-it`, `article-rewriter`, `blog-post-generator`, `business-plan-generator`, `landing-page-copy-generator`, `business-slogan-generator`, `content-improver`, `nda-generator` (template-not-legal-advice). No fabricated authors, stats, testimonials or privacy guarantees; no boilerplate FAQ added.
+- Evidence: `content-remediation-implementation-register.csv` (203 URL rows: 193 prior-register URLs + 10 appended priority pages; 18 IMPROVED incl. the 3 earlier calculator fixes, 185 REVIEWED_NO_CHANGE) with fields URL / Previous Gap / Decision / Actual Change / Evidence / Validation / Final Status. Changed pages counted separately from reviewed pages: 15 changed in this programme, 18 improved in total.
+- Remaining gaps (honest, heading-level scan 2026-12-14): 193/242 tool pages still have no Limitations heading; only 35/242 tool pages and 2/129 blog posts have a Privacy heading (footer Privacy links exist site-wide, which is why token scans previously read differently). Blanket section insertion was rejected as boilerplate risk; these remain PARTIAL follow-ups requiring per-page judgement. AdSense account status unchanged by anything in this programme and still **OWNER ACTION REQUIRED** (owner-only review/submission; not submitted). Policy distinction retained: AdSense "low value" feedback is publisher readiness, not a Search ranking penalty.
+
+### Mission 3 — SEO / GEO / AEO on existing assets: PARTIAL
+- Tier-A/Tier-B candidate pages all exist (verified slugs); the 15 Limitations improvements above double as GEO/AEO clarity gains (direct, answer-first scope statements: exact factors, reference-density and rounding caveats, "template not advice" boundaries). Title/meta/H1/canonical/JSON-LD already pass the quality gate site-wide (393 pages, 0 errors); no rewrites made without a concrete defect.
+- Demand evidence: **DATA UNAVAILABLE** — no fresh GSC query/page data in this programme and no keyword-volume source; autocomplete suggestions were not treated as validated demand. New-tool candidates (PDF-to-Excel, JPG variants, TikTok Thumbnail Downloader, 1,000-tool expansion) are therefore **DEFERRED**: no verifiable demand evidence justifies building them yet. Evaluation register of record remains `keyword-source-and-evidence-register.csv`. Remaining: obtain GSC performance export (owner/API) to rank Tier-A pages by impressions/CTR before further title/snippet work.
+
+### Mission 4 — GSC / Bing / Indexing: PARTIAL (fresh account data DATA UNAVAILABLE)
+- No GSC API credentials or service-account configuration exist in the repo/environment (`.env*` absent); fresh GSC/Bing account figures were **not** fabricated. Prior authorized-session evidence stands in existing registers (`gsc-url-inspection-register.csv` — 8 prioritized URLs; `bing-url-submission-register.csv` — 100 URLs; `gsc-latest-performance.csv` baseline 70 clicks / 7.74k impressions / 0.9% CTR / avg position 47.5, 17 Sep–8 Dec 2026; indexing baseline 151 indexed, 512 not indexed, 203 notFound incl. intentional dead paths handled as 410).
+- Fresh 2026-12-14 checks: production & local sitemap both 392 URLs; `robots.txt` allows crawling and declares the sitemap; IndexNow key file `0dd854b5d460b359c8e852a99a44e0bc.txt` present locally, content matches filename, and live at `https://easyworktools.online/0dd854b5d460b359c8e852a99a44e0bc.txt` (200). IndexNow/Bing submission and any GSC recrawl requests remain **OWNER ACTION REQUIRED**; submission was not performed and is not claimed as indexing. 203 notFound URLs were not treated as defects wholesale (intentional 410 dead paths / typos distinguished in earlier registers).
+
+### Mission 5 — Security, accessibility, performance, tool reliability
+- 5A Security: **DONE (verification)** — PR #29 XSS/origin/scheme fixes re-verified by tests; `npm.cmd audit --omit=dev`: **0 vulnerabilities**; CSP header present and enforced-style (not report-only) with `script-src 'self' 'unsafe-inline'` + listed CDNs/search partners, `object-src 'none'`, `base-uri 'self'`, `frame-ancestors 'none'` — `unsafe-inline` remains the documented architecture trade-off and was not removed without a migration plan. No secrets in reports; `.gitignore` secret patterns retained.
+- 5B Accessibility: **DONE for input labels** — fresh inventory found 105 "input without programmatic label" warnings (84 were implicit wrapping `<label><input>Text</label>` associations the validator cannot see; fixed properly by adding `for="id"` to the wrapping label), plus 21 genuinely unlabelled inputs fixed individually (dropzone aria-labels, JS-generated row inputs, file/number/text controls). Result: input-label warnings **105 → 0**; total validator warnings **154 → 49**, all remaining being repeated-sentence advisories (boilerplate repetition, not a11y errors). Validator: `ERRORS: 0`, QUALITY GATE PASSED.
+- 5C Performance: **PARTIAL / DATA UNAVAILABLE (field)** — PageSpeed Insights API returned 429 quota-exceeded, so no lab scores are claimed from it and no CrUX field data exists. Single-run lab timings measured 2026-12-14 in headless Chrome with mobile emulation against production (this machine/network only, not field CWV): homepage TTFB 671 ms, FCP 884 ms, LCP 884 ms, load 2671 ms, transfer 53,340 B, no layout-shift entries observed; `/tools/mph-to-kph/` TTFB 470 ms, LCP 524 ms; `/tools/pdf-to-word/` TTFB 645 ms, LCP 680 ms. INP is not measurable from a load-only lab run — DATA UNAVAILABLE.
+- 5D Real-browser tool testing: **DONE (smoke) / PARTIAL (deep functional)** — a previous blocker ("no browser available") was a PATH-lookup miss: Chrome exists at `C:\Program Files\Google\Chrome\Application\chrome.exe`. Using headless Chrome driven over CDP against a local static server (no new dependencies installed), all **242/242** tool pages loaded with document status 200, exactly one H1, interactive controls present, and **zero** uncaught exceptions, console errors and log errors (`tool-runtime-browser-smoke-2026-12-14.csv`, commit `de0620e`). Scope honesty: this is a runtime load/smoke test; per-tool computational correctness (result accuracy, downloads, boundary inputs) is still only partially covered by automated tests — untested computations are not labelled PASS.
+
+### Mission 6 — Marketing, measurement, KPIs: PARTIAL (framework DONE, activation OWNER ACTION REQUIRED)
+- Growth assets are the existing 242 tools + 129 guides; strategy remains ethical organic only: internal linking, genuinely useful tool/guide content, shareable resources, editorial outreach. No purchased backlinks, PBNs, link farms or fake reviews — none were created or bought.
+- Analytics: conversion-tracking code exists but event forwarding/GA4 activation remain **off and OWNER ACTION REQUIRED**; nothing was activated in this programme.
+- KPI baseline & weekly framework (track only where data exists; never invent): organic clicks 70, impressions 7.74k, CTR 0.9%, avg position 47.5 (GSC baseline to 8 Dec 2026 — refresh requires owner/API access); indexed URLs 151/392 sitemap URLs; tool usage/completions = DATA UNAVAILABLE until measurement is owner-activated; Core Web Vitals field = DATA UNAVAILABLE (lab only, above); AdSense status = "Needs attention / Low-value content" (owner-only). Weekly review: compare GSC clicks/impressions/CTR/position and indexed count against this baseline, review new limitations/privacy coverage, re-run quality gate + browser smoke after changes, and only then judge whether optimizations produced growth — implementation alone is not growth.
+
+### Gates evidence (HEAD of this branch, 2026-12-14)
+- `node --test tests/` **117/117 PASS**; `test:security` 35/35; `test:audit` 17/17; lint PASS (node --check ×4); `validate-quality` PASSED (393 pages: 242 tools, 129 posts, 1146 JSON-LD, ERRORS 0, WARNINGS 49 repeated-sentence advisories); `git diff --check` PASS; `ads.txt` hash MATCH and absent from PR diffs; `npm audit --omit=dev` 0 vulnerabilities.
+
+### Remaining blockers & owner actions
+- OWNER ACTION REQUIRED: review/merge PR #29 then this branch's stacked PR; deploy via normal flow; submit AdSense review when ready; configure/submit IndexNow in Bing Webmaster Tools; GSC URL Inspection/recrawl for prioritized URLs; provide GSC API/service-account access if fresh data is wanted programmatically; decide GA4/event-forwarding activation.
+- PARTIAL follow-ups: Limitations headings on remaining 193 tool pages and Privacy headings on remaining guides (per-page judgement, no boilerplate); deep per-tool computational browser tests; repeated-sentence boilerplate advisories (49).
+- DATA UNAVAILABLE: fresh GSC/Bing performance, keyword volumes, CrUX field CWV/INP, tool-usage analytics, backlink metrics.
+
+## Section 28 — Phase G performance-evidence summary (2026-12-14)
+
+This section records measurement evidence only; it does not change any indexing conclusion in Sections 1-27 and does not invent field data.
+- GSC exports in evidence/ (owner-provided, Oct-Nov 2026 ranges) remain the freshest account-level GSC data available here. Headline standing facts: homepage 45 clicks / 100 impressions / pos 2.53; /blog/explain-it 2 / 416 / pos 3.46 (query explain it 2 / 316 / pos 3.94); /tools/mph-to-kph/ pos 52.76; /tools/social-share-preview/ pos 56.77; /blog/article-rewriter pos 56.92; /tools/cm-to-feet/ pos 39.02.
+- No title/H1 rewrite was made for /blog/explain-it (already pos ~3.46 with reciprocal blog-tool linking); its low CTR cause is DATA UNAVAILABLE from the exports (no SERP-feature or intent fields present).
+- Functional evidence (tool-functional-test-matrix-2026-12-14.csv): 39 PASS_VERIFIED, 116 PASS_OUTPUT_PRODUCED, 82 PASS_INVALID_HANDLED, 1 PASS_LOAD_MEASURED, 4 DATA_UNAVAILABLE (kb-to-mb, heic-to-jpg-converter, pdf-to-text, pdf-merge), 0 uncaught exceptions/console errors in executed probes. Functional correctness is a quality signal, not a ranking measurement; no ranking effect is claimed.
+- Performance: PageSpeed Insights API returned HTTP 429 (quota exceeded) on retry 2026-12-14; field CrUX = DATA UNAVAILABLE. Prior lab-only single runs (production, headless Chrome CDP): homepage LCP 1.50s / CLS 0.000 / TBT 6ms; mph-to-kph LCP 0.41s; pdf-to-word LCP 0.63s / TBT 0ms. Lab values must not be reported as field Core Web Vitals.
+- Release note: production still serves main@a96cd05; the PR #29 stack (incl. Phase G commits on feat/phase-g-release-growth) is not live until the owner merges PR #29. Any post-merge GSC movement should be measured against that merge date, not against report dates.

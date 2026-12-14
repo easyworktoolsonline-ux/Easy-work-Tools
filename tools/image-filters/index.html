@@ -243,14 +243,14 @@ html[data-theme="dark"] .tiff-preview-wrap{background:#0b1220;border-color:#3341
       <h1 id="toolTitle">Online Photo Filters & Color Adjustments</h1>
       <p class="lede">Adjust brightness, contrast, saturation, grayscale, sepia, and blur with instant live Canvas preview and PNG/JPG/WebP download.</p>
 
-    <div class="dropzone" id="dropzone" tabindex="0" role="button"><input type="file" id="fileInput" accept="image/*" hidden><strong>Drop an image here or click to upload</strong><span>Supports JPG, PNG, WebP</span></div>
+    <div class="dropzone" id="dropzone" tabindex="0" role="button" aria-label="Choose an image to apply filters to"><input type="file" id="fileInput" accept="image/*" hidden><strong>Drop an image here or click to upload</strong><span>Supports JPG, PNG, WebP</span></div>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin-top:14px">
-      <label style="font-size:12.5px;font-weight:700">Brightness (<span id="vBr">100</span>%)<input type="range" id="fBr" min="20" max="200" value="100" style="width:100%"></label>
-      <label style="font-size:12.5px;font-weight:700">Contrast (<span id="vCo">100</span>%)<input type="range" id="fCo" min="20" max="200" value="100" style="width:100%"></label>
-      <label style="font-size:12.5px;font-weight:700">Saturation (<span id="vSa">100</span>%)<input type="range" id="fSa" min="0" max="250" value="100" style="width:100%"></label>
-      <label style="font-size:12.5px;font-weight:700">Grayscale (<span id="vGr">0</span>%)<input type="range" id="fGr" min="0" max="100" value="0" style="width:100%"></label>
-      <label style="font-size:12.5px;font-weight:700">Sepia (<span id="vSe">0</span>%)<input type="range" id="fSe" min="0" max="100" value="0" style="width:100%"></label>
-      <label style="font-size:12.5px;font-weight:700">Blur (<span id="vBl">0</span>px)<input type="range" id="fBl" min="0" max="15" value="0" style="width:100%"></label>
+      <label style="font-size:12.5px;font-weight:700" for="fBr">Brightness (<span id="vBr">100</span>%)<input type="range" id="fBr" min="20" max="200" value="100" style="width:100%"></label>
+      <label style="font-size:12.5px;font-weight:700" for="fCo">Contrast (<span id="vCo">100</span>%)<input type="range" id="fCo" min="20" max="200" value="100" style="width:100%"></label>
+      <label style="font-size:12.5px;font-weight:700" for="fSa">Saturation (<span id="vSa">100</span>%)<input type="range" id="fSa" min="0" max="250" value="100" style="width:100%"></label>
+      <label style="font-size:12.5px;font-weight:700" for="fGr">Grayscale (<span id="vGr">0</span>%)<input type="range" id="fGr" min="0" max="100" value="0" style="width:100%"></label>
+      <label style="font-size:12.5px;font-weight:700" for="fSe">Sepia (<span id="vSe">0</span>%)<input type="range" id="fSe" min="0" max="100" value="0" style="width:100%"></label>
+      <label style="font-size:12.5px;font-weight:700" for="fBl">Blur (<span id="vBl">0</span>px)<input type="range" id="fBl" min="0" max="15" value="0" style="width:100%"></label>
     </div>
     <div style="margin-top:12px;display:flex;gap:10px;flex-wrap:wrap">
       <button type="button" class="btn-primary" id="dlBtn" disabled>Download Filtered PNG</button>

@@ -928,8 +928,8 @@
             </div>
         </div>
 
-        <input type="file" id="imageInput" accept="image/*">
-        <input type="file" id="additionalImageInput" accept="image/*" multiple style="display:none;">
+        <input type="file" id="imageInput" accept="image/*" aria-label="Upload image">
+        <input type="file" id="additionalImageInput" accept="image/*" multiple style="display:none;" aria-label="Add more images">
 
         <!-- WORKSPACE LAYOUT WITH DESKTOP SIDEBAR ADS -->
         <div class="workspace-layout" id="workspaceLayoutContainer" style="display: none;">
@@ -1517,7 +1517,7 @@
         }
 
         function showToast(message) {
-            toastNotification.innerHTML = message;
+            toastNotification.textContent = message;
             toastNotification.classList.add('show');
             setTimeout(() => {
                 toastNotification.classList.remove('show');
@@ -1693,7 +1693,9 @@
       <div><h3>How to resize an image</h3><p>Open the tool, add your image, adjust the available dimensions or settings, review the preview, and use the download controls to save the result. Keeping the preview step helps you check the output before using it elsewhere.</p></div>
       <div><h3>Why use a browser tool?</h3><p>A browser-based workflow is convenient when you need a quick image resize on a computer or phone. There is no separate desktop installation, and the supplied tool performs its image processing in the browser.</p></div>
     </div>
-    <div class="faq"><h3>Image Resizer FAQ</h3><details><summary>Is the Easy Image Resizer free?</summary><p>Yes. EasyWorkTools.online provides the tool as a free browser-based utility.</p></details><details><summary>Do I need to install software?</summary><p>No separate image-editing application is required to use the web tool.</p></details></div>
+    <h3>Limitations</h3>
+<p>Resizing changes pixel dimensions only: enlarging an image makes more pixels but cannot recreate detail that was not in the original, so upscaled results look softer. Reducing dimensions discards detail permanently in the output. Repeatedly re-saving JPG files also degrades quality a little each time, so resize from the original rather than from an already-resized copy when quality matters, and check the preview at 100% before downloading.</p>
+<div class="faq"><h3>Image Resizer FAQ</h3><details><summary>Is the Easy Image Resizer free?</summary><p>Yes. EasyWorkTools.online provides the tool as a free browser-based utility.</p></details><details><summary>Do I need to install software?</summary><p>No separate image-editing application is required to use the web tool.</p></details></div>
     <p class="hint-line">Want the full walkthrough? Read: <a href="../../blog/how-to-resize-images-online">How to Resize Images Online</a> Also: <a href="../../blog/how-to-resize-images-for-every-social-platform">How to Resize Images for Every Social Platform</a>.</p>
     <div class="related-block">
       <h2>More free tools on EasyWorkTools.online</h2>

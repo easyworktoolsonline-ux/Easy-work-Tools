@@ -436,7 +436,9 @@ input[type=file]{display:none}
       <div><h3>Easy sharing</h3><p>Sending a HEIC photo to someone on Windows or Android can arrive as an unopenable file; converting to JPG first avoids that entirely.</p></div>
     </div>
 
-    <div class="faq">
+    <h3>Limitations</h3>
+<p>JPG is a lossy format: conversion re-encodes the photo, so the JPG will usually be larger than the HEIC original and fine detail can soften slightly depending on quality settings. JPG has no transparency, so any transparent areas are flattened onto a background. Photo metadata such as location data may not carry through conversion — check the output file properties if you need it. Keep the HEIC originals if you may re-edit the photos later.</p>
+<div class="faq">
       <h3>HEIC to JPG Converter FAQ</h3>
       <details><summary>Are my photos uploaded to a server?</summary><p>No. Decoding and re-encoding both happen locally using your browser's JavaScript engine and a client-side HEIC decoding library. Your photos never leave your device.</p></details>
       <details><summary>Can I convert multiple photos at once?</summary><p>Yes, select or drop as many .heic files as you like and each one is converted independently, with its own progress and download button.</p></details>
@@ -524,7 +526,7 @@ function renderQueue(){
       +'<div class="name">'+item.file.name.replace(/[&<>]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;"}[c]})+'</div>'
       +'<div class="size">'+fmtBytes(item.file.size)+'</div>'
       +'<div class="state" id="state-'+i+'">'+(item.state||'Ready')+'</div>'
-      +(item.blobUrl?'<a class="btn-download" href="'+item.blobUrl+'" download="'+item.outName+'">Download JPG</a>':'')
+      +(item.blobUrl?'<a class="btn-download" href="'+item.blobUrl+'" download="'+String(item.outName).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})+'">Download JPG</a>':'')
       +'</div>';
   }).join('');
 }

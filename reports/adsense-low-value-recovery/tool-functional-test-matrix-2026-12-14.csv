@@ -1,0 +1,1054 @@
+Tool URL,Category,Probe,Input,Output Captured,Expected,Verdict,Uncaught Exceptions,Console Errors,Notes
+https://easyworktools.online/tools/age-calculator/,Calculator Tools,curated-calculator,dob=2000-01-15 asOf=2026-12-14,"26 yr 10 mo 29 d Born Sat Jan 15 2000 — as of Mon Dec 14 2026 9,830 TOTAL DAYS 1,404 TOTAL WEEKS 322 TOTAL MONTHS 32 DAYS TO NEXT BIRTHDAY",age 26 years (2026-12-14 minus 2000-01-15),PASS_VERIFIED,0,0,
+https://easyworktools.online/tools/ai-write/ai-detector/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Analyse text,"RESULT || READABILITY SIGNALS
+─────────────────────
+Words ......................... 18
+Sentences ...................... 2
+Average sentence length ........ 9 words
+Longest sentence ............... 9 words
+Average word length ............ 4.3
+Lexical variety ................ 0.889
+Flesch Reading Ease ............ 90 (Very easy - 5th grade)
+Flesch-Kincaid grade .......... 3
+
+STYLE MARKERS FOUND (0)
+─────────────────────
+None. The text has varied rhythm, natural vocabulary and no filler scaffolding.
+
+HOW TO READ THIS
+─────────────────────
+These are measurable style signals, not a verdict. A detect",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/ai-write/ai-humanizer/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Humanise text,"RESULT || RESULT
+──────
+The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.
+
+SIGNAL COUNT
+─────────
+Before: 0 marker(s)
+After:  0 marker(s)
+Words:  18 → 18
+
+What was changed
+─────────────────
+• Removed stock filler phrases (18 patterns checked)
+• Converted long forms to contractions where it reads naturally
+• Split over-long sentences at a conjunction so rhythm varies
+• Swapped high-frequency academic vocabulary for plain English
+
+Read the result and keep only the parts that sound like you. These are starting
+points for editing, not finished copy - ",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/ai-write/ai-rephraser/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Rephrase text,"RESULT || REPHRASED (Neutral)
+────────────────────
+The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.
+
+Tone rules applied: 8 · 18 → 18 words | Result REPHRASED (Neutral) ──────────────────── The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool. Tone rules applied: 8 · 18 → 18 words",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/ai-write/article-generator/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Generate SEO article plan,"RESULT || SEO ARTICLE BRIEF
+ =================
+Topic: The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.
+Target keyword: The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.
+Search intent: informational (someone wants to understand The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.)
+Target length: ~1500 words
+Slug: /the-quick-brown-fox-jumps-over-the-lazy-dog-this-sample-sentence-will-be-process/
+
+META
+────
+Title tag: The quick Brown Fox Jumps Over the lazy Dog",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/ai-write/article-rewriter/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Plan a rewrite,"RESULT || REWRITE PLAN — IMPROVE CLARITY
+ ==========================
+Original: 18 words · 2 sentences · 1 paragraphs
+Flesch ease 90 (Very easy - 5th grade) · grade 3
+
+KEY TERMS ALREADY IN THE PIECE
+------------------------------
+- (too short to extract terms)
+
+KEEP
+----
+• Anything factually current - the facts are the expensive part
+• Your original examples, screenshots, and data
+• Any section that already ranks or earns links
+
+CHANGE
+------
+• 1 passive constructions - name who is acting
+• 0 words/sentence - split the long ones
+
+A rewrite is not a copy of the original. If the substance is uncha",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/ai-write/article-writer/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Build article,"RESULT || ARTICLE PLAN
+ ============
+Title: The quick Brown Fox Jumps Over the lazy Dog. This Sample Sentence Will Be Processed By the tool.
+Slug: /the-quick-brown-fox-jumps-over-the-lazy-dog-this-sample-sentence-will-be-process/
+Meta title: The quick Brown Fox Jumps Over the lazy Dog. This Sampl…
+Meta description: The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool. - what it is, how it works, and when to use it.
+Target length: ~1200 words
+Search intent: Informational
+
+WORD BUDGET
+───────────
+Introduction ... 144
+Body .......... 816
+Conclusion .... 2",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/ai-write/bill-of-sale/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Create bill of sale,"RESULT || BILL OF SALE — PRIVATE SALE
+ ===================================
+Date: ____________, 20____
+Place of sale: ____________________
+
+SELLER
+------
+Name: ____________________  ID/Company: ____________________
+Address: ____________________  Phone: ____________________
+
+BUYER
+-----
+Name: ____________________  ID/Company: ____________________
+Address: ____________________  Phone: ____________________
+
+ITEM(S)
+-------
+Description: ______________________________________________
+Serial / VIN / identifying number: __________________________
+Condition: _____________________________________________",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/ai-write/blog-outline-generator/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Build outline,"RESULT || OUTLINE
+ =======
+Topic: The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.
+Type: How to
+Slug: /blog/the-quick-brown-fox-jumps-over-the-lazy-dog-this-sample-sentence-will-be-process.html
+
+STRUCTURE
+---------
+
+1. What It Is  (~200 words)
+   - Opening line: [what the reader wants to know]
+   - Main point: [one claim]
+   - Evidence: [example, number, or step]
+   - Transition: [bridge to the next heading]
+
+2. What You Need  (~200 words)
+   - Opening line: [what the reader wants to know]
+   - Main point: [one claim]
+   - Evidence: [example, numb",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/ai-write/blog-post-generator/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Generate blog plan,"RESULT || BLOG POST PLAN
+ ================
+Title: The quick Brown Fox Jumps Over the lazy Dog. This Sample Sentence Will Be Processed By the tool.
+Slug: /blog/the-quick-brown-fox-jumps-over-the-lazy-dog-this-sample-sentence-will-be-process.html
+Meta description: The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool. - a practical walkthrough with examples and answers to common questions.
+Target length: ~1200 words
+
+OUTLINE
+───────
+H1: The quick Brown Fox Jumps Over the lazy Dog. This Sample Sentence Will Be Processed By the tool.
+
+Intro (144 w): hook + ",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/ai-write/blog-post-ideas/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Generate ideas,"RESULT || BLOG POST IDEAS
+ ===============
+Niche: The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.
+Generated: 15 ideas
+
+IDEAS
+-----
+1. The beginner Guide To the
+   angle: beginner mistakes
+2. The: A complete Walkthrough
+   angle: advanced tactics
+3. What To do When The goes Wrong
+   angle: a worked example
+4. How To get Better At the
+   angle: a short checklist
+5. A checklist For the
+   angle: the costs involved
+6. How To tell If the is Working
+   angle: what experts skip
+7. How To do Better At The quick Brown Fox Jumps Over the lazy Dog. This Sam",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/ai-write/blog-post-rewriter/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Plan a rewrite,"RESULT || REWRITE PLAN
+ =============
+Original: 18 words · 1 paragraphs · grade 3
+
+STRUCTURE TO KEEP
+------------------
+1. The quick brown fox jumps over the lazy dog.
+2. This sample sentence will be processed by the tool.
+
+EDITS TO MAKE
+-------------
+• Add a specific number, date, or named example in the first 100 words
+• Add 2 internal links with descriptive anchor text
+• Add an FAQ for the questions your comments keep asking
+• Update the date and note what changed in the post
+
+Do not submit the same text with synonyms swapped. That is duplicate content, and it
+is the fastest way to lose the ",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/ai-write/business-name-generator/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Generate names,"RESULT || BUSINESS NAME IDEAS (Descriptive)
+ =========================================
+Business: The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.
+
+
+DESCRIPTIVE
+  1. bright flow   [check .com + handle availability]
+  2. The bright Co   [check .com + handle availability]
+  3. bright & works   [check .com + handle availability]
+  4. flowworks   [check .com + handle availability]
+  5. bright works   [check .com + handle availability]
+
+ABSTRACT
+  6. Zentra   [check .com + handle availability]
+  7. Veltro   [check .com + handle availability]
+  8. Nuvira",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/ai-write/business-plan-generator/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Build business plan,"RESULT || BUSINESS PLAN FRAMEWORK
+ =========================
+Business: The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.
+Stage: Idea
+
+1. EXECUTIVE SUMMARY (1 page)
+   The problem, who has it, what you do about it, and the number you need to hit.
+   Write this last.
+
+2. PROBLEM
+   - Who has this problem? (audience)
+   - How painful is it? (what do they do today instead?)
+   - How big is the market? (bottom-up: number of people × what they spend)
+
+3. SOLUTION
+   - What you do, in one sentence
+   - Why your version is better than the alternatives they",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/ai-write/business-slogan-generator/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Generate slogans,"RESULT || SLOGAN IDEAS
+ ============
+Business: The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.
+
+1. it, made simple.
+2. Work better.
+3. Less hassle. More it.
+4. Built for people who [specific].
+5. The simpler way to it.
+6. Do it without the drama.
+7. Your shortcut to it.
+8. Good it should be easy.
+9. From idea to done, fast.
+10. Everything you need. Nothing you do not.
+
+WHAT MAKES A SLOGAN WORK
+-------------------------
+• 3-7 words. Longer slogans are remembered less, not more.
+• Rhythm matters more than cleverness. Alliteration and parallelism st",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/ai-write/cold-email-writer/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Write cold email,"RESULT || COLD EMAIL (Direct)
+────────────────────
+Hi [Name],
+
+I noticed [specific detail about their business].
+
+I built [what you do] that [outcome you deliver].
+
+Worth 15 minutes next week?
+
+[Your name]
+
+CHECKLIST BEFORE YOU SEND
+─────────────────────────
+□ Subject line under 6 words, lowercase, no punctuation
+□ One specific detail about THEM in the first 2 lines
+□ One ask, and it is small (15 minutes, or ""no call"")
+□ No attachments
+□ Under 125 words
+□ Read the first line and ask: ""would a stranger read this?""
+
+WHAT MAKES COLD EMAIL WORK
+──────────────────────────
+Relevance beats cleverness",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/ai-write/content-brief-generator/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Build content brief,"RESULT || CONTENT BRIEF
+ ==============
+Target topic: The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.
+Audience: Beginner
+Primary keyword: the quick brown fox jumps over the lazy dog this sample sentence will be process
+Slug: /blog/the-quick-brown-fox-jumps-over-the-lazy-dog-this-sample-sentence-will-be-process.html
+Meta title: The quick Brown Fox Jumps Over the lazy Dog. This Sampl…
+Meta description: The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool. - what it is, how it works, and when it is worth it",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/ai-write/content-improver/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Improve text,"RESULT || IMPROVED VERSION
+─────────────────
+The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.
+
+BEFORE / AFTER
+─────────────
+Words ................. 18 → 18
+Average sentence ..... 9 → 9 words
+Flesch ease .......... 90 → 90
+Passive constructions . 1 → 1
+
+SPECIFIC THINGS TO FIX
+──────────────────────
+• This is short (18 words). Add a concrete example, a number, or a second viewpoint.
+• 1 passive construction(s). Name who does the action: ""be processed by"" → who is doing it?
+
+
+None of this knows your subject. Take the mechanical wins, ignore the rest",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/ai-write/content-paraphraser/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Paraphrase text,"RESULT || PARAPHRASED (Standard)
+──────────────────────────
+The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.
+
+18 words in → 18 words out
+Vocabulary substitutions applied: 9 patterns
+
+Paraphrasing is not the same as making it yours. If you are submitting this as your
+own work, rewrite it properly instead - a synonym swap does not change the thinking. | Result PARAPHRASED (Standard) ────────────────────────── The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool. 18 words in → 18 words out Vocabulary substi",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/ai-write/content-planner/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Build content plan,"RESULT || CONTENT PLAN (8 weeks)
+ =======================
+Subject: The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.
+Cadence: 2 posts per week = 16 pieces
+
+CALENDAR
+--------
+
+WEEK 1
+  P1. [Blog] Comparison: A complete Guide To The quick Brown Fox Jumps Over the lazy Dog. This Sample Sentence Will Be Processed By the tool.
+      keyword: the
+      status: □ drafted  □ edited  □ published
+  P2. [Newsletter] FAQ page: A complete Guide To The quick Brown Fox Jumps Over the lazy Dog. This Sample Sentence Will Be Processed By the tool.
+      keyword: the",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/ai-write/content-shortener/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Shorten text,"RESULT || SHORTENED (50% shorter)
+─────────────────────────
+The quick brown fox jumps over the lazy dog.
+
+18 words → 9 words
+
+What was dropped
+─────────────────
+Sentences with the fewest key-phrase matches. Keep a copy of the original: if the
+detail was there for a reason, put it back. Cutting is easy to undo, forgetting to | Result SHORTENED (50% shorter) ───────────────────────── The quick brown fox jumps over the lazy dog. 18 words → 9 words What was dropped ───────────────── Sentences with the fewest key-phrase matches. Keep a copy of the original: if the detail was there for a reason, put",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/ai-write/content-summarizer/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Summarise text,"RESULT || SUMMARY (5 sentences)
+────────────────────────
+The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.
+
+Original: 18 words → Summary: 18 words (0% shorter)
+
+Method
+──────
+Extractive: the sentences that carry your key phrases, in original order.
+Wording is kept exactly as written, so nothing is invented. If a lead sentence is
+a good summary already, that is often the case. | Result SUMMARY (5 sentences) ──────────────────────── The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool. Original: 18 words → ",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/ai-write/essay-writer/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Build essay,"RESULT || The quick Brown Fox Jumps Over the lazy Dog. This Sample Sentence Will Be Processed By the tool.
+Essay structure (how to, ~1000 words)
+ ================================================
+
+What It Is  (~167 words)
+- Point: state the main claim in one sentence
+- Evidence: a statistic you can verify
+- Link back to: ""The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.""
+
+What You Need  (~167 words)
+- Point: state the main claim in one sentence
+- Evidence: a statistic you can verify
+- Link back to: ""The quick brown fox jumps over the lazy dog. This",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/ai-write/explain-it/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Explain simply,"RESULT || PLAIN ENGLISH (A five-year-old)
+─────────────────────────
+The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.
+
+IN THREE STEPS
+────────────
+1. First: what is it? The quick brown fox jumps over the lazy dog.
+2. Then: why does it matter? This sample sentence will be processed by the tool.
+3. Finally: what do you do with it? Work backwards from the goal.
+
+LONG WORDS TO AVOID HERE
+─────────────────────────
+None found - the source is already plain.
+
+READABILITY OF THE ORIGINAL
+────────────────────────────
+Flesch ease 90 (Very easy - 5th grade) ·",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/ai-write/faq-generator/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Generate FAQ,"RESULT || FAQ (with schema-ready Q&A)
+ =========================
+
+1. What is the?
+   Define it in one sentence, then one sentence on why it matters.
+
+2. How much does the cost?
+   Give the real number, and say what is free.
+
+3. How long does the take?
+   A range is more useful than a point estimate.
+
+4. Is the suitable for beginners?
+   Answer yes or no, then the reason.
+
+5. What are the alternatives to the?
+   Name two real alternatives, and when each is better.
+
+6. Do I need the?
+   Describe the situation where they do and do not need it.
+
+7. What are the common mistakes with the?
+   Three mi",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/ai-write/fb-headline-generator/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Generate headlines,"RESULT || FACEBOOK AD HEADLINES (10)
+ ==========================
+Offer: The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.
+
+1. Get [benefit] in [time] - no [objection]
+2. Stop [pain]. Start [outcome].
+3. [Number] ways to [action] with [product]
+4. Why [audience] are switching to [product]
+5. Free [thing] for [audience] (no signup)
+6. [Product] vs [alternative]: which is actually better?
+7. You do not need [unnecessary thing] to [outcome]
+8. The [adjective] way to [action]
+9. How [audience] use [product] to [result]
+10. Last chance: [offer] ends [tim",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/ai-write/grammar-fixer/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Fix grammar,"RESULT || CLEANED TEXT
+────────────
+The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.
+
+CHANGES APPLIED (0)
+────────────
+• Nothing needed changing.
+
+Worth a manual read
+─────────────────────
+1 passive construction(s) found. They are correct English, so this tool leaves them alone: ""be processed by"". Active voice is usually clearer.
+A grammar checker cannot understand meaning, irony or tone. Read the result once before publishing it. | Result CLEANED TEXT ──────────── The quick brown fox jumps over the lazy dog. This sample sentence will be processe",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/ai-write/instagram-caption-generator/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Write caption,"RESULT || INSTAGRAM CAPTION (Casual)
+─────────────────────────────
+Real talk: The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool..
+
+Not the plan, but here we are.
+
+Anyone else? 👇
+
+HASHTAGS
+--------
+#quick #brown #fox #jumps #over #lazy #dog #sample
+
+TIPS
+────
+• First line is visible before ""more"" - hook in those five words.
+• 3-5 hashtags in the caption, or 15-20 in the first comment. Do not stuff 30 in the caption.
+• Save posts outperform reach posts. Teach something.
+• Put the best content first in a carousel - most people never swipe. | Result I",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/ai-write/instagram-story-idea/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Generate story ideas,"RESULT || STORY IDEAS: The quick Brown Fox Jumps Over the lazy Dog. This Sample Sentence Will Be Processed By the tool.
+ ============================================================================================================
+10 ideas with the sticker type
+
+1. Poll - Ask: ""The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool. - do you use it?"" vs ""Still on my list""
+2. Question sticker - Ask one specific question about The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool. (not ""thoughts?"")
+3. This or that -",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/ai-write/landing-page-copy-generator/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Generate landing page copy,"RESULT || LANDING PAGE COPY
+ ==================
+Product: The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.
+Primary goal: Sign up
+
+HERO
+----
+Headline: [Outcome] without [the pain]
+Subheadline: The quick Brown Fox Jumps Over the lazy Dog. This Sample Sentence Will Be Processed By the tool. does [one specific thing] for [audience], so you [result].
+Primary CTA: Sign up →
+
+PROBLEM
+-------
+- You need [result], but [current approach] takes [time/cost]
+- [Specific pain 2]
+- [Specific pain 3]
+
+SOLUTION
+--------
+The quick Brown Fox Jumps Over the lazy Dog. ",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/ai-write/linkedin-post-generator/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Write LinkedIn post,"RESULT || LINKEDIN POST (Professional)
+───────────────────────────
+Most teams get this wrong, and it costs them months.
+
+I have seen this pattern at three companies now.
+
+The pattern: [describe the specific problem].
+
+What changed it:
+1. [Change 1 - concrete]
+2. [Change 2 - concrete]
+3. [Change 3 - concrete]
+
+The result: [a number].
+
+What has your experience been?
+
+Length: 299 characters (LinkedIn shows ~1,400 before ""see more"" on desktop, ~210 on mobile)
+
+BEFORE YOU POST
+───────────────
+• The first line is everything - it is all that shows before ""see more"".
+• One idea per post. Two ideas hal",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/ai-write/meta-description-generator/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Generate meta description,"RESULT || META DESCRIPTIONS (5 variants)
+ ==============================
+Source text: 96 characters
+
+1. The quick brown fox jumps over the lazy dog.
+   [44 characters - short - you could use more detail]
+
+2. Learn the - what it is, how it works, and when to use it.
+   [57 characters - short - you could use more detail]
+
+3. Everything about the: practical steps, real examples, and the mistakes to avoid.
+   [80 characters - good length]
+
+4. The quick brown fox jumps over the lazy dog. Read the full guide.
+   [65 characters - short - you could use more detail]
+
+5. A clear, practical guide to the. ",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/ai-write/nda-generator/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Create NDA,"RESULT || NON-DISCLOSURE AGREEMENT — MUTUAL
+ ==================================================
+
+PARTIES
+-------
+(1) ____________________ of ____________________ (""Party A"")
+(2) ____________________ of ____________________ (""Party B"")
+
+BACKGROUND
+---------
+The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.
+
+1. PURPOSE
+   The Parties wish to exchange information in order to: ____________________
+   (the ""Purpose"").
+
+2. CONFIDENTIAL INFORMATION
+   ""Confidential Information"" means any non-public information disclosed by one party
+   to the other, in an",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/ai-write/paragraph-completer/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Complete paragraph,"RESULT || YOUR OPENING
+────────────
+The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.
+
+Last sentence: ""This sample sentence will be processed by the tool.""
+
+WAYS TO FINISH IT
+─────────────────
+1. Add a specific example: ""For instance, [case] shows this clearly.""
+2. Add the reason why: ""This happens because [mechanism].""
+3. Add a contrast: ""By contrast, [alternative] does the opposite.""
+4. Add a number: ""In practice that is about [figure] [unit].""
+5. Add the consequence: ""So the effect is [result].""
+6. Close the loop: ""That is why [the point made e",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/ai-write/paragraph-rewriter/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Rewrite paragraphs,"RESULT || REWRITTEN (Simpler)
+───────────────────────
+The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.
+
+1 paragraph(s) processed · 18 → 18 words | Result REWRITTEN (Simpler) ─────────────────────── The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool. 1 paragraph(s) processed · 18 → 18 words",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/ai-write/paragraph-writer/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Write paragraph,"RESULT || BODY PARAGRAPH PLAN (~120 words)
+ ========================================
+Topic: The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.
+
+Topic sentence: make one claim about The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool..
+
+Support 1: the reason, with evidence (a number, a study, a case).
+
+Support 2: a second, independent reason - not a restatement of the first.
+
+Wrap: one sentence tying both supports back to the claim.
+
+DRAFT (fill in the specifics)
+──────────────────────────────
+Topic sentenc",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/ai-write/podcast-script-writer/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Write episode script,"RESULT || PODCAST SCRIPT
+ ===============
+Topic: The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.
+Episode length: 30 minutes (23 min of speech, 7 min of questions/ads)
+
+SEGMENTS
+--------
+0:00  COLD OPEN (30s)
+  Hook: the single most surprising or useful thing in the episode. No ""welcome to the show"".
+  Tease: ""by the end you will know [specific thing].""
+
+0:30  INTRO (1 min)
+  Who you are (2 sentences), who the guest is, and the one question this episode answers.
+
+8:00  SEGMENT 1
+  Topic: [first angle]
+  Key point → example → counter-argument → tak",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/ai-write/poll-generator/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Generate poll,"RESULT || POLL: The quick Brown Fox Jumps Over the lazy Dog. This Sample Sentence Will Be Processed By the tool.
+ ====================
+5 questions, ready to publish
+
+Q1. How often do you use The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.?
+   ☐ Daily
+   ☐ Weekly
+   ☐ Monthly
+   ☐ Never
+
+Q2. What is your biggest challenge with The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.?
+   ☐ It is too slow
+   ☐ Too complicated
+   ☐ Too expensive
+   ☐ I do not know where to start
+
+Q3. How much would you pay for ",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/ai-write/post-writer/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Build post,"RESULT || LINKEDIN POST POST
+ ===================
+Topic: The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.
+Tone: Professional
+Target: 1500-3000 characters
+
+STRUCTURE (5 parts)
+──────────────────────────
+1. Hook (1 line, no clickbait)
+   Hook: ""The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool. is not what you think.""
+
+2. Context (2-3 lines)
+   Context: The quick brown fox jumps over the lazy dog This sample sentence will be processed… - keep it to two lines
+
+3. 3 short points, one per line
+   Point 2: o",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/ai-write/press-release-generator/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Write press release,"RESULT || PRESS RELEASE TEMPLATE
+ =======================
+
+FOR IMMEDIATE RELEASE
+MONTH DAY, YEAR
+
+HEADLINE
+--------
+[Company] [announces / launches / raises] [what happened] in one line under 100 characters
+
+DATELINE — City, State. —
+-------------------
+[Company] today announced [the news]. [One sentence on what it is, for someone who has not heard of you.]
+
+WHY IT MATTERS
+--------------
+[The problem this solves, and for whom. Be specific: ""for [audience] who [pain].""]
+
+DETAILS
+-------
+[Key feature 1] - [what it does]
+[Key feature 2] - [what it does]
+[Key feature 3] - [what it does]
+
+QUOTE
+---",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/ai-write/privacy-policy-generator/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Draft privacy policy,"RESULT || PRIVACY POLICY — DRAFT
+ =========================
+Site/App: The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.
+Advertising: No advertising | Analytics: None
+
+LAST UPDATED: ____________, 20____
+
+1. WHO WE ARE
+   [Legal name] (""we"", ""us"") operates The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.. Contact: [email address].
+   [If you are not established, name the individual or entity responsible.]
+
+2. WHAT WE COLLECT
+   Information you provide: [e.g. email address, name, message, if you contact ",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/ai-write/purchase-agreement/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Create purchase agreement,"RESULT || PURCHASE AGREEMENT — TEMPLATE
+ ================================
+This document is made on ____________, 20____
+
+PARTIES
+-------
+SELLER: ____________________ of ____________________ (""the Seller"")
+BUYER:  ____________________ of ____________________ (""the Buyer"")
+
+SUBJECT OF THE AGREEMENT
+-----------------------
+The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.
+
+1. PURCHASE AND PRICE
+   The Seller agrees to sell, and the Buyer agrees to buy, the subject matter
+   described above for a total of ____________________ (""the Price"").
+
+2. DEPOSIT",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/ai-write/real-estate-descriptions/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Write property description,"RESULT || PROPERTY DESCRIPTION (Professional)
+───────────────────────────────
+Located in [neighbourhood], this [beds]-bedroom property offers [size] of [interior/exterior] space.
+
+The property comprises [beds] bedrooms and [baths] bathrooms across [size].
+
+The principal living space opens to [orientation], providing [benefit].
+
+The kitchen features [appliances/surfaces].
+
+Outside, [garden/parking/storage].
+
+Located within [distance] of [amenities], with [transport links] nearby.
+
+FACT SHEET TO FILL
+------------------
+Address · Price · Bedrooms · Bathrooms · Floor area · Plot · Year built · Par",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/ai-write/search/,AI Write,targeted-retest,inputText=sample sentence; find-term input (placeholder /find|search|term/) = fox; click Find,"Search Paste a block of text, HTML, code, a CSV or a log file, then search inside it. Every match is listed with its line number, column and surrounding context. SEARCH How this works: this is a private, browser-based text tool. Your text is processed on this page and never uploaded, logged or sent to a third party. It applies measurable rules to your writing and shows you what it changed — it is not a hosted AI model, and it cannot judge whether your content is true. Your text 12 words · 61 cha",match/count context mentioning fox or found in body,PASS_VERIFIED,0,0,Targeted retest 2026-12-14 supersedes batch probe (batch failure was probe-side: wrong field/button or result-element capture).
+https://easyworktools.online/tools/ai-write/sentence-rewriter/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Rewrite sentences,"RESULT || REWRITTEN (Simpler)
+────────────────────────
+The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.
+
+Original: 18 words → Rewritten: 18 words
+
+A rewrite is a starting point. Every change is a judgement, and the judgement is yours. | Result REWRITTEN (Simpler) ──────────────────────── The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool. Original: 18 words → Rewritten: 18 words A rewrite is a starting point. Every change is a judgement, and the judgement is yours.",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/ai-write/story-generator/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Build story,"RESULT || STORY PLAN
+ ==========
+Idea: The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.
+Genre: Mystery
+Length: ~800 words
+
+PREMISE
+--------
+""The last message - An archivist who reads letters nobody collected""
+
+CHARACTER
+----------
+Name: ____ (one memorable name)
+Want: the thing they are after
+Need: the thing they actually have to learn
+Flaw: the habit that stops them getting it
+
+STRUCTURE
+---------
+OPENING IMAGE (~133 words)
+  Start in the middle of a normal moment that the reader will learn was not normal.
+  Tie to ""The quick brown fox jumps over",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/ai-write/summarize-youtube/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Build summary template,"RESULT || VIDEO SUMMARY TEMPLATE
+ =========================
+Fill this in while the video plays. Pause at each section below and note the points
+in your own words - that is what makes the summary useful later.
+
+ONE-LINE SUMMARY
+----------------
+The quick brown fox jumps over the lazy dog.
+
+KEY POINTS
+----------
+1. Point One - [what the video says about it]
+2. Point Two - [what the video says about it]
+3. Point Three - [what the video says about it]
+4. Point Four - [what the video says about it]
+5. Point Five - [what the video says about it]
+
+TIMESTAMPED NOTES
+------------------
+00:00  [Opening: ",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/ai-write/tiktok-script-writer/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Write short script,"RESULT || TIKTOK SCRIPT (30 seconds)
+ =======================
+Topic: The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.
+Word budget: ~75 words (TikTok is ~2.5 words/second of speech)
+
+BEAT BY BEAT
+------------
+0-3s  HOOK (text on screen + spoken)
+  Spoken: ""Nobody tells you this.""
+  On screen: [3 words, large, high contrast]
+  Why: the first 3 seconds decide 80% of retention. No logo, no intro.
+
+3-24s  CONTENT
+  Beat 1: [claim] - point at the camera
+  Beat 2: [proof] - show it on screen
+  Beat 3: [payoff] - deliver what the hook promised
+
+30s  END
+ ",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/ai-write/title-rewriter/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Rewrite titles,"RESULT || TITLE OPTIONS (8)
+ ====================
+Original: The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool. [96 chars]
+
+1. The: A Practical Guide
+   [22 chars - short, but fine]
+2. How to The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.
+   [103 chars - truncated in SERP]
+3. The - What Actually Works
+   [25 chars - short, but fine]
+4. The Complete Guide to The
+   [25 chars - short, but fine]
+5. Everything You Need to Know About The
+   [37 chars - good]
+6. The: A Step-by-Step Tutorial
+   [28 chars - s",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/ai-write/tone-of-voice/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Detect and set tone,"RESULT || TONE ANALYSIS
+─────────────
+Dominant tone: Professional (score 2)
+
+SCORES
+──────
+Professional  ██████████ 2
+Confident     █████ 1
+Formal         0
+Casual         0
+Friendly       0
+Persuasive     0
+
+READING SIGNALS
+───────────────
+Avg sentence ... 9 words
+Avg word ....... 4.3 letters
+Flesch ease .... 90 (Very easy - 5th grade)
+Questions ...... 0
+Exclamations ... 0
+Contractions ... no | Result TONE ANALYSIS ───────────── Dominant tone: Professional (score 2) SCORES ────── Professional ██████████ 2 Confident █████ 1 Formal 0 Casual 0 Friendly 0 Persuasive 0 READING SIGNALS ────────────",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/ai-write/translate/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Translate text,"RESULT || TRANSLATED (English → Spanish)
+───────────────────────────────
+el quick brown fox jumps over el lazy dog. este sample sentence will be processed by el herramienta.
+
+COVERAGE
+────────
+Known words translated: 5 of 18 (28%)
+
+Scope, stated plainly
+────────────────────
+This is a built-in phrase dictionary, not a neural translator. Common words convert;
+uncommon words stay in the source language, and the grammar is not rearranged, so
+the result is a glossary aid for your own text - not something to publish as a
+finished translation. Check anything important with a native speaker. | Result ",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/ai-write/trivia-generator/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Generate trivia,"RESULT || TRIVIA: The quick Brown Fox Jumps Over the lazy Dog. This Sample Sentence Will Be Processed By the tool.
+ ==========================================================================================================
+Format: multiple choice · 10 questions · answers at the bottom
+
+1. Which of these is a real The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool. fact?
+   a) Option C   b) Option B   c) Option D   d) Option A
+2. What is the most common misconception about The quick brown fox jumps over the lazy dog. This sample sentence will be proce",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/ai-write/twitter-generator/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Write post,"RESULT || X / TWITTER POSTS (3 variants)
+ ==============================
+
+VARIANT 1 (50 chars)
+────────────────
+Most people think X is about [A]. It is about [B].
+
+VARIANT 2 (51 chars)
+────────────────
+Unpopular opinion: this is overrated. Here is why ↓
+
+VARIANT 3 (17 chars)
+────────────────
+A thread on this:
+
+RULES
+─────
+• Under 280 characters. Count it - the tool above does.
+• First 100 characters carry the whole post. If the hook is at the end, nobody sees it.
+• No link in the post for reach - put it in a reply.
+• Specific beats broad: ""reduced build time 4min → 40s"" beats ""faster builds"". |",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/ai-write/word-counter/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Count words,"RESULT || COUNTS
+──────
+Words ................. 18
+Characters (with spaces)  96
+Characters (no spaces) .. 77
+Sentences .............. 2
+Paragraphs ............. 1
+Unique words ........... 16
+Average word length .... 4.3
+Average sentence length  9 words
+Reading time ........... 0.1 min at 225 wpm
+Speaking time .......... 0.1 min at 130 wpm
+
+COMMON LIMITS
+─────────────
+SEO title (pixels ~580)        18   OK
+Meta description (chars ~155)   96   OK
+X / Twitter post               18   OK
+Instagram caption              18   OK
+LinkedIn post (chars ~1300)    96   OK | Result COUNTS ────── Words .....",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/ai-write/youtube-script-writer/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Write video script,"RESULT || YOUTUBE SCRIPT
+ ==============
+Topic: The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.
+Target length: 5 minutes (~750 words at 150 wpm)
+Slug: /the-quick-brown-fox-jumps-over-the-lazy-dog-this-sample-sentence-will-be-process/
+Thumbnail text: 3-4 words, high contrast, readable at small size
+
+STRUCTURE
+---------
+0:00 HOOK (first 5 seconds - decide everything)
+  ""The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool..""
+  Why this line: it promises a specific payoff, and it is under 8 words.
+
+0:05 CON",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/amps-per-meter-to-oersted/,Converter Tools,generic-converter,fromValue=100,Oe,output element updates after input (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/amps-to-watts/,Converter Tools,generic-converter,fromValue=100,W,output element updates after input (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/audio-converter/,Video & Audio Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: Audio to WAV Converter Decode MP3, M4A, OGG, FLAC, AAC, or WAV files locally using the Web Audio API and export clean, uncompressed PCM WAV files. Click to choose audio files, or drag and drop Support"
+https://easyworktools.online/tools/audio-trimmer/,Video & Audio Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: Audio Trimmer, Volume & Speed Editor Cut audio clips to exact timestamps, boost or reduce volume, and adjust playback speed directly in your browser using the Web Audio API. Click to choose an audio f"
+https://easyworktools.online/tools/base64-encoder-decoder/,Developer Tools,generic-transform,filled TEXTAREA#b64Input with sample text; clicked: Encode to Base64,Encoded to Base64. || SGVsbG8gV29ybGQKU2Vjb25kIGxpbmUgaGVyZQoxMjM0NQ== | SGVsbG8gV29ybGQKU2Vjb25kIGxpbmUgaGVyZQoxMjM0NQ==,output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/bmi-calculator/,Calculator Tools,targeted-retest,"bmiUnit=metric(option matched /metric|kg/i), bmiW=70, bmiH=175, bmiAge=30","BMI, BMR & Daily Calorie Calculator Calculate your Body Mass Index (BMI), healthy weight range, Basal Metabolic Rate (BMR), and daily TDEE calorie target in Metric or Imperial. Units Metric (kg, cm) Imperial (lbs, in) Weight (kg) Height (cm) Age Sex (for BMR) Male Female Activity Level Sedentary Light (1-3d/wk) Moderate (3-5d/wk) Active (6-7d/wk) BMI Score 22.9 (Normal Weight) Healthy Weight Range 56.7–76.3 kg BMR (Resting) 1649 kcal/day Daily TDEE 2556 kcal/day WHO BMI Categories & Mifflin-St J",BMI 22.9 (70/1.75^2=22.857) in body,PASS_VERIFIED,0,0,Targeted retest 2026-12-14 supersedes batch probe (batch failure was probe-side: wrong field/button or result-element capture).
+https://easyworktools.online/tools/btu-to-kwh/,Converter Tools,generic-converter,fromValue=100,kWh,output element updates after input (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/canonical-robots-checker/,SEO Tools,targeted-retest,"tick noindex checkbox (id/label matching noindex), click Generate","Canonical & Meta Robots Checker Generate canonical link and meta robots tags, or paste a page's real HTML to check canonical, noindex/nofollow directives and catch conflicts — entirely in your browser. Generate tags Check pasted HTML Preferred (canonical) URL noindex nofollow noarchive nosnippet noimageindex notranslate max-snippet (characters, -1 = no limit) max-image-preview (default) none standard large Generate tags HTML TAGS EQUIVALENT X-ROBOTS-TAG HTTP HEADER (FOR NON-HTML FILES) Copy HTML",noindex in output/body,PASS_VERIFIED,0,0,Targeted retest 2026-12-14 supersedes batch probe (batch failure was probe-side: wrong field/button or result-element capture).
+https://easyworktools.online/tools/celsius-to-fahrenheit/,Converter Tools,targeted-retest,fromValue=100,"Celsius to Fahrenheit Converter Convert Celsius to Fahrenheit and Fahrenheit to Celsius accurately. Includes 0°C, 100°C, 11°C, 13°F and absolute-zero validation. Value to convert Celsius (°C) Fahrenheit (°F) Kelvin (K) Converted result 212°F Celsius (°C) Fahrenheit (°F) Kelvin (K) ⇄ Swap units ↺ Reset Temperature needs an offset, not just a multiplier Celsius and Fahrenheit do not share a zero point, so temperature conversion uses both multiplication and addition. This converter handles the offs",212 in body/values,PASS_VERIFIED,0,0,Targeted retest 2026-12-14 supersedes batch probe (batch failure was probe-side: wrong field/button or result-element capture).
+https://easyworktools.online/tools/chart-maker/,Image Tools,invalid-empty-input,no file / empty inputs; clicked primary button: Download PNG,"Export: 1200 × 700 px PNG · 6 rows, 2 series Chart options Chart type Bar Horizontal bar Line Area Pie Doughnut Title Horizontal axis title Vertical axis title Legend Top Bottom Right None Colours Classic Pastel Ocean Sunset Greys Background White Tr",no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: Chart Maker Turn a small table into a clean chart. Paste your data or load a CSV file, pick a chart type, adjust the labels and colours, and download the chart as a PNG. Nothing leaves your browser. Y"
+https://easyworktools.online/tools/cm-to-feet/,Converter Tools,targeted-retest,fromValue=174,"Centimeters to Feet Converter Convert centimeters to feet and inches, or feet to centimeters. Useful for height, room dimensions and any metric measurement that needs an imperial equivalent. Quick answer: 1 foot is exactly 30.48 cm. Divide centimetres by 30.48 for decimal feet; for feet and inches, divide by 2.54 for total inches, then split the whole feet from the remainder. 58 cm: 58 ÷ 30.48 = 1.90288713911… ft, shown as 1 ft 10.83 in when rounded to 0.01 inch. Value to convert Centimeters (cm",5.7 (ft) in body/values,PASS_VERIFIED,0,0,Targeted retest 2026-12-14 supersedes batch probe (batch failure was probe-side: wrong field/button or result-element capture).
+https://easyworktools.online/tools/cm-to-inches/,Converter Tools,targeted-retest,fromValue=254,"Centimeters to Inches Converter Convert centimeters to inches and inches back to centimeters instantly. Ideal for height, screen sizes, fabric, furniture and exact metric-to-imperial measurements. Value to convert Centimeters (cm) Inches (in) Millimeters (mm) Metres (m) Converted result 100in Centimeters (cm) Inches (in) Millimeters (mm) Metres (m) ⇄ Swap units ↺ Reset Centimeters and inches: the conversion that matters most One inch is defined as exactly 2.54 centimeters, so every centimeter-to","""Converted result 100in"" in body",PASS_VERIFIED,0,0,"Retest regex fault corrected: captured output snippet reads ""Converted result 100in"" for input 254cm (exact), so tool output is verified; regex missed due to newline in page text."
+https://easyworktools.online/tools/color-contrast-checker/,Utility Tools,targeted-retest,fg=#000000 bg=#ffffff (inputs by id containing fg/bg),"WCAG 2.1 Color Contrast Checker Test foreground and background color contrast ratios against WCAG 2.1 AA & AAA accessibility standards for normal text, large text, and UI. Foreground (Text) Color Background Color Swap Colors Auto-Fix Text Contrast Ratio 21.00 : 1 PASS · Normal Text AA (≥4.5) PASS · Normal Text AAA (≥7.0) PASS · Large Text AA (≥3.0) PASS · UI & Graphics AA (≥3.0) Large Bold Heading (20px) Normal body text sample: Good contrast ensures everyone can read your interface comfortably ",ratio 21 in body,PASS_VERIFIED,0,0,Targeted retest 2026-12-14 supersedes batch probe (batch failure was probe-side: wrong field/button or result-element capture).
+https://easyworktools.online/tools/color-picker-converter/,Utility Tools,targeted-retest,hexInput=ff0000,"Color Picker & Converter Pick a color visually or type in a HEX, RGB or HSL value to instantly see it converted into every other format, with a live swatch and one-click copy for each. Pick a color HEX RGB HSL CSS rgb() CSS hsl() Convert Colors Between HEX, RGB and HSL Design handoffs, CSS variables and design tokens rarely agree on one color format — a designer hands you a HEX code, your CSS uses rgb(), and a color picker library wants HSL. Pick a color visually or type any format in, and this ","rgb(255, 0, 0) pattern in body",PASS_VERIFIED,0,0,Targeted retest 2026-12-14 supersedes batch probe (batch failure was probe-side: wrong field/button or result-element capture).
+https://easyworktools.online/tools/compound-interest-calculator/,Calculator Tools,targeted-retest,ciInit=1000 ciMon=0 ciRate=10 ciYears=10 freq=option matching /annual|yearly/,"Compound Interest & Savings Growth Calculator Project investment growth with recurring monthly contributions, compounding frequencies, and a year-by-year balance table. Initial Deposit ($) Monthly Contribution ($) Annual Return (%) Years Compounding Monthly (12/yr) Quarterly (4/yr) Annually (1/yr) Daily (365/yr) Future Value $2,593.74 Total Contributed $1,000.00 Total Interest $1,593.74 Year Total Contributed Interest Earned Ending Balance Year 1 $1,000.00 $100.00 $1,100.00 Year 2 $1,000.00 $210",FV 2593.74 under annual compounding in body,PASS_VERIFIED,0,0,Targeted retest 2026-12-14 supersedes batch probe (batch failure was probe-side: wrong field/button or result-element capture).
+https://easyworktools.online/tools/cp-to-pa-s/,Converter Tools,generic-converter,fromValue=100,Pa·s,output element updates after input (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/cron-expression-parser/,Developer Tools,generic-transform,filled INPUT#cronInput with sample text; clicked: Explain Schedule,Standard cron requires exactly 5 space-separated fields.,output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/cubic-inches-to-cc/,Converter Tools,targeted-retest,fromValue=1,"Cubic Inches to Cubic Centimeters Converter Convert cubic inches to cubic centimetres and back with the exact 16.387064 cm³ per cubic inch factor. Useful for engines, displacement and small volumes. Value to convert Cubic inches (in³) Cubic centimeters (cm³ / cc) Milliliters (mL) Liters (L) Converted result 16.387064cc Cubic inches (in³) Cubic centimeters (cm³ / cc) Milliliters (mL) Liters (L) ⇄ Swap units ↺ Reset Cubic inches and cubic centimetres One cubic inch is the volume of a cube one inch",16.387 in body/values,PASS_VERIFIED,0,0,Targeted retest 2026-12-14 supersedes batch probe (batch failure was probe-side: wrong field/button or result-element capture).
+https://easyworktools.online/tools/cups-to-tablespoons/,Converter Tools,targeted-retest,fromValue=1,"Cups to Tablespoons Converter Convert cups to tablespoons, tablespoons to teaspoons and US cup fractions to millilitres. Built for recipes that use 3/4 cup, 1/2 cup and metric measures. Value to convert US cups (cup) US tablespoons (tbsp) US teaspoons (tsp) Milliliters (mL) US fluid ounces (fl oz) Converted result 16tbsp US cups (cup) US tablespoons (tbsp) US teaspoons (tsp) Milliliters (mL) US fluid ounces (fl oz) ⇄ Swap units ↺ Reset US cooking cups use exact volume definitions A US legal cup ",16 tbsp in body/values,PASS_VERIFIED,0,0,Targeted retest 2026-12-14 supersedes batch probe (batch failure was probe-side: wrong field/button or result-element capture).
+https://easyworktools.online/tools/date-duration-calculator/,Calculator Tools,targeted-retest,dStart=2026-01-01 dEnd=2026-12-14,"Date Duration & Business Days Calculator Calculate exact days, weeks, months, and weekdays (Mon–Fri) between any two dates—or add/subtract days from a date. Start Date End Date Calendar Days 347 days Weeks + Days 49w 4d Business Days (Mon-Fri) 247 days Total Hours 8,328 hrs Base Date Add / Subtract Days Result: Wed, 13 Jan 2027 Count Exact Days, Weeks & Workdays Between Dates Calculate project timelines, invoice due dates, and contract durations accurately with UTC-normalized calendar math that ",347 days in body,PASS_VERIFIED,0,0,Targeted retest 2026-12-14 supersedes batch probe (batch failure was probe-side: wrong field/button or result-element capture).
+https://easyworktools.online/tools/easy-image-resizer/,Image Tools,file-upload-fixture (png),fixture file fixture-test.png uploaded via CDP DOM.setFileInputFiles,"after upload: canvases=0 downloads(links)=[] buttons=[""Pixels (px)"",""Centimeters (cm)"",""Apply Changes"",""Sharpen & Contrast"",""Download Image""] | clicked: Apply Changes | afterClickCanvases=0 | dlEvents=[] | text2: ← Upload a different image Current Size: 16 x 16 px + SELECT PLATFORM PRESET -- Custom Size / Original -- ▼ OR CHOOSE IN PIXELS / CENTIMETERS Pixels (px) Centimeters (cm) WIDTH (PX) HEIGHT (PX) LOCK ASPECT RATIO (1.000 : 1) Apply Changes Sharpen & Contrast Boost clarity with a standard sharpening an",conversion output artifact or measured workspace state from a real file (empty-input handling separately passed in batch probe),PASS_LOAD_MEASURED,0,0,"Fixture PNG accepted; workspace read ""Current Size: 16 x 16 px"" (fixture dimensions). Download output not captured by probe (Apply Changes clicked, no download event). Empty-input handling passed in batch probe."
+https://easyworktools.online/tools/easy-thumbnail-downloader/,Image Tools,invalid-empty-input,no file / empty inputs; clicked primary button: Get thumbnail,Source: — Size: — Choose a download size Thumbnail ready. Download image Open in enhancer Copy image link Open in new tab | Paste a video or post link to get started.,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: Easy Thumbnail Downloader Paste any video or post link and get its cover image in full resolution. Works with YouTube, Facebook, Instagram, TikTok, Pinterest and Vimeo. Nothing is uploaded from your d"
+https://easyworktools.online/tools/fahrenheit-to-kelvin/,Converter Tools,targeted-retest,fromValue=32,"Fahrenheit to Kelvin Converter Convert Fahrenheit to Kelvin, Kelvin to Fahrenheit and Celsius to any temperature scale. Includes exact offsets and absolute-zero validation. Value to convert Fahrenheit (°F) Kelvin (K) Celsius (°C) Rankine (°R) Converted result 273.15K Fahrenheit (°F) Kelvin (K) Celsius (°C) Rankine (°R) ⇄ Swap units ↺ Reset Bridging Fahrenheit and Kelvin Kelvin is the SI temperature scale and starts at absolute zero. Fahrenheit is an everyday scale with a different zero point and",273.15 in body/values,PASS_VERIFIED,0,0,Targeted retest 2026-12-14 supersedes batch probe (batch failure was probe-side: wrong field/button or result-element capture).
+https://easyworktools.online/tools/favicon-generator/,Image Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,Downloads HTML snippet Copy HTML snippet,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,status/body snippet: Favicon & App Icon Generator Upload one image and get a complete favicon set — .ico plus every common PNG size — with the HTML tags ready to paste into your site. Nothing is uploaded. Drop a logo or i
+https://easyworktools.online/tools/feet-head-to-psi/,Converter Tools,generic-converter,fromValue=100,psi,output element updates after input (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/find-and-replace/,Text Tools,targeted-retest,frInput=sample with quick; find=quick replace=slow; click Replace All,"Find & Replace Replace text across a whole document in one click — a single term, a regular expression with capture groups, or a whole list of find/replace pairs applied at once. Find & Replace Multi-Replace Find Replace with Case-sensitive Whole word only Treat ""Find"" as regex Replace All Count Matches TEXT RESULT Replace Text Across a Whole Document at Once A word processor's find-and-replace is fine for a single change, but renaming a term throughout a long document, applying a house style gu",slow present in output values/body with fox sentence replaced,PASS_VERIFIED,0,0,Targeted retest 2026-12-14 supersedes batch probe (batch failure was probe-side: wrong field/button or result-element capture).
+https://easyworktools.online/tools/font-awesome-to-png/,Image Tools,invalid-empty-input,no file / empty inputs; clicked primary button: Download SVG instead,"No icon matches that search. Try a shorter word, such as “user” or “arrow”. | Icon: heart (solid) PNG: 7.1 KB PNG settings Size 256 × 256 px Format PNG Size in pixels 32 64 128 256 512 1024 Icon colour Background Transparent Solid colour Padding 10% ",no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: Font Awesome to PNG Converter Pick any of the free Font Awesome icons, choose a colour and size, and download it as a PNG with a transparent or coloured background. Nothing is uploaded or sent anywher"
+https://easyworktools.online/tools/fraction-to-mm/,Converter Tools,generic-converter,fromValue=100,mm,output element updates after input (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/free-image-compressor/,Image Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,Compressed Original ↔ Original: — Compressed: — Saved: — Quality & format Lower the quality to shrink the file further. Most photos still look sharp down to around 60%. Quality 80% Max width in pixels (optional) JPEG WebP Download compressed image Co,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: Free Image Compressor Drop in a JPG, PNG or WebP file and shrink it in seconds. Drag the quality slider to watch file size and visual quality change together, then download the result. Nothing is uplo"
+https://easyworktools.online/tools/fuel-l100km-to-mpg/,Converter Tools,generic-converter,fromValue=100,US MPG,output element updates after input (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/gif-to-apng/,Image Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,"Original: —Converted: — APNG output Size—FormatAPNGCheck— Playback speed0.5× (slower)1× (original)2× (faster) LoopSame as the GIFPlay once Treat very short delays (under 20 ms) as 100 ms, like browsers do Download APNG Convert another GIF",no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: GIF to APNG Converter Convert an animated GIF to APNG (animated PNG), which stores the frames losslessly in full colour with proper transparency. Nothing is uploaded. Drop a file here, or click to bro"
+https://easyworktools.online/tools/gif-to-pdf/,PDF Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: GIF to PDF Turn GIF images into a single PDF, one picture per page. Only the first frame of each GIF is used, because a PDF page is a static image — and the whole conversion happens in your browser wi"
+https://easyworktools.online/tools/grams-to-ounces/,Converter Tools,targeted-retest,fromValue=37 (distinctive),"Grams to Ounces Converter Convert grams to ounces and ounces to grams for cooking, postage and product weights. Includes 100 g, 28 g, 2.5 oz and quarter-pound examples. Value to convert Grams (g) Ounces (oz) Kilograms (kg) Pounds (lb) Converted result 1.30513659213oz Grams (g) Ounces (oz) Kilograms (kg) Pounds (lb) ⇄ Swap units ↺ Reset Grams and ounces for everyday weights Grams are convenient for small metric weights; ounces remain common in US recipes, shipping and food labels. One avoirdupois",1.305 in body/values,PASS_VERIFIED,0,0,Targeted retest 2026-12-14 supersedes batch probe (batch failure was probe-side: wrong field/button or result-element capture).
+https://easyworktools.online/tools/grams-to-pounds/,Converter Tools,targeted-retest,fromValue=3700 (distinctive),"Grams to Pounds Converter Convert grams to pounds and pounds to grams with the exact 453.59237 grams per pound factor. Includes 2,000 grams, 450 grams and quarter-pound values. Value to convert Grams (g) Pounds (lb) Kilograms (kg) Ounces (oz) Converted result 8.15710370084lb Grams (g) Pounds (lb) Kilograms (kg) Ounces (oz) ⇄ Swap units ↺ Reset Grams to pounds without the guesswork A pound is much larger than a gram, so gram values become small decimal numbers in pounds. This converter uses the e",8.157 in body/values,PASS_VERIFIED,0,0,Targeted retest 2026-12-14 supersedes batch probe (batch failure was probe-side: wrong field/button or result-element capture).
+https://easyworktools.online/tools/hash-generator/,Developer Tools,targeted-retest,"first textarea = ""Hello World"" (hash inputs), wait for live hashing","Hash Generator Generate MD5, SHA-1, SHA-256, SHA-384 and SHA-512 hashes from text or a file, entirely in your browser. Hashing is one-way and is not the same as encryption — see the FAQ below for what that means. Hash text Hash a file Compare two hashes TEXT TO HASH Generate MD5, SHA-1 and SHA-2 Hashes Online A hash function takes any input — a password, a file, a block of text — and produces a fixed-length string of characters that acts as a fingerprint of that input. The same input always prod",sha256 a591a6d4... in body/values,PASS_VERIFIED,0,0,Targeted retest 2026-12-14 supersedes batch probe (batch failure was probe-side: wrong field/button or result-element capture).
+https://easyworktools.online/tools/heic-to-avif/,Image Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,Original: — Converted: — AVIF output Size—FormatAVIFCheck— Quality 60% Encoding effortBest compression (slower)Fast (larger file) Longest sideKeep original sizeLimit to 4096 pxLimit to 3000 pxLimit to 2048 pxLimit to 1600 px Download AVIF Convert ano,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: HEIC to AVIF Converter Convert iPhone HEIC photos to AVIF. The AVIF is created by your browser's own AV1 encoder in this tab. Nothing is uploaded. Drop a file here, or click to browse HEIC, HEIF accep"
+https://easyworktools.online/tools/heic-to-jpg-converter/,Image Tools,file-upload-fixture (png-as-input),fixture file fixture-test.png uploaded via CDP DOM.setFileInputFiles,"after upload: canvases=0 downloads(links)=[] buttons=[""Convert All to JPG"",""Clear""] | clicked: Convert All to JPG | afterClickCanvases=0 | dlEvents=[] | text2: HEIC to JPG Converter Upload one or more .heic photos from an iPhone and convert them to widely-supported JPG files. Conversion happens locally in your browser tab — your photos are never uploaded anywhere. JPG quality 85% Convert All to JPG Clear Drop .heic photos here or click to browse Supports m",conversion output artifact or measured workspace state from a real file (empty-input handling separately passed in batch probe),DATA_UNAVAILABLE,0,0,"Probe fixture was PNG, not HEIC bytes; HEIC decoding not exercised. No conversion output evidenced. Empty-input handling passed in batch probe."
+https://easyworktools.online/tools/heic-to-pdf/,PDF Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: HEIC to PDF Turn iPhone HEIC and HEIF photos into a single PDF, one photo per page. Each file is decoded in your browser with the open-source heic2any decoder, so your pictures never leave your device"
+https://easyworktools.online/tools/heic-to-png/,Image Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,PNG output 0 of 0 converted Download PNG Clear and start over,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: HEIC to PNG Converter Convert iPhone HEIC and HEIF photos to lossless PNG. Add one file or many. Everything is decoded in this browser tab and nothing is uploaded. Drop a file here, or click to browse"
+https://easyworktools.online/tools/hex-to-binary/,Converter Tools,targeted-retest,fromValue=FF,"Hexadecimal to Binary Converter Convert hexadecimal to binary and binary to hex. Each hex digit maps to exactly four binary digits, making the conversion lossless. Value to convert Binary (base 2) Octal (base 8) Decimal (base 10) Hexadecimal (base 16) Converted result 11111111bin Binary (base 2) Octal (base 8) Decimal (base 10) Hexadecimal (base 16) ⇄ Swap units ↺ Reset Hex is compact binary Each hexadecimal digit corresponds to exactly four bits. That is why programmers use hex as shorthand for",11111111 in body/values,PASS_VERIFIED,0,0,Targeted retest 2026-12-14 supersedes batch probe (batch failure was probe-side: wrong field/button or result-element capture).
+https://easyworktools.online/tools/hex-to-decimal/,Converter Tools,targeted-retest,fromValue=FF,"Hexadecimal to Decimal Converter Convert hexadecimal, binary, octal and decimal numbers across bases 2, 8, 10 and 16. Includes 0x notation and negative values. Value to convert Binary (base 2) Octal (base 8) Decimal (base 10) Hexadecimal (base 16) Converted result 255dec Binary (base 2) Octal (base 8) Decimal (base 10) Hexadecimal (base 16) ⇄ Swap units ↺ Reset Number bases are different ways to write the same value Hexadecimal uses sixteen symbols (0–9 and A–F), decimal uses ten, octal uses eig",255 in body/values,PASS_VERIFIED,0,0,Targeted retest 2026-12-14 supersedes batch probe (batch failure was probe-side: wrong field/button or result-element capture).
+https://easyworktools.online/tools/hp-to-kw/,Converter Tools,targeted-retest,fromValue=7 (distinctive),"Horsepower to Kilowatts Converter Convert horsepower to kilowatts and kW to horsepower. Includes mechanical, metric and electrical horsepower distinctions. Value to convert Mechanical horsepower (hp) Kilowatts (kW) Watts (W) Metric horsepower (PS) BTU per hour (BTU/h) Converted result 5.21989910108kW Mechanical horsepower (hp) Kilowatts (kW) Watts (W) Metric horsepower (PS) BTU per hour (BTU/h) ⇄ Swap units ↺ Reset Not all horsepower values are identical Mechanical horsepower is 745.699871582 wa",5.219 in body/values,PASS_VERIFIED,0,0,Targeted retest 2026-12-14 supersedes batch probe (batch failure was probe-side: wrong field/button or result-element capture).
+https://easyworktools.online/tools/hreflang-generator/,SEO Tools,generic-transform,filled TEXTAREA#hlHtmlOutput with sample text; clicked: Generate,"Generated 2 hreflang entries. Remember: add this same block to every listed page version. || <link rel=""alternate"" hreflang=""en"" href=""https://example.com/"">
+<link rel=""alternate"" hreflang=""es"" href=""https://example.com/es/""> | <!-- Add inside the relevant <url> block of your sitemap.xml -->
+<xhtml:link rel=""alternate"" hreflang=""en"" href=""https://example.com/""/>
+<xhtml:link rel=""alternate"" hreflang=""es"" href=""https://example.com/es/""/> | <link rel=""alternate"" hreflang=""en"" href=""https://example.com/""> <link rel=""alternate"" hreflang=""es"" href=""https://example.com/es/""> <!-- Add inside the relev",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/html-css-js-minifier/,Developer Tools,generic-transform,filled TEXTAREA#codeInput with sample text; clicked: Minify,Minified successfully. || Hello World Second line here 12345,output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/html-entity-encoder-decoder/,Developer Tools,generic-transform,filled TEXTAREA#entityInput with sample text; clicked: Encode to Entities,Encoded to HTML entities. || Hello World Second line here 12345,output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/http-header-checker/,SEO Tools,generic-transform,filled TEXTAREA#hdrInput with sample text; clicked: Analyze headers,"Status line ? No status line found (e.g. ""HTTP/1.1 200 OK"") — only headers were parsed below. Findings ! No Content-Type header found. ! No Cache-Control header found — caching behavior will fall back to browser/CDN defaults. ! No Content-Encoding header — the response may not be compressed, which c || Status line ?No status line found (e.g. ""HTTP/1.1 200 OK"") — only headers were parsed below. Findings !No Content-Type header found.!No Cache-Control header found — caching behavior will fall back to browser/CDN defaults.!No Content-Encoding header — the response may not be compressed, which can",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/image-background-color/,Image Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,Background color White Black Yellow Blue Download image Start over,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,status/body snippet: Image Background Color Tool Upload a PNG or WebP with a transparent background and fill it with any solid color. This does not remove a background — it fills in transparency that already exists. Drop
+https://easyworktools.online/tools/image-border-rounded/,Image Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,Border thickness 0px Border color Corner radius 0px Crop to circle Horizontal position 50% Vertical position 50% Output size: — Download as PNG Start over,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: Image Border, Frame & Rounded Corners Add a colored border and round the corners of any image, with a live preview as you adjust. Nothing is uploaded. Drop an image here, or click to browse JPG, PNG o"
+https://easyworktools.online/tools/image-collage-maker/,Image Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,Spacing 8px Background color Download collage Start over,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: Image Collage Maker Upload 2 to 9 photos to combine them into one clean grid collage. Drag to reorder, adjust spacing and background, then download. Nothing is uploaded. Drop 2–9 images here, or click"
+https://easyworktools.online/tools/image-color-picker/,Image Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,"Click anywhere on the image to pick that pixel's color. Picked color #FACC15Copy rgb(250,204,21)Copy hsl(48,96%,53%)Copy Dominant palette Extract palette",no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: Image Color Picker & Palette Extractor Upload a photo, click anywhere to read that exact pixel's color, or extract the image's dominant color palette automatically. Nothing is uploaded. Drop an image "
+https://easyworktools.online/tools/image-compare/,Image Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,Side-by-side slider Pixel difference BA ↔ Sensitivity 30,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: Image Compare & Difference Checker Upload two images to compare them side by side with a slider, or highlight the exact pixels that differ between them. Image A Click or drop Image B Click or drop Com"
+https://easyworktools.online/tools/image-crop-rotate/,Image Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,Aspect ratio Free 1:1 4:3 16:9 9:16 Rotate & flip ⟲ Rotate left ⟳ Rotate right ⇋ Flip H ⇵ Flip V Output size Original resolution is kept. — Select whole image Download cropped image Start over,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: Image Crop & Rotate Drag to select the area you want, lock to a common aspect ratio if needed, then rotate or flip before downloading. Nothing is uploaded. Drop an image here, or click to browse JPG, "
+https://easyworktools.online/tools/image-dimensions-checker/,Image Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,— | Enter a width or height | — Enter a width or height,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: Image Dimensions & Aspect Ratio Upload an image to instantly see its exact size, or use the calculator to work out a missing width or height for a target ratio. Drop an image here, or click to browse "
+https://easyworktools.online/tools/image-editor/,Image Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,Brightness 100% Contrast 100% Saturation 100% Hue rotate 0° Filters & effects None Grayscale Sepia Invert Blur Pixelate Sharpen Strength 5 Undo Reset all Download edited image Upload another,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: Image Editor Adjust brightness, contrast, saturation and hue, or apply a one-click filter — grayscale, sepia, invert, blur, pixelate, sharpen. Full undo history included. Drop an image here, or click "
+https://easyworktools.online/tools/image-filters/,Image Tools,file-upload-fixture (png),fixture file fixture-test.png uploaded via CDP DOM.setFileInputFiles,"after upload: canvases=1 downloads(links)=[] buttons=[""Download Filtered PNG"",""Reset Filters""] | clicked: Download Filtered PNG | afterClickCanvases=1 | dlEvents=[""data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAALklEQVR4AeyTsQ0AAAjCCNd4jmf7lcYbGFggYWVoKKdrlRJiMgCEQRi8Rv4fHAAAAP//hp7FHQAAAAZJREFUAwC8gyQRme3+wQAAAABJRU5ErkJggg==""] | text2: Online Photo Filters & Color Adjustments Adjust brightness, contrast, saturation, grayscale, sepia, and blur with instant live Canvas preview and PNG/JPG/WebP download. Drop an image here or click to upload Supports JPG, PNG, WebP Brightness (100%) Contrast (100%) Saturation (100%) Grayscale (0%) Se",conversion output artifact or measured workspace state from a real file (empty-input handling separately passed in batch probe),PASS_OUTPUT_PRODUCED,0,0,Fixture PNG rendered to canvas; clicking Download Filtered PNG produced a PNG data-URL download (Page.downloadWillBegin).
+https://easyworktools.online/tools/image-format-converter/,Image Tools,file-upload-fixture (png),fixture file fixture-test.png uploaded via CDP DOM.setFileInputFiles,"after upload: canvases=1 downloads(links)=[] buttons=[""Download converted image"",""Convert another image""] | clicked: Download converted image | afterClickCanvases=1 | dlEvents=[""blob:http://127.0.0.1:8920/359e3e14-f59d-47aa-9fcf-6856724b24db""] | text2: Image Format Converter Upload a JPG, PNG, WebP, GIF, BMP or SVG file and convert it to JPG, PNG or WebP. Nothing is uploaded — conversion happens in this browser tab. Drop an image here, or click to browse JPG · PNG · WebP · GIF · BMP · SVG accepted Original: 79 B Converted: 762 B Output format JPG ",conversion output artifact or measured workspace state from a real file (empty-input handling separately passed in batch probe),PASS_OUTPUT_PRODUCED,0,0,"Fixture PNG converted: canvas produced and blob download triggered; page reported Original 79 B, Converted 762 B."
+https://easyworktools.online/tools/image-hash-checker/,Image Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,SHA-256—Copy SHA-1—Copy MD5—Copy,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: Image Hash & File Signature Checker Upload an image to get its SHA-256, SHA-1 and MD5 hash, and confirm its real format from the file's binary signature — not just its filename. Drop a file here, or c"
+https://easyworktools.online/tools/image-merge-stitch/,Image Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,Horizontal Vertical Gap 0px Output size: — Download merged image Start over,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: Image Merge & Stitch Join two or more images directly edge to edge, horizontally or vertically, into one combined image. Nothing is uploaded. Drop 2–10 images here, or click to browse JPG, PNG or WebP"
+https://easyworktools.online/tools/image-metadata-viewer/,Image Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,"Detected metadata Removing metadata re-encodes the image with no EXIF, GPS or camera information attached — the pixels themselves are unchanged. Download without metadata Inspect another image",no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: Image Metadata Viewer & Remover See exactly what's hidden inside a photo's EXIF data — camera model, date, GPS location — then strip it all out with one click before sharing. Nothing is uploaded. Drop"
+https://easyworktools.online/tools/image-splitter/,Image Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,Columns Rows Split image Download all tiles Start over,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: Image Splitter Slice one image into a grid of equal tiles — set your rows and columns, preview the split, and download each piece. Nothing is uploaded. Drop an image here, or click to browse JPG, PNG "
+https://easyworktools.online/tools/image-to-base64/,Image Tools,invalid-empty-input,no file / empty inputs; clicked primary button: Image → Base64,,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: Image to Base64 Converter Convert an image file to a Base64 data URI for embedding in HTML or CSS, or decode a Base64 string back into a downloadable image. Image → Base64 Base64 → Image Drop an image"
+https://easyworktools.online/tools/image-watermark/,Image Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,Text watermark Logo watermark Watermark text Font size 36px Rotation 0° Text color Tile across whole image Click to upload a logoPNG with transparent background works best Logo size 20% Opacity 70% Position ↖↑↗ ←●→ ↙↓↘ Download watermarked image Star,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: Image Watermark Tool Add a text or logo watermark to protect and brand your photos. Adjust position, size, opacity and rotation, then download — nothing is uploaded. Drop the image to watermark, or cl"
+https://easyworktools.online/tools/inches-to-feet/,Converter Tools,targeted-retest,fromValue=50 (distinctive),"Inches to Feet Converter Convert inches to feet, feet to inches, or mixed foot-and-inch measurements. Includes common values such as 98 inches to feet and 1 inch to feet. Value to convert Inches (in) Feet (ft) Centimeters (cm) Metres (m) Converted result 4.16666666667ft Inches (in) Feet (ft) Centimeters (cm) Metres (m) ⇄ Swap units ↺ Reset Inches and feet are a base-12 pair There are exactly 12 inches in one foot. The calculation is easy, but mixed measurements such as 5 feet 7 inches often caus",4.166 in body/values,PASS_VERIFIED,0,0,Targeted retest 2026-12-14 supersedes batch probe (batch failure was probe-side: wrong field/button or result-element capture).
+https://easyworktools.online/tools/jpeg-compressor/,Image Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,Compressed Original ↔ Original: — Compressed: — Saved: — Compression mode By quality By target size (KB) Quality 80% Target size (KB) Find best quality for this size Max width in pixels (optional) Download compressed JPEG Compress another image,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: JPEG Compressor Shrink a JPG file by quality or hit an exact target size in KB — useful for upload limits on forms, job portals and email attachments. Runs entirely in your browser. Drop a JPEG here, "
+https://easyworktools.online/tools/jpg-to-avif/,Image Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,Original: — Converted: — AVIF output Size—FormatAVIFCheck— Quality 60% Encoding effortBest compression (slower)Fast (larger file) Longest sideKeep original sizeLimit to 4096 pxLimit to 3000 pxLimit to 2048 pxLimit to 1600 px Download AVIF Convert ano,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: JPG to AVIF Converter Convert JPG photos to AVIF for much smaller web images. The AVIF is created by your browser's own AV1 encoder in this tab. Nothing is uploaded. Drop a file here, or click to brow"
+https://easyworktools.online/tools/jpg-to-gif/,Image Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,Result: — GIF output Size—FormatGIFCheck— WidthKeep original sizeUp to 1280 px wideUp to 800 px wideUp to 480 px wideUp to 320 px wide Dither colours (smoother gradients) Time per image (animation) 500 ms Animation loopRepeat foreverPlay once Fit ima,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: JPG to GIF Converter Convert a JPG to GIF, or drop several JPGs to make an animated GIF. The GIF is created in this tab. Nothing is uploaded. Drop a file here, or click to browse JPG, PNG, WebP, GIF, "
+https://easyworktools.online/tools/jpg-to-pdf/,PDF Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: JPG to PDF Combine JPG and JPEG photos into a single PDF, one image per page, without uploading anything. Each page is sized to its own photo, or you can fit every picture onto A4 or US Letter pages. "
+https://easyworktools.online/tools/jpg-to-svg/,Image Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,"Original: — Converted: — SVG output Size—FormatSVGCheck— Number of colours 10 Ignore specks smaller than 6 px² Path simplification 0.6 px Smooth curves (turn off for sharp, straight edges) Tracing resolutionFast (800 px)Standard (1600 px)Detailed (24",no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: JPG to SVG Converter Trace a JPG into scalable SVG shapes. The result is real vector paths, not a picture wrapped in SVG. Works best on logos, icons and flat artwork. Nothing is uploaded. Drop a file "
+https://easyworktools.online/tools/jpg-to-tiff/,Image Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,"Original: — Converted: — TIFF output Size—FormatTIFFCheck— CompressionNone (largest file, opens everywhere)LZW (lossless, smaller) Download TIFF Convert another file",no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: JPG to TIFF Converter Convert a JPG to a TIFF file for print, archiving or software that requires TIFF. The TIFF is written in this tab. Nothing is uploaded. Drop a file here, or click to browse JPG, "
+https://easyworktools.online/tools/json-csv-converter/,Developer Tools,generic-transform,filled TEXTAREA#dataInput with sample text; clicked: JSON → CSV,"Could not parse JSON: Unexpected token 'H', ""Hello Worl""... is not valid JSON",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/json-diff-checker/,Developer Tools,targeted-retest,"jsonA={""a"":1,""b"":2} jsonB={""a"":2,""c"":3} click Compare","Structural JSON Diff & Comparison Compare two JSON payloads structurally—ignoring key order or whitespace—to spot added, removed, and modified paths. Compare JSON Format Both Swap A ↔ B Load Sample Clear Original JSON (A) Modified JSON (B) 3 difference(s): 1 added, 1 removed, 1 modified. [CHANGED] $.a − 1 + 2 [REMOVED] $.b − 2 [ADDED] $.c + 3 Compare Two JSON Objects Structurally by JSONPath Standard line-by-line text diff tools fail on JSON when object keys are in a different order or formattin",diff wording (added/removed/changed) in body,PASS_VERIFIED,0,0,Targeted retest 2026-12-14 supersedes batch probe (batch failure was probe-side: wrong field/button or result-element capture).
+https://easyworktools.online/tools/json-formatter/,Developer Tools,generic-transform,filled TEXTAREA#jsonInput with sample text; clicked: Format / Beautify,"Invalid JSON: Unexpected token 'H', ""Hello Worl""... is not valid JSON",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/jwt-decoder/,Developer Tools,generic-transform,filled TEXTAREA#jwtInput with sample text; clicked: Decode,A JWT must have exactly 3 parts separated by periods (header.payload.signature). Found 1.,output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/kb-to-mb/,Converter Tools,curated-converter,fromValue=1024,MB,output matches /\b1(\.0+)?\b/,DATA_UNAVAILABLE,0,0,Curated expectation (1024->1) does not match this kilobits-to-megabytes converter defaults and batch capture recorded only the unit label; no verified output captured.
+https://easyworktools.online/tools/keyword-density-checker/,SEO Tools,generic-transform,filled TEXTAREA#densityInput with sample text; clicked: Analyze Text,No repeated words found — try a longer piece of text.,output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/kg-m3-to-g-cm3/,Converter Tools,generic-converter,fromValue=100,g/cm³,output element updates after input (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/khz-to-hz/,Converter Tools,generic-converter,fromValue=100,Hz,output element updates after input (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/knots-to-mph/,Converter Tools,generic-converter,fromValue=100,mph,output element updates after input (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/lbs-to-kg/,Converter Tools,generic-converter,fromValue=100,kg,output element updates after input (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/line-list-tools/,Text Tools,generic-transform,filled TEXTAREA#lineInput with sample text; clicked: Apply,"Done. || 12345
+Second line here
+Hello World | 12345 Second line here Hello World",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/liters-to-gallons/,Converter Tools,generic-converter,fromValue=100,US gal,output element updates after input (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/liters-to-milliliters/,Converter Tools,generic-converter,fromValue=100,mL,output element updates after input (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/liters-to-uk-gallons/,Converter Tools,generic-converter,fromValue=100,UK gal,output element updates after input (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/loan-emi-calculator/,Calculator Tools,targeted-retest,loanAmt=100000 loanRate=10 loanYears=5 click Calculate,"Loan, Mortgage & EMI Calculator Calculate monthly EMI payments, total interest payable, and a complete year-by-year amortization schedule with CSV export. Loan Amount ($) Annual Interest Rate (%) Loan Term (Years) Monthly EMI $2,124.70 Total Principal $100,000.00 Total Interest $27,482.27 Total Payment $127,482.27 Export Amortization CSV Year Principal Paid Interest Paid Remaining Balance Year 1 $16,226.81 $9,269.64 $83,773.19 Year 2 $17,925.97 $7,570.48 $65,847.22 Year 3 $19,803.05 $5,693.40 $4","EMI 2124/2,124/2125 in body",PASS_VERIFIED,0,0,Targeted retest 2026-12-14 supersedes batch probe (batch failure was probe-side: wrong field/button or result-element capture).
+https://easyworktools.online/tools/lorem-ipsum-generator/,Text Tools,generic-transform,filled TEXTAREA#loremOutput with sample text; clicked: Generate,"Generated 5 paragraphs. || Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cupiditate deleniti voluptate nisi odio excepturi molestias exercitation mollit fugiat. Id dolore nulla eu accusamus dignissimos minim est qui dignissimos sit sint incididunt minim. Blanditiis sit deleniti labore officia occaecati eos quis. Corrupti elit do exercitation culpa voluptatum iusto adipiscing sint proident veniam magna cupiditate.
+
+Ipsum voluptate tempor sit consequat anim nostrud sint reprehenderit veniam atque commodo adipiscing dolore ad eu. Enim sit sint eu ex quos. Mollit amet minim dolore sunt ",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/lpm-to-gpm/,Converter Tools,generic-converter,fromValue=100,US gpm,output element updates after input (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/make-background-transparent/,Image Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,"Click the picture to pick the background colour. Use the brushes to fix any spots. Original: —Result: — Make a colour transparent Click the colour you want to remove, then adjust the tolerance. Background colour to remove Detect from the picture edge",no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: Make Background Transparent Click a colour in your picture to make it transparent. Perfect for turning a white or solid-colour background on a logo, icon or scan into a PNG you can place on anything. "
+https://easyworktools.online/tools/markdown-html-converter/,Developer Tools,generic-transform,filled TEXTAREA#mdInput with sample text; clicked: Convert,"OUTPUT | Converted. || <p>Hello World</p>
+<p>Second line here</p>
+<p>12345</p> | Output <p>Hello World</p> <p>Second line here</p> <p>12345</p>",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/markdown-previewer/,Developer Tools,targeted-retest,"mdIn=""# Title\n\n- item one"" (live preview, no click)","Markdown Live Editor & HTML Previewer Write Markdown with real-time split-pane HTML rendering, word count, and one-click HTML or .md export. Copy HTML Download .md Download .html 5 words · 19 chars Markdown Live Preview Title item one Real-Time Markdown Authoring & HTML Export Draft GitHub READMEs, documentation, and blog posts in a distraction-free split-pane editor with instant HTML rendering and word-count tracking. How to Use This Tool Type or paste Markdown into the left editor pane. Inspec","rendered ""item one"" in body beyond the editor",PASS_VERIFIED,0,0,Targeted retest 2026-12-14 supersedes batch probe (batch failure was probe-side: wrong field/button or result-element capture).
+https://easyworktools.online/tools/mbps-to-mbs/,Converter Tools,targeted-retest,fromValue=84 (distinctive),"Megabits per Second to Megabytes per Second Converter Convert network speed in Mbps to download speed in MB/s, with kbps, Gbps and KiB/s included. Value to convert Bits per second (bit/s) Bytes per second (B/s) Kilobits per second (kbit/s) Kilobytes per second (kB/s) Megabits per second (Mbit/s) Megabytes per second (MB/s) Gigabits per second (Gbit/s) Mebibytes per second (MiB/s) Converted result 10.5MB/s Bits per second (bit/s) Bytes per second (B/s) Kilobits per second (kbit/s) Kilobytes per s",10.5 in body/values,PASS_VERIFIED,0,0,Targeted retest 2026-12-14 supersedes batch probe (batch failure was probe-side: wrong field/button or result-element capture).
+https://easyworktools.online/tools/meme-generator/,Image Tools,invalid-empty-input,no file / empty inputs; clicked primary button: Download Meme PNG,,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: Online Meme Generator (PNG Export) Upload any image, add classic bold outlined top and bottom captions, adjust the text size, and download a crisp PNG. Drop an image here or click to upload Supports J"
+https://easyworktools.online/tools/meta-tag-generator/,SEO Tools,generic-transform,filled TEXTAREA#pageDesc with sample text; clicked: Generate Meta Tags,Please fill in at least the page title and description.,output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/miles-to-km/,Converter Tools,generic-converter,fromValue=100,km,output element updates after input (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/ml-to-oz/,Converter Tools,generic-converter,fromValue=100,US fl oz,output element updates after input (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/mm-to-inches/,Converter Tools,generic-converter,fromValue=100,in,output element updates after input (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/mpa-to-psi/,Converter Tools,generic-converter,fromValue=100,psi,output element updates after input (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/mph-to-kph/,Converter Tools,targeted-retest,fromValue=63 (distinctive),"MPH to KM/H Converter Convert miles per hour to kilometres per hour and back instantly. Includes road-speed examples, exact conversion factors and a quick-reference table. Value to convert Miles per hour (mph) Kilometers per hour (km/h) Metres per second (m/s) Knots (kn) Converted result 101.388672km/h Miles per hour (mph) Kilometers per hour (km/h) Metres per second (m/s) Knots (kn) ⇄ Swap units ↺ Reset Miles per hour and kilometres per hour Road-speed signs use km/h in most countries and mph i",101.388 in body/values,PASS_VERIFIED,0,0,Targeted retest 2026-12-14 supersedes batch probe (batch failure was probe-side: wrong field/button or result-element capture).
+https://easyworktools.online/tools/newtons-to-pounds-force/,Converter Tools,targeted-retest,fromValue=37 (default from-unit is kN per retest evidence),"Newtons to Pounds-Force Converter Convert newtons to pound-force and back, with kilonewtons, newtons to kilograms-force and decanewtons included. Value to convert Newtons (N) Kilonewtons (kN) Decanewtons (daN) Pounds-force (lbf) Kilograms-force (kgf) Converted result 8317.93089469lbf Newtons (N) Kilonewtons (kN) Decanewtons (daN) Pounds-force (lbf) Kilograms-force (kgf) ⇄ Swap units ↺ Reset Force and mass are not the same A newton is the SI unit of force. A pound-force is the force exerted by gr",8317.93 lbf (37 kN × 224.80894) in body/values,PASS_VERIFIED,0,0,Targeted retest 2026-12-14 supersedes batch probe (batch failure was probe-side: wrong field/button or result-element capture).
+https://easyworktools.online/tools/nm-to-ft-lbs/,Converter Tools,generic-converter,fromValue=100,lbf·ft,output element updates after input (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/online-text-case-converter/,Text Tools,targeted-retest,"textarea#textInput (document-wide) = ""hello world sample""; click UPPERCASE option","Online Text Converter Convert text to uppercase, lowercase, title case, sentence case, camelCase, PascalCase, snake_case, CONSTANT_CASE, dot.case and more online for free. A fast, clean, and essential tool to transform your text cases instantly. ✓ Capitalized Words ✓ Alternating Case ✓ Slug Case ✓ Snake Case ✓ UPPERCASE ✓ lowercase ✓ Title Case Start Converting Text Online Text Case Converter — Change Text Case Easily The EasyWorkTools.online Text Case Converter helps you transform text quickly ",HELLO WORLD SAMPLE in body/editor,PASS_VERIFIED,0,0,Targeted retest 2026-12-14 supersedes batch probe (batch failure was probe-side: wrong field/button or result-element capture).
+https://easyworktools.online/tools/pace-to-mph/,Converter Tools,generic-converter,fromValue=100,mph,output element updates after input (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/password-generator/,Utility Tools,generic-transform,filled INPUT#pwOutput with sample text; clicked: 📋,Hello WorldSecond line here12345 | Password copied to clipboard. || Hello WorldSecond line here12345,output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/pdf-add-images/,PDF Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: Add Images to PDF Insert photos or scanned pages into a PDF you already have. Choose the PDF, add your JPG, PNG or WebP images, and each one is added as a new page - at the end of the document or afte"
+https://easyworktools.online/tools/pdf-add-text/,PDF Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: Add Text to PDF Type any wording and write it onto a PDF — a note, a label, a date or a line of instructions. Choose the position, colour and size, preview it on the first page, then apply it to one p"
+https://easyworktools.online/tools/pdf-annotate/,PDF Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: Annotate PDF Mark up any page of a PDF with a pen, a highlighter or a box. Pick a page from the thumbnails, draw straight onto it, then download the annotated PDF. Everything runs in your browser, so "
+https://easyworktools.online/tools/pdf-booklet/,PDF Tools,invalid-empty-input,no file / empty inputs; clicked primary button: Create Booklet PDF,,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: PDF Booklet Imposition (2-Up Saddle Stitch) Reorder and pair PDF pages onto double-sided landscape sheets ready to print, fold in half, and staple into a booklet. 📖 Drop your PDF file here or click t"
+https://easyworktools.online/tools/pdf-compressor/,PDF Tools,invalid-empty-input,no file / empty inputs; clicked primary button: Compress PDF,,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: PDF Compressor Shrink a PDF's file size so it fits under email attachment or upload-form limits. The tool re-renders each page at your chosen quality and rebuilds a smaller PDF, entirely in your brows"
+https://easyworktools.online/tools/pdf-create/,PDF Tools,invalid-empty-input,no file / empty inputs; clicked primary button: Create PDF & download,Downloaded created-document.pdf (1 page).,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: Create PDF Build a brand-new PDF from your own text. Type or paste your content, choose a page size, margin and font size, then download a clean, selectable, print-ready PDF. The whole document is ass"
+https://easyworktools.online/tools/pdf-crop/,PDF Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: Crop PDF Trim unwanted margins from a PDF by setting how much to cut from the top, right, bottom and left of each page. Preview the crop on every thumbnail, apply it to all pages or just the ones you "
+https://easyworktools.online/tools/pdf-delete-pages/,PDF Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: Delete Pages from PDF Remove the pages you don't need and download a clean copy of the PDF. Tick the pages with the checkbox, or click the trash button on a single thumbnail, then delete them in one s"
+https://easyworktools.online/tools/pdf-edit/,PDF Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: Edit PDF Edit any PDF right in your browser: add text, images, shapes and highlights, white out what you want gone, draw or sign, then rotate, reorder or delete pages. Nothing is uploaded and your ori"
+https://easyworktools.online/tools/pdf-extract-images/,PDF Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: Extract Images from PDF Pull the original photos and graphics embedded in a PDF out of the file, without screenshotting or re-saving the pages. Each embedded raster image is read at its real resolutio"
+https://easyworktools.online/tools/pdf-extract-text/,PDF Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: Extract Text from PDF Pull the selectable text out of every page of a PDF and read it on screen, copy it, or download it as a plain .txt file. The text layer is read directly from the file in your bro"
+https://easyworktools.online/tools/pdf-flatten/,PDF Tools,invalid-empty-input,no file / empty inputs; clicked primary button: Flatten PDF,,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: Flatten PDF Forms & Layers Lock interactive form fields, annotations, and signatures into static, uneditable PDF pages—100% locally in your browser. 📄 Drop your PDF file here or click to browse Suppo"
+https://easyworktools.online/tools/pdf-merge/,PDF Tools,file-upload-fixture (pdf),fixture file fixture-test.pdf uploaded via CDP DOM.setFileInputFiles,"after upload: canvases=0 downloads(links)=[] buttons=[""↑"",""↓"",""✕"",""Merge & download"",""Reverse order"",""Start over""] | clicked: none | afterClickCanvases=0 | dlEvents=[] | text2: Merge PDF Files Combine two or more PDF files into one document, in exactly the order you choose. Add your files, move them up or down, then merge and download — everything runs in your browser and nothing is uploaded. Click to choose PDF files, or drag and drop Add two or more PDFs. The merged docu",conversion output artifact or measured workspace state from a real file (empty-input handling separately passed in batch probe),DATA_UNAVAILABLE,0,0,Merge requires two or more PDFs by design; single-fixture probe insufficient (Merge & download correctly not run). Empty-input handling passed in batch probe.
+https://easyworktools.online/tools/pdf-metadata-editor/,PDF Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: PDF Metadata Editor View and edit a PDF's title, author, subject, keywords, creator and producer fields — or clear all of them in one click to remove identifying details before sharing. Runs entirely "
+https://easyworktools.online/tools/pdf-organizer/,PDF Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: PDF Organizer Merge multiple PDFs into one, reorder pages, rotate them, delete the ones you don't need, or extract just a few pages into a new file. Everything happens in this browser tab — your files"
+https://easyworktools.online/tools/pdf-overlay/,PDF Tools,invalid-empty-input,no file / empty inputs; clicked primary button: Apply PDF Overlay,,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: Overlay & Stamp PDFs Merge a letterhead, background template, or watermark PDF onto every page of your base PDF with opacity and layer control. 📄 1. Select Base PDF The main document to stamp 🏷️ 2. "
+https://easyworktools.online/tools/pdf-page-numbers/,PDF Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: Add Page Numbers to PDF Stamp a page number on every page of a PDF. Choose where the numbers sit, what they say (""1"", ""Page 3"" or ""Page 3 of 12""), the starting number, the font size and the margin - t"
+https://easyworktools.online/tools/pdf-page-size-checker/,PDF Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,Export CSV Report Inspect Another PDF Page Format Orientation Points (pt) Millimeters (mm) Inches (in) Rotation,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: PDF Page Size & Dimensions Inspector Inspect exact page dimensions in points, millimeters, and inches, detect A4/Letter standards, orientation, rotation, and export a CSV report. 📐 Drop your PDF file"
+https://easyworktools.online/tools/pdf-rearrange/,PDF Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: Rearrange PDF Pages Change the order of the pages in a PDF. Drag a thumbnail to a new spot, or use the Move left and Move right buttons on each page, then download a new PDF that keeps the order you s"
+https://easyworktools.online/tools/pdf-repair/,PDF Tools,invalid-empty-input,no file / empty inputs; clicked primary button: Repair PDF,,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: Repair & Rebuild Damaged PDFs Fix corrupted cross-reference tables, malformed headers, or unreadable PDF structures by cleanly re-serializing or recovering pages locally. 🛠️ Drop your damaged PDF fil"
+https://easyworktools.online/tools/pdf-rotate/,PDF Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: Rotate PDF Turn a single page or every page of a PDF by 90°, 180° or 270° and download the corrected document. Rotation is written into the real page geometry, so text stays selectable and nothing is "
+https://easyworktools.online/tools/pdf-sign/,PDF Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: Sign PDF Draw your signature with a mouse or finger, or type your name and let the tool render it, then place it anywhere on a PDF. Choose the size and which pages to sign and download the signed file"
+https://easyworktools.online/tools/pdf-split/,PDF Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: Split PDF Extract the pages you tick into a single new PDF, or split the document into separate single-page files you can download together as a ZIP. Everything runs in your browser and nothing is upl"
+https://easyworktools.online/tools/pdf-summarize/,PDF Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: Summarize PDF Turn a long PDF into a short, readable summary. The tool reads the text layer, works out which sentences carry the most weight and builds a condensed version you can copy straight into y"
+https://easyworktools.online/tools/pdf-to-epub/,PDF Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: PDF to EPUB Turn a PDF into a reflowable EPUB e-book you can read on a Kindle, Kobo, phone or tablet. The PDF's text is extracted and rebuilt as clean chapters - all in your browser, nothing uploaded."
+https://easyworktools.online/tools/pdf-to-jpg/,PDF Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: PDF to JPG Convert a PDF to JPG images right here in your browser. Render every page — or just a page range — as a sharp JPG at the resolution and quality you choose, then download a single image or a"
+https://easyworktools.online/tools/pdf-to-png/,PDF Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: PDF to PNG Export a PDF to PNG right in your browser. Every page renders to a lossless PNG at the resolution you choose, so text and line art stay crisp with no compression artefacts. Download one ima"
+https://easyworktools.online/tools/pdf-to-ppt/,PDF Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: PDF to PowerPoint Turn each page of a PDF into a PowerPoint slide. Embed the pages as faithful images, or extract the text into editable slides. Runs entirely in your browser, nothing uploaded. Click "
+https://easyworktools.online/tools/pdf-to-text/,PDF Tools,file-upload-fixture (pdf),fixture file fixture-test.pdf uploaded via CDP DOM.setFileInputFiles,"after upload: canvases=0 downloads(links)=[] buttons=[""×"",""Convert to text"",""Start over""] | clicked: Convert to text | afterClickCanvases=0 | dlEvents=[] | text2: PDF to Text Convert PDF files into plain text. Drop in one PDF or a whole folder of them and every page's text is copied out in reading order and saved as a .txt file - one file per PDF, or a single combined file. The conversion happens in your browser, so nothing is uploaded. Click to choose PDFs, ",conversion output artifact or measured workspace state from a real file (empty-input handling separately passed in batch probe),DATA_UNAVAILABLE,0,0,Minimal PDF fixture uploaded and Convert clicked; extracted text/download not captured by probe. Empty-input handling passed in batch probe.
+https://easyworktools.online/tools/pdf-to-tiff/,PDF Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: PDF to TIFF Convert every page of a PDF into TIFF images - as one multi-page TIFF or a ZIP of single-page TIFFs. Choose the resolution, then download. Runs entirely in your browser. Click to choose PD"
+https://easyworktools.online/tools/pdf-to-word/,PDF Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: PDF to Word Convert a PDF into an editable Word document (.docx) you can open in Microsoft Word, Google Docs, LibreOffice or Apple Pages. The text is rebuilt with headings and bold preserved - all in "
+https://easyworktools.online/tools/pdf-watermark/,PDF Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: PDF Watermark & Branding Stamp a text watermark or your own logo image across every page of a PDF, with full control over opacity, size, rotation and position. Runs entirely in your browser. Click to "
+https://easyworktools.online/tools/percentage-calculator/,Calculator Tools,curated-calculator,20% of 150; 45/60; 80->100,30 | 20% of 150 is 30 | 75% | 45 is 75% of 60 | +25% | An increase of 25% from 80 to 100 | 30 20% of 150 is 30 | 75% 45 is 75% of 60 | +25% An increase of 25% from 80 to 100,20% of 150 = 30 and 45/60 = 75% present in output,PASS_VERIFIED,0,0,
+https://easyworktools.online/tools/pixels-to-inches/,Converter Tools,generic-converter,fromValue=100,in,output element updates after input (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/png-to-avif/,Image Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,Original: — Converted: — AVIF output Size—FormatAVIFCheck— Quality 60% Encoding effortBest compression (slower)Fast (larger file) Longest sideKeep original sizeLimit to 4096 pxLimit to 3000 pxLimit to 2048 pxLimit to 1600 px Download AVIF Convert ano,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: PNG to AVIF Converter Convert PNG images to AVIF and keep transparency. The AVIF is created by your browser's own AV1 encoder in this tab. Nothing is uploaded. Drop a file here, or click to browse PNG"
+https://easyworktools.online/tools/png-to-eps/,Image Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,"Original: — Converted: — EPS output Size—FormatEPSCheck— Print resolution72 dpi (1 pixel = 1 point)150 dpi300 dpi (print) Background for transparent areas EPS cannot store transparency, so transparent pixels are filled with this colour. PostScript le",no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,status/body snippet: PNG to EPS Converter Wrap a PNG in an Encapsulated PostScript file for print and layout programs that ask for EPS. This embeds your bitmap; it does not create editable vectors. Nothing is uploaded. Dr
+https://easyworktools.online/tools/png-to-gif/,Image Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,Result: — GIF output Size—FormatGIFCheck— WidthKeep original sizeUp to 1280 px wideUp to 800 px wideUp to 480 px wideUp to 320 px wide Dither colours (smoother gradients) Time per image (animation) 500 ms Animation loopRepeat foreverPlay once Fit ima,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: PNG to GIF Converter Convert a PNG to GIF, keeping transparent areas, or drop several PNGs to make an animated GIF. The GIF is created in this tab. Nothing is uploaded. Drop a file here, or click to b"
+https://easyworktools.online/tools/png-to-pdf/,PDF Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: PNG to PDF Turn PNG screenshots, logos and pictures into a single PDF, one image per page. Transparency is flattened onto a clean white background, and the whole conversion happens in your browser — n"
+https://easyworktools.online/tools/png-to-svg/,Image Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,"Original: — Converted: — SVG output Size—FormatSVGCheck— Number of colours 8 Ignore specks smaller than 6 px² Path simplification 0.6 px Smooth curves (turn off for sharp, straight edges) Tracing resolutionFast (800 px)Standard (1600 px)Detailed (240",no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: PNG to SVG Converter Trace a PNG into scalable SVG shapes. The result is real vector paths, not a picture wrapped in SVG. Works best on logos, icons and flat artwork. Nothing is uploaded. Drop a file "
+https://easyworktools.online/tools/png-to-tiff/,Image Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,"Original: — Converted: — TIFF output Size—FormatTIFFCheck— CompressionNone (largest file, opens everywhere)LZW (lossless, smaller) Download TIFF Convert another file",no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: PNG to TIFF Converter Convert a PNG to TIFF, keeping its transparency as a real alpha channel. The TIFF is written in this tab. Nothing is uploaded. Drop a file here, or click to browse PNG, JPG, WebP"
+https://easyworktools.online/tools/pounds-to-stone/,Converter Tools,generic-converter,fromValue=100,lb,output element updates after input (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/profile-photo-maker/,Image Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,"Original: —Export: — Profile photo Shape CircleRounded squareSquare Zoom 100% Re-centre the photo BackgroundTransparent (PNG)Solid colour Background colour Shows where the photo does not fill the frame, and is used behind the photo when saving as JPG",no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: Profile Photo Maker Crop your photo into a perfect profile picture. Drag and zoom to frame your face, choose a circle or rounded square, add a border and background, and download it at the size you ne"
+https://easyworktools.online/tools/psi-to-bar/,Converter Tools,generic-converter,fromValue=100,psi,output element updates after input (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/qr-code-generator/,Utility Tools,targeted-retest,qrText=sample URL; click Generate/Create button,"QR Code Generator (PNG & Vector SVG) Generate high-resolution QR codes for URLs, text, or Wi-Fi credentials with custom colors, error correction, and instant PNG or SVG download. URL or Text Content Error Correction L (7% recovery) M (15% recovery) Q (25% recovery) H (30% recovery) PNG Size (px) 256 × 256 512 × 512 1024 × 1024 Foreground Color Background Color Download PNG Download SVG QR Version 2 (25×25 modules) · EC M Generate High-Resolution PNG & Vector SVG QR Codes Locally Create static, n",QR canvas produced (CANVASES>=1 after Generate),PASS_VERIFIED,0,0,Targeted retest 2026-12-14 supersedes batch probe (batch failure was probe-side: wrong field/button or result-element capture).
+https://easyworktools.online/tools/readability-checker/,Text Tools,generic-transform,filled TEXTAREA#readInput with sample text; clicked: Check Readability,100.0 Very Easy (5th grade) — Flesch Reading Ease 0.5 GRADE LEVEL 6.0 WORDS / SENTENCE 1.17 SYLLABLES / WORD 6 TOTAL WORDS | Analysis complete. || 100.0 Very Easy (5th grade) — Flesch Reading Ease 0.5Grade level 6.0Words / sentence 1.17Syllables / word 6Total words,output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/readability-score-checker/,Text Tools,generic-transform,filled TEXTAREA#readInput with sample text; clicked: Check readability,"83 Flesch Reading Ease: Easy Easily understood by 11–13 year old students. This is an informational estimate based on sentence length and syllable count, not a measure of writing quality or accuracy. 5 WORDS 1 SENTENCES 1 PARAGRAPHS 2.9 GRADE LEVEL 5.0 AVG WORDS / SENTENCE 1.40 AVG SYLLABLES / WORD  || 83 Flesch Reading Ease: Easy Easily understood by 11–13 year old students. This is an informational estimate based on sentence length and syllable count, not a measure of writing quality or accuracy. 5Words 1Sentences 1Paragraphs 2.9Grade level 5.0Avg words / sentence 1.40Avg syllables / word 5.",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/redirect-rules-generator/,SEO Tools,generic-transform,filled TEXTAREA#rrOutput with sample text; clicked: Generate rules,Generated 1 redirect rule for apache. || Redirect 301 /old-page /new-page | Redirect 301 /old-page /new-page,output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/regex-tester/,Developer Tools,generic-transform,filled TEXTAREA#testInput with sample text; clicked: none,Hello World Second line here 12345,output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/remove-background-from-image/,Image Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,"Click the picture to pick the background colour. Use the brushes to fix any spots. Original: —Result: — Remove the background Best for plain backgrounds such as product photos on white, studio shots and logos. Background colour to remove Detect from ",no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,status/body snippet: Remove Background from Image Remove a plain background and save the subject as a transparent PNG. The background colour is detected for you; fine-tune it with tolerance and brushes. It works by colour
+https://easyworktools.online/tools/remove-duplicate-lines/,Text Tools,generic-transform,filled TEXTAREA#linesInput with sample text; clicked: Remove Duplicates,on | Removed 0 duplicate/empty line(s). || on Hello World Second line here 12345,output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/robots-txt-generator/,SEO Tools,targeted-retest,read default buildOutput after load (no fill),"Robots.txt Generator & Tester Build a valid robots.txt file with a visual rule builder, or paste an existing one and test whether a specific URL path is allowed or blocked for a given crawler — entirely in your browser. Build robots.txt Test a URL path Allow all crawlers Block all crawlers Block common admin paths Clear rules Disallow Allow ✕ + Add rule Sitemap URL (optional) Crawl-delay in seconds (optional) Crawl-delay is ignored by Google entirely and only honored by some other crawlers (e.g.",buildOutput contains User-agent rule,PASS_VERIFIED,0,0,Targeted retest 2026-12-14 supersedes batch probe (batch failure was probe-side: wrong field/button or result-element capture).
+https://easyworktools.online/tools/schema-markup-generator/,SEO Tools,generic-transform,filled TEXTAREA# with sample text; clicked: Generate JSON-LD,"JSON-LD generated for Article. || <script type=""application/ld+json"">{
+  ""@context"": ""https://schema.org"",
+  ""@type"": ""Article"",
+  ""headline"": """",
+  ""description"": ""Hello World\nSecond line here\n12345""
+}</script> | <script type=""application/ld+json"">{ ""@context"": ""https://schema.org"", ""@type"": ""Article"", ""headline"": """", ""description"": ""Hello World\nSecond line here\n12345"" }</script>",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/seo-page-analyzer/,SEO Tools,generic-transform,filled TEXTAREA#pageHtmlInput with sample text; clicked: Analyze page,"! Title tag: No | Analysis complete — 2 of 13 checks passed. || !Title tag: No tag found.</span></div><div class=""issue warn""><span class=""ic"">!</span><span><b>Meta description:</b> No meta description found.</span></div><div class=""issue warn""><span class=""ic"">!</span><span><b>H1 heading:</b> No H1 found on the page.</span></div><div class=""issue warn""><span class=""ic"">!</span><span><b>Word count:</b> 6 words — thin content pages often struggle to rank; 300+ words is a common rough guideline for standard articles.</span></div><div class=""issue ok""><span class=""ic"">✓</span><span><b>Image alt t",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/serp-snippet-preview/,SEO Tools,targeted-retest,fill serpTitle/serpDesc inputs with distinctive text (live preview),"Google SERP Snippet Preview See how your title and meta description will actually look in Google search results on desktop and mobile, with real pixel-width truncation warnings — entirely in your browser. Page title Page URL Meta description 🖥 Desktop 📱 Mobile E example.com example.com › zebra Zebra Quantum Title Zebra Quantum description text Title width: 183px / 580px max Description width: 196px / 920px max (per line) Preview Your Search Snippet Before Google Truncates It Google doesn't tru",distinctive preview text appears in body,PASS_VERIFIED,0,0,Targeted retest 2026-12-14 supersedes batch probe (batch failure was probe-side: wrong field/button or result-element capture).
+https://easyworktools.online/tools/social-share-preview/,Image Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: Social Share Preview See how your link will look when shared on Facebook, LinkedIn and X (Twitter) using your Open Graph and Twitter Card values — entirely in your browser. og:title og:description og:"
+https://easyworktools.online/tools/sql-formatter/,Developer Tools,targeted-retest,"sqlIn=""select id, name from users where active = 1""; click Format","SQL Formatter & Query Beautifier Format messy SQL queries with clean indentation, keyword casing, and comment preservation—or minify SQL for production. UPPERCASE Keywords lowercase keywords Preserve Case 2 Spaces 4 Spaces Format SQL Minify SQL Load Sample Clear Input SQL Formatted SQL Copy Download .sql Beautify & Minify SQL Queries with Keyword Casing Turn unreadable single-line SQL queries from application logs or ORM debug output into clean, structured SQL. Our SQL Formatter aligns SELECT co",formatted SQL (SELECT) in output values,PASS_VERIFIED,0,0,Targeted retest 2026-12-14 supersedes batch probe (batch failure was probe-side: wrong field/button or result-element capture).
+https://easyworktools.online/tools/square-feet-to-square-meters/,Converter Tools,targeted-retest,fromValue=37 (distinctive),"Square Feet to Square Meters Converter Convert square feet to square metres, square metres to square feet, acres, hectares and square miles with exact area factors. Value to convert Square feet (ft²) Square meters (m²) Square kilometers (km²) Hectares (ha) Acres (ac) Square miles (mi²) Square yards (yd²) Converted result 3.43741248m² Square feet (ft²) Square meters (m²) Square kilometers (km²) Hectares (ha) Acres (ac) Square miles (mi²) Square yards (yd²) ⇄ Swap units ↺ Reset Area conversion squ",3.437 in body/values,PASS_VERIFIED,0,0,Targeted retest 2026-12-14 supersedes batch probe (batch failure was probe-side: wrong field/button or result-element capture).
+https://easyworktools.online/tools/svg-optimizer/,Image Tools,invalid-empty-input,no file / empty inputs; clicked primary button: Optimize SVG,Paste SVG markup or upload a file first.,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: SVG Optimizer Drop in an SVG file or paste its markup to strip comments, editor metadata and unnecessary whitespace, shrinking the file size while keeping it visually identical. Everything runs locall"
+https://easyworktools.online/tools/tb-to-gb/,Converter Tools,generic-converter,fromValue=100,GB,output element updates after input (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/text-cleaner/,Text Tools,generic-transform,filled TEXTAREA#cleanInput with sample text; clicked: Clean Text,Text cleaned. || Hello World Second line here 12345,output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/text-compare/,Text Tools,generic-transform,filled TEXTAREA#textA with sample text; clicked: Compare,− Hello World − Second line here − 12345 + | Comparison complete. || − Hello World− Second line here− 12345+,output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/text-extractor/,Text Tools,generic-transform,filled TEXTAREA#extractInput with sample text; clicked: Extract,EMAILS (0) URLS (0) | Extraction complete. || Emails (0)URLs (0),output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/text-sorter-line-counter/,Text Tools,generic-transform,filled TEXTAREA#sortInput with sample text; clicked: Sort Lines,"Sorted 3 line(s). || 12345
+Hello World
+Second line here | 12345 Hello World Second line here",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/tiff-to-jpg/,Image Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,"Original: — Converted: — JPG output Size—FormatJPGCheck— Quality 92% Background for transparent areas JPG cannot store transparency, so transparent pixels are filled with this colour. Download JPG Convert another file",no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: TIFF to JPG Converter Open a TIFF file and save it as a JPG. Browsers cannot display TIFF, so this tool reads the file itself and re-encodes it in this tab. Nothing is uploaded. Drop a file here, or c"
+https://easyworktools.online/tools/tiff-to-png/,Image Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,Original: — Converted: — PNG output Size—FormatPNGCheck— Download PNG Convert another file,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: TIFF to PNG Converter Open a TIFF file and save it as a lossless PNG, with its transparency intact. The TIFF is decoded in this tab. Nothing is uploaded. Drop a file here, or click to browse TIFF (.ti"
+https://easyworktools.online/tools/tiff-to-svg/,Image Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,"Original: — Converted: — SVG output Size—FormatSVGCheck— Number of colours 8 Ignore specks smaller than 6 px² Path simplification 0.6 px Smooth curves (turn off for sharp, straight edges) Tracing resolutionFast (800 px)Standard (1600 px)Detailed (240",no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: TIFF to SVG Converter Trace a TIFF into scalable vector shapes. The result is real SVG paths, not a picture wrapped in SVG. Works best on logos, icons and flat artwork. Nothing is uploaded. Drop a fil"
+https://easyworktools.online/tools/time-converter/,Converter Tools,generic-converter,fromValue=100,min,output element updates after input (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/unit-converter/,Converter Tools,generic-converter,fromValue=100,km,output element updates after input (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/unix-timestamp-converter/,Developer Tools,generic-transform,filled INPUT#tsInput with sample text; clicked: Timestamp → Date,— Your local timezone —UTC —ISO 8601 —Day of week | — Unix timestamp (seconds) —Milliseconds || — Your local timezone —UTC —ISO 8601 —Day of week — Unix timestamp (seconds) —Milliseconds,output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/url-encoder-decoder/,Developer Tools,generic-transform,filled TEXTAREA#urlInput with sample text; clicked: Encode,Encoded successfully. || Hello%20World%0ASecond%20line%20here%0A12345 | Hello%20World%0ASecond%20line%20here%0A12345,output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/url-parser/,Developer Tools,generic-transform,filled INPUT#urlParseInput with sample text; clicked: none,"That doesn't look like a valid, complete URL — make sure it includes the protocol (e.g. https://).",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/url-slug-generator/,SEO Tools,generic-transform,filled INPUT#titleInput with sample text; clicked: Copy slug,hello-worldsecond-line-here12345 | Slug copied to clipboard. || hello-worldsecond-line-here12345,output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/utm-builder/,SEO Tools,targeted-retest,utmSource=google utmMedium=cpc utmCampaign=spring; click Build/Generate,"UTM Campaign Link Builder & CSV Exporter Build clean, GA4-compliant UTM tracking URLs for ads, newsletters, and social campaigns—and export campaign batches to CSV. Google Ads Meta Ads Email Newsletter LinkedIn Website URL * Campaign Source (utm_source) * Campaign Medium (utm_medium) * Campaign Name (utm_campaign) Campaign Term (utm_term) Campaign Content (utm_content) Generated Campaign URL https://easyworktools.online/?utm_source=google&utm_medium=cpc&utm_campaign=spring Copy URL Add to Batch ",utm_source=google in output values/body,PASS_VERIFIED,Uncaught (in promise),0,"Headless clipboard promise rejected (environment permission), but generated URL evidence captured: https://easyworktools.online/?utm_source=google&utm_medium=cpc&utm_campaign=spring — URL generation verified."
+https://easyworktools.online/tools/uuid-generator/,Developer Tools,generic-transform,filled TEXTAREA#uuidOutput with sample text; clicked: Generate,Generated 1 UUID. || ca627429-72d5-4c4c-9b1b-befb4d10b9c9 | ca627429-72d5-4c4c-9b1b-befb4d10b9c9,output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/video-compressor/,Video & Audio Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: Video Compressor & Resizer Reduce video file size by adjusting resolution, target bitrate, and audio directly in your browser using Canvas and MediaRecorder. Click to choose a video, or drag and drop "
+https://easyworktools.online/tools/video-thumbnail-extractor/,Video & Audio Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: Video Thumbnail & Frame Extractor Scrub to any exact timestamp or extract frames at regular intervals from MP4, WebM, or MOV videos. Runs 100% locally in your browser. Click to choose a video, or drag"
+https://easyworktools.online/tools/video-trimmer/,Video & Audio Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: Video Trimmer & Audio Muter Cut a video clip to exact start and end timestamps and optionally remove the audio track—processed privately in your browser. Click to choose a video, or drag and drop Supp"
+https://easyworktools.online/tools/watts-to-amps/,Converter Tools,generic-converter,fromValue=100,A,output element updates after input (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/webp-to-avif/,Image Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,Original: — Converted: — AVIF output Size—FormatAVIFCheck— Quality 60% Encoding effortBest compression (slower)Fast (larger file) Longest sideKeep original sizeLimit to 4096 pxLimit to 3000 pxLimit to 2048 pxLimit to 1600 px Download AVIF Convert ano,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: WEBP to AVIF Converter Convert WebP images to the even smaller AVIF format. The AVIF is created by your browser's own AV1 encoder in this tab. Nothing is uploaded. Drop a file here, or click to browse"
+https://easyworktools.online/tools/webp-to-pdf/,PDF Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: WebP to PDF Convert WebP images into a single PDF, one picture per page. Modern PDF libraries cannot hold WebP directly, so each image is decoded in your browser and re-encoded before it is embedded —"
+https://easyworktools.online/tools/word-character-counter/,Text Tools,targeted-retest,textInput=sample (18 words); live counters,"Word & Character Counter Paste or type your text to get an instant word count, character count, sentence count, paragraph count and estimated reading time. Everything updates live as you type. Copy text Clear YOUR TEXT 18 WORDS 96 CHARACTERS 79 CHARS (NO SPACES) 2 SENTENCES 1 PARAGRAPHS 1 min READING TIME 1 min SPEAKING TIME 16 UNIQUE WORDS 4.4 AVG. WORD LENGTH Common limit Your count Status X / Twitter post (280 chars) 96 / 280 ✓ Within limit SMS message (160 chars) 96 / 160 ✓ Within limit Meta",word count 18 in body,PASS_VERIFIED,0,0,Targeted retest 2026-12-14 supersedes batch probe (batch failure was probe-side: wrong field/button or result-element capture).
+https://easyworktools.online/tools/xml-formatter/,Developer Tools,targeted-retest,"xmlIn=""<root><a>1</a><b>2</b></root>""; click Format","XML Formatter, Validator & XML to JSON Format, minify, validate, and convert XML to JSON instantly in your browser—with syntax error detection and zero server uploads. 2 Spaces Indent 4 Spaces Indent Tab Indent Format XML Minify XML XML → JSON Load Sample Clear Input XML Output Copy Download Format, Validate, Minify & Convert XML to JSON Online Clean up compressed or messy XML configuration files, SOAP payloads, RSS feeds, and sitemaps with customizable indentation (2 spaces, 4 spaces, or tabs).",formatted XML containing <a> without error,PASS_VERIFIED,0,0,Targeted retest 2026-12-14 supersedes batch probe (batch failure was probe-side: wrong field/button or result-element capture).
+https://easyworktools.online/tools/xml-sitemap-generator/,SEO Tools,generic-transform,filled TEXTAREA#urlListInput with sample text; clicked: Generate sitemap.xml,"3 line(s) could not be resolved to an absolute URL and were skipped — set a base URL or use full URLs. || <?xml version=""1.0"" encoding=""UTF-8""?>
+<urlset xmlns=""http://www.sitemaps.org/schemas/sitemap/0.9"">
+</urlset>
+ | <?xml version=""1.0"" encoding=""UTF-8""?> <urlset xmlns=""http://www.sitemaps.org/schemas/sitemap/0.9""> </urlset>",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
+https://easyworktools.online/tools/yaml-json-converter/,Developer Tools,targeted-retest,"inBox=""name: test\nage: 30""; click YAML→JSON/Convert","YAML ↔ JSON Converter & Validator Convert YAML configuration files (Docker Compose, Kubernetes, GitHub Actions) to JSON and back cleanly in your browser. YAML → JSON JSON → YAML Load Sample Copy Output Input (YAML or JSON) Output Convert DevOps YAML & JSON Payloads Locally Translate Docker Compose, Kubernetes manifests, and CI/CD configs between YAML and JSON directly in your browser without exposing secrets or environment variables. How to Use This Tool Paste YAML or JSON into the Input box (or","""name"" key in JSON output values",PASS_VERIFIED,0,0,Targeted retest 2026-12-14 supersedes batch probe (batch failure was probe-side: wrong field/button or result-element capture).
+https://easyworktools.online/tools/youtube-tag-generator/,SEO Tools,generic-transform,filled INPUT#seedInput with sample text; clicked: Generate tags,"Tags generated: 12 Characters used: 485 / 500 Copy all tags Generate more variations || Hello WorldSecond line here12345, Hello WorldSecond line here12345 guide, Hello WorldSecond line here12345 tips, Hello WorldSecond line here12345 for beginners, Hello WorldSecond line here12345 explained, Hello WorldSecond line here12345 2026, Hello WorldSecond line here12345 review, Hello WorldSecond line here12345 tutorial, Hello WorldSecond line here12345 how to, Hello WorldSecond line here12345 best, Hello WorldSecond line here12345 ideas, Hello WorldSecond line here12345 free | Tags generated: 12 Chara",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,

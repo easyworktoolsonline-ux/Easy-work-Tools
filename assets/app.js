@@ -18,7 +18,7 @@ function trafficValue(item){
 }
 function byTrafficDesc(a,b){return trafficValue(b)-trafficValue(a)}
 function sortByTraffic(list){return [...list].sort(byTrafficDesc)}
-function siteUrl(url){const raw=String(url||'');if(!raw)return '#';if(/^(?:https?:|mailto:|tel:|#|javascript:)/i.test(raw))return raw;const clean=raw.replace(/^\/+/, '');return new URL(clean, SITE_ROOT).href}
+function siteUrl(url){const raw=String(url||'').trim();if(!raw||/^(?:javascript|data|vbscript):/i.test(raw))return '#';if(/^(?:https?:|mailto:|tel:|#)/i.test(raw))return raw;const clean=raw.replace(/^\/+/, '');try{const resolved=new URL(clean, SITE_ROOT);return /^(?:https?:|mailto:|tel:)$/.test(resolved.protocol)?resolved.href:'#'}catch(e){return '#'}}
 /* The heading level for a card grid's titles.
 
    The build renders these cards server-side as well, so the level must be

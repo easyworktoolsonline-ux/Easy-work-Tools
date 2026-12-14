@@ -470,7 +470,7 @@ button{cursor:pointer}
 (function(){
 "use strict";
 function $(id){return document.getElementById(id)}
-function esc(s){return String(s==null?"":s)}
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
 
 var device="desktop";
 document.querySelectorAll(".device-toggle .calc-tab").forEach(function(btn){

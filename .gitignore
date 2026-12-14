@@ -6,6 +6,12 @@ coverage/
 *.log
 .env*
 !.env.example
+# Wrangler local-dev secrets file (never commit; may hold Pages secrets)
+.dev.vars
+.dev.vars.*
+*.pem
+*.key
+credentials.json
 
 # Local AI Studio exports and SEO report artifacts (not part of the published site)
 public/assets/aistudio/

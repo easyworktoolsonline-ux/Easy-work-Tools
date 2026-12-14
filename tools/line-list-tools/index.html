@@ -406,13 +406,13 @@ input[type=file]{display:none}
         <button class="btn-ghost" type="button" id="clearBtn">Clear</button>
       </div>
       <div id="opts-prefix" class="json-toolbar" style="display:none">
-        <input class="json-select" id="prefixText" placeholder="Prefix (optional)" style="min-width:160px">
-        <input class="json-select" id="suffixText" placeholder="Suffix (optional)" style="min-width:160px">
+        <input class="json-select" id="prefixText" placeholder="Prefix (optional)" aria-label="Prefix (optional)" style="min-width:160px">
+        <input class="json-select" id="suffixText" placeholder="Suffix (optional)" aria-label="Suffix (optional)" style="min-width:160px">
       </div>
       <div id="opts-filter" class="json-toolbar" style="display:none">
-        <input class="json-select" id="filterText" placeholder="Text or /regex/ to match" style="min-width:200px">
+        <input class="json-select" id="filterText" placeholder="Text or /regex/ to match" aria-label="Text or regular expression to match" style="min-width:200px">
         <select class="json-select" id="filterMode"><option value="keep">Keep matching lines</option><option value="remove">Remove matching lines</option></select>
-        <label class="pw-check" style="width:auto"><input type="checkbox" id="filterCi" checked> Case-insensitive</label>
+        <label class="pw-check" style="width:auto" for="filterCi"><input type="checkbox" id="filterCi" checked> Case-insensitive</label>
       </div>
       <div id="opts-convert" class="json-toolbar" style="display:none">
         <select class="json-select" id="convertDirection">

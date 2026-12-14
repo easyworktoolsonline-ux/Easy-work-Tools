@@ -836,6 +836,45 @@ test('track: rejects oversized bodies and unsafe paths', async () => {
   assert.equal((await track({ request: oversized, env: {} })).status, 400);
 });
 
+test('track: cross-origin browser writes are rejected, same-origin allowed', async () => {
+  const mk = (origin) => new Request(`${ORIGIN}/api/track`, {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      ...(origin ? { Origin: origin } : {})
+    },
+    body: JSON.stringify({ path: '/tools/age-calculator/' })
+  });
+  assert.equal((await track({ request: mk('https://evil.example'), env: {} })).status, 403);
+  assert.equal((await track({ request: mk(ORIGIN), env: {} })).status, 200);
+  assert.equal((await track({ request: mk(null), env: {} })).status, 200);
+});
+
+test('xss regressions: user and file values are escaped at innerHTML sinks', () => {
+  const robots = read('tools/robots-txt-generator/index.html');
+  assert.ok(!robots.includes('function esc(s){return String(s==null?"":s)}'));
+  assert.ok(robots.includes('"<code>"+esc(s)+"</code>"'));
+
+  const redirect = read('tools/redirect-rules-generator/index.html');
+  assert.ok(redirect.includes('esc(visited.concat([current])'));
+  assert.ok(redirect.includes('esc([p.from].concat(visited.slice(1))'));
+
+  const hash = read('tools/image-hash-checker/index.html');
+  assert.ok(hash.includes('esc(r[1])'));
+
+  const heic = read('tools/heic-to-jpg-converter/index.html');
+  assert.ok(!heic.includes("download=\"'+item.outName+'\""));
+  assert.ok(heic.includes("download=\"'+String(item.outName).replace"));
+
+  const app = read('assets/app.js');
+  assert.ok(!app.includes('|javascript:'));
+  assert.ok(app.includes('/^(?:javascript|data|vbscript):/i.test(raw)'));
+
+  const resizer = read('tools/easy-image-resizer/index.html');
+  assert.ok(resizer.includes('toastNotification.textContent = message'));
+  assert.ok(!resizer.includes('toastNotification.innerHTML = message'));
+});
+
 test('static config: public files contain no Apps Script URL or wildcard CORS', () => {
   const index = read('index.html');
   const config = read('assets/feedback-config.js');
