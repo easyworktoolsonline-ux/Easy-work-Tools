@@ -1480,3 +1480,16 @@ PAGE SPEED INSIGHTS BROWSER AUDIT: BLOCKED — PSI website reports "Unable to re
 - docs/engineering/PERMANENT-PREVENTION-RULES.md updated with PageSpeed/website-based verification rule (PR #34).
 - AGENTS.md updated with the same rule (auto-loaded by OpenCode/Kilo).
 - Rule: when a task specifies a website-based verification method, do not silently replace it with an API-only check; attempt the required alternative before reporting blocked.
+## Section 27 — Final owner-action execution, PageSpeed audit, permanent prevention rules (2026-12-14)
+
+- PageSpeed Insights API: HTTP 429 quota exceeded on shared consumer project (retry 2026-12-14). Field CrUX = DATA_UNAVAILABLE. No Lighthouse binary available locally (npx blocked by execution policy; no lighthouse module). Lab metrics must not be reported as field data. No artificial score chasing performed; no functionality removed.
+- Permanent prevention rules: docs/engineering/PERMANENT-PREVENTION-RULES.md created (evidence-backed); wired into AGENTS.md (auto-loaded). PR #34 open, CI green.
+- PR #33: open, unmerged, CI green (security + Cloudflare Pages success); 3 report files + 1 matrix row (kb-to-mb PASS_VERIFIED).
+- PR #32: merged by owner at 19fdc71 (docs-only, 3 files).
+- PR #29/#31: merged; main HEAD 19fdc71.
+- ads.txt: repo + live hash verified = 4435B02125B2B2C5DAA6904B70ED69640A2C20750E180FCB9EBB9317266A0EEA (unchanged).
+- GSC: no authenticated access available; sitemap resubmit + Tier-1 Request Indexing remain owner steps (sitemap 392 URLs, 0 duplicates, 0 lastmod).
+- AdSense: account status unverifiable; review not submitted; draft statement in final-owner-actions-required.md Section 20.
+- kb-to-mb: PASS_VERIFIED (8000 kbit = 1 MB). Other 3 DATA_UNAVAILABLE tools functional per source; evidence gaps only.
+- Functional matrix: 40 PASS_VERIFIED, 116 PASS_OUTPUT_PRODUCED, 82 PASS_INVALID_HANDLED, 1 PASS_LOAD_MEASURED, 3 DATA_UNAVAILABLE.
+- Final recommendation: READY AFTER OWNER ACTIONS.
