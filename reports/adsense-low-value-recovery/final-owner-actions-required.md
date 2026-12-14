@@ -509,3 +509,54 @@ Not verifiable without owner access:
 - IndexNow key submission to Bing (owner action).
 - AdSense account status and review outcome.
 - Live rendered QA data.
+
+## 16. Mission 10 Continuation Verification (2026-12-14)
+
+Phase 1 — Post-merge verification:
+- PR #28 merged; merge commit a96cd0540ec19889331a7755814c334d1a14a4ab; 9 commits; head 749bbdd; all 9 commits present in main.
+- Local main fast-forwarded to origin/main (a96cd05).
+- Working tree clean.
+
+Phase 2 — Production verification (Cloudflare Pages):
+- Production domain serves the merged content: /tests/ads-txt-protection.test.mjs matches main byte-for-byte; /AGENTS.md matches main modulo line endings.
+- Production HTTP smoke: /, /robots.txt, /sitemap.xml, /ads.txt return 200; /BUILD_INFO.json returns 404 (not available).
+- Production ads.txt SHA-256: 4435B02125B2B2C5DAA6904B70ED69640A2C20750E180FCB9EBB9317266A0EEA (unchanged).
+
+Phase 3 — Report reconciliation:
+- Canonical reports updated: PR #28 recorded as merged with merge commit; stale branch/commit IDs corrected.
+
+Phase 4 — Content gaps:
+- Gap registers unchanged: 151 Limitations, 50 Privacy, 21 FAQ, 10 Steps (exact URL lists in reports/adsense-low-value-recovery/content-gaps-*.csv and content-remediation-register.csv).
+- Individual per-URL inspection was not completed in this pass; no sections were added or removed; no DONE claims without evidence.
+
+Phase 5 — Growth opportunities:
+- Tier A/B tool and guide pages verified present (e.g., cm-to-feet, fraction-to-mm, pixels-to-inches, webp-to-pdf, pdf-to-tiff, pdf-to-word, newtons-to-pounds-force, social-share-preview, article-rewriter, business-plan-generator, business-slogan-generator, content-improver, explain-it, mph-to-kph guides).
+- Metadata, canonical and internal-link validation passes (validate-quality gate).
+
+Phase 6 — Tool verification:
+- Static validation: 242/242 PASS (reports/adsense-low-value-recovery/tool-verification-register-242.csv).
+- Runtime: 4/242 PASS (sample); 238 DATA UNAVAILABLE (no browser automation available).
+
+Phase 7 — GSC/recrawl readiness:
+- Latest baseline (10 Dec): 151 indexed, 512 not indexed, 61 redirects, 203 notFound, 2 alt canonical, 241 discovered, 5 crawled (recorded in the GSC sections of this report).
+- Recrawl register prepared for eligible corrected URLs; no recrawl claimed without evidence.
+
+Phase 8 — Bing:
+- IndexNow key present but not configured in Bing; owner action required (see Bing readiness instructions in this report).
+
+Phase 9 — AdSense readiness:
+- Policy requirements recorded in the Policy Requirements Compliance Record section; AdSense status remains Needs attention / Low-value content.
+
+Quality gates (Phase 10):
+- lint PASS; full tests 115/115 PASS; security tests 33/33 PASS; audit regression 17/17 PASS.
+- Production build PASS (242 tools, 129 blog posts; 397 of 400 clean URLs).
+- validate-quality: QUALITY GATE PASSED (with a11y warnings for checkbox inputs without programmatic labels, e.g., tools/chart-maker/index.html).
+- ads.txt SHA-256 unchanged.
+- git diff --check: no whitespace errors.
+
+Remaining owner actions:
+- AdSense review submission.
+- Bing IndexNow key configuration.
+- GA4 event forwarding activation (not enabled).
+- Full runtime verification of the 238 tools (requires browser automation).
+- Individual content gap remediation (232 URLs) (requires page-level inspection).
