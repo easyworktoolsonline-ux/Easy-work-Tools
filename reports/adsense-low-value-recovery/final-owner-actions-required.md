@@ -664,3 +664,11 @@ Both PR #29 (merged 2026-12-14T21:15:33Z, merge commit 28a36f0e8033) and PR #31 
 
 ### C. Documentation note
 This post-merge report update is delivered on a docs branch PR (no production deployment was initiated by this pass). Merging it is optional and docs-only.
+
+## Section 21 — Final AdSense content-readiness audit owner actions (2026-12-14)
+
+- PR #32 (docs-only, open/unmerged) records Sections 25/26/20/29 of these reports; safe to merge when convenient — no code, content-page, ads.txt, or deployment changes.
+- No Google crawl/indexing was submitted in this pass (no authenticated GSC access). Execute Section 20 steps in your own GSC session, then re-check Pages report after 7-14 days.
+- No AdSense review was submitted. Confirm Policy Center review option first; use the drafted statement in Section 20 unchanged or edited. Allow Google's stated review window before resubmitting.
+- If you want the 4 DATA_UNAVAILABLE tools reclassified, provide evidence: a valid HEIC file for heic-to-jpg-converter, a captured extracted-text output for pdf-to-text, a two-PDF merge output, and a correct expected value for kb-to-mb (current tool uses 8000 kbit = 1 MB decimal).
+- If you want the next content batch, approve scope first; candidates are image-filters (365 words), lorem-ipsum-generator (565), text-cleaner (637), canonical-robots-checker (677). No bulk heading padding recommended.

@@ -1040,3 +1040,10 @@ This section records measurement evidence only; it does not change any indexing 
 - Prioritized recrawl plan (owner-executed; full ordered list in final-owner-actions-required.md Section 20): (1) resubmit sitemap for bulk recrawl of all 83 updated URLs; (2) individual Request Indexing for Tier-1: homepage, mph-to-kph, cm-to-feet, ai-write/explain-it, ai-write/article-rewriter, then the 18 Limitations-batch pages; (3) verify canonical/indexability per URL in URL Inspection before requesting; (4) re-check Pages report after 7-14 days.
 - Live pre-checks already favourable (2026-12-14): representative updated pages HTTP 200, self-referencing canonicals, robots index,follow where present, 0 console errors in headless Chrome, 0 broken internal links in sampled link graph. No blocked/non-indexable/redirect-mismatch evidence found on sampled pages; full-property verification requires the owner's GSC session.
 - Verdict: GOOGLE RECRAWL: BLOCKED (access), plan READY for owner execution.
+
+## Section 30 — Final audit sitemap and recrawl note (2026-12-14)
+
+- Sitemap verified live: https://easyworktools.online/sitemap.xml returns HTTP 200, 392 URLs, zero duplicates, zero lastmod entries (acceptable; no fabricated dates). Coverage: homepage, 243 tool URLs (including the 4 DATA_UNAVAILABLE tools), 130 blog URLs, trust pages.
+- All 4 DATA_UNAVAILABLE tool URLs are in the sitemap; they are functional tools (kb-to-mb, heic-to-jpg-converter, pdf-to-text, pdf-merge) and remain indexed candidates.
+- GSC submission status: no authenticated access in this environment; no submission claimed. Recrawl plan and Tier-1 URL list unchanged (final-owner-actions-required.md Section 20).
+- No Google indexing claim is made by this report.
