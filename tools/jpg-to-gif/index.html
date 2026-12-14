@@ -458,7 +458,7 @@ html[data-theme=dark] .ewt-check input{accent-color:var(--cat-accent)}
           <h2>GIF output</h2>
           <dl class="kv"><dt>Size</dt><dd id="metaDims">—</dd><dt>Format</dt><dd>GIF</dd><dt>Check</dt><dd id="metaCheck">—</dd></dl>
           <div class="slider-group"><label for="gifWidth">Width</label><select id="gifWidth" class="ewt-select"><option value="0" selected>Keep original size</option><option value="1280">Up to 1280 px wide</option><option value="800">Up to 800 px wide</option><option value="480">Up to 480 px wide</option><option value="320">Up to 320 px wide</option></select></div>
-          <div class="slider-group"><label class="ewt-check"><input type="checkbox" id="dither" checked> <span>Dither colours (smoother gradients)</span></label></div>
+          <div class="slider-group"><label class="ewt-check" for="dither"><input type="checkbox" id="dither" checked> <span>Dither colours (smoother gradients)</span></label></div>
           <div class="slider-group"><label for="delay">Time per image (animation) <b id="delayV">500 ms</b></label><input type="range" data-unit=" ms" id="delay" min="50" max="3000" step="50" value="500"></div>
           <div class="slider-group"><label for="loop">Animation loop</label><select id="loop" class="ewt-select"><option value="forever" selected>Repeat forever</option><option value="once">Play once</option></select></div>
           <div class="slider-group"><label for="fit">Fit images of different sizes</label><select id="fit" class="ewt-select"><option value="contain" selected>Fit inside (keep all of each image)</option><option value="cover">Fill (crop the edges)</option><option value="stretch">Stretch</option></select></div>

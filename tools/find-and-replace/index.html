@@ -401,9 +401,9 @@ input[type=file]{display:none}
           <div class="calc-field"><label for="replaceText">Replace with</label><input id="replaceText" type="text" placeholder="Replacement text (use $1, $2 for regex groups)"></div>
         </div>
         <div class="json-toolbar" style="margin-top:0">
-          <label class="pw-check" style="width:auto"><input type="checkbox" id="caseSensitive"> Case-sensitive</label>
-          <label class="pw-check" style="width:auto"><input type="checkbox" id="wholeWord"> Whole word only</label>
-          <label class="pw-check" style="width:auto"><input type="checkbox" id="useRegex"> Treat "Find" as regex</label>
+          <label class="pw-check" style="width:auto" for="caseSensitive"><input type="checkbox" id="caseSensitive"> Case-sensitive</label>
+          <label class="pw-check" style="width:auto" for="wholeWord"><input type="checkbox" id="wholeWord"> Whole word only</label>
+          <label class="pw-check" style="width:auto" for="useRegex"><input type="checkbox" id="useRegex"> Treat "Find" as regex</label>
           <button class="btn-primary" type="button" id="replaceBtn">Replace All</button>
           <button class="btn-ghost" type="button" id="countBtn">Count Matches</button>
         </div>
@@ -414,7 +414,7 @@ input[type=file]{display:none}
           <textarea class="json-textarea" id="multiPairs" spellcheck="false" style="min-height:120px" placeholder="color => colour&#10;organize => organise&#10;center => centre"></textarea>
         </div>
         <div class="json-toolbar">
-          <label class="pw-check" style="width:auto"><input type="checkbox" id="multiCi" checked> Case-insensitive</label>
+          <label class="pw-check" style="width:auto" for="multiCi"><input type="checkbox" id="multiCi" checked> Case-insensitive</label>
           <button class="btn-primary" type="button" id="multiApplyBtn">Apply All Replacements</button>
         </div>
       </div>

@@ -245,13 +245,13 @@ html[data-theme="dark"] .tiff-preview-wrap{background:#0b1220;border-color:#3341
       <p class="lede">Merge a letterhead, background template, or watermark PDF onto every page of your base PDF with opacity and layer control.</p>
 
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px">
-      <div class="dropzone" id="baseDrop" tabindex="0" role="button" style="padding:28px 18px">
+      <div class="dropzone" id="baseDrop" tabindex="0" role="button" style="padding:28px 18px" aria-label="Select base PDF">
         <input type="file" id="baseInput" accept="application/pdf,.pdf" hidden>
         <div class="drop-icon">📄</div>
         <div class="drop-title" id="baseTitle">1. Select Base PDF</div>
         <div class="drop-sub" id="baseSub">The main document to stamp</div>
       </div>
-      <div class="dropzone" id="overDrop" tabindex="0" role="button" style="padding:28px 18px">
+      <div class="dropzone" id="overDrop" tabindex="0" role="button" style="padding:28px 18px" aria-label="Select overlay PDF">
         <input type="file" id="overInput" accept="application/pdf,.pdf" hidden>
         <div class="drop-icon">🏷️</div>
         <div class="drop-title" id="overTitle">2. Select Overlay PDF</div>

@@ -356,7 +356,7 @@ button{cursor:pointer}
         <p class="hint-line" style="font-size:12px;color:var(--text-muted);margin:0 0 14px">Language code (e.g. <code>en</code>) or language-region (e.g. <code>en-US</code>) per row, paired with that version's absolute URL.</p>
         <div id="hlRows"></div>
         <button class="btn-ghost" type="button" id="addHlBtn" style="margin-bottom:10px">+ Add language version</button>
-        <label class="pw-check" style="margin-bottom:18px;display:inline-flex"><input type="checkbox" id="incXDefault" checked> Include x-default (fallback for unmatched languages)</label>
+        <label class="pw-check" style="margin-bottom:18px;display:inline-flex" for="incXDefault"><input type="checkbox" id="incXDefault" checked> Include x-default (fallback for unmatched languages)</label>
         <div class="calc-field" id="xDefaultUrlField">
           <label for="xDefaultUrl">x-default URL</label>
           <input id="xDefaultUrl" type="text" placeholder="https://example.com/">
@@ -507,8 +507,8 @@ function addHlRow(code,url){
   var row=document.createElement("div");
   row.className="hl-row";
   row.innerHTML=
-    '<input type="text" class="h-code" placeholder="en-US" value="'+esc(code||"")+'">'+
-    '<input type="text" class="h-url" placeholder="https://example.com/us/" value="'+esc(url||"")+'">'+
+    '<input type="text" class="h-code" placeholder="en-US" aria-label="Language or locale code, for example en-US" value="'+esc(code||"")+'">'+
+    '<input type="text" class="h-url" placeholder="https://example.com/us/" aria-label="URL for this language version" value="'+esc(url||"")+'">'+
     '<button type="button" class="rule-del" title="Remove">\u2715</button>';
   row.querySelector(".rule-del").addEventListener("click",function(){row.remove()});
   hlRows.appendChild(row);

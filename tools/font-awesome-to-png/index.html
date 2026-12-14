@@ -466,14 +466,14 @@ html[data-theme=dark] .ewt-check input{accent-color:var(--cat-accent)}
           <h2>PNG settings</h2>
           <dl class="kv"><dt>Size</dt><dd id="metaDims">—</dd><dt>Format</dt><dd>PNG</dd></dl>
           <span class="opt-label">Size in pixels</span>
-          <input type="number" id="size" class="ewt-num" min="16" max="4096" step="1" value="256" style="margin-bottom:8px">
+          <input type="number" id="size" class="ewt-num" min="16" max="4096" step="1" value="256" style="margin-bottom:8px" aria-label="Size in pixels">
           <div class="platform-row" id="sizeChips" style="margin:0 0 16px"><span class="platform-chip" data-v="32" role="button" tabindex="0"><i class="dot"></i>32</span><span class="platform-chip" data-v="64" role="button" tabindex="0"><i class="dot"></i>64</span><span class="platform-chip" data-v="128" role="button" tabindex="0"><i class="dot"></i>128</span><span class="platform-chip is-active" data-v="256" role="button" tabindex="0"><i class="dot"></i>256</span><span class="platform-chip" data-v="512" role="button" tabindex="0"><i class="dot"></i>512</span><span class="platform-chip" data-v="1024" role="button" tabindex="0"><i class="dot"></i>1024</span></div>
           <div class="slider-group"><label for="iconColor">Icon colour <input type="color" id="iconColor" value="#111827" class="ewt-color"></label></div>
           <div class="slider-group"><label for="bgMode">Background</label><select id="bgMode" class="ewt-select"><option value="none" selected>Transparent</option><option value="color">Solid colour</option></select></div>
           <div id="bgBox" style="display:none"><div class="slider-group"><label for="bgColor">Background colour <input type="color" id="bgColor" value="#ffffff" class="ewt-color"></label></div><div class="slider-group"><label for="radius">Corner roundness <b id="radiusV">0%</b></label><input type="range" data-unit="%" id="radius" min="0" max="50" step="1" value="0"></div></div>
           <div class="slider-group"><label for="pad">Padding <b id="padV">10%</b></label><input type="range" data-unit="%" id="pad" min="0" max="40" step="1" value="10"></div>
           <div class="slider-group"><label for="rot">Rotate</label><select id="rot" class="ewt-select"><option value="0" selected>None</option><option value="90">90°</option><option value="180">180°</option><option value="270">270°</option></select></div>
-          <div class="slider-group"><label class="ewt-check"><input type="checkbox" id="flip"> <span>Flip horizontally</span></label></div>
+          <div class="slider-group"><label class="ewt-check" for="flip"><input type="checkbox" id="flip"> <span>Flip horizontally</span></label></div>
           <button class="btn-ghost" type="button" id="svgBtn" style="width:100%;margin-top:6px">Download SVG instead</button>
           <div class="action-row" style="margin-top:16px">
             <button class="btn-download" type="button" id="downloadBtn">Download PNG</button>

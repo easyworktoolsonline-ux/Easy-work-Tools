@@ -243,7 +243,7 @@ html[data-theme="dark"] .tiff-preview-wrap{background:#0b1220;border-color:#3341
       <h1 id="toolTitle">Online Meme Generator (PNG Export)</h1>
       <p class="lede">Upload any image, add classic bold outlined top and bottom captions, adjust the text size, and download a crisp PNG.</p>
 
-    <div class="dropzone" id="dropzone" tabindex="0" role="button"><input type="file" id="fileInput" accept="image/*" hidden><strong>Drop an image here or click to upload</strong><span>Supports JPG, PNG, WebP</span></div>
+    <div class="dropzone" id="dropzone" tabindex="0" role="button" aria-label="Choose an image for the meme"><input type="file" id="fileInput" accept="image/*" hidden><strong>Drop an image here or click to upload</strong><span>Supports JPG, PNG, WebP</span></div>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:14px">
       <div><label for="topTxt" style="display:block;font-weight:600;font-size:13px;margin-bottom:4px">Top Text</label><input type="text" id="topTxt" value="WHEN THE BUILD PASSES" style="width:100%;box-sizing:border-box;padding:9px 12px;border:1px solid var(--border);border-radius:10px"></div>
       <div><label for="botTxt" style="display:block;font-weight:600;font-size:13px;margin-bottom:4px">Bottom Text</label><input type="text" id="botTxt" value="ON THE FIRST TRY" style="width:100%;box-sizing:border-box;padding:9px 12px;border:1px solid var(--border);border-radius:10px"></div>

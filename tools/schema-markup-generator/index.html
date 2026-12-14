@@ -529,7 +529,7 @@ function renderFields(type){
     var tag;
     if(d.t==="textarea"){tag='<textarea data-k="'+d.k+'" placeholder="'+esc(d.ph||"")+'"></textarea>'}
     else if(d.t==="select"){tag='<select data-k="'+d.k+'">'+d.opts.map(function(o){return '<option value="'+o+'">'+o+'</option>'}).join("")+"</select>"}
-    else{tag='<input data-k="'+d.k+'" type="'+(d.t||"text")+'" placeholder="'+esc(d.ph||"")+'">'}
+    else{tag='<input data-k="'+d.k+'" aria-label="'+esc(d.l)+'" type="'+(d.t||"text")+'" placeholder="'+esc(d.ph||"")+'">'}
     return '<div class="calc-field"><label>'+d.l+tag+"</label></div>";
   }).join("");
 }
