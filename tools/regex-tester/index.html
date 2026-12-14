@@ -444,7 +444,9 @@ input[type=file]{display:none}
       <div><h3>m / s — multiline / dotAll</h3><p><code>m</code> makes <code>^</code> and <code>$</code> match the start/end of each line rather than the whole string; <code>s</code> makes <code>.</code> also match newline characters.</p></div>
     </div>
 
-    <div class="faq">
+    <h3>Limitations</h3>
+<p>Patterns run in the browser's JavaScript regular-expression engine, so syntax from other flavours (for example PCRE or Python) may behave differently or fail. Only the flags shown here (global, case-insensitive, multiline and dotAll) are applied. Certain patterns with nested quantifiers can backtrack catastrophically on long unmatched text and freeze the tab — if the page becomes unresponsive, reload and simplify the pattern, and test against smaller samples first.</p>
+<div class="faq">
       <h3>Regex Tester FAQ</h3>
       <details><summary>Is my pattern or text sent anywhere?</summary><p>No, matching runs entirely in your browser using JavaScript's built-in RegExp engine — nothing is sent to a server.</p></details>
       <details><summary>Which regex flavor does this use?</summary><p>JavaScript's native regular expression engine (ECMAScript), which is very similar to PCRE but has a few differences — for example, lookbehind support depends on the browser, and some PCRE-only features like possessive quantifiers aren't available.</p></details>

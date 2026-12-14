@@ -440,7 +440,9 @@ input[type=file]{display:none}
       <div><h3>Not encryption</h3><p>Base64 is an encoding, not encryption — anyone can decode it instantly, so it should never be used to protect sensitive data like passwords.</p></div>
     </div>
 
-    <div class="faq">
+    <h3>Limitations</h3>
+<p>Decoding expects valid Base64: characters outside the alphabet or incorrect padding produce errors or garbled output rather than a partial decode. Text mode assumes the decoded bytes are UTF-8 text; binary data decoded as text may display incorrectly (use file/data-URI mode for binary content). Very large files are held in browser memory, so extremely large inputs can exceed practical limits — for multi-megabyte files, expect slower conversion and keep the original file.</p>
+<div class="faq">
       <h3>Base64 Encoder & Decoder FAQ</h3>
       <details><summary>Is my text or file uploaded anywhere?</summary><p>No. All encoding and decoding happens locally using your browser's built-in APIs — files and text never leave your device.</p></details>
       <details><summary>Why did decoding fail with an error?</summary><p>It means the input isn't valid Base64 — check that you copied the entire string, and that it doesn't include extra characters like line breaks in the middle (some systems wrap long Base64 strings, which can confuse a strict decoder).</p></details>

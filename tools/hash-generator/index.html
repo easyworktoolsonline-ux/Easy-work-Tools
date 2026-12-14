@@ -447,7 +447,9 @@ input[type=file]{display:none}
     <h3>Hashing is not encryption</h3>
     <p>This distinction matters: encryption is reversible with the correct key &mdash; you can decrypt ciphertext back into the original data. Hashing is one-way by design &mdash; there is no key, and no legitimate way to "unhash" a value back into its original input. That's exactly why hashing, not encryption, is the correct tool for storing password verification data: the system never needs to recover the original password, only to check whether a newly hashed attempt matches the stored hash.</p>
 
-    <div class="faq">
+    <h3>Limitations</h3>
+<p>A hash matches only the exact bytes hashed: changing text encoding, whitespace or a file's metadata produces a completely different hash even when the visible content looks the same. MD5 and SHA-1 are included for checksums and legacy compatibility; they are not suitable where collision resistance matters, such as signatures or security checks. Plain hashes are also not password storage — passwords require a salt and a deliberately slow, dedicated algorithm.</p>
+<div class="faq">
       <h3>Hash Generator FAQ</h3>
       <details><summary>Can a hash be reversed back into the original text?</summary><p>No, not directly. A cryptographic hash function is intentionally one-way. The only practical way to "crack" a hash is to guess likely inputs and hash each one to see if it matches &mdash; which is why weak, guessable passwords remain crackable even when properly hashed.</p></details>
       <details><summary>Why do MD5 and SHA-1 still exist if they're "broken"?</summary><p>"Broken" here means researchers have found ways to deliberately construct two different inputs that produce the same hash (a collision) faster than brute force, which matters for security-critical uses like digital signatures. For simple checksums &mdash; confirming a file wasn't accidentally corrupted &mdash; they're still perfectly fine.</p></details>
