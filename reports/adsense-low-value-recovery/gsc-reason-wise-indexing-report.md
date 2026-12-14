@@ -864,3 +864,41 @@ Keyword research evidence (deduplicated, from GSC exports + MD tables)
 
 Organic growth baseline (17 Sep–8 Dec 2026): 70 clicks, 7.74k impressions, CTR 0.9%, avg position 47.5.
 One-month target progress: 0 of 1,000+ new tools (target not started).
+
+## 24. Policy Requirements Compliance Record (2026-12-14)
+
+Sources consulted (Google official policy documentation, fetched 2026-12-13):
+
+1. Creating Helpful, Reliable, People-First Content — https://developers.google.com/search/docs/fundamentals/creating-helpful-content
+2. Spam Policies for Google Web Search — https://developers.google.com/search/docs/essentials/spam-policies
+3. Google Search Technical Requirements — https://developers.google.com/search/docs/essentials/technical
+4. Ask Google to Recrawl Your Website — https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl
+5. Google Publisher Policies (AdSense) — https://support.google.com/adsense/answer/10502938
+6. URL Inspection tool — https://support.google.com/webmasters/answer/9012289
+
+Applicable requirements and site compliance:
+
+Search (Google Search core):
+- Technical requirements: Googlebot must not be blocked from crawling; pages must serve HTTP 200; pages must have indexable content. Indexing is never guaranteed merely because the requirements are met.
+- Content policies: content must be helpful, reliable and people-first (original information, substantive description, E-E-A-T signals). Prohibited: search-engine-first content, cloaking, doorway abuse, expired-domain abuse, hacked content, hidden text/link abuse, keyword stuffing, link spam, machine-generated traffic, misleading functionality, scaled content abuse, scraping, scam and fraud, sneaky redirects, thin affiliation, user-generated spam.
+- Recrawl/indexing requests: crawling can take days to weeks; per-URL indexing requests have daily limits and do not guarantee inclusion; sitemaps are the recommended bulk mechanism.
+- URL Inspection caveats: "URL is on Google" and a positive live test are eligibility signals only, not guarantees; the live test does not check manual actions, security issues, duplicate/alternate status or content removal.
+
+AdSense (Google Publisher Policies):
+- Prohibited content categories: illegal content; intellectual-property abuse; dangerous or derogatory content; animal cruelty; misrepresentation (misleading representation, unreliable/harmful claims, deceptive practices, manipulated media); enabling dishonest behavior (fake documents, hacking/cracking tools, spyware, unauthorized tracking); sexually explicit content; compensated sexual acts; mail-order brides; adult themes in family content; child sexual abuse material.
+- Behavioral ad rules: no Google-served ads on dead-end screens, screens without publisher content, under-construction screens, or screens with more ads than publisher content; no out-of-context ads; content must be in a supported language.
+- Privacy: publishers must have and abide by a privacy policy disclosing data collection/sharing/usage (privacy.html exists); no personalized ad targeting; no passing personally identifiable information to Google.
+
+Site compliance (verified in repo):
+- robots.txt: `User-agent: * Allow: /` (Googlebot allowed), `/api/` and `/reports/` disallowed, sitemap declared, Mediapartners-Google allowed.
+- Root pages declare `<meta name="robots" content="index,follow">`; 404.html declares `noindex,follow` (correct for error pages).
+- privacy.html present.
+- sitemap.xml lists 392 URLs; all 392 URLs verified to return HTTP 200.
+- Content audit (392 pages): 55 HIGH VALUE, 337 ACCEPTABLE, 0 NEEDS IMPROVEMENT, 0 LOW VALUE, 0 DUPLICATIVE after remediation; no policy-prohibited content categories found.
+- Residual content gaps (151 Limitations missing, 50 Privacy missing on guides, 21 FAQ missing) are recorded in the content remediation register; they are content-quality gaps, not policy violations.
+
+Not verifiable without owner access:
+- Whether recrawl/indexing requests have been processed (owner action via URL Inspection).
+- IndexNow key submission to Bing (owner action).
+- AdSense account status and review outcome.
+- Live rendered QA data.
