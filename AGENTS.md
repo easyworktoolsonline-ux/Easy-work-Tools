@@ -413,7 +413,7 @@ Installation is verified, not assumed:
 
 All future agents working on EasyWorkTools.online MUST read and obey:
 
-- docs/engineering/PERMANENT-PREVENTION-RULES.md — canonical prevention log with root causes, fixes, and recurrence prevention for every verified issue (SEO, sitemap, tool functionality, unit conversion, PDF/image processing, Limitations, accessibility, PageSpeed/CWV, CLS/LCP/JS, security headers, feedback forms, ads.txt, navigation/links, content quality/AdSense).
+- docs/engineering/PERMANENT-PREVENTION-RULES.md ï¿½ canonical prevention log with root causes, fixes, and recurrence prevention for every verified issue (SEO, sitemap, tool functionality, unit conversion, PDF/image processing, Limitations, accessibility, PageSpeed/CWV, CLS/LCP/JS, security headers, feedback forms, ads.txt, navigation/links, content quality/AdSense).
 
 Mandatory instructions (summary; full text in the file above):
 
@@ -436,4 +436,3 @@ A document not loaded by the agent runtime must not be described as an active ru
 ## PageSpeed / website-based verification rule (mandatory)
 
 When an assigned task specifies a website-based verification method, do not silently replace it with an API-only check. If one method fails, attempt the explicitly required alternative before reporting the task blocked. Record the exact URLs attempted, dates, error evidence and steps that failed.
-
