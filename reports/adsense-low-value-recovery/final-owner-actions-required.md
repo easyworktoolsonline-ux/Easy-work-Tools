@@ -232,12 +232,12 @@ Owner action: To enable event forwarding to a backend endpoint, set `window.FORW
 | Item | Detail |
 |------|--------|
 | Branch | `fix/mission-8p-search-growth` |
-| Commits | `1707a39`, `3929243`, `dc5e54d`, `77bb530`, `1a7f537` |
+| Commits | `1707a39`, `3929243`, `dc5e54d`, `77bb530`, `1a7f537`, `88b6a8a`, `870dbb6`, `9026faf` |
 | Files changed | `0dd854b5d460b359c8e852a99a44e0bc.txt` (new), `tools/ai-write/explain-it/index.html`, `tools/webp-to-pdf/index.html`, `tools/ml-to-oz/index.html`, `scripts/content-quality-results.json`, `assets/conversion-tracking.js` (new), `assets/ai-write-runner.js`, `assets/feedback-form.js`, `functions/_middleware.js`, `tests/conversion-tracking.test.mjs` (new), `indexnow_verify.mjs` (new) |
 | Tests | `npm.cmd run test:audit`: 17/17 PASS; `npm.cmd run audit`: 392 pages, 0 errors; `node --test tests/`: 105/105 PASS; `node scripts/validate-quality.mjs`: PASSED 0 errors |
 | `git diff --check` | PASS (no whitespace issues) |
 | ads.txt hash | `4435B02125B2B2C5DAA6904B70ED69640A2C20750E180FCB9EBB9317266A0EEA` — UNCHANGED |
-| Production deploy | Cloudflare Pages production deployment succeeded (served from main) |
+| Production deploy | Cloudflare Pages production deployment succeeded (served from `main`) |
 | AdSense review | NOT SUBMITTED |
 
 No code change, deploy, DNS, Cloudflare, or AdSense control has been used in this pass.
@@ -256,7 +256,6 @@ No code change, deploy, DNS, Cloudflare, or AdSense control has been used in thi
 
 | Priority | Action | Evidence | Status |
 |----------|--------|----------|--------|
-| P1 | Review and merge PR #26 (`fix/mission-9-growth` → `main`) | Explain It: 515 impressions, 2 clicks, 0.39% CTR; meta description rewritten | Pending — branch pushed at `3181c2b` |
 | P2 | Configure IndexNow in Bing WMT | Key file live on production (HTTP 200 verified) but not submitted to Bing WMT | Pending — owner action |
 | P3 | AdSense review submission | Last inspection: "Needs attention — Low-value content" (27 Nov 2026) | Pending — owner approval required |
 | P3 | Enable event forwarding (optional) | `window.FORWARD_EVENTS` defaults to false; `/api/conversion-events` not implemented | Pending — owner action |
@@ -267,7 +266,9 @@ No code change, deploy, DNS, Cloudflare, or AdSense control has been used in thi
 | Item | Detail |
 |------|--------|
 | Branch | `fix/mission-9-growth` |
-| Commit | `3181c2b` |
+| Commits | `3181c2b`, `d57e6cc` |
+| Merge commit | `abb40a8` (PR #26 merged into `main`) |
+| Remote origin/main | `abb40a8` |
 | Files changed | `tools/ai-write/explain-it/index.html` (3 lines: meta description ×3) |
 | Tests | lint PASS; test:security 33/33 PASS; test:audit 17/17 PASS; git diff --check PASS |
 | ads.txt hash | `4435B02125B2B2C5DAA6904B70ED69640A2C20750E180FCB9EBB9317266A0EEA` — UNCHANGED |
@@ -338,9 +339,9 @@ No code change, deploy, DNS, Cloudflare, or AdSense control has been used in thi
 - AdSense fresh inspection: Only Sites page accessible; site-specific detail page not reachable via CDP
 ---
 
-## Mission 11 — Final Pending Work Closure, Regression Testing & Organic Growth Execution (Dec 2026)
+## 13. Mission 11 — Final Pending Work Closure, Regression Testing & Organic Growth Execution (Dec 2026)
 
-### Mission 11.1 Mission 8Q ML-to-OZ Regression Tests
+### 13.1 Mission 8Q ML-to-OZ Regression Tests
 
 All eight dedicated scenarios exist in `tests/conversion-tracking.test.mjs`. The tests previously used a hand-written replica of the tracking block; they now extract the real block from `tools/ml-to-oz/index.html` (between the "Conversion tracking" comment and the end of its IIFE) and execute it in a sandbox with stubbed page elements. The page's `compute()` is replaced by a deterministic test double that renders an output from the input value; the tracking block under test is the actual production code.
 
@@ -357,7 +358,7 @@ All eight dedicated scenarios exist in `tests/conversion-tracking.test.mjs`. The
 
 Full conversion-tracking suite: 37/37 PASS. Browser/DOM integration limitation: DOM elements and timers are stubbed; the real page `compute()` logic is not exercised.
 
-### Mission 11.2 ads.txt Discrepancy Resolution
+### 13.2 ads.txt Discrepancy Resolution
 
 - Production `https://easyworktools.online/ads.txt`: HTTP 200, Content-Type `text/plain; charset=utf-8`.
 - LF-normalized SHA-256: `4435B02125B2B2C5DAA6904B70ED69640A2C20750E180FCB9EBB9317266A0EEA` — MATCH with the protected expected value.
@@ -365,20 +366,20 @@ Full conversion-tracking suite: 37/37 PASS. Browser/DOM integration limitation: 
 - The AdSense dashboard "Ads.txt: Not found" status is stale (dashboard last crawled 23 Nov 2026); the file is live and correct.
 - ads.txt was not modified (hash UNCHANGED).
 
-### Mission 11.3 IndexNow Key File Verification
+### 13.3 IndexNow Key File Verification
 
 - `https://easyworktools.online/0dd854b5d460b359c8e852a99a44e0bc.txt`: HTTP 200.
 - Body: `0dd854b5d460b359c8e852a99a44e0bc` plus a trailing line terminator; matches the local key file content (local file uses CRLF, production serves LF).
 - Key not configured in Bing Webmaster Tools (owner action remains).
 
-### Mission 11.4 GSC Legacy 404/Redirect Investigation (summary)
+### 13.4 GSC Legacy 404/Redirect Investigation (summary)
 
 - 61 "page with redirect" — all intentional (legacy scheme/host/index.html variants and old nested paths); no local redirect defect.
 - 203 "not found (404)" — 201 are permanently dead nested-category/tool URL shapes, now converted to 410 Gone by the middleware `isDeadCrawlPath()` check (live on production); 2 typo URLs (`/tools/vg-optimizer/`, `/tools/nline-text-case-converter/`) intentionally left as 404.
 - 2 alternative-canonical URLs; 323 discovered – not indexed; 4 crawled – not indexed.
 - Per-URL lists: DATA UNAVAILABLE (could not be extracted).
 
-### Mission 11.5 Privacy Conversion Tracking Assessment
+### 13.5 Privacy Conversion Tracking Assessment
 
 - `window.FORWARD_EVENTS` defaults to false.
 - No PII or actual user input is collected; params are sanitized (strings truncated to 500 chars; numbers/booleans preserved).
@@ -390,7 +391,7 @@ Full conversion-tracking suite: 37/37 PASS. Browser/DOM integration limitation: 
 
 Recommendation: sessionStorage-only tracking provides useful diagnostic value, but not reliable long-term measurement. Reliable long-term measurement requires the owner to enable the same-origin forward (set `window.FORWARD_EVENTS = true` and implement `/api/conversion-events`) or use a privacy-compliant analytics provider — both require separate owner authorization.
 
-### Mission 11.6 Organic Growth Opportunity Register (top opportunities)
+### 13.6 Organic Growth Opportunity Register (top opportunities)
 
 | # | Page URL | Query | Impressions | Clicks | CTR | Avg position | Evidence & search intent | Identified issue | Proposed change |
 |---|----------|-------|-------------|--------|-----|--------------|--------------------------|-----------------|----------------|
@@ -402,3 +403,109 @@ Recommendation: sessionStorage-only tracking provides useful diagnostic value, b
 | 6 | — | horsepower to kw | 44 | 0 | 0% | DATA UNAVAILABLE | GSC query data | Zero clicks despite impressions | Position unknown — SERP review needed |
 
 Positions and query-to-page attribution: DATA UNAVAILABLE (no fresh GSC page-level data accessible in this pass).
+
+## 14. Final Closure Report — Consolidated Mission Closure (13 Dec 2026)
+
+Status: PARTIAL — repository-side closure is complete; the 30-day organic growth mission is not yet executed; owner-side actions remain.
+
+VERIFIED
+- Repository root: F:\My Website\EasyWorkTools.online\Website; remote origin https://github.com/easyworktoolsonline-ux/Easy-work-Tools.git; production branch main @ a9964bb.
+- Branch fix/report-production-deploy-format @ 2ee6d7c; pushed to origin; in sync with origin; working tree clean.
+- PR #28 OPEN (not merged), base main, head fix/report-production-deploy-format; diff scope: AGENTS.md, the three canonical AdSense/GSC reports, tests/ads-txt-protection.test.mjs.
+
+FIXED
+- gsc report: PR #12 release status corrected (merged; merge commit 8c9d661b82e7ab18aaf7489e5786f1cd40050309); duplicate "21.9 Production Verification (Mission 9C)" consolidated into "21.7 Production Verification (Mission 9C)" (tests + production verification tables merged, unique test evidence preserved).
+- Mission 11 headings renumbered per report convention (FINAL: 18.x; final-owner: 13.x; gsc: 22.x); gsc Mission 10 subsection renumbered 21.9 (21.9.1–21.9.4).
+- Permanent safeguard added: tests/ads-txt-protection.test.mjs (ads.txt SHA-256 must equal 4435B02125B2B2C5DAA6904B70ED69640A2C20750E180FCB9EBB9317266A0EEA; protected paths absent from the branch diff vs origin/main). AGENTS.md §8 now records this enforcement.
+
+PASS
+- Full suite: 115/115 PASS (113 pre-existing + 2 new).
+- test:security: 33/33 PASS; test:audit: 17/17 PASS; lint (node --check) clean; git diff --check clean.
+
+PARTIAL
+- Runtime coverage of 238/242 tools not interactively tested (U03).
+- 151 pages lack verified Limitations; 50 guides lack verified Privacy notes; 21 pages lack FAQs (residual signal gaps).
+
+BLOCKED
+- PAA/Trends/Keyword Planner exports (U02).
+- Per-URL lists for 61 redirects and 203 "not found (404)" entries (DATA UNAVAILABLE).
+- Google/Bing indexing outcomes, Bing performance (U08/U09).
+
+OWNER ACTION REQUIRED
+- AdSense review submission (status remains "Needs attention / Low-value content").
+- IndexNow key submission to Bing Webmaster Tools: in Bing Webmaster Tools for `easyworktools.online`, open the IndexNow information page (https://www.bing.com/webmasters/indexnow?siteUrl=https://easyworktools.online/), paste the key `0dd854b5d460b359c8e852a99a44e0bc` (key file: `0dd854b5d460b359c8e852a99a44e0bc.txt`), and submit. No configuration has been done.
+- Enable conversion event forwarding (window.FORWARD_EVENTS = true plus /api/conversion-events implementation).
+- Full interactive runtime pass for 242 tools.
+- Live HTTPS rendered QA; real-device mobile QA.
+- Fresh GSC pull for per-URL redirect/404 classification.
+- Provide M04–M06 (PAA/Trends/Keyword Planner) exports if required.
+
+DATA UNAVAILABLE
+- AdSense account status; positions/attribution for growth queries; cause/position for zero-click queries; live browser QA data.
+
+NOT VERIFIED
+- No claim that all pages are indexed; no claim that AdSense will approve; no claim of 1,000 tools.
+
+Indexing classification (latest refresh 10 Dec 2026)
+- Indexed: 151; not indexed: 512 (241 discovered-not-indexed; 5 crawled-not-indexed); redirect: 61 (legacy www/index.html variants); not found (404): 203 (201 dead crawl paths now 410 Gone via isDeadCrawlPath(); 2 intentional typos remain 404); alternative canonical: 2; all 392 sitemap URLs return HTTP 200 (verified by crawl).
+
+AdSense content-quality findings
+- 392-page audit: 55 HIGH VALUE, 337 ACCEPTABLE, 0 NEEDS IMPROVEMENT, 0 LOW VALUE, 0 DUPLICATIVE.
+
+Protected files
+- ads.txt SHA-256: 4435B02125B2B2C5DAA6904B70ED69640A2C20750E180FCB9EBB9317266A0EEA — MATCH (unchanged).
+- IndexNow key file: 0dd854b5d460b359c8e852a99a44e0bc — HTTP 200, body matches.
+
+Existing tools improved
+- explain it meta description rewrite (PR #26); conversion-tracking tests rewritten (Mission 8Q); Mission 8P/Mission 9 report reconciliation.
+
+New tools built and QA-passed: none.
+New tools not published: none.
+- 242-tool verification register: `reports/adsense-low-value-recovery/tool-verification-register-242.csv` (242 rows: 226 PASS; 7 FIXED+retested; 8 FALSE POSITIVE; 1 INVALID EXPECTATION).
+- Content remediation register: `reports/adsense-low-value-recovery/content-remediation-register.csv` (193 unique URLs; 151 Limitations, 50 Privacy, 21 FAQ gaps deduplicated).
+- Outstanding content gaps (exact URL lists): `reports/adsense-low-value-recovery/content-gaps-limitations-missing-urls.csv` (151), `content-gaps-privacy-missing-guides.csv` (50), `content-gaps-faq-missing-pages.csv` (21).
+
+Keyword research evidence (deduplicated, from GSC exports + MD tables)
+- Measured tier: explain it, mph to kph, article rewrite, cm to feet, webp to pdf, social share/link preview, nda generator, newton to pounds force, pixels to inches, tiktok thumbnail downloader (blog-served only), blog post generator, pdf to tiff, business plan generator, fraction to mm, easy work tool, landing page copy generator, how to create favicon (guide), pdf to editable word (variant of pdf-to-word), business slogan generator, content improver.
+- Additional: hp to kw (slug /tools/hp-to-kw/); autocomplete-only candidates: pdf-to-excel, jpg-to-png, jpg-to-word, jpg-to-webp, jpg-to-excel.
+
+Organic growth baseline (17 Sep–8 Dec 2026): 70 clicks, 7.74k impressions, CTR 0.9%, avg position 47.5.
+One-month target progress: 0 of 1,000+ new tools (target not started).
+
+## 15. Policy Requirements Compliance Record (2026-12-14)
+
+Sources consulted (Google official policy documentation, fetched 2026-12-13):
+
+1. Creating Helpful, Reliable, People-First Content — https://developers.google.com/search/docs/fundamentals/creating-helpful-content
+2. Spam Policies for Google Web Search — https://developers.google.com/search/docs/essentials/spam-policies
+3. Google Search Technical Requirements — https://developers.google.com/search/docs/essentials/technical
+4. Ask Google to Recrawl Your Website — https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl
+5. Google Publisher Policies (AdSense) — https://support.google.com/adsense/answer/10502938
+6. URL Inspection tool — https://support.google.com/webmasters/answer/9012289
+
+Applicable requirements and site compliance:
+
+Search (Google Search core):
+- Technical requirements: Googlebot must not be blocked from crawling; pages must serve HTTP 200; pages must have indexable content. Indexing is never guaranteed merely because the requirements are met.
+- Content policies: content must be helpful, reliable and people-first (original information, substantive description, E-E-A-T signals). Prohibited: search-engine-first content, cloaking, doorway abuse, expired-domain abuse, hacked content, hidden text/link abuse, keyword stuffing, link spam, machine-generated traffic, misleading functionality, scaled content abuse, scraping, scam and fraud, sneaky redirects, thin affiliation, user-generated spam.
+- Recrawl/indexing requests: crawling can take days to weeks; per-URL indexing requests have daily limits and do not guarantee inclusion; sitemaps are the recommended bulk mechanism.
+- URL Inspection caveats: "URL is on Google" and a positive live test are eligibility signals only, not guarantees; the live test does not check manual actions, security issues, duplicate/alternate status or content removal.
+
+AdSense (Google Publisher Policies):
+- Prohibited content categories: illegal content; intellectual-property abuse; dangerous or derogatory content; animal cruelty; misrepresentation (misleading representation, unreliable/harmful claims, deceptive practices, manipulated media); enabling dishonest behavior (fake documents, hacking/cracking tools, spyware, unauthorized tracking); sexually explicit content; compensated sexual acts; mail-order brides; adult themes in family content; child sexual abuse material.
+- Behavioral ad rules: no Google-served ads on dead-end screens, screens without publisher content, under-construction screens, or screens with more ads than publisher content; no out-of-context ads; content must be in a supported language.
+- Privacy: publishers must have and abide by a privacy policy disclosing data collection/sharing/usage (privacy.html exists); no personalized ad targeting; no passing personally identifiable information to Google.
+
+Site compliance (verified in repo):
+- robots.txt: `User-agent: * Allow: /` (Googlebot allowed), `/api/` and `/reports/` disallowed, sitemap declared, Mediapartners-Google allowed.
+- Root pages declare `<meta name="robots" content="index,follow">`; 404.html declares `noindex,follow` (correct for error pages).
+- privacy.html present.
+- sitemap.xml lists 392 URLs; all 392 URLs verified to return HTTP 200.
+- Content audit (392 pages): 55 HIGH VALUE, 337 ACCEPTABLE, 0 NEEDS IMPROVEMENT, 0 LOW VALUE, 0 DUPLICATIVE after remediation; no policy-prohibited content categories found.
+- Residual content gaps (151 Limitations missing, 50 Privacy missing on guides, 21 FAQ missing) are recorded in the content remediation register; they are content-quality gaps, not policy violations.
+
+Not verifiable without owner access:
+- Whether recrawl/indexing requests have been processed (owner action via URL Inspection).
+- IndexNow key submission to Bing (owner action).
+- AdSense account status and review outcome.
+- Live rendered QA data.

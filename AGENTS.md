@@ -293,7 +293,7 @@ The EasyWorkTools `ads.txt` SHA-256 is **protected**:
 4435B02125B2B2C5DAA6904B70ED69640A2C20750E180FCB9EBB9317266A0EEA
 ```
 
-**Never modify `ads.txt` without explicit authorization.** Also:
+**Never modify `ads.txt` without explicit authorization.** Automated enforcement: `tests/ads-txt-protection.test.mjs` (runs with `npm test`) fails the suite if `ads.txt` changes. Also:
 
 - No production deployment without authorization.
 - No PR merge without authorization.
