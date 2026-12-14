@@ -250,9 +250,9 @@ html[data-theme="dark"] .tiff-preview-wrap{background:#0b1220;border-color:#3341
     <div id="stage" style="display:none;margin-top:16px">
       <audio id="aud" controls style="width:100%"></audio>
       <div class="opts-row" style="display:flex;flex-wrap:wrap;gap:12px;margin-top:14px">
-        <label class="opts-field"><span>Start (sec)</span><input type="number" id="startInp" value="0" min="0" step="0.1" style="width:95px"></label>
-        <label class="opts-field"><span>End (sec)</span><input type="number" id="endInp" value="10" min="0.1" step="0.1" style="width:95px"></label>
-        <label class="opts-field"><span>Volume (%)</span><input type="number" id="volInp" value="100" min="10" max="300" step="10" style="width:95px"></label>
+        <label class="opts-field"><span>Start (sec)</span><input type="number" id="startInp" value="0" min="0" step="0.1" style="width:95px" aria-label="Start (sec)"></label>
+        <label class="opts-field"><span>End (sec)</span><input type="number" id="endInp" value="10" min="0.1" step="0.1" style="width:95px" aria-label="End (sec)"></label>
+        <label class="opts-field"><span>Volume (%)</span><input type="number" id="volInp" value="100" min="10" max="300" step="10" style="width:95px" aria-label="Volume (%)"></label>
         <label class="opts-field"><span>Speed (x)</span><select id="speedSel"><option value="0.5">0.5x</option><option value="0.75">0.75x</option><option value="1" selected>1.0x</option><option value="1.25">1.25x</option><option value="1.5">1.5x</option><option value="2">2.0x</option></select></label>
       </div>
       <div class="tool-actions" style="display:flex;gap:10px;margin-top:12px">
