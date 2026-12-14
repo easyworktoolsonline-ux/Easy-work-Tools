@@ -43,7 +43,7 @@ The quick brown fox jumps over the lazy dog. This sample sentence will be proces
 
 Tone rules applied: 8 · 18 → 18 words | Result REPHRASED (Neutral) ──────────────────── The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool. Tone rules applied: 8 · 18 → 18 words",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
 https://easyworktools.online/tools/ai-write/article-generator/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Generate SEO article plan,"RESULT || SEO ARTICLE BRIEF
-=================
+ =================
 Topic: The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.
 Target keyword: The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.
 Search intent: informational (someone wants to understand The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.)
@@ -54,7 +54,7 @@ META
 ────
 Title tag: The quick Brown Fox Jumps Over the lazy Dog",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
 https://easyworktools.online/tools/ai-write/article-rewriter/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Plan a rewrite,"RESULT || REWRITE PLAN — IMPROVE CLARITY
-==========================
+ ==========================
 Original: 18 words · 2 sentences · 1 paragraphs
 Flesch ease 90 (Very easy - 5th grade) · grade 3
 
@@ -75,7 +75,7 @@ CHANGE
 
 A rewrite is not a copy of the original. If the substance is uncha",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
 https://easyworktools.online/tools/ai-write/article-writer/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Build article,"RESULT || ARTICLE PLAN
-============
+ ============
 Title: The quick Brown Fox Jumps Over the lazy Dog. This Sample Sentence Will Be Processed By the tool.
 Slug: /the-quick-brown-fox-jumps-over-the-lazy-dog-this-sample-sentence-will-be-process/
 Meta title: The quick Brown Fox Jumps Over the lazy Dog. This Sampl…
@@ -89,7 +89,7 @@ Introduction ... 144
 Body .......... 816
 Conclusion .... 2",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
 https://easyworktools.online/tools/ai-write/bill-of-sale/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Create bill of sale,"RESULT || BILL OF SALE — PRIVATE SALE
-===================================
+ ===================================
 Date: ____________, 20____
 Place of sale: ____________________
 
@@ -109,7 +109,7 @@ Description: ______________________________________________
 Serial / VIN / identifying number: __________________________
 Condition: _____________________________________________",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
 https://easyworktools.online/tools/ai-write/blog-outline-generator/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Build outline,"RESULT || OUTLINE
-=======
+ =======
 Topic: The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.
 Type: How to
 Slug: /blog/the-quick-brown-fox-jumps-over-the-lazy-dog-this-sample-sentence-will-be-process.html
@@ -128,7 +128,7 @@ STRUCTURE
    - Main point: [one claim]
    - Evidence: [example, numb",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
 https://easyworktools.online/tools/ai-write/blog-post-generator/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Generate blog plan,"RESULT || BLOG POST PLAN
-================
+ ================
 Title: The quick Brown Fox Jumps Over the lazy Dog. This Sample Sentence Will Be Processed By the tool.
 Slug: /blog/the-quick-brown-fox-jumps-over-the-lazy-dog-this-sample-sentence-will-be-process.html
 Meta description: The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool. - a practical walkthrough with examples and answers to common questions.
@@ -140,7 +140,7 @@ H1: The quick Brown Fox Jumps Over the lazy Dog. This Sample Sentence Will Be Pr
 
 Intro (144 w): hook + ",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
 https://easyworktools.online/tools/ai-write/blog-post-ideas/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Generate ideas,"RESULT || BLOG POST IDEAS
-===============
+ ===============
 Niche: The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.
 Generated: 15 ideas
 
@@ -160,7 +160,7 @@ IDEAS
    angle: what experts skip
 7. How To do Better At The quick Brown Fox Jumps Over the lazy Dog. This Sam",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
 https://easyworktools.online/tools/ai-write/blog-post-rewriter/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Plan a rewrite,"RESULT || REWRITE PLAN
-=============
+ =============
 Original: 18 words · 1 paragraphs · grade 3
 
 STRUCTURE TO KEEP
@@ -178,7 +178,7 @@ EDITS TO MAKE
 Do not submit the same text with synonyms swapped. That is duplicate content, and it
 is the fastest way to lose the ",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
 https://easyworktools.online/tools/ai-write/business-name-generator/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Generate names,"RESULT || BUSINESS NAME IDEAS (Descriptive)
-=========================================
+ =========================================
 Business: The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.
 
 
@@ -194,7 +194,7 @@ ABSTRACT
   7. Veltro   [check .com + handle availability]
   8. Nuvira",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
 https://easyworktools.online/tools/ai-write/business-plan-generator/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Build business plan,"RESULT || BUSINESS PLAN FRAMEWORK
-=========================
+ =========================
 Business: The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.
 Stage: Idea
 
@@ -211,7 +211,7 @@ Stage: Idea
    - What you do, in one sentence
    - Why your version is better than the alternatives they",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
 https://easyworktools.online/tools/ai-write/business-slogan-generator/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Generate slogans,"RESULT || SLOGAN IDEAS
-============
+ ============
 Business: The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.
 
 1. it, made simple.
@@ -254,7 +254,7 @@ WHAT MAKES COLD EMAIL WORK
 ──────────────────────────
 Relevance beats cleverness",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
 https://easyworktools.online/tools/ai-write/content-brief-generator/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Build content brief,"RESULT || CONTENT BRIEF
-==============
+ ==============
 Target topic: The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.
 Audience: Beginner
 Primary keyword: the quick brown fox jumps over the lazy dog this sample sentence will be process
@@ -289,7 +289,7 @@ Vocabulary substitutions applied: 9 patterns
 Paraphrasing is not the same as making it yours. If you are submitting this as your
 own work, rewrite it properly instead - a synonym swap does not change the thinking. | Result PARAPHRASED (Standard) ────────────────────────── The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool. 18 words in → 18 words out Vocabulary substi",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
 https://easyworktools.online/tools/ai-write/content-planner/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Build content plan,"RESULT || CONTENT PLAN (8 weeks)
-=======================
+ =======================
 Subject: The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.
 Cadence: 2 posts per week = 16 pieces
 
@@ -325,7 +325,7 @@ Wording is kept exactly as written, so nothing is invented. If a lead sentence i
 a good summary already, that is often the case. | Result SUMMARY (5 sentences) ──────────────────────── The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool. Original: 18 words → ",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
 https://easyworktools.online/tools/ai-write/essay-writer/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Build essay,"RESULT || The quick Brown Fox Jumps Over the lazy Dog. This Sample Sentence Will Be Processed By the tool.
 Essay structure (how to, ~1000 words)
-================================================
+ ================================================
 
 What It Is  (~167 words)
 - Point: state the main claim in one sentence
@@ -354,7 +354,7 @@ READABILITY OF THE ORIGINAL
 ────────────────────────────
 Flesch ease 90 (Very easy - 5th grade) ·",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
 https://easyworktools.online/tools/ai-write/faq-generator/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Generate FAQ,"RESULT || FAQ (with schema-ready Q&A)
-=========================
+ =========================
 
 1. What is the?
    Define it in one sentence, then one sentence on why it matters.
@@ -377,7 +377,7 @@ https://easyworktools.online/tools/ai-write/faq-generator/,AI Write,generic-gene
 7. What are the common mistakes with the?
    Three mi",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
 https://easyworktools.online/tools/ai-write/fb-headline-generator/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Generate headlines,"RESULT || FACEBOOK AD HEADLINES (10)
-==========================
+ ==========================
 Offer: The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.
 
 1. Get [benefit] in [time] - no [objection]
@@ -421,14 +421,14 @@ TIPS
 • Save posts outperform reach posts. Teach something.
 • Put the best content first in a carousel - most people never swipe. | Result I",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
 https://easyworktools.online/tools/ai-write/instagram-story-idea/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Generate story ideas,"RESULT || STORY IDEAS: The quick Brown Fox Jumps Over the lazy Dog. This Sample Sentence Will Be Processed By the tool.
-============================================================================================================
+ ============================================================================================================
 10 ideas with the sticker type
 
 1. Poll - Ask: ""The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool. - do you use it?"" vs ""Still on my list""
 2. Question sticker - Ask one specific question about The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool. (not ""thoughts?"")
 3. This or that -",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
 https://easyworktools.online/tools/ai-write/landing-page-copy-generator/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Generate landing page copy,"RESULT || LANDING PAGE COPY
-==================
+ ==================
 Product: The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.
 Primary goal: Sign up
 
@@ -471,7 +471,7 @@ BEFORE YOU POST
 • The first line is everything - it is all that shows before ""see more"".
 • One idea per post. Two ideas hal",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
 https://easyworktools.online/tools/ai-write/meta-description-generator/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Generate meta description,"RESULT || META DESCRIPTIONS (5 variants)
-==============================
+ ==============================
 Source text: 96 characters
 
 1. The quick brown fox jumps over the lazy dog.
@@ -488,7 +488,7 @@ Source text: 96 characters
 
 5. A clear, practical guide to the. ",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
 https://easyworktools.online/tools/ai-write/nda-generator/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Create NDA,"RESULT || NON-DISCLOSURE AGREEMENT — MUTUAL
-==================================================
+ ==================================================
 
 PARTIES
 -------
@@ -526,7 +526,7 @@ The quick brown fox jumps over the lazy dog. This sample sentence will be proces
 
 1 paragraph(s) processed · 18 → 18 words | Result REWRITTEN (Simpler) ─────────────────────── The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool. 1 paragraph(s) processed · 18 → 18 words",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
 https://easyworktools.online/tools/ai-write/paragraph-writer/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Write paragraph,"RESULT || BODY PARAGRAPH PLAN (~120 words)
-========================================
+ ========================================
 Topic: The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.
 
 Topic sentence: make one claim about The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool..
@@ -541,7 +541,7 @@ DRAFT (fill in the specifics)
 ──────────────────────────────
 Topic sentenc",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
 https://easyworktools.online/tools/ai-write/podcast-script-writer/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Write episode script,"RESULT || PODCAST SCRIPT
-===============
+ ===============
 Topic: The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.
 Episode length: 30 minutes (23 min of speech, 7 min of questions/ads)
 
@@ -558,7 +558,7 @@ SEGMENTS
   Topic: [first angle]
   Key point → example → counter-argument → tak",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
 https://easyworktools.online/tools/ai-write/poll-generator/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Generate poll,"RESULT || POLL: The quick Brown Fox Jumps Over the lazy Dog. This Sample Sentence Will Be Processed By the tool.
-====================
+ ====================
 5 questions, ready to publish
 
 Q1. How often do you use The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.?
@@ -575,7 +575,7 @@ Q2. What is your biggest challenge with The quick brown fox jumps over the lazy 
 
 Q3. How much would you pay for ",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
 https://easyworktools.online/tools/ai-write/post-writer/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Build post,"RESULT || LINKEDIN POST POST
-===================
+ ===================
 Topic: The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.
 Tone: Professional
 Target: 1500-3000 characters
@@ -591,7 +591,7 @@ STRUCTURE (5 parts)
 3. 3 short points, one per line
    Point 2: o",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
 https://easyworktools.online/tools/ai-write/press-release-generator/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Write press release,"RESULT || PRESS RELEASE TEMPLATE
-=======================
+ =======================
 
 FOR IMMEDIATE RELEASE
 MONTH DAY, YEAR
@@ -600,7 +600,7 @@ HEADLINE
 --------
 [Company] [announces / launches / raises] [what happened] in one line under 100 characters
 
-DATELINE — City, State. — 
+DATELINE — City, State. —
 -------------------
 [Company] today announced [the news]. [One sentence on what it is, for someone who has not heard of you.]
 
@@ -617,7 +617,7 @@ DETAILS
 QUOTE
 ---",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
 https://easyworktools.online/tools/ai-write/privacy-policy-generator/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Draft privacy policy,"RESULT || PRIVACY POLICY — DRAFT
-=========================
+ =========================
 Site/App: The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.
 Advertising: No advertising | Analytics: None
 
@@ -630,7 +630,7 @@ LAST UPDATED: ____________, 20____
 2. WHAT WE COLLECT
    Information you provide: [e.g. email address, name, message, if you contact ",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
 https://easyworktools.online/tools/ai-write/purchase-agreement/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Create purchase agreement,"RESULT || PURCHASE AGREEMENT — TEMPLATE
-================================
+ ================================
 This document is made on ____________, 20____
 
 PARTIES
@@ -673,7 +673,7 @@ Original: 18 words → Rewritten: 18 words
 
 A rewrite is a starting point. Every change is a judgement, and the judgement is yours. | Result REWRITTEN (Simpler) ──────────────────────── The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool. Original: 18 words → Rewritten: 18 words A rewrite is a starting point. Every change is a judgement, and the judgement is yours.",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
 https://easyworktools.online/tools/ai-write/story-generator/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Build story,"RESULT || STORY PLAN
-==========
+ ==========
 Idea: The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.
 Genre: Mystery
 Length: ~800 words
@@ -695,7 +695,7 @@ OPENING IMAGE (~133 words)
   Start in the middle of a normal moment that the reader will learn was not normal.
   Tie to ""The quick brown fox jumps over",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
 https://easyworktools.online/tools/ai-write/summarize-youtube/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Build summary template,"RESULT || VIDEO SUMMARY TEMPLATE
-=========================
+ =========================
 Fill this in while the video plays. Pause at each section below and note the points
 in your own words - that is what makes the summary useful later.
 
@@ -715,7 +715,7 @@ TIMESTAMPED NOTES
 ------------------
 00:00  [Opening: ",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
 https://easyworktools.online/tools/ai-write/tiktok-script-writer/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Write short script,"RESULT || TIKTOK SCRIPT (30 seconds)
-=======================
+ =======================
 Topic: The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.
 Word budget: ~75 words (TikTok is ~2.5 words/second of speech)
 
@@ -734,7 +734,7 @@ BEAT BY BEAT
 30s  END
  ",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
 https://easyworktools.online/tools/ai-write/title-rewriter/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Rewrite titles,"RESULT || TITLE OPTIONS (8)
-====================
+ ====================
 Original: The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool. [96 chars]
 
 1. The: A Practical Guide
@@ -785,14 +785,14 @@ uncommon words stay in the source language, and the grammar is not rearranged, s
 the result is a glossary aid for your own text - not something to publish as a
 finished translation. Check anything important with a native speaker. | Result ",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
 https://easyworktools.online/tools/ai-write/trivia-generator/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Generate trivia,"RESULT || TRIVIA: The quick Brown Fox Jumps Over the lazy Dog. This Sample Sentence Will Be Processed By the tool.
-==========================================================================================================
+ ==========================================================================================================
 Format: multiple choice · 10 questions · answers at the bottom
 
 1. Which of these is a real The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool. fact?
    a) Option C   b) Option B   c) Option D   d) Option A
 2. What is the most common misconception about The quick brown fox jumps over the lazy dog. This sample sentence will be proce",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
 https://easyworktools.online/tools/ai-write/twitter-generator/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Write post,"RESULT || X / TWITTER POSTS (3 variants)
-==============================
+ ==============================
 
 VARIANT 1 (50 chars)
 ────────────────
@@ -833,7 +833,7 @@ X / Twitter post               18   OK
 Instagram caption              18   OK
 LinkedIn post (chars ~1300)    96   OK | Result COUNTS ────── Words .....",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
 https://easyworktools.online/tools/ai-write/youtube-script-writer/,AI Write,generic-generator,filled TEXTAREA#inputText with sample text; clicked: Write video script,"RESULT || YOUTUBE SCRIPT
-==============
+ ==============
 Topic: The quick brown fox jumps over the lazy dog. This sample sentence will be processed by the tool.
 Target length: 5 minutes (~750 words at 150 wpm)
 Slug: /the-quick-brown-fox-jumps-over-the-lazy-dog-this-sample-sentence-will-be-process/
@@ -895,7 +895,7 @@ https://easyworktools.online/tools/hreflang-generator/,SEO Tools,generic-transfo
 https://easyworktools.online/tools/html-css-js-minifier/,Developer Tools,generic-transform,filled TEXTAREA#codeInput with sample text; clicked: Minify,Minified successfully. || Hello World Second line here 12345,output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
 https://easyworktools.online/tools/html-entity-encoder-decoder/,Developer Tools,generic-transform,filled TEXTAREA#entityInput with sample text; clicked: Encode to Entities,Encoded to HTML entities. || Hello World Second line here 12345,output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
 https://easyworktools.online/tools/http-header-checker/,SEO Tools,generic-transform,filled TEXTAREA#hdrInput with sample text; clicked: Analyze headers,"Status line ? No status line found (e.g. ""HTTP/1.1 200 OK"") — only headers were parsed below. Findings ! No Content-Type header found. ! No Cache-Control header found — caching behavior will fall back to browser/CDN defaults. ! No Content-Encoding header — the response may not be compressed, which c || Status line ?No status line found (e.g. ""HTTP/1.1 200 OK"") — only headers were parsed below. Findings !No Content-Type header found.!No Cache-Control header found — caching behavior will fall back to browser/CDN defaults.!No Content-Encoding header — the response may not be compressed, which can",output/result updates or is produced after input+run (no independent expected value computed),PASS_OUTPUT_PRODUCED,0,0,
-https://easyworktools.online/tools/image-background-color/,Image Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,Background color White Black Yellow Blue Download image Start over,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,status/body snippet: Image Background Color Tool Upload a PNG or WebP with a transparent background and fill it with any solid color. This does not remove a background — it fills in transparency that already exists. Drop 
+https://easyworktools.online/tools/image-background-color/,Image Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,Background color White Black Yellow Blue Download image Start over,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,status/body snippet: Image Background Color Tool Upload a PNG or WebP with a transparent background and fill it with any solid color. This does not remove a background — it fills in transparency that already exists. Drop
 https://easyworktools.online/tools/image-border-rounded/,Image Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,Border thickness 0px Border color Corner radius 0px Crop to circle Horizontal position 50% Vertical position 50% Output size: — Download as PNG Start over,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: Image Border, Frame & Rounded Corners Add a colored border and round the corners of any image, with a live preview as you adjust. Nothing is uploaded. Drop an image here, or click to browse JPG, PNG o"
 https://easyworktools.online/tools/image-collage-maker/,Image Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,Spacing 8px Background color Download collage Start over,no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: Image Collage Maker Upload 2 to 9 photos to combine them into one clean grid collage. Drag to reorder, adjust spacing and background, then download. Nothing is uploaded. Drop 2–9 images here, or click"
 https://easyworktools.online/tools/image-color-picker/,Image Tools,invalid-empty-input,no file / empty inputs; clicked primary button: ,"Click anywhere on the image to pick that pixel's color. Picked color #FACC15Copy rgb(250,204,21)Copy hsl(48,96%,53%)Copy Dominant palette Extract palette",no uncaught exception when run with empty input (error/status handling),PASS_INVALID_HANDLED,0,0,"status/body snippet: Image Color Picker & Palette Extractor Upload a photo, click anywhere to read that exact pixel's color, or extract the image's dominant color palette automatically. Nothing is uploaded. Drop an image "
