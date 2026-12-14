@@ -432,3 +432,8 @@ Mandatory instructions (summary; full text in the file above):
 13. Preserve existing working functionality and avoid regressions.
 
 A document not loaded by the agent runtime must not be described as an active runtime instruction. AGENTS.md is auto-loaded by OpenCode and Kilo Code; the prevention file is referenced here and therefore loaded as part of the authoritative policy.
+
+## PageSpeed / website-based verification rule (mandatory)
+
+When an assigned task specifies a website-based verification method, do not silently replace it with an API-only check. If one method fails, attempt the explicitly required alternative before reporting the task blocked. Record the exact URLs attempted, dates, error evidence and steps that failed.
+

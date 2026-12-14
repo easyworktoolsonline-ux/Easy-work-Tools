@@ -103,3 +103,8 @@ Every future agent MUST read this file before changing related code.
 - reports/adsense-low-value-recovery/content-remediation-implementation-register.csv (210 rows, 36 IMPROVED)
 - reports/adsense-low-value-recovery/tool-runtime-browser-smoke-2026-12-14.csv (242 rows)
 - tests/ads-txt-protection.test.mjs
+
+## PageSpeed / website-based verification rule (mandatory)
+
+When an assigned task specifies a website-based verification method (e.g. visiting pagespeed.web.dev), do not silently replace it with an API-only check. If one method fails, attempt the explicitly required alternative before reporting the task blocked. Record the exact URLs attempted, dates, error evidence and steps that failed. HTTP 429 from a shared API alone does not count as a failed browser audit.
+
