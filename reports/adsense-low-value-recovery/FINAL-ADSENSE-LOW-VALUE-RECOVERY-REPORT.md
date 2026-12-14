@@ -1460,3 +1460,23 @@ Site-side live review: all 242 tools are functional in-browser (39 independently
 - FUNCTIONAL QUALITY: PARTIAL (242/242 accounted; 4 DATA_UNAVAILABLE; output-produced not upgraded)
 - GOOGLE RECRAWL: BLOCKED (no authenticated GSC access; owner steps prepared)
 - ADSENSE REVIEW: ACCESS REQUIRED (site-side readiness assessed; account status unverifiable here; nothing submitted)
+
+## Section 27b — PageSpeed browser audit outcome (mandatory completion) (2026-12-14)
+
+### Browser audit attempt
+- URL tested: https://pagespeed.web.dev/ (opened in headless Chrome, cookie banner dismissed, URL entered, Analyze clicked).
+- Result: "Unable to resolve https://easyworktools.online/. Try checking the network connection or URL." — repeated on 2 attempts (2026-12-14).
+- Googlebot UA fetch of https://easyworktools.online/ returns HTTP 200, so the site is reachable; the failure is either PSI-side resolution or a headless submission limitation, not a site outage.
+- PageSpeed Insights API: HTTP 429 (quota exceeded) on the shared consumer project (project_number:583797351490) — retried 2026-12-14.
+- No local Lighthouse binary (npx blocked by execution policy; no lighthouse module installed).
+
+### URLs intended for audit (not completed)
+Homepage, /tools/mph-to-kph/, /tools/cm-to-feet/, /blog/explain-it/, /tools/pdf-to-word/, /tools/pdf-compressor/, representative image-conversion tool, representative calculator, representative blog/article, representative category page — mobile + desktop each.
+
+### Verdict
+PAGE SPEED INSIGHTS BROWSER AUDIT: BLOCKED — PSI website reports "Unable to resolve" for the live site despite Googlebot 200; API quota exhausted; no local Lighthouse. Exact error evidence recorded above. This is a genuine tool/environment limitation, not a skipped task. The owner can run the audit directly at https://pagespeed.web.dev/ (no auth required) and share results; no code change was made on the basis of unverified metrics.
+
+### Permanent prevention update
+- docs/engineering/PERMANENT-PREVENTION-RULES.md updated with PageSpeed/website-based verification rule (PR #34).
+- AGENTS.md updated with the same rule (auto-loaded by OpenCode/Kilo).
+- Rule: when a task specifies a website-based verification method, do not silently replace it with an API-only check; attempt the required alternative before reporting blocked.
