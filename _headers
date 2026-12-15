@@ -85,7 +85,7 @@
   X-Content-Type-Options: nosniff
   X-Frame-Options: DENY
   Referrer-Policy: strict-origin-when-cross-origin
-  Permissions-Policy: geolocation=(), microphone=(), camera=(), payment=(), usb=(), midi=(), browsing-topics=()
+  Permissions-Policy: geolocation=(), microphone=(), camera=(), payment=(), usb=(), midi=()
   Cross-Origin-Opener-Policy: same-origin
   Strict-Transport-Security: max-age=15552000; includeSubDomains
   Access-Control-Allow-Origin: https://easyworktools.online

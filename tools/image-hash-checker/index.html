@@ -432,7 +432,10 @@ input[type=file]{display:none}
         <tr><td>PDF</td><td>25 50 44 46</td></tr>
       </tbody>
     </table>
-    <div class="faq"><h3>Hash &amp; Signature Checker FAQ</h3><details><summary>What is a file hash used for?</summary><p>A hash is a unique fingerprint of a file's exact contents. It's used to verify two files are byte-for-byte identical, or to detect if a file has been altered since a hash was first recorded.</p></details>
+          <h3>Limitations &amp; assumptions</h3>
+      <p>This Image Hash & File Signature Checker checks against published standards. Results depend on input format and may not cover all edge cases. Passing an automated check does not guarantee compliance in all contexts.
+
+<div class="faq"><h3>Hash &amp; Signature Checker FAQ</h3><details><summary>What is a file hash used for?</summary><p>A hash is a unique fingerprint of a file's exact contents. It's used to verify two files are byte-for-byte identical, or to detect if a file has been altered since a hash was first recorded.</p></details>
       <details><summary>What is a file signature check?</summary><p>The first few bytes of most image formats are a fixed, predictable pattern (a 'magic number'). Checking it reveals the file's real format regardless of its filename or extension — a .jpg file could actually be a renamed PNG, for example.</p></details>
       <details><summary>Why would a file's extension not match its real format?</summary><p>Sometimes files get renamed manually, exported incorrectly, or (rarely) disguised deliberately. This check catches all of those cases instantly.</p></details>
       <details><summary>Is MD5 secure?</summary><p>No — MD5 is considered cryptographically broken and shouldn't be used for security purposes. It's included here only for compatibility checking, like matching a hash provided by an older system. Use SHA-256 for anything sensitive.</p></details>
