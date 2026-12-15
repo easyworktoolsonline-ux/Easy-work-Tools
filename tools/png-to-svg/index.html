@@ -504,7 +504,10 @@ html[data-theme=dark] .ewt-check input{accent-color:var(--cat-accent)}
       <li>Download the SVG and inspect it at 2x and 4x zoom before using it in a layout.</li>
     </ol>
     <p>The SVG keeps the original pixel dimensions in its width and height attributes and uses a viewBox, so it scales cleanly inside a responsive container.</p>
-    <div class="faq">
+          <h3>Limitations &amp; assumptions</h3>
+      <p>This PNG to SVG Converter - Trace to Vector performs arithmetic conversions using standard conversion factors. Results are rounded for display, so converting a value and back may differ slightly in the last digit. For professional, scientific, medical or legal applications, verify the result against the relevant standard or calibrated instrument.
+
+<div class="faq">
       <h3>PNG to SVG questions</h3>
       <details><summary>Does transparency survive the conversion?</summary><p>Yes. Transparent regions are not traced, so the SVG has no background where the PNG was empty.</p></details>
       <details><summary>Why are there so many tiny paths?</summary><p>Anti-aliasing and compression noise create small regions. Reduce the colour count or raise the minimum area to simplify the output.</p></details>

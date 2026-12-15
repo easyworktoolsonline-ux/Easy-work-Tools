@@ -274,6 +274,9 @@ html[data-theme="dark"] .tiff-preview-wrap{background:#0b1220;border-color:#3341
       <h3>How to Use This Tool</h3>
       <ol><li>Upload an audio file (MP3, WAV, OGG, M4A, or FLAC).</li><li>Set the Start Time and End Time in seconds for the segment you want to keep.</li><li>Optionally adjust Volume (%) and Playback Speed (0.5x–2.0x).</li><li>Click Trim & Render Audio, listen in the built-in player, and download the WAV.</li></ol>
       <div class="seo-grid"><div><h3>Sample-Accurate Trimming</h3><p>Uses OfflineAudioContext to slice the exact time range you specify cleanly.</p></div><div><h3>Gain & Speed Controls</h3><p>Boost quiet recordings up to 200% or slow down/speed up speech without external apps.</p></div><div><h3>Instant Playback & Export</h3><p>Preview the rendered clip immediately and save as a standard 16-bit WAV.</p></div></div>
+      <h3>Limitations &amp; assumptions</h3>
+      <p>This Audio Trimmer, Volume & Speed Editor | EasyWorkTools processes data locally in your browser. Results depend on input accuracy and standard algorithms. Displayed values may be rounded. For professional or critical applications, verify results independently.
+
       <div class="faq">
         <h3>Frequently Asked Questions</h3>
         <details><summary>Does changing volume clip my audio?</summary><p>Samples are clamped cleanly to [-1.0, 1.0] before 16-bit PCM encoding to prevent integer wrap distortion.</p></details>

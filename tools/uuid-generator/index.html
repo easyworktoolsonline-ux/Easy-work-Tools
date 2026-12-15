@@ -454,7 +454,10 @@ input[type=file]{display:none}
       <li><strong>Test fixtures</strong> needing a batch of realistic unique IDs for seeding a development database.</li>
     </ul>
 
-    <div class="faq">
+          <h3>Limitations &amp; assumptions</h3>
+      <p>This UUID / GUID Generator &amp; Validator generates content algorithmically. Results are not guaranteed to be unique, original or free from errors. Generated content should be reviewed before use.
+
+<div class="faq">
       <h3>UUID Generator FAQ</h3>
       <details><summary>How random is a version 4 UUID, really?</summary><p>It has 122 bits of randomness (the other 6 bits are fixed to mark it as version 4, variant 1). The odds of two independently generated v4 UUIDs colliding are astronomically small &mdash; effectively zero for any practical application.</p></details>
       <details><summary>What's the difference between a UUID and a GUID?</summary><p>They're the same concept. "GUID" (Globally Unique Identifier) is Microsoft's name for the same 128-bit identifier standardized as UUID in RFC 4122 / RFC 9562. The formats are interchangeable.</p></details>

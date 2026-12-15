@@ -440,7 +440,10 @@ input[type=file]{display:none}
       <div><h3>Mismatched columns</h3><p>If JSON objects have different keys, the CSV header includes every key seen across all records, leaving blank cells where a record has no value.</p></div>
     </div>
 
-    <div class="faq">
+          <h3>Limitations &amp; assumptions</h3>
+      <p>This JSON to CSV Converter - Free &amp; Instant performs arithmetic conversions using standard conversion factors. Results are rounded for display, so converting a value and back may differ slightly in the last digit. For professional, scientific, medical or legal applications, verify the result against the relevant standard or calibrated instrument.
+
+<div class="faq">
       <h3>JSON ↔ CSV Converter FAQ</h3>
       <details><summary>Does my JSON or CSV data get uploaded anywhere?</summary><p>No. The conversion happens entirely in your browser using JavaScript. Nothing you paste is sent to a server, which matters for exported customer data, internal reports or anything else you would rather keep local.</p></details>
       <details><summary>What JSON structure does JSON → CSV expect?</summary><p>An array of flat objects, like <code>[{"name":"Ana","age":29}]</code>. A single object is automatically wrapped in a one-row array. Deeply nested objects or arrays inside a field are converted into a JSON string in that cell.</p></details>

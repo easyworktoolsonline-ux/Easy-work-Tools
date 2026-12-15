@@ -437,7 +437,10 @@ input[type=file]{display:none}
       <div><h3>Named entities</h3><p>Common named entities like <code>&amp;copy;</code>, <code>&amp;nbsp;</code> and <code>&amp;amp;</code> are recognized and decoded using the browser's own HTML parser for accuracy.</p></div>
     </div>
 
-    <div class="faq">
+          <h3>Limitations &amp; assumptions</h3>
+      <p>This HTML Entity Encoder &amp; Decoder processes data locally in your browser. Results depend on input accuracy and standard algorithms. Displayed values may be rounded. For professional or critical applications, verify results independently.
+
+<div class="faq">
       <h3>HTML Entity Encoder & Decoder FAQ</h3>
       <details><summary>Is my text sent anywhere?</summary><p>No, encoding and decoding both happen locally in your browser — nothing is sent to a server.</p></details>
       <details><summary>When would I need to encode HTML entities?</summary><p>Whenever you want to literally display characters like <code>&lt;</code>, <code>&gt;</code> or <code>&amp;</code> inside an HTML page — for example, showing example code snippets, a company name with an ampersand, or user-submitted text that shouldn't be interpreted as markup.</p></details>
