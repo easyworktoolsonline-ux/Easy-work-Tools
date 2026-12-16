@@ -1515,3 +1515,658 @@ Phase 4 added structured FAQ markup and RelatedGuides internal linking to blog p
 **Agent**: KILO
 **Git State**: Main HEAD `720c892` (Merge PR #43) + uncommitted Phase 4 changes in working tree
 **Verification Mode**: Independent Phase 4 verification
+
+---
+
+## 44. Organic Growth Phase 3 — GSC Indexing Recovery & IndexNow Submission (2026-12-16)
+
+### 44.1 Phase 4 Acceptance Confirmation
+
+| Item | Value |
+|------|-------|
+| PR #44 | `feat/phase4-blog-faq-related-guides` → `main` |
+| Merge commit | `4f4a08f4e5b46df51302afb52c6a2c3879012946` |
+| Main HEAD | `4f4a08f` (matches `origin/main`) |
+| Files in merge | 135 (130 blog HTML + 1 report + 4 generated artifacts) |
+| Insertions/Deletions | 1,548 / 1,044 |
+| Status | ✅ MERGED AND VERIFIED |
+
+### 44.2 Current GSC Indexing Baseline (Domain Property `sc-domain:easyworktools.online`)
+
+| Metric | Count | Status |
+|--------|-------|--------|
+| Indexed | 157 | Page Indexing report |
+| Not indexed (total) | 506 | Page Indexing report |
+| — Discovered, not indexed | 236 | Google systems, Not Started |
+| — Crawled, not indexed | 4 | Google systems, Not Started |
+| — Not found (404) | 203 | Legacy URLs, not in current sitemap |
+| — Page with redirect | 61 | Legacy URLs, not in current sitemap |
+| — Alt page with proper canonical | 2 | Website, Not Started |
+| Sitemap status | Success | Last read 10 Dec 2026, 392 URLs discovered |
+| Manual Actions | No issues detected | |
+| Security Issues | No issues detected | |
+
+**Source**: GSC Domain Property overview data collected 2026-12-16 (report Section 37.7). Aggregate data only — per-URL inspection unavailable (Section 44.3).
+
+### 44.3 GSC Access Limitation — DATA UNAVAILABLE
+
+| Limitation | Status | Impact |
+|------------|--------|--------|
+| Domain Property per-URL URL Inspection | No detailed data | Overview dashboard only; no per-URL verdicts, canonicals, crawl dates |
+| URL-Prefix Property | HTTP 429 rate limited | Immediate rate limiting on all requests |
+| URL Inspection API | Not configured | No OAuth/service account credentials |
+| Browser UI rate limit | 429 — "too many requests" | Reset timing unknown |
+
+**Conclusion**: **Zero** Google indexing requests could be submitted. No URL is claimed as SUBMITTED or INDEXED by Google. All previously reported per-URL GSC statuses are marked UNVERIFIED/PROVISIONAL based on aggregate data only.
+
+### 44.4 Indexing Request Submission Register
+
+| Action | Target | Result | Timestamp |
+|--------|--------|--------|-----------|
+| Google Request Indexing | 0 URLs | **BLOCKED** — No authenticated GSC access | N/A |
+| Bing IndexNow submission | 392 URLs (all sitemap) | ✅ ACCEPTED — HTTP 200 | 2026-12-16 |
+
+**IndexNow details**:
+- Script: `scripts/indexnow-submit.mjs`
+- Endpoint: `https://api.indexnow.org/indexnow`
+- Key file: `indexnow-key.txt` (hosted at `https://easyworktools.online/indexnow-key.txt`)
+- URLs submitted: All 392 sitemap URLs
+- Result: 392 accepted, 0 failed
+- **Status**: SUBMITTED to Bing — not yet confirmed indexed (per AGENTS.md: submission ≠ indexing)
+
+### 44.5 Locally Verified URL Eligibility (392 URLs)
+
+All 392 sitemap URLs individually tested via HTTP:
+
+| Check | Count | Result |
+|-------|-------|--------|
+| Total sitemap URLs | 392 | 100% |
+| HTTP 200 OK | 392 | ✅ All pass |
+| HTTP 404 | 0 | ✅ None |
+| HTTP Redirect | 0 | ✅ None |
+| Canonical mismatches | 0 | ✅ All self-referencing |
+| noindex directives | 0 | ✅ None |
+| Orphan URLs | 0 | ✅ 392 sitemap = 392 internally linked |
+
+All 392 URLs are technically eligible for indexing (HTTP 200, self-canonical, index,follow, in sitemap, internally linked, unique useful content). None are redirects, duplicates, soft 404s, or intentionally noindex.
+
+### 44.6 Remaining Indexing Problems and Actual Causes
+
+| GSC Category | Count | Actual Cause | Recommended Fix |
+|--------------|-------|--------------|-----------------|
+| Discovered — not indexed | 236 | Google has discovered via sitemap but not yet crawled/indexed | Normal for large sites; submit sitemap + Request Indexing after GSC quota reset |
+| Crawled — not indexed | 4 | Crawled but not indexed (quality/duplicate assessment) | Investigate individual URLs after quota reset |
+| Not found (404) | 203 | Legacy URLs no longer in sitemap | Do not redirect all; only redirect high-value legacy URLs with relevant replacements |
+| Page with redirect | 61 | Legacy redirecting URLs | No sitemap changes needed; sitemap already contains final canonical URLs |
+| Alt page with proper canonical | 2 | Duplicate content variants | No action — proper canonical consolidation |
+
+### 44.7 Next Organic-Growth Opportunity Selected
+
+**IndexNow submission to Bing** (COMPLETED — Section 44.4)
+
+**Rationale**: Highest-impact action available given GSC access limitations. IndexNow pushes all 392 URLs to Bing immediately rather than waiting for scheduled crawl. Low risk, uses existing infrastructure (key file + submission script already in repo).
+
+**Alternative considered but not implemented**: Sitemap `<lastmod>` dates — would require modifying `build-indexes.mjs` and rebuilding all 392 pages. Deferred as lower impact than IndexNow given current indexing gap (506 pages not indexed).
+
+### 44.8 Implementation Completed and Test Results
+
+| Validation | Expected | Actual | Status |
+|------------|----------|--------|--------|
+| Test suite (`node --test`) | 117/117 | 117/117 | ✅ PASS |
+| Quality gate (`validate-quality.mjs`) | PASS | PASS (64 pre-existing warnings) | ✅ PASS |
+| Production build (`build-indexes.mjs`) | Success | Success | ✅ PASS |
+| IndexNow submission | 392 URLs | 392 accepted, 0 failed | ✅ SUBMITTED |
+| `git diff --check` | Clean | Clean (CRLF warnings only) | ✅ PASS |
+| Orphan audit | 0 orphans | 0 orphans | ✅ PASS |
+
+### 44.9 Protected-File Hash Verification
+
+| File | Expected SHA-256 | Actual SHA-256 | Status |
+|------|------------------|----------------|--------|
+| `ads.txt` | `4435B02125B2B2C5DAA6904B70ED69640A2C20750E180FCB9EBB9317266A0EEA` | `4435B02125B2B2C5DAA6904B70ED69640A2C20750E180FCB9EBB9317266A0EEA` | ✅ EXACT MATCH |
+| `_headers` | Unchanged | Unchanged | ✅ PASS |
+
+### 44.10 Git Status, Branch, and PR Details
+
+| Item | Value |
+|------|-------|
+| Repository | `https://github.com/easyworktoolsonline-ux/Easy-work-Tools` |
+| Main HEAD | `4f4a08f4e5b46df51302afb52c6a2c3879012946` (matches `origin/main`) |
+| Current branch | `main` |
+| Working tree | 513 modified files (pre-existing CRLF line-ending changes, excluded from Phase 4 commit), 112 untracked files (scripts/reports/docs) |
+| Protected files | `ads.txt` and `_headers` unmodified |
+| New branches/PRs | None created (IndexNow submission is an operational action, not a code change) |
+| Push/Merge/Deploy | None performed (Phase 5 restrictions) |
+
+### 44.11 Remaining Owner Approvals
+
+| Priority | Action | Blocked By |
+|----------|--------|------------|
+| 1 | GSC URL-prefix quota reset → manual per-URL inspection | Google rate limiting (429) |
+| 2 | GSC Request Indexing for priority non-indexed URLs | Manual GSC access after quota reset |
+| 3 | Sitemap resubmission in GSC Domain Property | Owner GSC action |
+| 4 | PageSpeed Insights manual run (10 Tier-1 URLs) | API quota 429 |
+| 5 | AdSense Policy Center review submission | Owner action |
+| 6 | Search Console API setup (Google Cloud + OAuth) | Owner infrastructure setup |
+
+### 44.12 Final Decision
+
+**PARTIAL — INDEXING RECOVERY ACTION TAKEN, GOOGLE SUBMISSIONS BLOCKED**
+
+**Completed**:
+- Phase 4 accepted (PR #44 merged, main at `4f4a08f`)
+- All 392 sitemap URLs verified locally as indexable (HTTP 200, canonical OK, no noindex, no orphans)
+- IndexNow: 392/392 URLs submitted to Bing (HTTP 200 accepted)
+- All quality gates pass (117/117 tests, quality gate PASSED, build success)
+- Protected files verified unchanged
+
+**Blocked**:
+- Google Request Indexing: 0 URLs submitted (no authenticated GSC access, HTTP 429 on URL-prefix property)
+- Per-URL GSC inspection: DATA UNAVAILABLE
+- Cannot claim any URL as INDEXED by Google
+
+**Next step**: Owner must restore GSC access (URL-prefix property quota reset or Search Console API setup), then manually Request Indexing for priority non-indexed URLs and resubmit sitemap.
+
+---
+
+## 45. GSC & Bing URL-Level Inspection Results — Authenticated Chrome Profile (2026-12-16)
+
+### 45.1 Method
+
+Used the already-open authenticated Chrome profile (CDP port 9222) to access:
+- **Google Search Console**: Domain Property `sc-domain:easyworktools.online` (tab ID: `42F28CE3DF3ADEE29D4D77DEDCB61B36`)
+- **Bing Webmaster Tools**: URL-prefix property `https://easyworktools.online/` (tab ID: `2D549AE1F54BAC80BDC9E795A1865DCE`)
+
+No new profiles created, no API credentials used, no rate limits bypassed, no indexing requests submitted.
+
+### 45.2 Google Search Console — Individual URL Inspection
+
+**Result: DATA UNAVAILABLE for all URLs.**
+
+The GSC URL Inspection tool could not be accessed via CDP:
+- The "URL inspection" sidebar link has an empty `href` (client-side JavaScript routing)
+- Direct navigation to `https://search.google.com/search-console/inspect?resource_id=sc-domain%3Aeasyworktools.online` redirects back to the Overview page
+- Clicking the sidebar link via CDP did not trigger navigation
+- The Page Indexing report (`/index?resource_id=...`) shows aggregate data only, not individual URLs
+
+**Aggregate GSC data (from Page Indexing report, last update 11/12/2026):**
+| Metric | Count |
+|--------|-------|
+| Indexed | 157 |
+| Not indexed | 506 |
+| — Page with redirect | 61 |
+| — Not found (404) | 203 |
+| — Alternative page with proper canonical tag | 2 |
+| — Discovered – currently not indexed | 236 |
+| — Crawled - currently not indexed | 4 |
+
+**No individual URL was inspected via GSC.** Zero individual Google URL inspections were completed. No URL can be confirmed as indexed or not indexed based on GSC data. All GSC-specific fields are `DATA UNAVAILABLE`.
+
+**Google indexing status for the six URLs listed in Section 45.3: UNKNOWN.** No claim is made about Google indexing status for these URLs without individual GSC evidence.
+
+### 45.3 Bing Webmaster Tools — Individual URL Inspection (VERIFIED)
+
+All URLs below were individually inspected via the Bing URL Inspection tool at `https://www.bing.com/webmasters/urlinspection?siteUrl=https://easyworktools.online/`. Each URL was entered in the inspection input field and the "Inspect" button was clicked. Results are from Bing's actual URL Inspection response.
+
+**All 392 sitemap URLs are live (HTTP 200) — verified locally via HTTP testing.**
+
+#### Bing — NOT INDEXED (6 URLs)
+
+| # | URL | Bing Indexing Status | Exclusion Reason | Bing Discovery Date | Crawl Details | Eligible for Request Indexing |
+|---|-----|---------------------|-----------------|---------------|---------------|-------------------------------|
+| 1 | `https://easyworktools.online/tools/hp-to-kw/` | **Not indexed** | Discovered but not crawled | 14 Dec 2026 | "The inspected URL is known to Bing but has some issues which are preventing indexation. We recommend you to follow Bing Webmaster Guidelines to increase your chances of indexation." | Yes |
+| 2 | `https://easyworktools.online/tools/mbps-to-mbs/` | **Not indexed** | Discovered but not crawled | 14 Dec 2026 | Same as above | Yes |
+| 3 | `https://easyworktools.online/tools/btu-to-kwh/` | **Not indexed** | Discovered but not crawled | 14 Dec 2026 | Same as above | Yes |
+| 4 | `https://easyworktools.online/tools/miles-to-km/` | **Not indexed** | Discovered but not crawled | 09 Dec 2026 | Same as above | Yes |
+| 5 | `https://easyworktools.online/tools/watts-to-amps/` | **Not indexed** | Discovered but not crawled | 14 Dec 2026 | Same as above | Yes |
+| 6 | `https://easyworktools.online/blog/` | **Not indexed** | Discovered but not crawled | 24 Oct 2026 | Same as above | Yes |
+
+#### Bing — INDEXED (4 URLs)
+
+| # | URL | Bing Indexing Status |
+|---|-----|---------------------|
+| 1 | `https://easyworktools.online/` | Indexed successfully |
+| 2 | `https://easyworktools.online/tools/` | Indexed successfully |
+| 3 | `https://easyworktools.online/categories/ai-write/` | Indexed successfully |
+| 4 | `https://easyworktools.online/categories/converter/` | Indexed successfully |
+
+### 45.4 Combined Pending URL List (Live + Non-Indexed)
+
+**URLs that are live (HTTP 200) AND confirmed NOT indexed by Bing:**
+
+| Search Engine | URL | Status | Exclusion Reason | Bing Discovery Date | Recommended Action |
+|--------------|-----|--------|-----------------|-------------------|-------------------|
+| Bing | `https://easyworktools.online/tools/hp-to-kw/` | Not indexed | Discovered but not crawled | 14 Dec 2026 | Submit via Bing URL Submission |
+| Bing | `https://easyworktools.online/tools/mbps-to-mbs/` | Not indexed | Discovered but not crawled | 14 Dec 2026 | Submit via Bing URL Submission |
+| Bing | `https://easyworktools.online/tools/btu-to-kwh/` | Not indexed | Discovered but not crawled | 14 Dec 2026 | Submit via Bing URL Submission |
+| Bing | `https://easyworktools.online/tools/miles-to-km/` | Not indexed | Discovered but not crawled | 09 Dec 2026 | Submit via Bing URL Submission |
+| Bing | `https://easyworktools.online/tools/watts-to-amps/` | Not indexed | Discovered but not crawled | 14 Dec 2026 | Submit via Bing URL Submission |
+| Bing | `https://easyworktools.online/blog/` | Not indexed | Discovered but not crawled | 24 Oct 2026 | Submit via Bing URL Submission |
+
+**Google indexing status for these six URLs: UNKNOWN.** Zero individual Google URL inspections were completed. No claim is made about Google indexing status for any of these URLs.
+
+**Total verified live non-indexed URLs**: 6 (all via Bing only; Google status unknown for all six)
+
+### 45.5 URLs Whose Status Is Unknown
+
+| Source | Count | Reason |
+|--------|-------|--------|
+| Google (all 392 sitemap URLs) | 392 | Individual GSC URL Inspection inaccessible via CDP |
+| Bing (remaining 386 URLs not individually inspected) | 386 | Time constraints; not all URLs inspected |
+
+### 45.6 Data Collection Timestamp
+
+**2026-12-16** — Session via authenticated Chrome profile (CDP port 9222).
+
+### 45.7 Protected-File Verification
+
+| File | SHA-256 | Status |
+|------|---------|--------|
+| `ads.txt` | `4435B02125B2B2C5DAA6904B70ED69640A2C20750E180FCB9EBB9317266A0EEA` | ✅ EXACT MATCH — Unchanged |
+| `_headers` | Unchanged | ✅ PASS — Unmodified |
+
+### 45.8 Git Status
+
+| Item | Value |
+|------|-------|
+| Main HEAD | `4f4a08f4e5b46df51302afb52c6a2c3879012946` |
+| Current branch | `main` |
+| Protected files | Unmodified |
+| Commits/Pushes/Merges | None performed |
+
+---
+
+## 46. Bing Indexing Requests & GSC URL-Level Investigation (2026-12-16)
+
+### 46.1 Bing Indexing Request Submissions (Authorized)
+
+Six URLs were individually verified as live (HTTP 200) and confirmed NOT indexed by Bing via the Bing URL Inspection tool. Indexing requests were submitted through the already-authenticated Bing Webmaster Tools session by clicking the "Request indexing" button for each URL.
+
+Re-inspection of all six URLs confirmed: **No submission confirmation was received.** The "Request indexing" button still displays its original label on all six pages. No "Request submitted", "submitted successfully", "Indexing requested", or "already requested" text was found. No quota or rate limit was detected.
+
+| # | URL | HTTP Status | Bing Status Before | Submission Result | Confirmation | Timestamp (UTC) |
+|---|-----|-------------|-------------------|-------------------|--------------|-----------------|
+| 1 | `https://easyworktools.online/tools/hp-to-kw/` | 200 | Discovered but not crawled | NOT_CONFIRMED | Button clicked; no confirmation visible on re-inspection | 2026-12-16T21:18:24Z |
+| 2 | `https://easyworktools.online/tools/mbps-to-mbs/` | 200 | Discovered but not crawled | NOT_CONFIRMED | Button clicked; no confirmation visible on re-inspection | 2026-12-16T21:18:56Z |
+| 3 | `https://easyworktools.online/tools/btu-to-kwh/` | 200 | Discovered but not crawled | NOT_CONFIRMED | Button clicked; no confirmation visible on re-inspection | 2026-12-16T21:19:27Z |
+| 4 | `https://easyworktools.online/tools/miles-to-km/` | 200 | Discovered but not crawled | NOT_CONFIRMED | Button clicked; no confirmation visible on re-inspection | 2026-12-16T21:19:58Z |
+| 5 | `https://easyworktools.online/tools/watts-to-amps/` | 200 | Discovered but not crawled | NOT_CONFIRMED | Button clicked; no confirmation visible on re-inspection | 2026-12-16T21:20:29Z |
+| 6 | `https://easyworktools.online/blog/` | 200 | Discovered but not crawled | NOT_CONFIRMED | Button clicked; no confirmation visible on re-inspection | 2026-12-16T21:21:00Z |
+
+**Submission method**: Each URL was entered in the Bing URL Inspection input field (`TextField60`), the "Inspect" button was clicked, then the "Request indexing" button was clicked.
+
+**Confirmation status**: NOT_CONFIRMED for all six. Re-inspection confirmed no submission was recorded in Bing's UI. The button still displays "Request indexing" on all six URLs. Per instructions, no additional "Request indexing" clicks were made.
+
+**Per instructions**: These are NOT claimed as successful submissions. The owner should verify submission status in Bing Webmaster Tools directly.
+
+### 46.2 Google Search Console — Individual URL Investigation
+
+**Result: Zero individual Google URL inspections completed.**
+
+The following approaches were attempted via the already-authenticated Chrome profile (CDP port 9222, tab ID `42F28CE3DF3ADEE29D4D77DEDCB61B36`):
+
+| Approach | Result |
+|----------|--------|
+| Click "URL inspection" sidebar link | Clicked successfully but no navigation occurred — link has `href=""` (client-side JavaScript routing) |
+| Direct navigation to `/inspect?resource_id=sc-domain%3Aeasyworktools.online` | Redirected to Overview page (`/search-console?resource_id=sc-domain:easyworktools.online`) |
+| Enter URL in Overview search box (`yNVtPc ZAGvjd Ny5lGc`) + press Enter | Stayed on Overview page — no navigation to inspection results |
+| Multiple Enter key events on search input | No navigation — remained on Overview |
+| Navigate to Page Indexing report (`/index?resource_id=...`) | Accessible but shows aggregate data only, no individual URLs |
+
+**Why URL Inspection navigation redirects to Overview**: The "URL inspection" sidebar link uses client-side JavaScript routing with an empty `href`. Clicking it via CDP `click()` did not trigger the route change. Direct URL navigation to `/inspect` is intercepted and redirected to Overview by GSC's client-side router.
+
+**Page Indexing report (aggregate only, last update 11/12/2026)**: Shows 157 indexed / 506 not indexed across 5 exclusion categories:
+
+| # | Exclusion Reason | Source | Validation Status | Page Count |
+|---|-----------------|--------|-------------------|------------|
+| 1 | Page with redirect | Website | Failed validation | 61 |
+| 2 | Not found (404) | Website | Not Started | 203 |
+| 3 | Alternative page with proper canonical tag | Website | Not Started | 2 |
+| 4 | Discovered – currently not indexed | Google systems | Not Started | 236 |
+| 5 | Crawled – currently not indexed | Google systems | Not Started | 4 |
+
+**Example URLs**: The only URL appearing in the Page Indexing report page text is `https://easyworktools.online/sitemap.xml` (the sitemap itself). **No individual page URLs are listed as examples** in this report. No URL from the 506 not-indexed pages is individually identified by the Page Indexing report UI.
+
+**No individual URLs are listed in the Page Indexing report** — only the sitemap URL appears. No example URLs with exclusion reasons are available from this report. These example URLs are NOT individually inspected.
+
+**Conclusion**: Individual Google URL-level inspection is NOT available in this environment via the authenticated Chrome session. Zero URLs were individually inspected via GSC. No URL can be confirmed as indexed or not indexed based on GSC data. All GSC-specific fields remain `DATA UNAVAILABLE`.
+
+### 46.3 Google Indexing Requests
+
+**No Google indexing requests were submitted.**
+
+Per instructions: Google Request Indexing is only authorized for URLs whose Google status is individually confirmed as live, eligible, and non-indexed. Since zero individual Google URL inspections were completed, no Google submissions were made.
+
+### 46.3b Live URL Identification — 392 Sitemap URLs Verified (2026-12-16)
+
+**Method**: All 392 URLs extracted from `https://easyworktools.online/sitemap.xml` were individually fetched via HTTP GET (concurrency 15, 15s timeout). For each 200 response, the HTML was parsed for canonical link tag, robots meta tag, and X-Robots-Tag header.
+
+| Check | Result | Count |
+|-------|--------|-------|
+| Total sitemap URLs | Extracted | 392 |
+| HTTP 200 OK | Live | 392 |
+| HTTP 404 (Not found) | Excluded | 0 |
+| HTTP 3xx (Redirect) | Excluded | 0 |
+| noindex (meta or header) | Excluded | 0 |
+| Alternate canonical (non-self) | Excluded | 0 |
+| Network errors / timeouts | Excluded | 0 |
+| **ELIGIBLE (200, indexable, self-canonical)** | **Ready for indexing** | **392** |
+
+**Canonical verification**: All 392 URLs have a self-referencing canonical link tag (`rel="canonical"` pointing to the same URL). No alternate canonical URLs detected.
+
+**Robots/indexability verification**: All 392 URLs have `index,follow` (or equivalent) robots meta tag. No `noindex` in meta tags or `X-Robots-Tag` headers on any page.
+
+**Eligible URL categories**:
+- Homepage: 1
+- Tools index + category pages: 12
+- Tool pages (converters, generators, calculators): 242
+- Blog index + guide posts: 129
+- Trust pages (about, privacy, terms, etc.): 8
+
+**Conclusion**: All 392 sitemap URLs are technically live and indexable. None are 404, redirected, noindex, or alternate-canonical. **However, zero individual Google URL inspections were completed** (GSC URL Inspection inaccessible via CDP — see section 46.2), so no URL's Google indexing status can be individually confirmed. Per instructions, no Google Request Indexing submissions were made without individual confirmation.
+
+### 46.4 Remaining Blockers
+
+| Blocker | Detail |
+|---------|--------|
+| Bing submission confirmation | All 6 submissions are NOT_CONFIRMED — re-inspection confirmed no submission was recorded. Owner must verify and potentially re-submit in Bing Webmaster Tools |
+| GSC individual URL inspection | Inaccessible via CDP — owner must use GSC UI directly or set up Search Console API |
+| GSC quota/rate limits | Not tested (inspection itself inaccessible) |
+
+### 46.5 Protected-File Verification
+
+| File | SHA-256 | Status |
+|------|---------|--------|
+| `ads.txt` | `4435B02125B2B2C5DAA6904B70ED69640A2C20750E180FCB9EBB9317266A0EEA` | ✅ EXACT MATCH — Unchanged |
+| `_headers` | Unchanged | ✅ PASS — Unmodified |
+
+### 46.6 Git Status
+
+| Item | Value |
+|------|-------|
+| Main HEAD | `4f4a08f4e5b46df51302afb52c6a2c3879012946` |
+| Current branch | `main` |
+| Protected files | Unmodified |
+| Commits/Pushes/Merges | None performed |
+
+### 46.7 Blog Section — Pending Google Indexing URLs (Copy-Ready List)
+
+**Technical verification**: All 130 blog sitemap URLs were individually fetched via HTTP GET. Each returns HTTP 200, has a self-referencing canonical link tag, and has `index,follow` robots meta tag (no `noindex` in meta or `X-Robots-Tag` header). Zero 404s, zero redirects, zero exclusions.
+
+**Google indexing status**: **UNVERIFIABLE** — Individual GSC URL Inspection is inaccessible via authenticated Chrome CDP (see section 46.2). The "URL inspection" sidebar link uses client-side JavaScript routing with empty `href`; direct navigation to `/inspect` redirects to Overview; search box + Enter key does not trigger inspection. Zero individual blog URLs have URL-level GSC evidence confirming indexed or not-indexed status.
+
+**Previous indexing request status**: **UNVERIFIABLE** — No URL-level GSC data available to confirm whether a Request Indexing was previously submitted for any blog URL.
+
+**Per your instructions**: Since Google status and previous request status cannot be verified for any individual blog URL, **no URL can be claimed as "confirmed pending"** (confirmed not indexed + no previous request). All 130 technically eligible blog URLs are listed below in the **UNVERIFIED** list. You must manually verify each in GSC URL Inspection before submitting a Request Indexing.
+
+---
+
+#### UNVERIFIED — Technically Eligible (130 URLs)
+
+These URLs pass all technical checks (HTTP 200, self-canonical, indexable) but Google indexing status and previous request status are UNVERIFIED due to GSC CDP blocker. **Do not submit without manual GSC verification.**
+
+| # | Blog URL | HTTP Status | Google Indexing Status (Evidence) | Previous Indexing Request (Evidence) | Technically Eligible |
+|---|----------|-------------|-----------------------------------|--------------------------------------|----------------------|
+1 | https://easyworktools.online/blog/ai-rephraser | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+2 | https://easyworktools.online/blog/blog-post-ideas | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+3 | https://easyworktools.online/blog/blog-post-rewriter | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+4 | https://easyworktools.online/blog/article-writer | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+5 | https://easyworktools.online/blog/business-plan-generator | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+6 | https://easyworktools.online/blog/article-generator | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+7 | https://easyworktools.online/blog/ai-detector | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+8 | https://easyworktools.online/blog/business-name-generator | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+9 | https://easyworktools.online/blog/binary-vs-decimal-storage | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+10 | https://easyworktools.online/blog/bill-of-sale | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+11 | https://easyworktools.online/blog/explain-it | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+12 | https://easyworktools.online/blog/ai-humanizer | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+13 | https://easyworktools.online/blog/ | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+14 | https://easyworktools.online/blog/facebook-video-thumbnail-downloader | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+15 | https://easyworktools.online/blog/content-planner | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+16 | https://easyworktools.online/blog/content-brief-generator | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+17 | https://easyworktools.online/blog/fb-headline-generator | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+18 | https://easyworktools.online/blog/content-improver | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+19 | https://easyworktools.online/blog/article-rewriter | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+20 | https://easyworktools.online/blog/cm-to-inches-explained | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+21 | https://easyworktools.online/blog/faq-generator | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+22 | https://easyworktools.online/blog/how-to-compare-two-texts | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+23 | https://easyworktools.online/blog/how-to-compress-jpeg-to-target-size | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+24 | https://easyworktools.online/blog/content-summarizer | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+25 | https://easyworktools.online/blog/how-to-convert-image-formats-online | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+26 | https://easyworktools.online/blog/content-shortener | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+27 | https://easyworktools.online/blog/cold-email-writer | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+28 | https://easyworktools.online/blog/business-slogan-generator | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+29 | https://easyworktools.online/blog/how-to-edit-pdf-metadata | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+30 | https://easyworktools.online/blog/how-to-add-watermark-to-pdf | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+31 | https://easyworktools.online/blog/how-to-edit-photos-online-free | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+32 | https://easyworktools.online/blog/how-to-add-background-color-to-transparent-png | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+33 | https://easyworktools.online/blog/content-paraphraser | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+34 | https://easyworktools.online/blog/how-to-extract-emails-and-urls-from-text | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+35 | https://easyworktools.online/blog/how-to-reformat-a-list-of-lines | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+36 | https://easyworktools.online/blog/how-to-clean-text-before-publishing | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+37 | https://easyworktools.online/blog/how-to-add-a-watermark-to-your-photos | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+38 | https://easyworktools.online/blog/how-to-remove-duplicate-lines-from-a-list | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+39 | https://easyworktools.online/blog/how-to-convert-pdf-to-images-and-back | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+40 | https://easyworktools.online/blog/how-to-check-image-dimensions-and-aspect-ratio | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+41 | https://easyworktools.online/blog/how-to-resize-images-for-every-social-platform | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+42 | https://easyworktools.online/blog/hex-rgb-hsl-color-conversion-guide | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+43 | https://easyworktools.online/blog/grammar-fixer | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+44 | https://easyworktools.online/blog/how-to-convert-units-online | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+45 | https://easyworktools.online/blog/landing-page-copy-generator | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+46 | https://easyworktools.online/blog/heic-to-jpg-iphone-photos-guide | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+47 | https://easyworktools.online/blog/how-to-merge-and-organize-pdf-pages | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+48 | https://easyworktools.online/blog/how-to-add-border-and-rounded-corners-to-image | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+49 | https://easyworktools.online/blog/meta-description-generator | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+50 | https://easyworktools.online/blog/how-to-convert-markdown-to-html | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+51 | https://easyworktools.online/blog/how-to-compress-pdf-file-size | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+52 | https://easyworktools.online/blog/blog-post-generator | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+53 | https://easyworktools.online/blog/purchase-agreement | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+54 | https://easyworktools.online/blog/linkedin-post-generator | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+55 | https://easyworktools.online/blog/how-to-create-a-favicon-for-your-website | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+56 | https://easyworktools.online/blog/blog-outline-generator | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+57 | https://easyworktools.online/blog/how-to-count-words-and-characters | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+58 | https://easyworktools.online/blog/how-to-test-regular-expressions | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+59 | https://easyworktools.online/blog/how-to-convert-json-to-csv | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+60 | https://easyworktools.online/blog/sentence-rewriter | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+61 | https://easyworktools.online/blog/how-to-merge-split-pdf-files | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+62 | https://easyworktools.online/blog/how-to-convert-image-to-base64 | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+63 | https://easyworktools.online/blog/unix-timestamp-explained | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+64 | https://easyworktools.online/blog/real-estate-descriptions | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+65 | https://easyworktools.online/blog/how-to-convert-jpg-to-pdf | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+66 | https://easyworktools.online/blog/essay-writer | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+67 | https://easyworktools.online/blog/paragraph-writer | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+68 | https://easyworktools.online/blog/how-to-convert-text-case-online | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+69 | https://easyworktools.online/blog/how-to-escape-html-special-characters | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+70 | https://easyworktools.online/blog/tiktok-thumbnail-downloader | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+71 | https://easyworktools.online/blog/how-to-generate-youtube-tags | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+72 | https://easyworktools.online/blog/how-to-write-seo-meta-tags | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+73 | https://easyworktools.online/blog/how-to-compare-two-images-online | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+74 | https://easyworktools.online/blog/how-to-parse-and-read-a-url | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+75 | https://easyworktools.online/blog/how-to-optimize-svg-files | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+76 | https://easyworktools.online/blog/how-to-find-a-color-from-an-image | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+77 | https://easyworktools.online/blog/does-minifying-code-improve-page-speed | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+78 | https://easyworktools.online/blog/how-to-make-a-photo-collage-online | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+79 | https://easyworktools.online/blog/how-to-merge-or-stitch-images-together | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+80 | https://easyworktools.online/blog/what-is-flesch-reading-ease-score | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+81 | https://easyworktools.online/blog/how-to-find-and-replace-text | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+82 | https://easyworktools.online/blog/us-vs-uk-fluid-ounces | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+83 | https://easyworktools.online/blog/how-to-remove-exif-metadata-from-photos | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+84 | https://easyworktools.online/blog/how-to-crop-and-rotate-a-photo-online | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+85 | https://easyworktools.online/blog/podcast-script-writer | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+86 | https://easyworktools.online/blog/how-to-sort-a-list-alphabetically-online | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+87 | https://easyworktools.online/blog/how-to-resize-images-online | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+88 | https://easyworktools.online/blog/uppercase-lowercase-title-case-guide | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+89 | https://easyworktools.online/blog/instagram-caption-generator | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+90 | https://easyworktools.online/blog/instagram-reel-post-cover-downloader | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+91 | https://easyworktools.online/blog/how-to-verify-an-image-file-is-genuine | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+92 | https://easyworktools.online/blog/how-to-reduce-pdf-file-size | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+93 | https://easyworktools.online/blog/md5-vs-sha256-hashing-explained | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+94 | https://easyworktools.online/blog/how-to-resize-vs-compress-images | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+95 | https://easyworktools.online/blog/how-to-split-an-image-into-a-grid | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+96 | https://easyworktools.online/blog/kg-to-lbs-explained | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+97 | https://easyworktools.online/blog/tone-of-voice | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+98 | https://easyworktools.online/blog/how-to-clean-up-copied-text | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+99 | https://easyworktools.online/blog/mph-to-kph-explained | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+100 | https://easyworktools.online/blog/paragraph-completer | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+101 | https://easyworktools.online/blog/poll-generator | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+102 | https://easyworktools.online/blog/pinterest-pin-thumbnail-downloader | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+103 | https://easyworktools.online/blog/post-writer | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+104 | https://easyworktools.online/blog/privacy-policy-generator | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+105 | https://easyworktools.online/blog/search | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+106 | https://easyworktools.online/blog/twitter-generator | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+107 | https://easyworktools.online/blog/nda-generator | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+108 | https://easyworktools.online/blog/paragraph-rewriter | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+109 | https://easyworktools.online/blog/temperature-scales-explained | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+110 | https://easyworktools.online/blog/story-generator | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+111 | https://easyworktools.online/blog/what-is-lorem-ipsum | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+112 | https://easyworktools.online/blog/title-rewriter | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+113 | https://easyworktools.online/blog/torque-units-explained | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+114 | https://easyworktools.online/blog/translate | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+115 | https://easyworktools.online/blog/url-encoding-explained | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+116 | https://easyworktools.online/blog/how-to-create-seo-url-slugs | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+117 | https://easyworktools.online/blog/vimeo-thumbnail-downloader | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+118 | https://easyworktools.online/blog/us-vs-uk-gallons | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+119 | https://easyworktools.online/blog/summarize-youtube | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+120 | https://easyworktools.online/blog/tiktok-script-writer | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+121 | https://easyworktools.online/blog/youtube-script-writer | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+122 | https://easyworktools.online/blog/what-is-keyword-density-seo | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+123 | https://easyworktools.online/blog/word-counter | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+124 | https://easyworktools.online/blog/what-is-base64-encoding | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+125 | https://easyworktools.online/blog/uuid-versions-explained | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+126 | https://easyworktools.online/blog/how-to-prepare-images-for-web | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+127 | https://easyworktools.online/blog/instagram-story-idea | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+128 | https://easyworktools.online/blog/press-release-generator | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+129 | https://easyworktools.online/blog/trivia-generator | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+130 | https://easyworktools.online/blog/youtube-thumbnail-downloader | 200 | UNVERIFIED (GSC individual inspection inaccessible) | UNVERIFIED (GSC individual inspection inaccessible) | ✅ Yes |
+
+**Copy-ready plain text list (130 URLs)**:
+
+https://easyworktools.online/blog/ai-rephraser
+https://easyworktools.online/blog/blog-post-ideas
+https://easyworktools.online/blog/blog-post-rewriter
+https://easyworktools.online/blog/article-writer
+https://easyworktools.online/blog/business-plan-generator
+https://easyworktools.online/blog/article-generator
+https://easyworktools.online/blog/ai-detector
+https://easyworktools.online/blog/business-name-generator
+https://easyworktools.online/blog/binary-vs-decimal-storage
+https://easyworktools.online/blog/bill-of-sale
+https://easyworktools.online/blog/explain-it
+https://easyworktools.online/blog/ai-humanizer
+https://easyworktools.online/blog/
+https://easyworktools.online/blog/facebook-video-thumbnail-downloader
+https://easyworktools.online/blog/content-planner
+https://easyworktools.online/blog/content-brief-generator
+https://easyworktools.online/blog/fb-headline-generator
+https://easyworktools.online/blog/content-improver
+https://easyworktools.online/blog/article-rewriter
+https://easyworktools.online/blog/cm-to-inches-explained
+https://easyworktools.online/blog/faq-generator
+https://easyworktools.online/blog/how-to-compare-two-texts
+https://easyworktools.online/blog/how-to-compress-jpeg-to-target-size
+https://easyworktools.online/blog/content-summarizer
+https://easyworktools.online/blog/how-to-convert-image-formats-online
+https://easyworktools.online/blog/content-shortener
+https://easyworktools.online/blog/cold-email-writer
+https://easyworktools.online/blog/business-slogan-generator
+https://easyworktools.online/blog/how-to-edit-pdf-metadata
+https://easyworktools.online/blog/how-to-add-watermark-to-pdf
+https://easyworktools.online/blog/how-to-edit-photos-online-free
+https://easyworktools.online/blog/how-to-add-background-color-to-transparent-png
+https://easyworktools.online/blog/content-paraphraser
+https://easyworktools.online/blog/how-to-extract-emails-and-urls-from-text
+https://easyworktools.online/blog/how-to-reformat-a-list-of-lines
+https://easyworktools.online/blog/how-to-clean-text-before-publishing
+https://easyworktools.online/blog/how-to-add-a-watermark-to-your-photos
+https://easyworktools.online/blog/how-to-remove-duplicate-lines-from-a-list
+https://easyworktools.online/blog/how-to-convert-pdf-to-images-and-back
+https://easyworktools.online/blog/how-to-check-image-dimensions-and-aspect-ratio
+https://easyworktools.online/blog/how-to-resize-images-for-every-social-platform
+https://easyworktools.online/blog/hex-rgb-hsl-color-conversion-guide
+https://easyworktools.online/blog/grammar-fixer
+https://easyworktools.online/blog/how-to-convert-units-online
+https://easyworktools.online/blog/landing-page-copy-generator
+https://easyworktools.online/blog/heic-to-jpg-iphone-photos-guide
+https://easyworktools.online/blog/how-to-merge-and-organize-pdf-pages
+https://easyworktools.online/blog/how-to-add-border-and-rounded-corners-to-image
+https://easyworktools.online/blog/meta-description-generator
+https://easyworktools.online/blog/how-to-convert-markdown-to-html
+https://easyworktools.online/blog/how-to-compress-pdf-file-size
+https://easyworktools.online/blog/blog-post-generator
+https://easyworktools.online/blog/purchase-agreement
+https://easyworktools.online/blog/linkedin-post-generator
+https://easyworktools.online/blog/how-to-create-a-favicon-for-your-website
+https://easyworktools.online/blog/blog-outline-generator
+https://easyworktools.online/blog/how-to-count-words-and-characters
+https://easyworktools.online/blog/how-to-test-regular-expressions
+https://easyworktools.online/blog/how-to-convert-json-to-csv
+https://easyworktools.online/blog/sentence-rewriter
+https://easyworktools.online/blog/how-to-merge-split-pdf-files
+https://easyworktools.online/blog/how-to-convert-image-to-base64
+https://easyworktools.online/blog/unix-timestamp-explained
+https://easyworktools.online/blog/real-estate-descriptions
+https://easyworktools.online/blog/how-to-convert-jpg-to-pdf
+https://easyworktools.online/blog/essay-writer
+https://easyworktools.online/blog/paragraph-writer
+https://easyworktools.online/blog/how-to-convert-text-case-online
+https://easyworktools.online/blog/how-to-escape-html-special-characters
+https://easyworktools.online/blog/tiktok-thumbnail-downloader
+https://easyworktools.online/blog/how-to-generate-youtube-tags
+https://easyworktools.online/blog/how-to-write-seo-meta-tags
+https://easyworktools.online/blog/how-to-compare-two-images-online
+https://easyworktools.online/blog/how-to-parse-and-read-a-url
+https://easyworktools.online/blog/how-to-optimize-svg-files
+https://easyworktools.online/blog/how-to-find-a-color-from-an-image
+https://easyworktools.online/blog/does-minifying-code-improve-page-speed
+https://easyworktools.online/blog/how-to-make-a-photo-collage-online
+https://easyworktools.online/blog/how-to-merge-or-stitch-images-together
+https://easyworktools.online/blog/what-is-flesch-reading-ease-score
+https://easyworktools.online/blog/how-to-find-and-replace-text
+https://easyworktools.online/blog/us-vs-uk-fluid-ounces
+https://easyworktools.online/blog/how-to-remove-exif-metadata-from-photos
+https://easyworktools.online/blog/how-to-crop-and-rotate-a-photo-online
+https://easyworktools.online/blog/podcast-script-writer
+https://easyworktools.online/blog/how-to-sort-a-list-alphabetically-online
+https://easyworktools.online/blog/how-to-resize-images-online
+https://easyworktools.online/blog/uppercase-lowercase-title-case-guide
+https://easyworktools.online/blog/instagram-caption-generator
+https://easyworktools.online/blog/instagram-reel-post-cover-downloader
+https://easyworktools.online/blog/how-to-verify-an-image-file-is-genuine
+https://easyworktools.online/blog/how-to-reduce-pdf-file-size
+https://easyworktools.online/blog/md5-vs-sha256-hashing-explained
+https://easyworktools.online/blog/how-to-resize-vs-compress-images
+https://easyworktools.online/blog/how-to-split-an-image-into-a-grid
+https://easyworktools.online/blog/kg-to-lbs-explained
+https://easyworktools.online/blog/tone-of-voice
+https://easyworktools.online/blog/how-to-clean-up-copied-text
+https://easyworktools.online/blog/mph-to-kph-explained
+https://easyworktools.online/blog/paragraph-completer
+https://easyworktools.online/blog/poll-generator
+https://easyworktools.online/blog/pinterest-pin-thumbnail-downloader
+https://easyworktools.online/blog/post-writer
+https://easyworktools.online/blog/privacy-policy-generator
+https://easyworktools.online/blog/search
+https://easyworktools.online/blog/twitter-generator
+https://easyworktools.online/blog/nda-generator
+https://easyworktools.online/blog/paragraph-rewriter
+https://easyworktools.online/blog/temperature-scales-explained
+https://easyworktools.online/blog/story-generator
+https://easyworktools.online/blog/what-is-lorem-ipsum
+https://easyworktools.online/blog/title-rewriter
+https://easyworktools.online/blog/torque-units-explained
+https://easyworktools.online/blog/translate
+https://easyworktools.online/blog/url-encoding-explained
+https://easyworktools.online/blog/how-to-create-seo-url-slugs
+https://easyworktools.online/blog/vimeo-thumbnail-downloader
+https://easyworktools.online/blog/us-vs-uk-gallons
+https://easyworktools.online/blog/summarize-youtube
+https://easyworktools.online/blog/tiktok-script-writer
+https://easyworktools.online/blog/youtube-script-writer
+https://easyworktools.online/blog/what-is-keyword-density-seo
+https://easyworktools.online/blog/word-counter
+https://easyworktools.online/blog/what-is-base64-encoding
+https://easyworktools.online/blog/uuid-versions-explained
+https://easyworktools.online/blog/how-to-prepare-images-for-web
+https://easyworktools.online/blog/instagram-story-idea
+https://easyworktools.online/blog/press-release-generator
+https://easyworktools.online/blog/trivia-generator
+https://easyworktools.online/blog/youtube-thumbnail-downloader
