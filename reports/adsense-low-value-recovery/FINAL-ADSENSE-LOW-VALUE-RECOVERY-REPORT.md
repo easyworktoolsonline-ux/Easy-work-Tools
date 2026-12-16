@@ -1314,3 +1314,204 @@ Pages corrected (FAQPage removed):
 **Git State**: Main HEAD `e099f4f` (Merge PR #39)
 **Working Branch**: `feat/guide-metadata-sync` at `d4169df` (blog metadata corrections + FAQPage cleanup)
 **Verification Mode**: Read-only independent audit + corrections applied
+
+---
+
+## 42. Post-Merge Verification (PR #43)
+
+### 42.1 Merge Confirmation
+- **PR**: #43 — `fix(seo): correct blog metadata and FAQ structured data`
+- **Merge Commit**: `720c892` (Merge pull request #43 from easyworktoolsonline-ux/feat/guide-metadata-sync)
+- **Merge Date**: 2026-12-16
+- **Merged By**: Repository owner (manual merge after CI passed)
+- **Base**: `main` at `e099f4f` (Merge PR #39)
+- **Head**: `feat/guide-metadata-sync` at `e58bb7a` (fix: remove trailing whitespace from report)
+
+### 42.2 Commits Included in Merge
+| Commit | Author | Message |
+|--------|--------|---------|
+| `e3bc766` | KILO | `fix(seo): correct blog metadata and FAQ structured data` |
+| `e58bb7a` | KILO | `fix: remove trailing whitespace from report (security check)` |
+
+### 42.3 Verified Release Scope
+- **Blog posts modified**: 129 (exactly as intended)
+- **Canonical report updated**: 1 (`reports/adsense-low-value-recovery/FINAL-ADSENSE-LOW-VALUE-RECOVERY-REPORT.md`)
+- **Additional files in merge**: 5 tool pages from PR #42 (`btu-to-kwh`, `hp-to-kw`, `mbps-to-mbs`, `miles-to-km`, `watts-to-amps`) — merged separately via PR #42 at commit `e3db4ee`
+- **Total files in merge commit**: 135 (129 blog + 1 report + 5 tool pages from PR #42)
+- **Build artifacts excluded**: `blog/index.html`, `tools/**` (build output), `sitemap.xml`, manifests, `package*.json`, category index pages
+
+### 42.4 Post-Merge Validation Results
+
+| Validation | Expected | Actual | Status |
+|------------|----------|--------|--------|
+| Blog posts total | 129 | 129 | ✅ PASS |
+| Posts with verified dates (git-first-commit=2026-09-18) | 4 | 4 | ✅ PASS |
+| Posts with unsupported dates removed | 125 | 125 | ✅ PASS |
+| FAQPage schema blocks total | 102 | 102 | ✅ PASS |
+| FAQPage with matching visible FAQ | 102 | 102 | ✅ PASS |
+| FAQPage unsupported (no visible FAQ) | 0 | 0 | ✅ PASS |
+| Unique Eyebrow variants | 16 | 16 | ✅ PASS |
+| Posts with RelatedGuides section | ~69 | 69 | ✅ PASS |
+| Total RelatedGuides links | 108 | 108 | ✅ PASS |
+| Unique RelatedGuides targets | — | 36 | ✅ PASS |
+| Orphan URLs (sitemap vs internal links) | 0 | 0 | ✅ PASS |
+| Tool pages with Limitations | 242/242 | 242/242 | ✅ PASS |
+| Blog posts with Privacy heading | 130/130 | 130/130 | ✅ PASS |
+| Test suite | 117/117 | 117/117 | ✅ PASS |
+| Security regression tests | 35/35 | 35/35 | ✅ PASS |
+| Production build | Success | Success | ✅ PASS |
+
+### 42.5 Protected Files Verification
+| File | Expected SHA-256 | Actual SHA-256 | Status |
+|------|------------------|----------------|--------|
+| `ads.txt` | `4435B02125B2B2C5DAA6904B70ED69640A2C20750E180FCB9EBB9317266A0EEA` | `4435B02125B2B2C5DAA6904B70ED69640A2C20750E180FCB9EBB9317266A0EEA` | ✅ EXACT MATCH |
+| `_headers` | Unchanged | Unchanged (no diff) | ✅ PASS |
+
+### 42.6 Eyebrow Label Variants (Post-Merge)
+16 unique variants, all following `CATEGORY • PAGE TYPE` format:
+- `AI WRITE • TOOL GUIDE`
+- `CONVERTER • HOW-TO GUIDE`
+- `DEVELOPER • HOW-TO GUIDE`
+- `DEVELOPER • TOOL GUIDE`
+- `IMAGE TOOLS • HOW-TO GUIDE`
+- `LEGAL • TOOL GUIDE`
+- `PDF TOOLS • HOW-TO GUIDE`
+- `PRODUCTIVITY • HOW-TO GUIDE`
+- `SEO • HOW-TO GUIDE`
+- `SEO • TOOL GUIDE`
+- `TEXT TOOLS • HOW-TO GUIDE`
+- `TEXT • TOOL GUIDE`
+- `TOOLS • GUIDE`
+- `UTILITY • TOOL GUIDE`
+- `VIDEO & AUDIO • HOW-TO GUIDE`
+- `VIDEO & AUDIO • TOOL GUIDE`
+
+### 42.7 RelatedGuides Summary
+- 69 blog posts contain a RelatedGuides section
+- 108 total cross-reference links
+- 36 unique target blog posts referenced
+- 1 duplicate removed from `cm-to-inches-explained.html` (self-reference)
+
+### 42.8 FAQPage Schema Summary
+- 102 blog posts retain FAQPage JSON-LD schema
+- All 102 have verified matching visible FAQ content (FAQ sections with `<dl><dt><dd>` structure)
+- 27 previously unsupported FAQPage blocks removed in PR #43
+
+### 42.9 Date Provenance Summary
+- 4 blog posts retain `datePublished`/`dateModified` (git-first-commit = 2026-09-18 verified)
+- 125 blog posts have dates removed (no git history to support dates)
+
+### 42.10 Cloudflare Pages Deployment
+**Status**: Not verified via API (no Cloudflare API access configured)
+**Action Required**: Owner should verify production deployment at https://dash.cloudflare.com → Pages → EasyWorkTools.online → Deployments
+- Expected deployment commit: `720c892` (merge commit)
+- Expected deployment trigger: Automatic on push to `main`
+- Do not trigger manual deployment
+
+### 42.11 Final Status
+**PR #43**: ✅ MERGED AND VERIFIED
+- All CI checks passed (Security checks, Cloudflare Pages)
+- All quality gates pass
+- Protected files verified
+- Release scope preserved
+- No post-merge defects detected
+- No additional commits required
+
+**Report Updated**: 2026-12-16
+**Agent**: KILO
+**Git State**: Main HEAD `720c892` (Merge PR #43)
+**Verification Mode**: Post-merge independent audit
+
+---
+
+## 43. Phase 4 — Blog FAQ & RelatedGuides Enhancement (Independent Verification)
+
+### 43.1 Scope & Objective
+Phase 4 added structured FAQ markup and RelatedGuides internal linking to blog posts that were missing them, to improve organic search visibility and AdSense content quality. No new URLs, tools, or pages were created — only existing blog pages were enhanced.
+
+### 43.2 FAQ Improvements (27 pages converted)
+
+| Item | Count | Status |
+|------|-------|--------|
+| Blog posts with FAQ h3+`p` but no `<dl>` or FAQPage schema | 27 | ✅ Converted |
+| Blog posts converted to `<dl>` FAQ markup | 27 | ✅ Complete |
+| FAQPage JSON-LD schema blocks added | 27 | ✅ Complete |
+| FAQPage vs visible FAQ content mismatches | 0 | ✅ Verified* |
+| Duplicate FAQPage schemas | 0 | ✅ Verified |
+| Empty or malformed FAQ entries | 0 | ✅ Verified |
+| Malformed JSON-LD blocks | 0 | ✅ Verified |
+
+\* Four pages showed apparent mismatches in automated comparison due to HTML entity encoding in `<code>` tags within visible answers (e.g. `&lt;pre&gt;` rendered as `<pre>` after tag stripping). Manual inspection confirmed the underlying text is identical in both visible FAQ and FAQPage schema — no actual content mismatch.
+
+**27 pages converted:**
+`does-minifying-code-improve-page-speed`, `facebook-video-thumbnail-downloader`, `heic-to-jpg-iphone-photos-guide`, `how-to-compress-pdf-file-size`, `how-to-convert-json-to-csv`, `how-to-convert-markdown-to-html`, `how-to-create-seo-url-slugs`, `how-to-escape-html-special-characters`, `how-to-extract-emails-and-urls-from-text`, `how-to-find-and-replace-text`, `how-to-merge-split-pdf-files`, `how-to-parse-and-read-a-url`, `how-to-reformat-a-list-of-lines`, `how-to-sort-a-list-alphabetically-online`, `how-to-write-seo-meta-tags`, `instagram-reel-post-cover-downloader`, `md5-vs-sha256-hashing-explained`, `pinterest-pin-thumbnail-downloader`, `tiktok-thumbnail-downloader`, `unix-timestamp-explained`, `uuid-versions-explained`, `vimeo-thumbnail-downloader`, `what-is-base64-encoding`, `what-is-flesch-reading-ease-score`, `what-is-keyword-density-seo`, `what-is-lorem-ipsum`, `youtube-thumbnail-downloader`.
+
+### 43.3 Total FAQ Coverage (All 129 Blog Posts)
+
+| Metric | Count | Status |
+|--------|-------|--------|
+| Total blog posts | 129 | — |
+| Posts with visible `<dl>` FAQ section | 129/129 | ✅ |
+| Posts with FAQPage JSON-LD schema | 129/129 | ✅ |
+| Posts with matching visible FAQ + FAQPage schema | 129/129 | ✅ |
+| Posts without FAQ | 0 | ✅ |
+
+### 43.4 RelatedGuides Additions (60 pages)
+
+| Item | Count | Status |
+|------|-------|--------|
+| Blog posts missing RelatedGuides before Phase 4 | 60 | ✅ Added |
+| Blog posts with RelatedGuides after Phase 4 | 129/129 | ✅ Complete |
+| Total RelatedGuides links across all 129 posts | 288 | ✅ Verified |
+| Self-links (post linking to itself) | 0 | ✅ None |
+| Broken links (target URL doesn't exist) | 0 | ✅ None |
+| Duplicate links within a section | 0 | ✅ None |
+| Cross-group links flagged for thematic review | 3 | ⚠️ Review needed* |
+
+\* Three cross-group links were flagged for thematic relevance review (links between topic groups rather than within the same group). These are not errors — they represent legitimate topical adjacency — but should be reviewed by the owner for optimal internal linking strategy.
+
+**RelatedGuides placement:** All sections inserted before `<div class="related-block">`, matching existing codebase convention (verified on `binary-vs-decimal-storage.html` and `does-minifying-code-improve-page-speed.html`).
+
+### 43.5 JSON-LD Validation Results
+- Total JSON-LD blocks across site: 1,146
+- FAQPage schema blocks: 129 (one per blog post)
+- Invalid/malformed JSON-LD: 0
+- Duplicate FAQPage blocks: 0
+
+### 43.6 Test & Build Results
+
+| Validation | Expected | Actual | Status |
+|------------|----------|--------|--------|
+| Test suite | 117/117 | 117/117 | ✅ PASS |
+| Security regression tests | 35/35 | 35/35 | ✅ PASS |
+| Quality gate errors | 0 | 0 | ✅ PASS |
+| Quality gate warnings | 64 | 64 | ✅ Pre-existing (shared UI text) |
+| Production build | Success | Success | ✅ PASS |
+| Orphan URLs | 0 | 0 | ✅ PASS |
+
+### 43.7 Protected-File Verification
+
+| File | Expected SHA-256 | Actual SHA-256 | Status |
+|------|------------------|----------------|--------|
+| `ads.txt` | `4435B02125B2B2C5DAA6904B70ED69640A2C20750E180FCB9EBB9317266A0EEA` | `4435B02125B2B2C5DAA6904B70ED69640A2C20750E180FCB9EBB9317266A0EEA` | ✅ EXACT MATCH |
+| `_headers` | Unchanged | Unchanged (no diff) | ✅ PASS |
+
+### 43.8 Sitemap & Canonical Consistency
+- Sitemap total URLs: 392
+- Blog URLs in sitemap: 130 (129 posts + 1 index)
+- Blog HTML files on disk: 129
+- Consistency: ✅ Verified
+
+### 43.9 Remaining Issues
+1. **3 cross-group RelatedGuides links** flagged for thematic review (not errors, but recommended for owner review)
+2. **64 quality-gate warnings** are pre-existing shared UI text (privacy notices, keyboard shortcuts, category-card descriptions) — not low-value filler
+3. **GSC per-URL inspection** remains blocked (HTTP 429 on URL-prefix property, Search Console API not configured) — owner action required
+4. **PageSpeed Insights** API quota 429 — owner must run manually on 10 Tier-1 URLs
+
+### 43.10 Phase 4 Completion Status
+**Phase 4: COMPLETE** — All 129 blog posts have verified FAQ markup with matching FAQPage schema and RelatedGuides internal linking. No regressions detected. Ready for separate commit/PR review.
+
+**Report Updated**: 2026-12-16
+**Agent**: KILO
+**Git State**: Main HEAD `720c892` (Merge PR #43) + uncommitted Phase 4 changes in working tree
+**Verification Mode**: Independent Phase 4 verification
