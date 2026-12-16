@@ -14,10 +14,7 @@
 
 <link rel="stylesheet" href="../assets/styles.css?v=3">
 
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://easyworktools.online/blog/how-to-escape-html-special-characters"}, "headline": "How to Display Special Characters Safely in HTML", "description": "Why characters like < > and & need to be converted to HTML entities before displaying them on a page, and how encoding helps prevent broken markup and XSS.", "author": {"@type": "Organization", "name": "EasyWorkTools.online"}, "publisher": {"@type": "Organization", "name": "EasyWorkTools.online", "logo": {"@type": "ImageObject", "url": "https://easyworktools.online/assets/favicon-512.png"}}, "image": "https://easyworktools.online/assets/og-image.png", "url": "https://easyworktools.online/blog/how-to-escape-html-special-characters", "datePublished": "2026-09-25", "dateModified": "2026-09-25"}</script>
-
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://easyworktools.online/blog/how-to-escape-html-special-characters#faq","mainEntity":[{"@type":"Question","name":"Does encoding protect against every kind of XSS attack?","acceptedAnswer":{"@type":"Answer","text":"It's one important defense, but not a complete solution on its own — proper context-aware output encoding and other security practices are still needed in real applications."}},{"@type":"Question","name":"What's the difference between named and numeric entities?","acceptedAnswer":{"@type":"Answer","text":"Named entities like &amp; are easier to read; numeric entities like &#38; represent the same character by Unicode code point and work even without a common named entity."}},{"@type":"Question","name":"Will encoding change how my text displays to users?","acceptedAnswer":{"@type":"Answer","text":"No — a correctly encoded character displays exactly as the original character once the browser renders the HTML; encoding only affects how it's represented in the underlying markup."}}]}</script>
-
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","mainEntityOfPage":{"@type":"WebPage","@id":"https://easyworktools.online/blog/how-to-escape-html-special-characters"},"headline":"How to Display Special Characters Safely in HTML","description":"Why characters like < > and & need to be converted to HTML entities before displaying them on a page, and how encoding helps prevent broken markup and XSS.","author":{"@type":"Organization","name":"EasyWorkTools.online"},"publisher":{"@type":"Organization","name":"EasyWorkTools.online","logo":{"@type":"ImageObject","url":"https://easyworktools.online/assets/favicon-512.png"}},"image":"https://easyworktools.online/assets/og-image.png","url":"https://easyworktools.online/blog/how-to-escape-html-special-characters"}</script>
 
 <link rel="preload" href="../assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -66,7 +63,7 @@
 
 
 <article>
-<p class="eyebrow">DEVELOPER TOOLS • GUIDE</p>
+<p class="eyebrow">DEVELOPER • TOOL GUIDE</p>
 <h1>How to Display Special Characters Safely in HTML</h1>
 <p class="article-lead">Try to display the literal text "&lt;script&gt;" or "Tom &amp; Jerry" directly inside an HTML page, and the browser either breaks or interprets it as markup instead of text. HTML entities are the fix.</p>
 <a class="article-tool-cta" data-cat="developer" href="../tools/html-entity-encoder-decoder/"><span class="article-tool-cta__label">Try <strong>HTML Entity Encoder &amp; Decoder</strong></span><span class="article-tool-cta__go" aria-hidden="true">&rarr;</span></a><div class="article-ad-slot" aria-hidden="true"></div>
