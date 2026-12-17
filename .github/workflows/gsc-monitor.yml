@@ -93,20 +93,30 @@ jobs:
       - name: Create or update state PR
         if: success()
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          EXISTING_PR=$(gh pr list --head ${{ env.STATE_BRANCH }} --base main --state open --json number,url -q '.[0].number' 2>/dev/null || echo "")
+          # Check if PR already exists for this branch
+          PR_JSON=$(curl -s -H "Authorization: token $GITHUB_TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/easyworktoolsonline-ux/Easy-work-Tools/pulls?head=easyworktoolsonline-ux:${{ env.STATE_BRANCH }}&base=main&state=open")
 
-          if [ -n "$EXISTING_PR" ] && [ "$EXISTING_PR" != "null" ]; then
-            echo "Updating existing PR #$EXISTING_PR"
-            gh pr edit "$EXISTING_PR" \
-              --title "chore(gsc-monitor): update indexing state $(date -u +%Y-%m-%d)" \
-              --body "Automated GSC monitoring state update from scheduled run."
+          EXISTING_PR_NUMBER=$(echo "$PR_JSON" | node -e "
+            const d = require('fs').readFileSync(0, 'utf8');
+            try { const j = JSON.parse(d); console.log(j[0]?.number || ''); } catch { console.log(''); }
+          ")
+
+          if [ -n "$EXISTING_PR_NUMBER" ]; then
+            echo "Updating existing PR #$EXISTING_PR_NUMBER"
+            curl -s -X PATCH -H "Authorization: token $GITHUB_TOKEN" \
+              -H "Accept: application/vnd.github+json" \
+              -H "Content-Type: application/json" \
+              -d "{\"title\":\"chore(gsc-monitor): update indexing state $(date -u +%Y-%m-%d)\"}" \
+              "https://api.github.com/repos/easyworktoolsonline-ux/Easy-work-Tools/pulls/$EXISTING_PR_NUMBER" > /dev/null
           else
             echo "Creating new PR"
-            gh pr create \
-              --head ${{ env.STATE_BRANCH }} \
-              --base main \
-              --title "chore(gsc-monitor): update indexing state $(date -u +%Y-%m-%d)" \
-              --body "Automated GSC monitoring state update from scheduled run."
+            curl -s -X POST -H "Authorization: token $GITHUB_TOKEN" \
+              -H "Accept: application/vnd.github+json" \
+              -H "Content-Type: application/json" \
+              -d "{\"title\":\"chore(gsc-monitor): update indexing state $(date -u +%Y-%m-%d)\",\"body\":\"Automated GSC monitoring state update from scheduled run.\",\"head\":\"easyworktoolsonline-ux:${{ env.STATE_BRANCH }}\",\"base\":\"main\"}" \
+              "https://api.github.com/repos/easyworktoolsonline-ux/Easy-work-Tools/pulls" > /dev/null
           fi
