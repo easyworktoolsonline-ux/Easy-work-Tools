@@ -7,6 +7,7 @@
 const INSPECTION_ENDPOINT = 'https://searchconsole.googleapis.com/v1/urlInspection/index:inspect';
 const MAX_RETRIES = 3;
 const INITIAL_BACKOFF_MS = 2000;
+let debugLogged = false;
 
 // Inspect a single URL via the URL Inspection API.
 // Returns { ok: true, data } or { ok: false, error, status, retryable }.
@@ -30,6 +31,10 @@ export async function inspectUrl(accessToken, siteUrl, inspectionUrl, options = 
 
     if (resp.ok) {
       const data = await resp.json();
+      if (!debugLogged) {
+        console.log('[DEBUG] First API response:', JSON.stringify(data, null, 2).substring(0, 1000));
+        debugLogged = true;
+      }
       return { ok: true, data, status: resp.status };
     }
 
