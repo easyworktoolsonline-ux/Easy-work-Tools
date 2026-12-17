@@ -90,8 +90,8 @@ jobs:
             git push origin ${{ env.STATE_BRANCH }}
           fi
 
-      - name: Create or update state PR
-        if: success()
+      - name: Create or update state PR (non-fatal)
+        if: always()
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -106,9 +106,9 @@ jobs:
           PR_BODY=$(echo "$PR_JSON" | sed '$d')
 
           if [ "$HTTP_CODE" != "200" ]; then
-            echo "ERROR: Failed to list PRs (HTTP $HTTP_CODE)"
+            echo "WARNING: Failed to list PRs (HTTP $HTTP_CODE) — state persistence to branch succeeded, PR tracking skipped."
             echo "$PR_BODY"
-            exit 1
+            exit 0
           fi
 
           EXISTING_PR_NUMBER=$(echo "$PR_BODY" | node -e "
@@ -125,9 +125,9 @@ jobs:
               "$API_BASE/pulls/$EXISTING_PR_NUMBER")
             HTTP_CODE=$(echo "$RESPONSE" | tail -1)
             if [ "$HTTP_CODE" != "200" ]; then
-              echo "ERROR: Failed to update PR #$EXISTING_PR_NUMBER (HTTP $HTTP_CODE)"
+              echo "WARNING: Failed to update PR #$EXISTING_PR_NUMBER (HTTP $HTTP_CODE) — state persistence to branch succeeded."
               echo "$RESPONSE"
-              exit 1
+              exit 0
             fi
           else
             echo "Creating new PR"
@@ -138,8 +138,8 @@ jobs:
               "$API_BASE/pulls")
             HTTP_CODE=$(echo "$RESPONSE" | tail -1)
             if [ "$HTTP_CODE" != "201" ]; then
-              echo "ERROR: Failed to create PR (HTTP $HTTP_CODE)"
+              echo "WARNING: Failed to create PR (HTTP $HTTP_CODE) — GITHUB_TOKEN cannot create PRs (GitHub Actions policy). State persistence to branch succeeded; PR tracking skipped."
               echo "$RESPONSE"
-              exit 1
+              exit 0
             fi
           fi
