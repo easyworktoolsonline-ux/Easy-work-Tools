@@ -1,0 +1,72 @@
+name: GSC Indexing Monitoring
+
+on:
+  schedule:
+    # Daily at 02:00 UTC — conservative schedule within Google API quotas
+    - cron: '0 2 * * *'
+  workflow_dispatch:
+    # Allow manual trigger for testing
+    inputs:
+      max_urls:
+        description: 'Maximum URLs to inspect this run'
+        default: '50'
+        required: false
+      batch_concurrency:
+        description: 'Concurrent inspection requests'
+        default: '5'
+        required: false
+
+env:
+  NODE_VERSION: '20'
+
+# Prevent overlapping runs — only one GSC monitoring run at a time
+concurrency:
+  group: gsc-monitor
+  cancel-in-progress: false
+
+jobs:
+  gsc-monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write   # required to commit state back to repository
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run GSC indexing monitor
+        env:
+          GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+          GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
+          MAX_URLS_PER_RUN: ${{ inputs.max_urls || 50 }}
+          BATCH_CONCURRENCY: ${{ inputs.batch_concurrency || 5 }}
+        run: node scripts/gsc-monitor.mjs
+
+      - name: Commit updated state to repository
+        if: success()
+        env:
+          GIT_AUTHOR_NAME: github-actions[bot]
+          GIT_AUTHOR_EMAIL: github-actions[bot]@users.noreply.github.com
+          GIT_COMMITTER_NAME: github-actions[bot]
+          GIT_COMMITTER_EMAIL: github-actions[bot]@users.noreply.github.com
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add state/
+          git add reports/gsc-monitor-*.md reports/gsc-monitor-*.json 2>/dev/null || true
+          if git diff --staged --quiet; then
+            echo "No state changes to commit."
+          else
+            git commit -m "chore(gsc-monitor): update state and reports $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            git push
+          fi
