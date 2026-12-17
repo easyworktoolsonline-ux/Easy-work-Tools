@@ -1,19 +1,19 @@
 # GSC Indexing Monitor — Execution Report
 
-**Run ID:** run-1797546682158
-**Started:** 2026-12-17T22:31:22.158Z
-**Completed:** 2026-12-17T22:31:36.663Z
+**Run ID:** run-1797547181431
+**Started:** 2026-12-17T22:39:41.431Z
+**Completed:** 2026-12-17T22:39:41.651Z
 **Site:** sc-domain:easyworktools.online
-**Status:** completed
+**Status:** idle
 
 ## Summary
 
 | Metric | Value |
 |--------|-------|
-| URLs processed | 5 |
+| URLs processed | 0 |
 | URLs indexed | 0 |
 | URLs not indexed | 0 |
-| Errors | 5 |
+| Errors | 0 |
 | Total tracked | 373 |
 | Total indexed | 0 |
 | Total not indexed | 0 |
@@ -22,31 +22,6 @@
 ## By State
 
 | api_error | 373 |
-
-## Alerts
-
-| Severity | Type | Message | URL |
-|----------|------|---------|-----|
-| medium | inspection_error | Inspection failed for https://easyworktools.online/tools/ai-write/real-estate-descriptions/: rate_limited | https://easyworktools.online/tools/ai-write/real-estate-descriptions/ |
-| medium | inspection_error | Inspection failed for https://easyworktools.online/tools/ai-write/search/: rate_limited | https://easyworktools.online/tools/ai-write/search/ |
-| medium | inspection_error | Inspection failed for https://easyworktools.online/tools/ai-write/sentence-rewriter/: rate_limited | https://easyworktools.online/tools/ai-write/sentence-rewriter/ |
-| medium | inspection_error | Inspection failed for https://easyworktools.online/tools/ai-write/story-generator/: rate_limited | https://easyworktools.online/tools/ai-write/story-generator/ |
-| medium | inspection_error | Inspection failed for https://easyworktools.online/tools/ai-write/summarize-youtube/: rate_limited | https://easyworktools.online/tools/ai-write/summarize-youtube/ |
-| medium | inspection_error | Inspection failed for https://easyworktools.online/tools/ai-write/tiktok-script-writer/: rate_limited | https://easyworktools.online/tools/ai-write/tiktok-script-writer/ |
-| medium | inspection_error | Inspection failed for https://easyworktools.online/tools/ai-write/title-rewriter/: rate_limited | https://easyworktools.online/tools/ai-write/title-rewriter/ |
-| medium | inspection_error | Inspection failed for https://easyworktools.online/tools/ai-write/tone-of-voice/: rate_limited | https://easyworktools.online/tools/ai-write/tone-of-voice/ |
-| medium | inspection_error | Inspection failed for https://easyworktools.online/tools/ai-write/translate/: rate_limited | https://easyworktools.online/tools/ai-write/translate/ |
-| medium | inspection_error | Inspection failed for https://easyworktools.online/tools/ai-write/trivia-generator/: rate_limited | https://easyworktools.online/tools/ai-write/trivia-generator/ |
-| medium | inspection_error | Inspection failed for https://easyworktools.online/tools/ai-write/twitter-generator/: rate_limited | https://easyworktools.online/tools/ai-write/twitter-generator/ |
-| medium | inspection_error | Inspection failed for https://easyworktools.online/tools/ai-write/word-counter/: rate_limited | https://easyworktools.online/tools/ai-write/word-counter/ |
-| medium | inspection_error | Inspection failed for https://easyworktools.online/tools/ai-write/youtube-script-writer/: rate_limited | https://easyworktools.online/tools/ai-write/youtube-script-writer/ |
-| medium | inspection_error | Inspection failed for https://easyworktools.online/tools/amps-per-meter-to-oersted/: rate_limited | https://easyworktools.online/tools/amps-per-meter-to-oersted/ |
-| medium | inspection_error | Inspection failed for https://easyworktools.online/tools/audio-converter/: rate_limited | https://easyworktools.online/tools/audio-converter/ |
-| medium | inspection_error | Inspection failed for https://easyworktools.online/tools/age-calculator/: rate_limited | https://easyworktools.online/tools/age-calculator/ |
-| medium | inspection_error | Inspection failed for https://easyworktools.online/tools/ai-write/ai-detector/: rate_limited | https://easyworktools.online/tools/ai-write/ai-detector/ |
-| medium | inspection_error | Inspection failed for https://easyworktools.online/tools/ai-write/ai-humanizer/: rate_limited | https://easyworktools.online/tools/ai-write/ai-humanizer/ |
-| medium | inspection_error | Inspection failed for https://easyworktools.online/tools/ai-write/ai-rephraser/: rate_limited | https://easyworktools.online/tools/ai-write/ai-rephraser/ |
-| medium | inspection_error | Inspection failed for https://easyworktools.online/tools/ai-write/article-generator/: rate_limited | https://easyworktools.online/tools/ai-write/article-generator/ |
 
 ## Quota & Safety
 
