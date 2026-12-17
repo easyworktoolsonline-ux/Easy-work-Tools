@@ -19,7 +19,7 @@ test('gsc-monitor: module exports are accessible', async () => {
   // Verify it imports from intelligence modules
   assert.ok(source.includes('from \'../intelligence/oauth.js\''), 'Imports oauth module');
   assert.ok(source.includes('from \'../intelligence/inspection.js\''), 'Imports inspection module');
-  assert.ok(source.includes('from \'../intelligence/persistence.js\''), 'Imports persistence module');
+  assert.ok(source.includes('from \'../intelligence/persistence.mjs\''), 'Imports persistence module');
 
   // Verify SITE_URL constant
   assert.ok(source.includes("sc-domain:easyworktools.online"), 'Has correct SITE_URL');

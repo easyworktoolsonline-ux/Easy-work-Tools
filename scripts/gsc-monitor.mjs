@@ -38,7 +38,7 @@ import {
   acknowledgeAlert,
   summarizeInventory,
   getPriorityQueue,
-} from '../intelligence/persistence.js';
+} from '../intelligence/persistence.mjs';
 
 const SITE_URL = 'sc-domain:easyworktools.online';
 const TOKEN_URI = 'https://oauth2.googleapis.com/token';
