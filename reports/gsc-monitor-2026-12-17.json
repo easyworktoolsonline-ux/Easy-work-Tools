@@ -1,7 +1,7 @@
 {
-  "runId": "run-1797485490741",
-  "startedAt": "2026-12-17T05:31:30.741Z",
-  "completedAt": "2026-12-17T05:32:46.594Z",
+  "runId": "run-1797485783022",
+  "startedAt": "2026-12-17T05:36:23.022Z",
+  "completedAt": "2026-12-17T05:37:41.576Z",
   "site": "sc-domain:easyworktools.online",
   "status": "completed",
   "config": {
@@ -27,408 +27,7 @@
       "not_inspected": 323
     }
   },
-  "transitions": [
-    {
-      "url": "https://easyworktools.online/tools/age-calculator/",
-      "category": "tool",
-      "transitionedAt": "2026-12-17T05:32:46.590Z",
-      "fromState": "not_inspected",
-      "toState": "api_error",
-      "reason": "Transitioned from not_inspected to api_error"
-    },
-    {
-      "url": "https://easyworktools.online/tools/ai-write/ai-detector/",
-      "category": "tool",
-      "transitionedAt": "2026-12-17T05:32:46.590Z",
-      "fromState": "not_inspected",
-      "toState": "api_error",
-      "reason": "Transitioned from not_inspected to api_error"
-    },
-    {
-      "url": "https://easyworktools.online/tools/ai-write/ai-humanizer/",
-      "category": "tool",
-      "transitionedAt": "2026-12-17T05:32:46.590Z",
-      "fromState": "not_inspected",
-      "toState": "api_error",
-      "reason": "Transitioned from not_inspected to api_error"
-    },
-    {
-      "url": "https://easyworktools.online/tools/ai-write/ai-rephraser/",
-      "category": "tool",
-      "transitionedAt": "2026-12-17T05:32:46.590Z",
-      "fromState": "not_inspected",
-      "toState": "api_error",
-      "reason": "Transitioned from not_inspected to api_error"
-    },
-    {
-      "url": "https://easyworktools.online/tools/ai-write/article-generator/",
-      "category": "tool",
-      "transitionedAt": "2026-12-17T05:32:46.590Z",
-      "fromState": "not_inspected",
-      "toState": "api_error",
-      "reason": "Transitioned from not_inspected to api_error"
-    },
-    {
-      "url": "https://easyworktools.online/tools/ai-write/article-rewriter/",
-      "category": "tool",
-      "transitionedAt": "2026-12-17T05:32:46.590Z",
-      "fromState": "not_inspected",
-      "toState": "api_error",
-      "reason": "Transitioned from not_inspected to api_error"
-    },
-    {
-      "url": "https://easyworktools.online/tools/ai-write/article-writer/",
-      "category": "tool",
-      "transitionedAt": "2026-12-17T05:32:46.590Z",
-      "fromState": "not_inspected",
-      "toState": "api_error",
-      "reason": "Transitioned from not_inspected to api_error"
-    },
-    {
-      "url": "https://easyworktools.online/tools/ai-write/bill-of-sale/",
-      "category": "tool",
-      "transitionedAt": "2026-12-17T05:32:46.590Z",
-      "fromState": "not_inspected",
-      "toState": "api_error",
-      "reason": "Transitioned from not_inspected to api_error"
-    },
-    {
-      "url": "https://easyworktools.online/tools/ai-write/blog-outline-generator/",
-      "category": "tool",
-      "transitionedAt": "2026-12-17T05:32:46.590Z",
-      "fromState": "not_inspected",
-      "toState": "api_error",
-      "reason": "Transitioned from not_inspected to api_error"
-    },
-    {
-      "url": "https://easyworktools.online/tools/ai-write/blog-post-generator/",
-      "category": "tool",
-      "transitionedAt": "2026-12-17T05:32:46.590Z",
-      "fromState": "not_inspected",
-      "toState": "api_error",
-      "reason": "Transitioned from not_inspected to api_error"
-    },
-    {
-      "url": "https://easyworktools.online/tools/ai-write/blog-post-ideas/",
-      "category": "tool",
-      "transitionedAt": "2026-12-17T05:32:46.590Z",
-      "fromState": "not_inspected",
-      "toState": "api_error",
-      "reason": "Transitioned from not_inspected to api_error"
-    },
-    {
-      "url": "https://easyworktools.online/tools/ai-write/blog-post-rewriter/",
-      "category": "tool",
-      "transitionedAt": "2026-12-17T05:32:46.590Z",
-      "fromState": "not_inspected",
-      "toState": "api_error",
-      "reason": "Transitioned from not_inspected to api_error"
-    },
-    {
-      "url": "https://easyworktools.online/tools/ai-write/business-name-generator/",
-      "category": "tool",
-      "transitionedAt": "2026-12-17T05:32:46.590Z",
-      "fromState": "not_inspected",
-      "toState": "api_error",
-      "reason": "Transitioned from not_inspected to api_error"
-    },
-    {
-      "url": "https://easyworktools.online/tools/ai-write/business-plan-generator/",
-      "category": "tool",
-      "transitionedAt": "2026-12-17T05:32:46.590Z",
-      "fromState": "not_inspected",
-      "toState": "api_error",
-      "reason": "Transitioned from not_inspected to api_error"
-    },
-    {
-      "url": "https://easyworktools.online/tools/ai-write/business-slogan-generator/",
-      "category": "tool",
-      "transitionedAt": "2026-12-17T05:32:46.590Z",
-      "fromState": "not_inspected",
-      "toState": "api_error",
-      "reason": "Transitioned from not_inspected to api_error"
-    },
-    {
-      "url": "https://easyworktools.online/tools/ai-write/cold-email-writer/",
-      "category": "tool",
-      "transitionedAt": "2026-12-17T05:32:46.590Z",
-      "fromState": "not_inspected",
-      "toState": "api_error",
-      "reason": "Transitioned from not_inspected to api_error"
-    },
-    {
-      "url": "https://easyworktools.online/tools/ai-write/content-brief-generator/",
-      "category": "tool",
-      "transitionedAt": "2026-12-17T05:32:46.590Z",
-      "fromState": "not_inspected",
-      "toState": "api_error",
-      "reason": "Transitioned from not_inspected to api_error"
-    },
-    {
-      "url": "https://easyworktools.online/tools/ai-write/content-improver/",
-      "category": "tool",
-      "transitionedAt": "2026-12-17T05:32:46.590Z",
-      "fromState": "not_inspected",
-      "toState": "api_error",
-      "reason": "Transitioned from not_inspected to api_error"
-    },
-    {
-      "url": "https://easyworktools.online/tools/ai-write/content-paraphraser/",
-      "category": "tool",
-      "transitionedAt": "2026-12-17T05:32:46.590Z",
-      "fromState": "not_inspected",
-      "toState": "api_error",
-      "reason": "Transitioned from not_inspected to api_error"
-    },
-    {
-      "url": "https://easyworktools.online/tools/ai-write/content-planner/",
-      "category": "tool",
-      "transitionedAt": "2026-12-17T05:32:46.590Z",
-      "fromState": "not_inspected",
-      "toState": "api_error",
-      "reason": "Transitioned from not_inspected to api_error"
-    },
-    {
-      "url": "https://easyworktools.online/tools/ai-write/content-shortener/",
-      "category": "tool",
-      "transitionedAt": "2026-12-17T05:32:46.590Z",
-      "fromState": "not_inspected",
-      "toState": "api_error",
-      "reason": "Transitioned from not_inspected to api_error"
-    },
-    {
-      "url": "https://easyworktools.online/tools/ai-write/content-summarizer/",
-      "category": "tool",
-      "transitionedAt": "2026-12-17T05:32:46.590Z",
-      "fromState": "not_inspected",
-      "toState": "api_error",
-      "reason": "Transitioned from not_inspected to api_error"
-    },
-    {
-      "url": "https://easyworktools.online/tools/ai-write/essay-writer/",
-      "category": "tool",
-      "transitionedAt": "2026-12-17T05:32:46.590Z",
-      "fromState": "not_inspected",
-      "toState": "api_error",
-      "reason": "Transitioned from not_inspected to api_error"
-    },
-    {
-      "url": "https://easyworktools.online/tools/ai-write/explain-it/",
-      "category": "tool",
-      "transitionedAt": "2026-12-17T05:32:46.590Z",
-      "fromState": "not_inspected",
-      "toState": "api_error",
-      "reason": "Transitioned from not_inspected to api_error"
-    },
-    {
-      "url": "https://easyworktools.online/tools/ai-write/faq-generator/",
-      "category": "tool",
-      "transitionedAt": "2026-12-17T05:32:46.590Z",
-      "fromState": "not_inspected",
-      "toState": "api_error",
-      "reason": "Transitioned from not_inspected to api_error"
-    },
-    {
-      "url": "https://easyworktools.online/tools/ai-write/fb-headline-generator/",
-      "category": "tool",
-      "transitionedAt": "2026-12-17T05:32:46.590Z",
-      "fromState": "not_inspected",
-      "toState": "api_error",
-      "reason": "Transitioned from not_inspected to api_error"
-    },
-    {
-      "url": "https://easyworktools.online/tools/ai-write/grammar-fixer/",
-      "category": "tool",
-      "transitionedAt": "2026-12-17T05:32:46.590Z",
-      "fromState": "not_inspected",
-      "toState": "api_error",
-      "reason": "Transitioned from not_inspected to api_error"
-    },
-    {
-      "url": "https://easyworktools.online/tools/ai-write/instagram-caption-generator/",
-      "category": "tool",
-      "transitionedAt": "2026-12-17T05:32:46.590Z",
-      "fromState": "not_inspected",
-      "toState": "api_error",
-      "reason": "Transitioned from not_inspected to api_error"
-    },
-    {
-      "url": "https://easyworktools.online/tools/ai-write/instagram-story-idea/",
-      "category": "tool",
-      "transitionedAt": "2026-12-17T05:32:46.590Z",
-      "fromState": "not_inspected",
-      "toState": "api_error",
-      "reason": "Transitioned from not_inspected to api_error"
-    },
-    {
-      "url": "https://easyworktools.online/tools/ai-write/landing-page-copy-generator/",
-      "category": "tool",
-      "transitionedAt": "2026-12-17T05:32:46.590Z",
-      "fromState": "not_inspected",
-      "toState": "api_error",
-      "reason": "Transitioned from not_inspected to api_error"
-    },
-    {
-      "url": "https://easyworktools.online/tools/ai-write/linkedin-post-generator/",
-      "category": "tool",
-      "transitionedAt": "2026-12-17T05:32:46.590Z",
-      "fromState": "not_inspected",
-      "toState": "api_error",
-      "reason": "Transitioned from not_inspected to api_error"
-    },
-    {
-      "url": "https://easyworktools.online/tools/ai-write/meta-description-generator/",
-      "category": "tool",
-      "transitionedAt": "2026-12-17T05:32:46.590Z",
-      "fromState": "not_inspected",
-      "toState": "api_error",
-      "reason": "Transitioned from not_inspected to api_error"
-    },
-    {
-      "url": "https://easyworktools.online/tools/ai-write/nda-generator/",
-      "category": "tool",
-      "transitionedAt": "2026-12-17T05:32:46.590Z",
-      "fromState": "not_inspected",
-      "toState": "api_error",
-      "reason": "Transitioned from not_inspected to api_error"
-    },
-    {
-      "url": "https://easyworktools.online/tools/ai-write/paragraph-completer/",
-      "category": "tool",
-      "transitionedAt": "2026-12-17T05:32:46.590Z",
-      "fromState": "not_inspected",
-      "toState": "api_error",
-      "reason": "Transitioned from not_inspected to api_error"
-    },
-    {
-      "url": "https://easyworktools.online/tools/ai-write/paragraph-rewriter/",
-      "category": "tool",
-      "transitionedAt": "2026-12-17T05:32:46.590Z",
-      "fromState": "not_inspected",
-      "toState": "api_error",
-      "reason": "Transitioned from not_inspected to api_error"
-    },
-    {
-      "url": "https://easyworktools.online/tools/ai-write/paragraph-writer/",
-      "category": "tool",
-      "transitionedAt": "2026-12-17T05:32:46.590Z",
-      "fromState": "not_inspected",
-      "toState": "api_error",
-      "reason": "Transitioned from not_inspected to api_error"
-    },
-    {
-      "url": "https://easyworktools.online/tools/ai-write/podcast-script-writer/",
-      "category": "tool",
-      "transitionedAt": "2026-12-17T05:32:46.590Z",
-      "fromState": "not_inspected",
-      "toState": "api_error",
-      "reason": "Transitioned from not_inspected to api_error"
-    },
-    {
-      "url": "https://easyworktools.online/tools/ai-write/poll-generator/",
-      "category": "tool",
-      "transitionedAt": "2026-12-17T05:32:46.590Z",
-      "fromState": "not_inspected",
-      "toState": "api_error",
-      "reason": "Transitioned from not_inspected to api_error"
-    },
-    {
-      "url": "https://easyworktools.online/tools/ai-write/post-writer/",
-      "category": "tool",
-      "transitionedAt": "2026-12-17T05:32:46.590Z",
-      "fromState": "not_inspected",
-      "toState": "api_error",
-      "reason": "Transitioned from not_inspected to api_error"
-    },
-    {
-      "url": "https://easyworktools.online/tools/ai-write/press-release-generator/",
-      "category": "tool",
-      "transitionedAt": "2026-12-17T05:32:46.590Z",
-      "fromState": "not_inspected",
-      "toState": "api_error",
-      "reason": "Transitioned from not_inspected to api_error"
-    },
-    {
-      "url": "https://easyworktools.online/tools/ai-write/privacy-policy-generator/",
-      "category": "tool",
-      "transitionedAt": "2026-12-17T05:32:46.590Z",
-      "fromState": "not_inspected",
-      "toState": "api_error",
-      "reason": "Transitioned from not_inspected to api_error"
-    },
-    {
-      "url": "https://easyworktools.online/tools/ai-write/purchase-agreement/",
-      "category": "tool",
-      "transitionedAt": "2026-12-17T05:32:46.590Z",
-      "fromState": "not_inspected",
-      "toState": "api_error",
-      "reason": "Transitioned from not_inspected to api_error"
-    },
-    {
-      "url": "https://easyworktools.online/tools/ai-write/real-estate-descriptions/",
-      "category": "tool",
-      "transitionedAt": "2026-12-17T05:32:46.590Z",
-      "fromState": "not_inspected",
-      "toState": "api_error",
-      "reason": "Transitioned from not_inspected to api_error"
-    },
-    {
-      "url": "https://easyworktools.online/tools/ai-write/search/",
-      "category": "tool",
-      "transitionedAt": "2026-12-17T05:32:46.590Z",
-      "fromState": "not_inspected",
-      "toState": "api_error",
-      "reason": "Transitioned from not_inspected to api_error"
-    },
-    {
-      "url": "https://easyworktools.online/tools/ai-write/sentence-rewriter/",
-      "category": "tool",
-      "transitionedAt": "2026-12-17T05:32:46.590Z",
-      "fromState": "not_inspected",
-      "toState": "api_error",
-      "reason": "Transitioned from not_inspected to api_error"
-    },
-    {
-      "url": "https://easyworktools.online/tools/ai-write/story-generator/",
-      "category": "tool",
-      "transitionedAt": "2026-12-17T05:32:46.590Z",
-      "fromState": "not_inspected",
-      "toState": "api_error",
-      "reason": "Transitioned from not_inspected to api_error"
-    },
-    {
-      "url": "https://easyworktools.online/tools/ai-write/summarize-youtube/",
-      "category": "tool",
-      "transitionedAt": "2026-12-17T05:32:46.590Z",
-      "fromState": "not_inspected",
-      "toState": "api_error",
-      "reason": "Transitioned from not_inspected to api_error"
-    },
-    {
-      "url": "https://easyworktools.online/tools/ai-write/tiktok-script-writer/",
-      "category": "tool",
-      "transitionedAt": "2026-12-17T05:32:46.590Z",
-      "fromState": "not_inspected",
-      "toState": "api_error",
-      "reason": "Transitioned from not_inspected to api_error"
-    },
-    {
-      "url": "https://easyworktools.online/tools/ai-write/title-rewriter/",
-      "category": "tool",
-      "transitionedAt": "2026-12-17T05:32:46.590Z",
-      "fromState": "not_inspected",
-      "toState": "api_error",
-      "reason": "Transitioned from not_inspected to api_error"
-    },
-    {
-      "url": "https://easyworktools.online/tools/ai-write/tone-of-voice/",
-      "category": "tool",
-      "transitionedAt": "2026-12-17T05:32:46.590Z",
-      "fromState": "not_inspected",
-      "toState": "api_error",
-      "reason": "Transitioned from not_inspected to api_error"
-    }
-  ],
+  "transitions": [],
   "alerts": [],
   "inventory": {
     "https://easyworktools.online/tools/age-calculator/": {
@@ -442,8 +41,8 @@
       "googleCanonical": null,
       "userCanonical": null,
       "sitemapMember": false,
-      "lastInspectionTime": "2026-12-17T05:32:46.590Z",
-      "lastSuccessfulInspection": "2026-12-17T05:32:46.590Z",
+      "lastInspectionTime": "2026-12-17T05:37:41.572Z",
+      "lastSuccessfulInspection": "2026-12-17T05:37:41.572Z",
       "firstDetectedNonIndexed": "2026-12-17T05:32:46.590Z",
       "lastIndexingStatusTransition": "2026-12-17T05:32:46.590Z",
       "nonIndexingReason": null,
@@ -451,8 +50,8 @@
       "nextScheduledInspection": "2026-12-17T05:31:30.746Z",
       "retryCount": 0,
       "lastError": null,
-      "inspectedAt": "2026-12-17T05:32:46.590Z",
-      "updatedAt": "2026-12-17T05:32:46.590Z"
+      "inspectedAt": "2026-12-17T05:37:41.572Z",
+      "updatedAt": "2026-12-17T05:37:41.572Z"
     },
     "https://easyworktools.online/tools/ai-write/ai-detector/": {
       "url": "https://easyworktools.online/tools/ai-write/ai-detector/",
@@ -465,8 +64,8 @@
       "googleCanonical": null,
       "userCanonical": null,
       "sitemapMember": false,
-      "lastInspectionTime": "2026-12-17T05:32:46.590Z",
-      "lastSuccessfulInspection": "2026-12-17T05:32:46.590Z",
+      "lastInspectionTime": "2026-12-17T05:37:41.572Z",
+      "lastSuccessfulInspection": "2026-12-17T05:37:41.572Z",
       "firstDetectedNonIndexed": "2026-12-17T05:32:46.590Z",
       "lastIndexingStatusTransition": "2026-12-17T05:32:46.590Z",
       "nonIndexingReason": null,
@@ -474,8 +73,8 @@
       "nextScheduledInspection": "2026-12-17T05:31:30.746Z",
       "retryCount": 0,
       "lastError": null,
-      "inspectedAt": "2026-12-17T05:32:46.590Z",
-      "updatedAt": "2026-12-17T05:32:46.590Z"
+      "inspectedAt": "2026-12-17T05:37:41.572Z",
+      "updatedAt": "2026-12-17T05:37:41.572Z"
     },
     "https://easyworktools.online/tools/ai-write/ai-humanizer/": {
       "url": "https://easyworktools.online/tools/ai-write/ai-humanizer/",
@@ -488,8 +87,8 @@
       "googleCanonical": null,
       "userCanonical": null,
       "sitemapMember": false,
-      "lastInspectionTime": "2026-12-17T05:32:46.590Z",
-      "lastSuccessfulInspection": "2026-12-17T05:32:46.590Z",
+      "lastInspectionTime": "2026-12-17T05:37:41.572Z",
+      "lastSuccessfulInspection": "2026-12-17T05:37:41.572Z",
       "firstDetectedNonIndexed": "2026-12-17T05:32:46.590Z",
       "lastIndexingStatusTransition": "2026-12-17T05:32:46.590Z",
       "nonIndexingReason": null,
@@ -497,8 +96,8 @@
       "nextScheduledInspection": "2026-12-17T05:31:30.746Z",
       "retryCount": 0,
       "lastError": null,
-      "inspectedAt": "2026-12-17T05:32:46.590Z",
-      "updatedAt": "2026-12-17T05:32:46.590Z"
+      "inspectedAt": "2026-12-17T05:37:41.572Z",
+      "updatedAt": "2026-12-17T05:37:41.572Z"
     },
     "https://easyworktools.online/tools/ai-write/ai-rephraser/": {
       "url": "https://easyworktools.online/tools/ai-write/ai-rephraser/",
@@ -511,8 +110,8 @@
       "googleCanonical": null,
       "userCanonical": null,
       "sitemapMember": false,
-      "lastInspectionTime": "2026-12-17T05:32:46.590Z",
-      "lastSuccessfulInspection": "2026-12-17T05:32:46.590Z",
+      "lastInspectionTime": "2026-12-17T05:37:41.572Z",
+      "lastSuccessfulInspection": "2026-12-17T05:37:41.572Z",
       "firstDetectedNonIndexed": "2026-12-17T05:32:46.590Z",
       "lastIndexingStatusTransition": "2026-12-17T05:32:46.590Z",
       "nonIndexingReason": null,
@@ -520,8 +119,8 @@
       "nextScheduledInspection": "2026-12-17T05:31:30.746Z",
       "retryCount": 0,
       "lastError": null,
-      "inspectedAt": "2026-12-17T05:32:46.590Z",
-      "updatedAt": "2026-12-17T05:32:46.590Z"
+      "inspectedAt": "2026-12-17T05:37:41.572Z",
+      "updatedAt": "2026-12-17T05:37:41.572Z"
     },
     "https://easyworktools.online/tools/ai-write/article-generator/": {
       "url": "https://easyworktools.online/tools/ai-write/article-generator/",
@@ -534,8 +133,8 @@
       "googleCanonical": null,
       "userCanonical": null,
       "sitemapMember": false,
-      "lastInspectionTime": "2026-12-17T05:32:46.590Z",
-      "lastSuccessfulInspection": "2026-12-17T05:32:46.590Z",
+      "lastInspectionTime": "2026-12-17T05:37:41.572Z",
+      "lastSuccessfulInspection": "2026-12-17T05:37:41.572Z",
       "firstDetectedNonIndexed": "2026-12-17T05:32:46.590Z",
       "lastIndexingStatusTransition": "2026-12-17T05:32:46.590Z",
       "nonIndexingReason": null,
@@ -543,8 +142,8 @@
       "nextScheduledInspection": "2026-12-17T05:31:30.746Z",
       "retryCount": 0,
       "lastError": null,
-      "inspectedAt": "2026-12-17T05:32:46.590Z",
-      "updatedAt": "2026-12-17T05:32:46.590Z"
+      "inspectedAt": "2026-12-17T05:37:41.572Z",
+      "updatedAt": "2026-12-17T05:37:41.572Z"
     },
     "https://easyworktools.online/tools/ai-write/article-rewriter/": {
       "url": "https://easyworktools.online/tools/ai-write/article-rewriter/",
@@ -557,8 +156,8 @@
       "googleCanonical": null,
       "userCanonical": null,
       "sitemapMember": false,
-      "lastInspectionTime": "2026-12-17T05:32:46.590Z",
-      "lastSuccessfulInspection": "2026-12-17T05:32:46.590Z",
+      "lastInspectionTime": "2026-12-17T05:37:41.572Z",
+      "lastSuccessfulInspection": "2026-12-17T05:37:41.572Z",
       "firstDetectedNonIndexed": "2026-12-17T05:32:46.590Z",
       "lastIndexingStatusTransition": "2026-12-17T05:32:46.590Z",
       "nonIndexingReason": null,
@@ -566,8 +165,8 @@
       "nextScheduledInspection": "2026-12-17T05:31:30.746Z",
       "retryCount": 0,
       "lastError": null,
-      "inspectedAt": "2026-12-17T05:32:46.590Z",
-      "updatedAt": "2026-12-17T05:32:46.590Z"
+      "inspectedAt": "2026-12-17T05:37:41.572Z",
+      "updatedAt": "2026-12-17T05:37:41.572Z"
     },
     "https://easyworktools.online/tools/ai-write/article-writer/": {
       "url": "https://easyworktools.online/tools/ai-write/article-writer/",
@@ -580,8 +179,8 @@
       "googleCanonical": null,
       "userCanonical": null,
       "sitemapMember": false,
-      "lastInspectionTime": "2026-12-17T05:32:46.590Z",
-      "lastSuccessfulInspection": "2026-12-17T05:32:46.590Z",
+      "lastInspectionTime": "2026-12-17T05:37:41.572Z",
+      "lastSuccessfulInspection": "2026-12-17T05:37:41.572Z",
       "firstDetectedNonIndexed": "2026-12-17T05:32:46.590Z",
       "lastIndexingStatusTransition": "2026-12-17T05:32:46.590Z",
       "nonIndexingReason": null,
@@ -589,8 +188,8 @@
       "nextScheduledInspection": "2026-12-17T05:31:30.746Z",
       "retryCount": 0,
       "lastError": null,
-      "inspectedAt": "2026-12-17T05:32:46.590Z",
-      "updatedAt": "2026-12-17T05:32:46.590Z"
+      "inspectedAt": "2026-12-17T05:37:41.572Z",
+      "updatedAt": "2026-12-17T05:37:41.572Z"
     },
     "https://easyworktools.online/tools/ai-write/bill-of-sale/": {
       "url": "https://easyworktools.online/tools/ai-write/bill-of-sale/",
@@ -603,8 +202,8 @@
       "googleCanonical": null,
       "userCanonical": null,
       "sitemapMember": false,
-      "lastInspectionTime": "2026-12-17T05:32:46.590Z",
-      "lastSuccessfulInspection": "2026-12-17T05:32:46.590Z",
+      "lastInspectionTime": "2026-12-17T05:37:41.572Z",
+      "lastSuccessfulInspection": "2026-12-17T05:37:41.572Z",
       "firstDetectedNonIndexed": "2026-12-17T05:32:46.590Z",
       "lastIndexingStatusTransition": "2026-12-17T05:32:46.590Z",
       "nonIndexingReason": null,
@@ -612,8 +211,8 @@
       "nextScheduledInspection": "2026-12-17T05:31:30.746Z",
       "retryCount": 0,
       "lastError": null,
-      "inspectedAt": "2026-12-17T05:32:46.590Z",
-      "updatedAt": "2026-12-17T05:32:46.590Z"
+      "inspectedAt": "2026-12-17T05:37:41.572Z",
+      "updatedAt": "2026-12-17T05:37:41.572Z"
     },
     "https://easyworktools.online/tools/ai-write/blog-outline-generator/": {
       "url": "https://easyworktools.online/tools/ai-write/blog-outline-generator/",
@@ -626,8 +225,8 @@
       "googleCanonical": null,
       "userCanonical": null,
       "sitemapMember": false,
-      "lastInspectionTime": "2026-12-17T05:32:46.590Z",
-      "lastSuccessfulInspection": "2026-12-17T05:32:46.590Z",
+      "lastInspectionTime": "2026-12-17T05:37:41.572Z",
+      "lastSuccessfulInspection": "2026-12-17T05:37:41.572Z",
       "firstDetectedNonIndexed": "2026-12-17T05:32:46.590Z",
       "lastIndexingStatusTransition": "2026-12-17T05:32:46.590Z",
       "nonIndexingReason": null,
@@ -635,8 +234,8 @@
       "nextScheduledInspection": "2026-12-17T05:31:30.746Z",
       "retryCount": 0,
       "lastError": null,
-      "inspectedAt": "2026-12-17T05:32:46.590Z",
-      "updatedAt": "2026-12-17T05:32:46.590Z"
+      "inspectedAt": "2026-12-17T05:37:41.572Z",
+      "updatedAt": "2026-12-17T05:37:41.572Z"
     },
     "https://easyworktools.online/tools/ai-write/blog-post-generator/": {
       "url": "https://easyworktools.online/tools/ai-write/blog-post-generator/",
@@ -649,8 +248,8 @@
       "googleCanonical": null,
       "userCanonical": null,
       "sitemapMember": false,
-      "lastInspectionTime": "2026-12-17T05:32:46.590Z",
-      "lastSuccessfulInspection": "2026-12-17T05:32:46.590Z",
+      "lastInspectionTime": "2026-12-17T05:37:41.572Z",
+      "lastSuccessfulInspection": "2026-12-17T05:37:41.572Z",
       "firstDetectedNonIndexed": "2026-12-17T05:32:46.590Z",
       "lastIndexingStatusTransition": "2026-12-17T05:32:46.590Z",
       "nonIndexingReason": null,
@@ -658,8 +257,8 @@
       "nextScheduledInspection": "2026-12-17T05:31:30.746Z",
       "retryCount": 0,
       "lastError": null,
-      "inspectedAt": "2026-12-17T05:32:46.590Z",
-      "updatedAt": "2026-12-17T05:32:46.590Z"
+      "inspectedAt": "2026-12-17T05:37:41.572Z",
+      "updatedAt": "2026-12-17T05:37:41.572Z"
     },
     "https://easyworktools.online/tools/ai-write/blog-post-ideas/": {
       "url": "https://easyworktools.online/tools/ai-write/blog-post-ideas/",
@@ -672,8 +271,8 @@
       "googleCanonical": null,
       "userCanonical": null,
       "sitemapMember": false,
-      "lastInspectionTime": "2026-12-17T05:32:46.590Z",
-      "lastSuccessfulInspection": "2026-12-17T05:32:46.590Z",
+      "lastInspectionTime": "2026-12-17T05:37:41.572Z",
+      "lastSuccessfulInspection": "2026-12-17T05:37:41.572Z",
       "firstDetectedNonIndexed": "2026-12-17T05:32:46.590Z",
       "lastIndexingStatusTransition": "2026-12-17T05:32:46.590Z",
       "nonIndexingReason": null,
@@ -681,8 +280,8 @@
       "nextScheduledInspection": "2026-12-17T05:31:30.746Z",
       "retryCount": 0,
       "lastError": null,
-      "inspectedAt": "2026-12-17T05:32:46.590Z",
-      "updatedAt": "2026-12-17T05:32:46.590Z"
+      "inspectedAt": "2026-12-17T05:37:41.572Z",
+      "updatedAt": "2026-12-17T05:37:41.572Z"
     },
     "https://easyworktools.online/tools/ai-write/blog-post-rewriter/": {
       "url": "https://easyworktools.online/tools/ai-write/blog-post-rewriter/",
@@ -695,8 +294,8 @@
       "googleCanonical": null,
       "userCanonical": null,
       "sitemapMember": false,
-      "lastInspectionTime": "2026-12-17T05:32:46.590Z",
-      "lastSuccessfulInspection": "2026-12-17T05:32:46.590Z",
+      "lastInspectionTime": "2026-12-17T05:37:41.572Z",
+      "lastSuccessfulInspection": "2026-12-17T05:37:41.572Z",
       "firstDetectedNonIndexed": "2026-12-17T05:32:46.590Z",
       "lastIndexingStatusTransition": "2026-12-17T05:32:46.590Z",
       "nonIndexingReason": null,
@@ -704,8 +303,8 @@
       "nextScheduledInspection": "2026-12-17T05:31:30.746Z",
       "retryCount": 0,
       "lastError": null,
-      "inspectedAt": "2026-12-17T05:32:46.590Z",
-      "updatedAt": "2026-12-17T05:32:46.590Z"
+      "inspectedAt": "2026-12-17T05:37:41.572Z",
+      "updatedAt": "2026-12-17T05:37:41.572Z"
     },
     "https://easyworktools.online/tools/ai-write/business-name-generator/": {
       "url": "https://easyworktools.online/tools/ai-write/business-name-generator/",
@@ -718,8 +317,8 @@
       "googleCanonical": null,
       "userCanonical": null,
       "sitemapMember": false,
-      "lastInspectionTime": "2026-12-17T05:32:46.590Z",
-      "lastSuccessfulInspection": "2026-12-17T05:32:46.590Z",
+      "lastInspectionTime": "2026-12-17T05:37:41.572Z",
+      "lastSuccessfulInspection": "2026-12-17T05:37:41.572Z",
       "firstDetectedNonIndexed": "2026-12-17T05:32:46.590Z",
       "lastIndexingStatusTransition": "2026-12-17T05:32:46.590Z",
       "nonIndexingReason": null,
@@ -727,8 +326,8 @@
       "nextScheduledInspection": "2026-12-17T05:31:30.746Z",
       "retryCount": 0,
       "lastError": null,
-      "inspectedAt": "2026-12-17T05:32:46.590Z",
-      "updatedAt": "2026-12-17T05:32:46.590Z"
+      "inspectedAt": "2026-12-17T05:37:41.572Z",
+      "updatedAt": "2026-12-17T05:37:41.572Z"
     },
     "https://easyworktools.online/tools/ai-write/business-plan-generator/": {
       "url": "https://easyworktools.online/tools/ai-write/business-plan-generator/",
@@ -741,8 +340,8 @@
       "googleCanonical": null,
       "userCanonical": null,
       "sitemapMember": false,
-      "lastInspectionTime": "2026-12-17T05:32:46.590Z",
-      "lastSuccessfulInspection": "2026-12-17T05:32:46.590Z",
+      "lastInspectionTime": "2026-12-17T05:37:41.572Z",
+      "lastSuccessfulInspection": "2026-12-17T05:37:41.572Z",
       "firstDetectedNonIndexed": "2026-12-17T05:32:46.590Z",
       "lastIndexingStatusTransition": "2026-12-17T05:32:46.590Z",
       "nonIndexingReason": null,
@@ -750,8 +349,8 @@
       "nextScheduledInspection": "2026-12-17T05:31:30.746Z",
       "retryCount": 0,
       "lastError": null,
-      "inspectedAt": "2026-12-17T05:32:46.590Z",
-      "updatedAt": "2026-12-17T05:32:46.590Z"
+      "inspectedAt": "2026-12-17T05:37:41.572Z",
+      "updatedAt": "2026-12-17T05:37:41.572Z"
     },
     "https://easyworktools.online/tools/ai-write/business-slogan-generator/": {
       "url": "https://easyworktools.online/tools/ai-write/business-slogan-generator/",
@@ -764,8 +363,8 @@
       "googleCanonical": null,
       "userCanonical": null,
       "sitemapMember": false,
-      "lastInspectionTime": "2026-12-17T05:32:46.590Z",
-      "lastSuccessfulInspection": "2026-12-17T05:32:46.590Z",
+      "lastInspectionTime": "2026-12-17T05:37:41.572Z",
+      "lastSuccessfulInspection": "2026-12-17T05:37:41.572Z",
       "firstDetectedNonIndexed": "2026-12-17T05:32:46.590Z",
       "lastIndexingStatusTransition": "2026-12-17T05:32:46.590Z",
       "nonIndexingReason": null,
@@ -773,8 +372,8 @@
       "nextScheduledInspection": "2026-12-17T05:31:30.746Z",
       "retryCount": 0,
       "lastError": null,
-      "inspectedAt": "2026-12-17T05:32:46.590Z",
-      "updatedAt": "2026-12-17T05:32:46.590Z"
+      "inspectedAt": "2026-12-17T05:37:41.572Z",
+      "updatedAt": "2026-12-17T05:37:41.572Z"
     },
     "https://easyworktools.online/tools/ai-write/cold-email-writer/": {
       "url": "https://easyworktools.online/tools/ai-write/cold-email-writer/",
@@ -787,8 +386,8 @@
       "googleCanonical": null,
       "userCanonical": null,
       "sitemapMember": false,
-      "lastInspectionTime": "2026-12-17T05:32:46.590Z",
-      "lastSuccessfulInspection": "2026-12-17T05:32:46.590Z",
+      "lastInspectionTime": "2026-12-17T05:37:41.572Z",
+      "lastSuccessfulInspection": "2026-12-17T05:37:41.572Z",
       "firstDetectedNonIndexed": "2026-12-17T05:32:46.590Z",
       "lastIndexingStatusTransition": "2026-12-17T05:32:46.590Z",
       "nonIndexingReason": null,
@@ -796,8 +395,8 @@
       "nextScheduledInspection": "2026-12-17T05:31:30.746Z",
       "retryCount": 0,
       "lastError": null,
-      "inspectedAt": "2026-12-17T05:32:46.590Z",
-      "updatedAt": "2026-12-17T05:32:46.590Z"
+      "inspectedAt": "2026-12-17T05:37:41.572Z",
+      "updatedAt": "2026-12-17T05:37:41.572Z"
     },
     "https://easyworktools.online/tools/ai-write/content-brief-generator/": {
       "url": "https://easyworktools.online/tools/ai-write/content-brief-generator/",
@@ -810,8 +409,8 @@
       "googleCanonical": null,
       "userCanonical": null,
       "sitemapMember": false,
-      "lastInspectionTime": "2026-12-17T05:32:46.590Z",
-      "lastSuccessfulInspection": "2026-12-17T05:32:46.590Z",
+      "lastInspectionTime": "2026-12-17T05:37:41.572Z",
+      "lastSuccessfulInspection": "2026-12-17T05:37:41.572Z",
       "firstDetectedNonIndexed": "2026-12-17T05:32:46.590Z",
       "lastIndexingStatusTransition": "2026-12-17T05:32:46.590Z",
       "nonIndexingReason": null,
@@ -819,8 +418,8 @@
       "nextScheduledInspection": "2026-12-17T05:31:30.746Z",
       "retryCount": 0,
       "lastError": null,
-      "inspectedAt": "2026-12-17T05:32:46.590Z",
-      "updatedAt": "2026-12-17T05:32:46.590Z"
+      "inspectedAt": "2026-12-17T05:37:41.572Z",
+      "updatedAt": "2026-12-17T05:37:41.572Z"
     },
     "https://easyworktools.online/tools/ai-write/content-improver/": {
       "url": "https://easyworktools.online/tools/ai-write/content-improver/",
@@ -833,8 +432,8 @@
       "googleCanonical": null,
       "userCanonical": null,
       "sitemapMember": false,
-      "lastInspectionTime": "2026-12-17T05:32:46.590Z",
-      "lastSuccessfulInspection": "2026-12-17T05:32:46.590Z",
+      "lastInspectionTime": "2026-12-17T05:37:41.572Z",
+      "lastSuccessfulInspection": "2026-12-17T05:37:41.572Z",
       "firstDetectedNonIndexed": "2026-12-17T05:32:46.590Z",
       "lastIndexingStatusTransition": "2026-12-17T05:32:46.590Z",
       "nonIndexingReason": null,
@@ -842,8 +441,8 @@
       "nextScheduledInspection": "2026-12-17T05:31:30.746Z",
       "retryCount": 0,
       "lastError": null,
-      "inspectedAt": "2026-12-17T05:32:46.590Z",
-      "updatedAt": "2026-12-17T05:32:46.590Z"
+      "inspectedAt": "2026-12-17T05:37:41.572Z",
+      "updatedAt": "2026-12-17T05:37:41.572Z"
     },
     "https://easyworktools.online/tools/ai-write/content-paraphraser/": {
       "url": "https://easyworktools.online/tools/ai-write/content-paraphraser/",
@@ -856,8 +455,8 @@
       "googleCanonical": null,
       "userCanonical": null,
       "sitemapMember": false,
-      "lastInspectionTime": "2026-12-17T05:32:46.590Z",
-      "lastSuccessfulInspection": "2026-12-17T05:32:46.590Z",
+      "lastInspectionTime": "2026-12-17T05:37:41.572Z",
+      "lastSuccessfulInspection": "2026-12-17T05:37:41.572Z",
       "firstDetectedNonIndexed": "2026-12-17T05:32:46.590Z",
       "lastIndexingStatusTransition": "2026-12-17T05:32:46.590Z",
       "nonIndexingReason": null,
@@ -865,8 +464,8 @@
       "nextScheduledInspection": "2026-12-17T05:31:30.746Z",
       "retryCount": 0,
       "lastError": null,
-      "inspectedAt": "2026-12-17T05:32:46.590Z",
-      "updatedAt": "2026-12-17T05:32:46.590Z"
+      "inspectedAt": "2026-12-17T05:37:41.572Z",
+      "updatedAt": "2026-12-17T05:37:41.572Z"
     },
     "https://easyworktools.online/tools/ai-write/content-planner/": {
       "url": "https://easyworktools.online/tools/ai-write/content-planner/",
@@ -879,8 +478,8 @@
       "googleCanonical": null,
       "userCanonical": null,
       "sitemapMember": false,
-      "lastInspectionTime": "2026-12-17T05:32:46.590Z",
-      "lastSuccessfulInspection": "2026-12-17T05:32:46.590Z",
+      "lastInspectionTime": "2026-12-17T05:37:41.572Z",
+      "lastSuccessfulInspection": "2026-12-17T05:37:41.572Z",
       "firstDetectedNonIndexed": "2026-12-17T05:32:46.590Z",
       "lastIndexingStatusTransition": "2026-12-17T05:32:46.590Z",
       "nonIndexingReason": null,
@@ -888,8 +487,8 @@
       "nextScheduledInspection": "2026-12-17T05:31:30.746Z",
       "retryCount": 0,
       "lastError": null,
-      "inspectedAt": "2026-12-17T05:32:46.590Z",
-      "updatedAt": "2026-12-17T05:32:46.590Z"
+      "inspectedAt": "2026-12-17T05:37:41.572Z",
+      "updatedAt": "2026-12-17T05:37:41.572Z"
     },
     "https://easyworktools.online/tools/ai-write/content-shortener/": {
       "url": "https://easyworktools.online/tools/ai-write/content-shortener/",
@@ -902,8 +501,8 @@
       "googleCanonical": null,
       "userCanonical": null,
       "sitemapMember": false,
-      "lastInspectionTime": "2026-12-17T05:32:46.590Z",
-      "lastSuccessfulInspection": "2026-12-17T05:32:46.590Z",
+      "lastInspectionTime": "2026-12-17T05:37:41.572Z",
+      "lastSuccessfulInspection": "2026-12-17T05:37:41.572Z",
       "firstDetectedNonIndexed": "2026-12-17T05:32:46.590Z",
       "lastIndexingStatusTransition": "2026-12-17T05:32:46.590Z",
       "nonIndexingReason": null,
@@ -911,8 +510,8 @@
       "nextScheduledInspection": "2026-12-17T05:31:30.746Z",
       "retryCount": 0,
       "lastError": null,
-      "inspectedAt": "2026-12-17T05:32:46.590Z",
-      "updatedAt": "2026-12-17T05:32:46.590Z"
+      "inspectedAt": "2026-12-17T05:37:41.572Z",
+      "updatedAt": "2026-12-17T05:37:41.572Z"
     },
     "https://easyworktools.online/tools/ai-write/content-summarizer/": {
       "url": "https://easyworktools.online/tools/ai-write/content-summarizer/",
@@ -925,8 +524,8 @@
       "googleCanonical": null,
       "userCanonical": null,
       "sitemapMember": false,
-      "lastInspectionTime": "2026-12-17T05:32:46.590Z",
-      "lastSuccessfulInspection": "2026-12-17T05:32:46.590Z",
+      "lastInspectionTime": "2026-12-17T05:37:41.572Z",
+      "lastSuccessfulInspection": "2026-12-17T05:37:41.572Z",
       "firstDetectedNonIndexed": "2026-12-17T05:32:46.590Z",
       "lastIndexingStatusTransition": "2026-12-17T05:32:46.590Z",
       "nonIndexingReason": null,
@@ -934,8 +533,8 @@
       "nextScheduledInspection": "2026-12-17T05:31:30.746Z",
       "retryCount": 0,
       "lastError": null,
-      "inspectedAt": "2026-12-17T05:32:46.590Z",
-      "updatedAt": "2026-12-17T05:32:46.590Z"
+      "inspectedAt": "2026-12-17T05:37:41.572Z",
+      "updatedAt": "2026-12-17T05:37:41.572Z"
     },
     "https://easyworktools.online/tools/ai-write/essay-writer/": {
       "url": "https://easyworktools.online/tools/ai-write/essay-writer/",
@@ -948,8 +547,8 @@
       "googleCanonical": null,
       "userCanonical": null,
       "sitemapMember": false,
-      "lastInspectionTime": "2026-12-17T05:32:46.590Z",
-      "lastSuccessfulInspection": "2026-12-17T05:32:46.590Z",
+      "lastInspectionTime": "2026-12-17T05:37:41.572Z",
+      "lastSuccessfulInspection": "2026-12-17T05:37:41.572Z",
       "firstDetectedNonIndexed": "2026-12-17T05:32:46.590Z",
       "lastIndexingStatusTransition": "2026-12-17T05:32:46.590Z",
       "nonIndexingReason": null,
@@ -957,8 +556,8 @@
       "nextScheduledInspection": "2026-12-17T05:31:30.746Z",
       "retryCount": 0,
       "lastError": null,
-      "inspectedAt": "2026-12-17T05:32:46.590Z",
-      "updatedAt": "2026-12-17T05:32:46.590Z"
+      "inspectedAt": "2026-12-17T05:37:41.572Z",
+      "updatedAt": "2026-12-17T05:37:41.572Z"
     },
     "https://easyworktools.online/tools/ai-write/explain-it/": {
       "url": "https://easyworktools.online/tools/ai-write/explain-it/",
@@ -971,8 +570,8 @@
       "googleCanonical": null,
       "userCanonical": null,
       "sitemapMember": false,
-      "lastInspectionTime": "2026-12-17T05:32:46.590Z",
-      "lastSuccessfulInspection": "2026-12-17T05:32:46.590Z",
+      "lastInspectionTime": "2026-12-17T05:37:41.572Z",
+      "lastSuccessfulInspection": "2026-12-17T05:37:41.572Z",
       "firstDetectedNonIndexed": "2026-12-17T05:32:46.590Z",
       "lastIndexingStatusTransition": "2026-12-17T05:32:46.590Z",
       "nonIndexingReason": null,
@@ -980,8 +579,8 @@
       "nextScheduledInspection": "2026-12-17T05:31:30.746Z",
       "retryCount": 0,
       "lastError": null,
-      "inspectedAt": "2026-12-17T05:32:46.590Z",
-      "updatedAt": "2026-12-17T05:32:46.590Z"
+      "inspectedAt": "2026-12-17T05:37:41.572Z",
+      "updatedAt": "2026-12-17T05:37:41.572Z"
     },
     "https://easyworktools.online/tools/ai-write/faq-generator/": {
       "url": "https://easyworktools.online/tools/ai-write/faq-generator/",
@@ -994,8 +593,8 @@
       "googleCanonical": null,
       "userCanonical": null,
       "sitemapMember": false,
-      "lastInspectionTime": "2026-12-17T05:32:46.590Z",
-      "lastSuccessfulInspection": "2026-12-17T05:32:46.590Z",
+      "lastInspectionTime": "2026-12-17T05:37:41.572Z",
+      "lastSuccessfulInspection": "2026-12-17T05:37:41.572Z",
       "firstDetectedNonIndexed": "2026-12-17T05:32:46.590Z",
       "lastIndexingStatusTransition": "2026-12-17T05:32:46.590Z",
       "nonIndexingReason": null,
@@ -1003,8 +602,8 @@
       "nextScheduledInspection": "2026-12-17T05:31:30.746Z",
       "retryCount": 0,
       "lastError": null,
-      "inspectedAt": "2026-12-17T05:32:46.590Z",
-      "updatedAt": "2026-12-17T05:32:46.590Z"
+      "inspectedAt": "2026-12-17T05:37:41.572Z",
+      "updatedAt": "2026-12-17T05:37:41.572Z"
     },
     "https://easyworktools.online/tools/ai-write/fb-headline-generator/": {
       "url": "https://easyworktools.online/tools/ai-write/fb-headline-generator/",
@@ -1017,8 +616,8 @@
       "googleCanonical": null,
       "userCanonical": null,
       "sitemapMember": false,
-      "lastInspectionTime": "2026-12-17T05:32:46.590Z",
-      "lastSuccessfulInspection": "2026-12-17T05:32:46.590Z",
+      "lastInspectionTime": "2026-12-17T05:37:41.572Z",
+      "lastSuccessfulInspection": "2026-12-17T05:37:41.572Z",
       "firstDetectedNonIndexed": "2026-12-17T05:32:46.590Z",
       "lastIndexingStatusTransition": "2026-12-17T05:32:46.590Z",
       "nonIndexingReason": null,
@@ -1026,8 +625,8 @@
       "nextScheduledInspection": "2026-12-17T05:31:30.746Z",
       "retryCount": 0,
       "lastError": null,
-      "inspectedAt": "2026-12-17T05:32:46.590Z",
-      "updatedAt": "2026-12-17T05:32:46.590Z"
+      "inspectedAt": "2026-12-17T05:37:41.572Z",
+      "updatedAt": "2026-12-17T05:37:41.572Z"
     },
     "https://easyworktools.online/tools/ai-write/grammar-fixer/": {
       "url": "https://easyworktools.online/tools/ai-write/grammar-fixer/",
@@ -1040,8 +639,8 @@
       "googleCanonical": null,
       "userCanonical": null,
       "sitemapMember": false,
-      "lastInspectionTime": "2026-12-17T05:32:46.590Z",
-      "lastSuccessfulInspection": "2026-12-17T05:32:46.590Z",
+      "lastInspectionTime": "2026-12-17T05:37:41.572Z",
+      "lastSuccessfulInspection": "2026-12-17T05:37:41.572Z",
       "firstDetectedNonIndexed": "2026-12-17T05:32:46.590Z",
       "lastIndexingStatusTransition": "2026-12-17T05:32:46.590Z",
       "nonIndexingReason": null,
@@ -1049,8 +648,8 @@
       "nextScheduledInspection": "2026-12-17T05:31:30.746Z",
       "retryCount": 0,
       "lastError": null,
-      "inspectedAt": "2026-12-17T05:32:46.590Z",
-      "updatedAt": "2026-12-17T05:32:46.590Z"
+      "inspectedAt": "2026-12-17T05:37:41.572Z",
+      "updatedAt": "2026-12-17T05:37:41.572Z"
     },
     "https://easyworktools.online/tools/ai-write/instagram-caption-generator/": {
       "url": "https://easyworktools.online/tools/ai-write/instagram-caption-generator/",
@@ -1063,8 +662,8 @@
       "googleCanonical": null,
       "userCanonical": null,
       "sitemapMember": false,
-      "lastInspectionTime": "2026-12-17T05:32:46.590Z",
-      "lastSuccessfulInspection": "2026-12-17T05:32:46.590Z",
+      "lastInspectionTime": "2026-12-17T05:37:41.572Z",
+      "lastSuccessfulInspection": "2026-12-17T05:37:41.572Z",
       "firstDetectedNonIndexed": "2026-12-17T05:32:46.590Z",
       "lastIndexingStatusTransition": "2026-12-17T05:32:46.590Z",
       "nonIndexingReason": null,
@@ -1072,8 +671,8 @@
       "nextScheduledInspection": "2026-12-17T05:31:30.746Z",
       "retryCount": 0,
       "lastError": null,
-      "inspectedAt": "2026-12-17T05:32:46.590Z",
-      "updatedAt": "2026-12-17T05:32:46.590Z"
+      "inspectedAt": "2026-12-17T05:37:41.572Z",
+      "updatedAt": "2026-12-17T05:37:41.572Z"
     },
     "https://easyworktools.online/tools/ai-write/instagram-story-idea/": {
       "url": "https://easyworktools.online/tools/ai-write/instagram-story-idea/",
@@ -1086,8 +685,8 @@
       "googleCanonical": null,
       "userCanonical": null,
       "sitemapMember": false,
-      "lastInspectionTime": "2026-12-17T05:32:46.590Z",
-      "lastSuccessfulInspection": "2026-12-17T05:32:46.590Z",
+      "lastInspectionTime": "2026-12-17T05:37:41.572Z",
+      "lastSuccessfulInspection": "2026-12-17T05:37:41.572Z",
       "firstDetectedNonIndexed": "2026-12-17T05:32:46.590Z",
       "lastIndexingStatusTransition": "2026-12-17T05:32:46.590Z",
       "nonIndexingReason": null,
@@ -1095,8 +694,8 @@
       "nextScheduledInspection": "2026-12-17T05:31:30.746Z",
       "retryCount": 0,
       "lastError": null,
-      "inspectedAt": "2026-12-17T05:32:46.590Z",
-      "updatedAt": "2026-12-17T05:32:46.590Z"
+      "inspectedAt": "2026-12-17T05:37:41.572Z",
+      "updatedAt": "2026-12-17T05:37:41.572Z"
     },
     "https://easyworktools.online/tools/ai-write/landing-page-copy-generator/": {
       "url": "https://easyworktools.online/tools/ai-write/landing-page-copy-generator/",
@@ -1109,8 +708,8 @@
       "googleCanonical": null,
       "userCanonical": null,
       "sitemapMember": false,
-      "lastInspectionTime": "2026-12-17T05:32:46.590Z",
-      "lastSuccessfulInspection": "2026-12-17T05:32:46.590Z",
+      "lastInspectionTime": "2026-12-17T05:37:41.572Z",
+      "lastSuccessfulInspection": "2026-12-17T05:37:41.572Z",
       "firstDetectedNonIndexed": "2026-12-17T05:32:46.590Z",
       "lastIndexingStatusTransition": "2026-12-17T05:32:46.590Z",
       "nonIndexingReason": null,
@@ -1118,8 +717,8 @@
       "nextScheduledInspection": "2026-12-17T05:31:30.746Z",
       "retryCount": 0,
       "lastError": null,
-      "inspectedAt": "2026-12-17T05:32:46.590Z",
-      "updatedAt": "2026-12-17T05:32:46.590Z"
+      "inspectedAt": "2026-12-17T05:37:41.572Z",
+      "updatedAt": "2026-12-17T05:37:41.572Z"
     },
     "https://easyworktools.online/tools/ai-write/linkedin-post-generator/": {
       "url": "https://easyworktools.online/tools/ai-write/linkedin-post-generator/",
@@ -1132,8 +731,8 @@
       "googleCanonical": null,
       "userCanonical": null,
       "sitemapMember": false,
-      "lastInspectionTime": "2026-12-17T05:32:46.590Z",
-      "lastSuccessfulInspection": "2026-12-17T05:32:46.590Z",
+      "lastInspectionTime": "2026-12-17T05:37:41.572Z",
+      "lastSuccessfulInspection": "2026-12-17T05:37:41.572Z",
       "firstDetectedNonIndexed": "2026-12-17T05:32:46.590Z",
       "lastIndexingStatusTransition": "2026-12-17T05:32:46.590Z",
       "nonIndexingReason": null,
@@ -1141,8 +740,8 @@
       "nextScheduledInspection": "2026-12-17T05:31:30.746Z",
       "retryCount": 0,
       "lastError": null,
-      "inspectedAt": "2026-12-17T05:32:46.590Z",
-      "updatedAt": "2026-12-17T05:32:46.590Z"
+      "inspectedAt": "2026-12-17T05:37:41.572Z",
+      "updatedAt": "2026-12-17T05:37:41.572Z"
     },
     "https://easyworktools.online/tools/ai-write/meta-description-generator/": {
       "url": "https://easyworktools.online/tools/ai-write/meta-description-generator/",
@@ -1155,8 +754,8 @@
       "googleCanonical": null,
       "userCanonical": null,
       "sitemapMember": false,
-      "lastInspectionTime": "2026-12-17T05:32:46.590Z",
-      "lastSuccessfulInspection": "2026-12-17T05:32:46.590Z",
+      "lastInspectionTime": "2026-12-17T05:37:41.572Z",
+      "lastSuccessfulInspection": "2026-12-17T05:37:41.572Z",
       "firstDetectedNonIndexed": "2026-12-17T05:32:46.590Z",
       "lastIndexingStatusTransition": "2026-12-17T05:32:46.590Z",
       "nonIndexingReason": null,
@@ -1164,8 +763,8 @@
       "nextScheduledInspection": "2026-12-17T05:31:30.746Z",
       "retryCount": 0,
       "lastError": null,
-      "inspectedAt": "2026-12-17T05:32:46.590Z",
-      "updatedAt": "2026-12-17T05:32:46.590Z"
+      "inspectedAt": "2026-12-17T05:37:41.572Z",
+      "updatedAt": "2026-12-17T05:37:41.572Z"
     },
     "https://easyworktools.online/tools/ai-write/nda-generator/": {
       "url": "https://easyworktools.online/tools/ai-write/nda-generator/",
@@ -1178,8 +777,8 @@
       "googleCanonical": null,
       "userCanonical": null,
       "sitemapMember": false,
-      "lastInspectionTime": "2026-12-17T05:32:46.590Z",
-      "lastSuccessfulInspection": "2026-12-17T05:32:46.590Z",
+      "lastInspectionTime": "2026-12-17T05:37:41.572Z",
+      "lastSuccessfulInspection": "2026-12-17T05:37:41.572Z",
       "firstDetectedNonIndexed": "2026-12-17T05:32:46.590Z",
       "lastIndexingStatusTransition": "2026-12-17T05:32:46.590Z",
       "nonIndexingReason": null,
@@ -1187,8 +786,8 @@
       "nextScheduledInspection": "2026-12-17T05:31:30.746Z",
       "retryCount": 0,
       "lastError": null,
-      "inspectedAt": "2026-12-17T05:32:46.590Z",
-      "updatedAt": "2026-12-17T05:32:46.590Z"
+      "inspectedAt": "2026-12-17T05:37:41.572Z",
+      "updatedAt": "2026-12-17T05:37:41.572Z"
     },
     "https://easyworktools.online/tools/ai-write/paragraph-completer/": {
       "url": "https://easyworktools.online/tools/ai-write/paragraph-completer/",
@@ -1201,8 +800,8 @@
       "googleCanonical": null,
       "userCanonical": null,
       "sitemapMember": false,
-      "lastInspectionTime": "2026-12-17T05:32:46.590Z",
-      "lastSuccessfulInspection": "2026-12-17T05:32:46.590Z",
+      "lastInspectionTime": "2026-12-17T05:37:41.572Z",
+      "lastSuccessfulInspection": "2026-12-17T05:37:41.572Z",
       "firstDetectedNonIndexed": "2026-12-17T05:32:46.590Z",
       "lastIndexingStatusTransition": "2026-12-17T05:32:46.590Z",
       "nonIndexingReason": null,
@@ -1210,8 +809,8 @@
       "nextScheduledInspection": "2026-12-17T05:31:30.746Z",
       "retryCount": 0,
       "lastError": null,
-      "inspectedAt": "2026-12-17T05:32:46.590Z",
-      "updatedAt": "2026-12-17T05:32:46.590Z"
+      "inspectedAt": "2026-12-17T05:37:41.572Z",
+      "updatedAt": "2026-12-17T05:37:41.572Z"
     },
     "https://easyworktools.online/tools/ai-write/paragraph-rewriter/": {
       "url": "https://easyworktools.online/tools/ai-write/paragraph-rewriter/",
@@ -1224,8 +823,8 @@
       "googleCanonical": null,
       "userCanonical": null,
       "sitemapMember": false,
-      "lastInspectionTime": "2026-12-17T05:32:46.590Z",
-      "lastSuccessfulInspection": "2026-12-17T05:32:46.590Z",
+      "lastInspectionTime": "2026-12-17T05:37:41.572Z",
+      "lastSuccessfulInspection": "2026-12-17T05:37:41.572Z",
       "firstDetectedNonIndexed": "2026-12-17T05:32:46.590Z",
       "lastIndexingStatusTransition": "2026-12-17T05:32:46.590Z",
       "nonIndexingReason": null,
@@ -1233,8 +832,8 @@
       "nextScheduledInspection": "2026-12-17T05:31:30.746Z",
       "retryCount": 0,
       "lastError": null,
-      "inspectedAt": "2026-12-17T05:32:46.590Z",
-      "updatedAt": "2026-12-17T05:32:46.590Z"
+      "inspectedAt": "2026-12-17T05:37:41.572Z",
+      "updatedAt": "2026-12-17T05:37:41.572Z"
     },
     "https://easyworktools.online/tools/ai-write/paragraph-writer/": {
       "url": "https://easyworktools.online/tools/ai-write/paragraph-writer/",
@@ -1247,8 +846,8 @@
       "googleCanonical": null,
       "userCanonical": null,
       "sitemapMember": false,
-      "lastInspectionTime": "2026-12-17T05:32:46.590Z",
-      "lastSuccessfulInspection": "2026-12-17T05:32:46.590Z",
+      "lastInspectionTime": "2026-12-17T05:37:41.572Z",
+      "lastSuccessfulInspection": "2026-12-17T05:37:41.572Z",
       "firstDetectedNonIndexed": "2026-12-17T05:32:46.590Z",
       "lastIndexingStatusTransition": "2026-12-17T05:32:46.590Z",
       "nonIndexingReason": null,
@@ -1256,8 +855,8 @@
       "nextScheduledInspection": "2026-12-17T05:31:30.746Z",
       "retryCount": 0,
       "lastError": null,
-      "inspectedAt": "2026-12-17T05:32:46.590Z",
-      "updatedAt": "2026-12-17T05:32:46.590Z"
+      "inspectedAt": "2026-12-17T05:37:41.572Z",
+      "updatedAt": "2026-12-17T05:37:41.572Z"
     },
     "https://easyworktools.online/tools/ai-write/podcast-script-writer/": {
       "url": "https://easyworktools.online/tools/ai-write/podcast-script-writer/",
@@ -1270,8 +869,8 @@
       "googleCanonical": null,
       "userCanonical": null,
       "sitemapMember": false,
-      "lastInspectionTime": "2026-12-17T05:32:46.590Z",
-      "lastSuccessfulInspection": "2026-12-17T05:32:46.590Z",
+      "lastInspectionTime": "2026-12-17T05:37:41.572Z",
+      "lastSuccessfulInspection": "2026-12-17T05:37:41.572Z",
       "firstDetectedNonIndexed": "2026-12-17T05:32:46.590Z",
       "lastIndexingStatusTransition": "2026-12-17T05:32:46.590Z",
       "nonIndexingReason": null,
@@ -1279,8 +878,8 @@
       "nextScheduledInspection": "2026-12-17T05:31:30.746Z",
       "retryCount": 0,
       "lastError": null,
-      "inspectedAt": "2026-12-17T05:32:46.590Z",
-      "updatedAt": "2026-12-17T05:32:46.590Z"
+      "inspectedAt": "2026-12-17T05:37:41.572Z",
+      "updatedAt": "2026-12-17T05:37:41.572Z"
     },
     "https://easyworktools.online/tools/ai-write/poll-generator/": {
       "url": "https://easyworktools.online/tools/ai-write/poll-generator/",
@@ -1293,8 +892,8 @@
       "googleCanonical": null,
       "userCanonical": null,
       "sitemapMember": false,
-      "lastInspectionTime": "2026-12-17T05:32:46.590Z",
-      "lastSuccessfulInspection": "2026-12-17T05:32:46.590Z",
+      "lastInspectionTime": "2026-12-17T05:37:41.572Z",
+      "lastSuccessfulInspection": "2026-12-17T05:37:41.572Z",
       "firstDetectedNonIndexed": "2026-12-17T05:32:46.590Z",
       "lastIndexingStatusTransition": "2026-12-17T05:32:46.590Z",
       "nonIndexingReason": null,
@@ -1302,8 +901,8 @@
       "nextScheduledInspection": "2026-12-17T05:31:30.746Z",
       "retryCount": 0,
       "lastError": null,
-      "inspectedAt": "2026-12-17T05:32:46.590Z",
-      "updatedAt": "2026-12-17T05:32:46.590Z"
+      "inspectedAt": "2026-12-17T05:37:41.572Z",
+      "updatedAt": "2026-12-17T05:37:41.572Z"
     },
     "https://easyworktools.online/tools/ai-write/post-writer/": {
       "url": "https://easyworktools.online/tools/ai-write/post-writer/",
@@ -1316,8 +915,8 @@
       "googleCanonical": null,
       "userCanonical": null,
       "sitemapMember": false,
-      "lastInspectionTime": "2026-12-17T05:32:46.590Z",
-      "lastSuccessfulInspection": "2026-12-17T05:32:46.590Z",
+      "lastInspectionTime": "2026-12-17T05:37:41.572Z",
+      "lastSuccessfulInspection": "2026-12-17T05:37:41.572Z",
       "firstDetectedNonIndexed": "2026-12-17T05:32:46.590Z",
       "lastIndexingStatusTransition": "2026-12-17T05:32:46.590Z",
       "nonIndexingReason": null,
@@ -1325,8 +924,8 @@
       "nextScheduledInspection": "2026-12-17T05:31:30.746Z",
       "retryCount": 0,
       "lastError": null,
-      "inspectedAt": "2026-12-17T05:32:46.590Z",
-      "updatedAt": "2026-12-17T05:32:46.590Z"
+      "inspectedAt": "2026-12-17T05:37:41.572Z",
+      "updatedAt": "2026-12-17T05:37:41.572Z"
     },
     "https://easyworktools.online/tools/ai-write/press-release-generator/": {
       "url": "https://easyworktools.online/tools/ai-write/press-release-generator/",
@@ -1339,8 +938,8 @@
       "googleCanonical": null,
       "userCanonical": null,
       "sitemapMember": false,
-      "lastInspectionTime": "2026-12-17T05:32:46.590Z",
-      "lastSuccessfulInspection": "2026-12-17T05:32:46.590Z",
+      "lastInspectionTime": "2026-12-17T05:37:41.572Z",
+      "lastSuccessfulInspection": "2026-12-17T05:37:41.572Z",
       "firstDetectedNonIndexed": "2026-12-17T05:32:46.590Z",
       "lastIndexingStatusTransition": "2026-12-17T05:32:46.590Z",
       "nonIndexingReason": null,
@@ -1348,8 +947,8 @@
       "nextScheduledInspection": "2026-12-17T05:31:30.746Z",
       "retryCount": 0,
       "lastError": null,
-      "inspectedAt": "2026-12-17T05:32:46.590Z",
-      "updatedAt": "2026-12-17T05:32:46.590Z"
+      "inspectedAt": "2026-12-17T05:37:41.572Z",
+      "updatedAt": "2026-12-17T05:37:41.572Z"
     },
     "https://easyworktools.online/tools/ai-write/privacy-policy-generator/": {
       "url": "https://easyworktools.online/tools/ai-write/privacy-policy-generator/",
@@ -1362,8 +961,8 @@
       "googleCanonical": null,
       "userCanonical": null,
       "sitemapMember": false,
-      "lastInspectionTime": "2026-12-17T05:32:46.590Z",
-      "lastSuccessfulInspection": "2026-12-17T05:32:46.590Z",
+      "lastInspectionTime": "2026-12-17T05:37:41.572Z",
+      "lastSuccessfulInspection": "2026-12-17T05:37:41.572Z",
       "firstDetectedNonIndexed": "2026-12-17T05:32:46.590Z",
       "lastIndexingStatusTransition": "2026-12-17T05:32:46.590Z",
       "nonIndexingReason": null,
@@ -1371,8 +970,8 @@
       "nextScheduledInspection": "2026-12-17T05:31:30.746Z",
       "retryCount": 0,
       "lastError": null,
-      "inspectedAt": "2026-12-17T05:32:46.590Z",
-      "updatedAt": "2026-12-17T05:32:46.590Z"
+      "inspectedAt": "2026-12-17T05:37:41.572Z",
+      "updatedAt": "2026-12-17T05:37:41.572Z"
     },
     "https://easyworktools.online/tools/ai-write/purchase-agreement/": {
       "url": "https://easyworktools.online/tools/ai-write/purchase-agreement/",
@@ -1385,8 +984,8 @@
       "googleCanonical": null,
       "userCanonical": null,
       "sitemapMember": false,
-      "lastInspectionTime": "2026-12-17T05:32:46.590Z",
-      "lastSuccessfulInspection": "2026-12-17T05:32:46.590Z",
+      "lastInspectionTime": "2026-12-17T05:37:41.572Z",
+      "lastSuccessfulInspection": "2026-12-17T05:37:41.572Z",
       "firstDetectedNonIndexed": "2026-12-17T05:32:46.590Z",
       "lastIndexingStatusTransition": "2026-12-17T05:32:46.590Z",
       "nonIndexingReason": null,
@@ -1394,8 +993,8 @@
       "nextScheduledInspection": "2026-12-17T05:31:30.746Z",
       "retryCount": 0,
       "lastError": null,
-      "inspectedAt": "2026-12-17T05:32:46.590Z",
-      "updatedAt": "2026-12-17T05:32:46.590Z"
+      "inspectedAt": "2026-12-17T05:37:41.572Z",
+      "updatedAt": "2026-12-17T05:37:41.572Z"
     },
     "https://easyworktools.online/tools/ai-write/real-estate-descriptions/": {
       "url": "https://easyworktools.online/tools/ai-write/real-estate-descriptions/",
@@ -1408,8 +1007,8 @@
       "googleCanonical": null,
       "userCanonical": null,
       "sitemapMember": false,
-      "lastInspectionTime": "2026-12-17T05:32:46.590Z",
-      "lastSuccessfulInspection": "2026-12-17T05:32:46.590Z",
+      "lastInspectionTime": "2026-12-17T05:37:41.572Z",
+      "lastSuccessfulInspection": "2026-12-17T05:37:41.572Z",
       "firstDetectedNonIndexed": "2026-12-17T05:32:46.590Z",
       "lastIndexingStatusTransition": "2026-12-17T05:32:46.590Z",
       "nonIndexingReason": null,
@@ -1417,8 +1016,8 @@
       "nextScheduledInspection": "2026-12-17T05:31:30.746Z",
       "retryCount": 0,
       "lastError": null,
-      "inspectedAt": "2026-12-17T05:32:46.590Z",
-      "updatedAt": "2026-12-17T05:32:46.590Z"
+      "inspectedAt": "2026-12-17T05:37:41.572Z",
+      "updatedAt": "2026-12-17T05:37:41.572Z"
     },
     "https://easyworktools.online/tools/ai-write/search/": {
       "url": "https://easyworktools.online/tools/ai-write/search/",
@@ -1431,8 +1030,8 @@
       "googleCanonical": null,
       "userCanonical": null,
       "sitemapMember": false,
-      "lastInspectionTime": "2026-12-17T05:32:46.590Z",
-      "lastSuccessfulInspection": "2026-12-17T05:32:46.590Z",
+      "lastInspectionTime": "2026-12-17T05:37:41.572Z",
+      "lastSuccessfulInspection": "2026-12-17T05:37:41.572Z",
       "firstDetectedNonIndexed": "2026-12-17T05:32:46.590Z",
       "lastIndexingStatusTransition": "2026-12-17T05:32:46.590Z",
       "nonIndexingReason": null,
@@ -1440,8 +1039,8 @@
       "nextScheduledInspection": "2026-12-17T05:31:30.746Z",
       "retryCount": 0,
       "lastError": null,
-      "inspectedAt": "2026-12-17T05:32:46.590Z",
-      "updatedAt": "2026-12-17T05:32:46.590Z"
+      "inspectedAt": "2026-12-17T05:37:41.572Z",
+      "updatedAt": "2026-12-17T05:37:41.572Z"
     },
     "https://easyworktools.online/tools/ai-write/sentence-rewriter/": {
       "url": "https://easyworktools.online/tools/ai-write/sentence-rewriter/",
@@ -1454,8 +1053,8 @@
       "googleCanonical": null,
       "userCanonical": null,
       "sitemapMember": false,
-      "lastInspectionTime": "2026-12-17T05:32:46.590Z",
-      "lastSuccessfulInspection": "2026-12-17T05:32:46.590Z",
+      "lastInspectionTime": "2026-12-17T05:37:41.572Z",
+      "lastSuccessfulInspection": "2026-12-17T05:37:41.572Z",
       "firstDetectedNonIndexed": "2026-12-17T05:32:46.590Z",
       "lastIndexingStatusTransition": "2026-12-17T05:32:46.590Z",
       "nonIndexingReason": null,
@@ -1463,8 +1062,8 @@
       "nextScheduledInspection": "2026-12-17T05:31:30.746Z",
       "retryCount": 0,
       "lastError": null,
-      "inspectedAt": "2026-12-17T05:32:46.590Z",
-      "updatedAt": "2026-12-17T05:32:46.590Z"
+      "inspectedAt": "2026-12-17T05:37:41.572Z",
+      "updatedAt": "2026-12-17T05:37:41.572Z"
     },
     "https://easyworktools.online/tools/ai-write/story-generator/": {
       "url": "https://easyworktools.online/tools/ai-write/story-generator/",
@@ -1477,8 +1076,8 @@
       "googleCanonical": null,
       "userCanonical": null,
       "sitemapMember": false,
-      "lastInspectionTime": "2026-12-17T05:32:46.590Z",
-      "lastSuccessfulInspection": "2026-12-17T05:32:46.590Z",
+      "lastInspectionTime": "2026-12-17T05:37:41.572Z",
+      "lastSuccessfulInspection": "2026-12-17T05:37:41.572Z",
       "firstDetectedNonIndexed": "2026-12-17T05:32:46.590Z",
       "lastIndexingStatusTransition": "2026-12-17T05:32:46.590Z",
       "nonIndexingReason": null,
@@ -1486,8 +1085,8 @@
       "nextScheduledInspection": "2026-12-17T05:31:30.746Z",
       "retryCount": 0,
       "lastError": null,
-      "inspectedAt": "2026-12-17T05:32:46.590Z",
-      "updatedAt": "2026-12-17T05:32:46.590Z"
+      "inspectedAt": "2026-12-17T05:37:41.572Z",
+      "updatedAt": "2026-12-17T05:37:41.572Z"
     },
     "https://easyworktools.online/tools/ai-write/summarize-youtube/": {
       "url": "https://easyworktools.online/tools/ai-write/summarize-youtube/",
@@ -1500,8 +1099,8 @@
       "googleCanonical": null,
       "userCanonical": null,
       "sitemapMember": false,
-      "lastInspectionTime": "2026-12-17T05:32:46.590Z",
-      "lastSuccessfulInspection": "2026-12-17T05:32:46.590Z",
+      "lastInspectionTime": "2026-12-17T05:37:41.572Z",
+      "lastSuccessfulInspection": "2026-12-17T05:37:41.572Z",
       "firstDetectedNonIndexed": "2026-12-17T05:32:46.590Z",
       "lastIndexingStatusTransition": "2026-12-17T05:32:46.590Z",
       "nonIndexingReason": null,
@@ -1509,8 +1108,8 @@
       "nextScheduledInspection": "2026-12-17T05:31:30.746Z",
       "retryCount": 0,
       "lastError": null,
-      "inspectedAt": "2026-12-17T05:32:46.590Z",
-      "updatedAt": "2026-12-17T05:32:46.590Z"
+      "inspectedAt": "2026-12-17T05:37:41.572Z",
+      "updatedAt": "2026-12-17T05:37:41.572Z"
     },
     "https://easyworktools.online/tools/ai-write/tiktok-script-writer/": {
       "url": "https://easyworktools.online/tools/ai-write/tiktok-script-writer/",
@@ -1523,8 +1122,8 @@
       "googleCanonical": null,
       "userCanonical": null,
       "sitemapMember": false,
-      "lastInspectionTime": "2026-12-17T05:32:46.590Z",
-      "lastSuccessfulInspection": "2026-12-17T05:32:46.590Z",
+      "lastInspectionTime": "2026-12-17T05:37:41.572Z",
+      "lastSuccessfulInspection": "2026-12-17T05:37:41.572Z",
       "firstDetectedNonIndexed": "2026-12-17T05:32:46.590Z",
       "lastIndexingStatusTransition": "2026-12-17T05:32:46.590Z",
       "nonIndexingReason": null,
@@ -1532,8 +1131,8 @@
       "nextScheduledInspection": "2026-12-17T05:31:30.746Z",
       "retryCount": 0,
       "lastError": null,
-      "inspectedAt": "2026-12-17T05:32:46.590Z",
-      "updatedAt": "2026-12-17T05:32:46.590Z"
+      "inspectedAt": "2026-12-17T05:37:41.572Z",
+      "updatedAt": "2026-12-17T05:37:41.572Z"
     },
     "https://easyworktools.online/tools/ai-write/title-rewriter/": {
       "url": "https://easyworktools.online/tools/ai-write/title-rewriter/",
@@ -1546,8 +1145,8 @@
       "googleCanonical": null,
       "userCanonical": null,
       "sitemapMember": false,
-      "lastInspectionTime": "2026-12-17T05:32:46.590Z",
-      "lastSuccessfulInspection": "2026-12-17T05:32:46.590Z",
+      "lastInspectionTime": "2026-12-17T05:37:41.572Z",
+      "lastSuccessfulInspection": "2026-12-17T05:37:41.572Z",
       "firstDetectedNonIndexed": "2026-12-17T05:32:46.590Z",
       "lastIndexingStatusTransition": "2026-12-17T05:32:46.590Z",
       "nonIndexingReason": null,
@@ -1555,8 +1154,8 @@
       "nextScheduledInspection": "2026-12-17T05:31:30.746Z",
       "retryCount": 0,
       "lastError": null,
-      "inspectedAt": "2026-12-17T05:32:46.590Z",
-      "updatedAt": "2026-12-17T05:32:46.590Z"
+      "inspectedAt": "2026-12-17T05:37:41.572Z",
+      "updatedAt": "2026-12-17T05:37:41.572Z"
     },
     "https://easyworktools.online/tools/ai-write/tone-of-voice/": {
       "url": "https://easyworktools.online/tools/ai-write/tone-of-voice/",
@@ -1569,8 +1168,8 @@
       "googleCanonical": null,
       "userCanonical": null,
       "sitemapMember": false,
-      "lastInspectionTime": "2026-12-17T05:32:46.590Z",
-      "lastSuccessfulInspection": "2026-12-17T05:32:46.590Z",
+      "lastInspectionTime": "2026-12-17T05:37:41.572Z",
+      "lastSuccessfulInspection": "2026-12-17T05:37:41.572Z",
       "firstDetectedNonIndexed": "2026-12-17T05:32:46.590Z",
       "lastIndexingStatusTransition": "2026-12-17T05:32:46.590Z",
       "nonIndexingReason": null,
@@ -1578,8 +1177,8 @@
       "nextScheduledInspection": "2026-12-17T05:31:30.746Z",
       "retryCount": 0,
       "lastError": null,
-      "inspectedAt": "2026-12-17T05:32:46.590Z",
-      "updatedAt": "2026-12-17T05:32:46.590Z"
+      "inspectedAt": "2026-12-17T05:37:41.572Z",
+      "updatedAt": "2026-12-17T05:37:41.572Z"
     },
     "https://easyworktools.online/tools/ai-write/translate/": {
       "url": "https://easyworktools.online/tools/ai-write/translate/",
