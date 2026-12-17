@@ -21,7 +21,7 @@ on:
         required: false
       batch_concurrency:
         description: 'Concurrent inspection requests'
-        default: '5'
+        default: '2'
         required: false
 
 env:
@@ -170,6 +170,7 @@ jobs:
           path: |
             reports/gsc-monitor-*.md
             reports/gsc-monitor-*.json
+            reports/gsc-api-debug.json
           retention-days: 30
 
       - name: Generate job summary
