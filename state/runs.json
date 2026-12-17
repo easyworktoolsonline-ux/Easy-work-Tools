@@ -82,5 +82,17 @@
     "urlsNotIndexed": 50,
     "errors": 0,
     "errorDetail": null
+  },
+  {
+    "id": "url_inspection-2026-12-17T20:46:46.258Z",
+    "jobType": "url_inspection",
+    "startedAt": "2026-12-17T20:46:46.258Z",
+    "completedAt": "2026-12-17T20:56:10.816Z",
+    "status": "completed",
+    "urlsProcessed": 373,
+    "urlsIndexed": 0,
+    "urlsNotIndexed": 373,
+    "errors": 0,
+    "errorDetail": null
   }
 ]
