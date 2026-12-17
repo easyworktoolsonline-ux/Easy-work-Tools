@@ -34,5 +34,41 @@
     "urlsNotIndexed": 50,
     "errors": 0,
     "errorDetail": null
+  },
+  {
+    "id": "url_inspection-2026-12-17T05:54:26.189Z",
+    "jobType": "url_inspection",
+    "startedAt": "2026-12-17T05:54:26.189Z",
+    "completedAt": "2026-12-17T05:56:06.715Z",
+    "status": "completed",
+    "urlsProcessed": 50,
+    "urlsIndexed": 0,
+    "urlsNotIndexed": 50,
+    "errors": 0,
+    "errorDetail": null
+  },
+  {
+    "id": "url_inspection-2026-12-17T06:00:31.263Z",
+    "jobType": "url_inspection",
+    "startedAt": "2026-12-17T06:00:31.263Z",
+    "completedAt": "2026-12-17T06:01:45.868Z",
+    "status": "completed",
+    "urlsProcessed": 50,
+    "urlsIndexed": 0,
+    "urlsNotIndexed": 50,
+    "errors": 0,
+    "errorDetail": null
+  },
+  {
+    "id": "url_inspection-2026-12-17T20:27:54.699Z",
+    "jobType": "url_inspection",
+    "startedAt": "2026-12-17T20:27:54.699Z",
+    "completedAt": "2026-12-17T20:29:10.098Z",
+    "status": "completed",
+    "urlsProcessed": 50,
+    "urlsIndexed": 0,
+    "urlsNotIndexed": 50,
+    "errors": 0,
+    "errorDetail": null
   }
 ]

@@ -531,13 +531,15 @@ async function main() {
   const stats = {
     processed: dueUrls.length,
     indexed: successful.filter(r => {
-      const coverageState = (r.data.inspectionResult.coverageState || '').toLowerCase();
-      const verdict = (r.data.inspectionResult.verdict || '').toUpperCase();
+      const indexStatus = r.data.inspectionResult?.indexStatusResult || {};
+      const coverageState = (indexStatus.coverageState || '').toLowerCase();
+      const verdict = (indexStatus.verdict || '').toUpperCase();
       return verdict === 'PASS' && (coverageState.includes('indexed') || coverageState.includes('submitted'));
     }).length,
     notIndexed: successful.length - successful.filter(r => {
-      const coverageState = (r.data.inspectionResult.coverageState || '').toLowerCase();
-      const verdict = (r.data.inspectionResult.verdict || '').toUpperCase();
+      const indexStatus = r.data.inspectionResult?.indexStatusResult || {};
+      const coverageState = (indexStatus.coverageState || '').toLowerCase();
+      const verdict = (indexStatus.verdict || '').toUpperCase();
       return verdict === 'PASS' && (coverageState.includes('indexed') || coverageState.includes('submitted'));
     }).length,
     errors: failed.length,
