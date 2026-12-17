@@ -1,33 +1,3 @@
-// Search Console URL Inspection API client.
-//
-// Endpoint: POST https://searchconsole.googleapis.com/v1/urlInspection/index:inspect
-// Quota: 2,000 URL inspections/day (documented)
-// Implements exponential backoff, 429/5xx handling, and auth-refresh integration.
-
-const INSPECTION_ENDPOINT = 'https://searchconsole.googleapis.com/v1/urlInspection/index:inspect';
-const MAX_RETRIES = 3;
-const INITIAL_BACKOFF_MS = 2000;
-let debugLogged = false;
-let debugCount = 0;
-const MAX_DEBUG_LOGS = 5;
-const DEBUG_LOG_FILE = 'reports/gsc-api-debug.json';
-
-function saveDebugLog(entry) {
-  try {
-    let logs = [];
-    try {
-      const existing = fs.readFileSync(DEBUG_LOG_FILE, 'utf8');
-      logs = JSON.parse(existing);
-    } catch (e) {
-      // File doesn't exist or invalid JSON
-    }
-    logs.push(entry);
-    fs.writeFileSync(DEBUG_LOG_FILE, JSON.stringify(logs, null, 2), 'utf8');
-  } catch (e) {
-    // Ignore file write errors
-  }
-}
-
 import fs from 'node:fs';
 
 // Search Console URL Inspection API client.
