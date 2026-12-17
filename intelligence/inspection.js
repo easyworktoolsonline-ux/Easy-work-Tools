@@ -8,6 +8,8 @@ const INSPECTION_ENDPOINT = 'https://searchconsole.googleapis.com/v1/urlInspecti
 const MAX_RETRIES = 3;
 const INITIAL_BACKOFF_MS = 2000;
 let debugLogged = false;
+let debugCount = 0;
+const MAX_DEBUG_LOGS = 3;
 
 // Inspect a single URL via the URL Inspection API.
 // Returns { ok: true, data } or { ok: false, error, status, retryable }.
@@ -32,8 +34,30 @@ export async function inspectUrl(accessToken, siteUrl, inspectionUrl, options = 
     if (resp.ok) {
       const data = await resp.json();
       if (!debugLogged) {
-        console.log('[DEBUG] First API response:', JSON.stringify(data, null, 2).substring(0, 1000));
+        console.log('[DEBUG] First successful API response structure:', JSON.stringify({
+          hasInspectionResult: !!data.inspectionResult,
+          inspectionResultKeys: data.inspectionResult ? Object.keys(data.inspectionResult) : null,
+          hasIndexStatusResult: !!data.inspectionResult?.indexStatusResult,
+          indexStatusResultKeys: data.inspectionResult?.indexStatusResult ? Object.keys(data.inspectionResult.indexStatusResult) : null,
+          indexStatusResultSample: data.inspectionResult?.indexStatusResult ? {
+            verdict: data.inspectionResult.indexStatusResult.verdict,
+            coverageState: data.inspectionResult.indexStatusResult.coverageState,
+            indexingState: data.inspectionResult.indexStatusResult.indexingState,
+            googleCanonical: data.inspectionResult.indexStatusResult.googleCanonical,
+            lastCrawlTime: data.inspectionResult.indexStatusResult.lastCrawlTime,
+          } : null,
+        }, null, 2));
         debugLogged = true;
+      }
+      if (debugCount < MAX_DEBUG_LOGS) {
+        console.log(`[DEBUG] Response ${debugCount + 1} for ${inspectionUrl}:`, JSON.stringify({
+          hasInspectionResult: !!data.inspectionResult,
+          hasIndexStatusResult: !!data.inspectionResult?.indexStatusResult,
+          verdict: data.inspectionResult?.indexStatusResult?.verdict,
+          coverageState: data.inspectionResult?.indexStatusResult?.coverageState,
+          indexingState: data.inspectionResult?.indexStatusResult?.indexingState,
+        }, null, 2));
+        debugCount++;
       }
       return { ok: true, data, status: resp.status };
     }
