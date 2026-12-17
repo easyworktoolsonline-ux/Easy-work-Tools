@@ -1,8 +1,8 @@
 # GSC Indexing Monitor — Execution Report
 
-**Run ID:** run-1797546463511
-**Started:** 2026-12-17T22:27:43.511Z
-**Completed:** 2026-12-17T22:30:38.418Z
+**Run ID:** run-1797546682158
+**Started:** 2026-12-17T22:31:22.158Z
+**Completed:** 2026-12-17T22:31:36.663Z
 **Site:** sc-domain:easyworktools.online
 **Status:** completed
 
@@ -10,10 +10,10 @@
 
 | Metric | Value |
 |--------|-------|
-| URLs processed | 57 |
+| URLs processed | 5 |
 | URLs indexed | 0 |
-| URLs not indexed | 5 |
-| Errors | 52 |
+| URLs not indexed | 0 |
+| Errors | 5 |
 | Total tracked | 373 |
 | Total indexed | 0 |
 | Total not indexed | 0 |
@@ -27,11 +27,6 @@
 
 | Severity | Type | Message | URL |
 |----------|------|---------|-----|
-| medium | inspection_error | Inspection failed for https://easyworktools.online/tools/ai-write/poll-generator/: rate_limited | https://easyworktools.online/tools/ai-write/poll-generator/ |
-| medium | inspection_error | Inspection failed for https://easyworktools.online/tools/ai-write/post-writer/: rate_limited | https://easyworktools.online/tools/ai-write/post-writer/ |
-| medium | inspection_error | Inspection failed for https://easyworktools.online/tools/ai-write/press-release-generator/: rate_limited | https://easyworktools.online/tools/ai-write/press-release-generator/ |
-| medium | inspection_error | Inspection failed for https://easyworktools.online/tools/ai-write/privacy-policy-generator/: rate_limited | https://easyworktools.online/tools/ai-write/privacy-policy-generator/ |
-| medium | inspection_error | Inspection failed for https://easyworktools.online/tools/ai-write/purchase-agreement/: rate_limited | https://easyworktools.online/tools/ai-write/purchase-agreement/ |
 | medium | inspection_error | Inspection failed for https://easyworktools.online/tools/ai-write/real-estate-descriptions/: rate_limited | https://easyworktools.online/tools/ai-write/real-estate-descriptions/ |
 | medium | inspection_error | Inspection failed for https://easyworktools.online/tools/ai-write/search/: rate_limited | https://easyworktools.online/tools/ai-write/search/ |
 | medium | inspection_error | Inspection failed for https://easyworktools.online/tools/ai-write/sentence-rewriter/: rate_limited | https://easyworktools.online/tools/ai-write/sentence-rewriter/ |
@@ -47,10 +42,15 @@
 | medium | inspection_error | Inspection failed for https://easyworktools.online/tools/ai-write/youtube-script-writer/: rate_limited | https://easyworktools.online/tools/ai-write/youtube-script-writer/ |
 | medium | inspection_error | Inspection failed for https://easyworktools.online/tools/amps-per-meter-to-oersted/: rate_limited | https://easyworktools.online/tools/amps-per-meter-to-oersted/ |
 | medium | inspection_error | Inspection failed for https://easyworktools.online/tools/audio-converter/: rate_limited | https://easyworktools.online/tools/audio-converter/ |
+| medium | inspection_error | Inspection failed for https://easyworktools.online/tools/age-calculator/: rate_limited | https://easyworktools.online/tools/age-calculator/ |
+| medium | inspection_error | Inspection failed for https://easyworktools.online/tools/ai-write/ai-detector/: rate_limited | https://easyworktools.online/tools/ai-write/ai-detector/ |
+| medium | inspection_error | Inspection failed for https://easyworktools.online/tools/ai-write/ai-humanizer/: rate_limited | https://easyworktools.online/tools/ai-write/ai-humanizer/ |
+| medium | inspection_error | Inspection failed for https://easyworktools.online/tools/ai-write/ai-rephraser/: rate_limited | https://easyworktools.online/tools/ai-write/ai-rephraser/ |
+| medium | inspection_error | Inspection failed for https://easyworktools.online/tools/ai-write/article-generator/: rate_limited | https://easyworktools.online/tools/ai-write/article-generator/ |
 
 ## Quota & Safety
 
-- Max URLs per run: 373
+- Max URLs per run: 10
 - Batch concurrency: 5
 - OAuth scope: webmasters.readonly (URL Inspection only)
 - No Google Indexing API calls made

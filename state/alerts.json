@@ -3678,5 +3678,55 @@
     "category": "tool",
     "createdAt": "2026-12-17T22:30:38.412Z",
     "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/age-calculator/-2026-12-17T22:31:36.658Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/age-calculator/: rate_limited",
+    "url": "https://easyworktools.online/tools/age-calculator/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:31:36.658Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ai-write/ai-detector/-2026-12-17T22:31:36.658Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ai-write/ai-detector/: rate_limited",
+    "url": "https://easyworktools.online/tools/ai-write/ai-detector/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:31:36.658Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ai-write/ai-humanizer/-2026-12-17T22:31:36.658Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ai-write/ai-humanizer/: rate_limited",
+    "url": "https://easyworktools.online/tools/ai-write/ai-humanizer/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:31:36.658Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ai-write/ai-rephraser/-2026-12-17T22:31:36.658Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ai-write/ai-rephraser/: rate_limited",
+    "url": "https://easyworktools.online/tools/ai-write/ai-rephraser/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:31:36.658Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ai-write/article-generator/-2026-12-17T22:31:36.658Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ai-write/article-generator/: rate_limited",
+    "url": "https://easyworktools.online/tools/ai-write/article-generator/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:31:36.658Z",
+    "acknowledged": false
   }
 ]
