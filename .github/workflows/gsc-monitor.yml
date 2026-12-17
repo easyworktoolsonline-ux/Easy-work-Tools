@@ -55,18 +55,18 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Create or checkout state branch
+      - name: Restore state files from state branch
         id: state-branch
         run: |
-          git fetch origin
+          git fetch origin ${{ env.STATE_BRANCH }}
 
           if git show-ref --verify --quiet refs/remotes/origin/${{ env.STATE_BRANCH }}; then
-            echo "State branch exists, checking it out..."
-            git checkout -b ${{ env.STATE_BRANCH }} origin/${{ env.STATE_BRANCH }}
+            echo "State branch exists, restoring state files..."
+            # Restore only the state/ directory from the state branch
+            git restore -s origin/${{ env.STATE_BRANCH }} -- state/
             echo "branch_existed=true" >> $GITHUB_OUTPUT
           else
-            echo "Creating new state branch from main..."
-            git checkout -b ${{ env.STATE_BRANCH }}
+            echo "State branch does not exist, will be created on commit."
             echo "branch_existed=false" >> $GITHUB_OUTPUT
           fi
 
@@ -90,6 +90,15 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
+
+          # Checkout or create state branch for committing
+          git fetch origin ${{ env.STATE_BRANCH }}
+          if git show-ref --verify --quiet refs/remotes/origin/${{ env.STATE_BRANCH }}; then
+            git checkout -b ${{ env.STATE_BRANCH }} origin/${{ env.STATE_BRANCH }}
+          else
+            git checkout -b ${{ env.STATE_BRANCH }}
+          fi
+
           git add state/
           git add reports/gsc-monitor-*.md reports/gsc-monitor-*.json 2>/dev/null || true
           if git diff --staged --quiet; then
