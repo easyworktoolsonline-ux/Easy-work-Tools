@@ -1,8 +1,8 @@
 # GSC Indexing Monitor — Execution Report
 
-**Run ID:** run-1797544628607
-**Started:** 2026-12-17T21:57:08.607Z
-**Completed:** 2026-12-17T22:14:57.470Z
+**Run ID:** run-1797546463511
+**Started:** 2026-12-17T22:27:43.511Z
+**Completed:** 2026-12-17T22:30:38.418Z
 **Site:** sc-domain:easyworktools.online
 **Status:** completed
 
@@ -10,10 +10,10 @@
 
 | Metric | Value |
 |--------|-------|
-| URLs processed | 373 |
+| URLs processed | 57 |
 | URLs indexed | 0 |
-| URLs not indexed | 57 |
-| Errors | 316 |
+| URLs not indexed | 5 |
+| Errors | 52 |
 | Total tracked | 373 |
 | Total indexed | 0 |
 | Total not indexed | 0 |
@@ -27,26 +27,26 @@
 
 | Severity | Type | Message | URL |
 |----------|------|---------|-----|
-| medium | inspection_error | Inspection failed for https://easyworktools.online/blog/tone-of-voice: rate_limited | https://easyworktools.online/blog/tone-of-voice |
-| medium | inspection_error | Inspection failed for https://easyworktools.online/blog/torque-units-explained: rate_limited | https://easyworktools.online/blog/torque-units-explained |
-| medium | inspection_error | Inspection failed for https://easyworktools.online/blog/translate: rate_limited | https://easyworktools.online/blog/translate |
-| medium | inspection_error | Inspection failed for https://easyworktools.online/blog/trivia-generator: rate_limited | https://easyworktools.online/blog/trivia-generator |
-| medium | inspection_error | Inspection failed for https://easyworktools.online/blog/twitter-generator: rate_limited | https://easyworktools.online/blog/twitter-generator |
-| medium | inspection_error | Inspection failed for https://easyworktools.online/blog/unix-timestamp-explained: rate_limited | https://easyworktools.online/blog/unix-timestamp-explained |
-| medium | inspection_error | Inspection failed for https://easyworktools.online/blog/uppercase-lowercase-title-case-guide: rate_limited | https://easyworktools.online/blog/uppercase-lowercase-title-case-guide |
-| medium | inspection_error | Inspection failed for https://easyworktools.online/blog/url-encoding-explained: rate_limited | https://easyworktools.online/blog/url-encoding-explained |
-| medium | inspection_error | Inspection failed for https://easyworktools.online/blog/us-vs-uk-fluid-ounces: rate_limited | https://easyworktools.online/blog/us-vs-uk-fluid-ounces |
-| medium | inspection_error | Inspection failed for https://easyworktools.online/blog/us-vs-uk-gallons: rate_limited | https://easyworktools.online/blog/us-vs-uk-gallons |
-| medium | inspection_error | Inspection failed for https://easyworktools.online/blog/uuid-versions-explained: rate_limited | https://easyworktools.online/blog/uuid-versions-explained |
-| medium | inspection_error | Inspection failed for https://easyworktools.online/blog/vimeo-thumbnail-downloader: rate_limited | https://easyworktools.online/blog/vimeo-thumbnail-downloader |
-| medium | inspection_error | Inspection failed for https://easyworktools.online/blog/what-is-base64-encoding: rate_limited | https://easyworktools.online/blog/what-is-base64-encoding |
-| medium | inspection_error | Inspection failed for https://easyworktools.online/blog/what-is-flesch-reading-ease-score: rate_limited | https://easyworktools.online/blog/what-is-flesch-reading-ease-score |
-| medium | inspection_error | Inspection failed for https://easyworktools.online/blog/what-is-keyword-density-seo: rate_limited | https://easyworktools.online/blog/what-is-keyword-density-seo |
-| medium | inspection_error | Inspection failed for https://easyworktools.online/blog/what-is-lorem-ipsum: rate_limited | https://easyworktools.online/blog/what-is-lorem-ipsum |
-| medium | inspection_error | Inspection failed for https://easyworktools.online/blog/word-counter: rate_limited | https://easyworktools.online/blog/word-counter |
-| medium | inspection_error | Inspection failed for https://easyworktools.online/blog/youtube-script-writer: rate_limited | https://easyworktools.online/blog/youtube-script-writer |
-| medium | inspection_error | Inspection failed for https://easyworktools.online/blog/youtube-thumbnail-downloader: rate_limited | https://easyworktools.online/blog/youtube-thumbnail-downloader |
-| medium | inspection_error | Inspection failed for https://easyworktools.online/blog/: rate_limited | https://easyworktools.online/blog/ |
+| medium | inspection_error | Inspection failed for https://easyworktools.online/tools/ai-write/poll-generator/: rate_limited | https://easyworktools.online/tools/ai-write/poll-generator/ |
+| medium | inspection_error | Inspection failed for https://easyworktools.online/tools/ai-write/post-writer/: rate_limited | https://easyworktools.online/tools/ai-write/post-writer/ |
+| medium | inspection_error | Inspection failed for https://easyworktools.online/tools/ai-write/press-release-generator/: rate_limited | https://easyworktools.online/tools/ai-write/press-release-generator/ |
+| medium | inspection_error | Inspection failed for https://easyworktools.online/tools/ai-write/privacy-policy-generator/: rate_limited | https://easyworktools.online/tools/ai-write/privacy-policy-generator/ |
+| medium | inspection_error | Inspection failed for https://easyworktools.online/tools/ai-write/purchase-agreement/: rate_limited | https://easyworktools.online/tools/ai-write/purchase-agreement/ |
+| medium | inspection_error | Inspection failed for https://easyworktools.online/tools/ai-write/real-estate-descriptions/: rate_limited | https://easyworktools.online/tools/ai-write/real-estate-descriptions/ |
+| medium | inspection_error | Inspection failed for https://easyworktools.online/tools/ai-write/search/: rate_limited | https://easyworktools.online/tools/ai-write/search/ |
+| medium | inspection_error | Inspection failed for https://easyworktools.online/tools/ai-write/sentence-rewriter/: rate_limited | https://easyworktools.online/tools/ai-write/sentence-rewriter/ |
+| medium | inspection_error | Inspection failed for https://easyworktools.online/tools/ai-write/story-generator/: rate_limited | https://easyworktools.online/tools/ai-write/story-generator/ |
+| medium | inspection_error | Inspection failed for https://easyworktools.online/tools/ai-write/summarize-youtube/: rate_limited | https://easyworktools.online/tools/ai-write/summarize-youtube/ |
+| medium | inspection_error | Inspection failed for https://easyworktools.online/tools/ai-write/tiktok-script-writer/: rate_limited | https://easyworktools.online/tools/ai-write/tiktok-script-writer/ |
+| medium | inspection_error | Inspection failed for https://easyworktools.online/tools/ai-write/title-rewriter/: rate_limited | https://easyworktools.online/tools/ai-write/title-rewriter/ |
+| medium | inspection_error | Inspection failed for https://easyworktools.online/tools/ai-write/tone-of-voice/: rate_limited | https://easyworktools.online/tools/ai-write/tone-of-voice/ |
+| medium | inspection_error | Inspection failed for https://easyworktools.online/tools/ai-write/translate/: rate_limited | https://easyworktools.online/tools/ai-write/translate/ |
+| medium | inspection_error | Inspection failed for https://easyworktools.online/tools/ai-write/trivia-generator/: rate_limited | https://easyworktools.online/tools/ai-write/trivia-generator/ |
+| medium | inspection_error | Inspection failed for https://easyworktools.online/tools/ai-write/twitter-generator/: rate_limited | https://easyworktools.online/tools/ai-write/twitter-generator/ |
+| medium | inspection_error | Inspection failed for https://easyworktools.online/tools/ai-write/word-counter/: rate_limited | https://easyworktools.online/tools/ai-write/word-counter/ |
+| medium | inspection_error | Inspection failed for https://easyworktools.online/tools/ai-write/youtube-script-writer/: rate_limited | https://easyworktools.online/tools/ai-write/youtube-script-writer/ |
+| medium | inspection_error | Inspection failed for https://easyworktools.online/tools/amps-per-meter-to-oersted/: rate_limited | https://easyworktools.online/tools/amps-per-meter-to-oersted/ |
+| medium | inspection_error | Inspection failed for https://easyworktools.online/tools/audio-converter/: rate_limited | https://easyworktools.online/tools/audio-converter/ |
 
 ## Quota & Safety
 

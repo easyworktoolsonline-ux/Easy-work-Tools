@@ -3158,5 +3158,525 @@
     "category": "blog",
     "createdAt": "2026-12-17T22:14:57.464Z",
     "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ai-write/article-rewriter/-2026-12-17T22:30:38.412Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ai-write/article-rewriter/: rate_limited",
+    "url": "https://easyworktools.online/tools/ai-write/article-rewriter/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:30:38.412Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ai-write/article-writer/-2026-12-17T22:30:38.412Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ai-write/article-writer/: rate_limited",
+    "url": "https://easyworktools.online/tools/ai-write/article-writer/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:30:38.412Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ai-write/bill-of-sale/-2026-12-17T22:30:38.412Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ai-write/bill-of-sale/: rate_limited",
+    "url": "https://easyworktools.online/tools/ai-write/bill-of-sale/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:30:38.412Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ai-write/blog-outline-generator/-2026-12-17T22:30:38.412Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ai-write/blog-outline-generator/: rate_limited",
+    "url": "https://easyworktools.online/tools/ai-write/blog-outline-generator/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:30:38.412Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ai-write/blog-post-generator/-2026-12-17T22:30:38.412Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ai-write/blog-post-generator/: rate_limited",
+    "url": "https://easyworktools.online/tools/ai-write/blog-post-generator/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:30:38.412Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ai-write/blog-post-ideas/-2026-12-17T22:30:38.412Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ai-write/blog-post-ideas/: rate_limited",
+    "url": "https://easyworktools.online/tools/ai-write/blog-post-ideas/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:30:38.412Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ai-write/blog-post-rewriter/-2026-12-17T22:30:38.412Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ai-write/blog-post-rewriter/: rate_limited",
+    "url": "https://easyworktools.online/tools/ai-write/blog-post-rewriter/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:30:38.412Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ai-write/business-name-generator/-2026-12-17T22:30:38.412Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ai-write/business-name-generator/: rate_limited",
+    "url": "https://easyworktools.online/tools/ai-write/business-name-generator/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:30:38.412Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ai-write/business-plan-generator/-2026-12-17T22:30:38.412Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ai-write/business-plan-generator/: rate_limited",
+    "url": "https://easyworktools.online/tools/ai-write/business-plan-generator/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:30:38.412Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ai-write/business-slogan-generator/-2026-12-17T22:30:38.412Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ai-write/business-slogan-generator/: rate_limited",
+    "url": "https://easyworktools.online/tools/ai-write/business-slogan-generator/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:30:38.412Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ai-write/cold-email-writer/-2026-12-17T22:30:38.412Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ai-write/cold-email-writer/: rate_limited",
+    "url": "https://easyworktools.online/tools/ai-write/cold-email-writer/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:30:38.412Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ai-write/content-brief-generator/-2026-12-17T22:30:38.412Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ai-write/content-brief-generator/: rate_limited",
+    "url": "https://easyworktools.online/tools/ai-write/content-brief-generator/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:30:38.412Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ai-write/content-improver/-2026-12-17T22:30:38.412Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ai-write/content-improver/: rate_limited",
+    "url": "https://easyworktools.online/tools/ai-write/content-improver/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:30:38.412Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ai-write/content-paraphraser/-2026-12-17T22:30:38.412Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ai-write/content-paraphraser/: rate_limited",
+    "url": "https://easyworktools.online/tools/ai-write/content-paraphraser/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:30:38.412Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ai-write/content-planner/-2026-12-17T22:30:38.412Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ai-write/content-planner/: rate_limited",
+    "url": "https://easyworktools.online/tools/ai-write/content-planner/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:30:38.412Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ai-write/content-shortener/-2026-12-17T22:30:38.412Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ai-write/content-shortener/: rate_limited",
+    "url": "https://easyworktools.online/tools/ai-write/content-shortener/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:30:38.412Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ai-write/content-summarizer/-2026-12-17T22:30:38.412Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ai-write/content-summarizer/: rate_limited",
+    "url": "https://easyworktools.online/tools/ai-write/content-summarizer/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:30:38.412Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ai-write/essay-writer/-2026-12-17T22:30:38.412Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ai-write/essay-writer/: rate_limited",
+    "url": "https://easyworktools.online/tools/ai-write/essay-writer/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:30:38.412Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ai-write/explain-it/-2026-12-17T22:30:38.412Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ai-write/explain-it/: rate_limited",
+    "url": "https://easyworktools.online/tools/ai-write/explain-it/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:30:38.412Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ai-write/faq-generator/-2026-12-17T22:30:38.412Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ai-write/faq-generator/: rate_limited",
+    "url": "https://easyworktools.online/tools/ai-write/faq-generator/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:30:38.412Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ai-write/fb-headline-generator/-2026-12-17T22:30:38.412Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ai-write/fb-headline-generator/: rate_limited",
+    "url": "https://easyworktools.online/tools/ai-write/fb-headline-generator/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:30:38.412Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ai-write/grammar-fixer/-2026-12-17T22:30:38.412Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ai-write/grammar-fixer/: rate_limited",
+    "url": "https://easyworktools.online/tools/ai-write/grammar-fixer/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:30:38.412Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ai-write/instagram-caption-generator/-2026-12-17T22:30:38.412Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ai-write/instagram-caption-generator/: rate_limited",
+    "url": "https://easyworktools.online/tools/ai-write/instagram-caption-generator/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:30:38.412Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ai-write/instagram-story-idea/-2026-12-17T22:30:38.412Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ai-write/instagram-story-idea/: rate_limited",
+    "url": "https://easyworktools.online/tools/ai-write/instagram-story-idea/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:30:38.412Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ai-write/landing-page-copy-generator/-2026-12-17T22:30:38.412Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ai-write/landing-page-copy-generator/: rate_limited",
+    "url": "https://easyworktools.online/tools/ai-write/landing-page-copy-generator/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:30:38.412Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ai-write/linkedin-post-generator/-2026-12-17T22:30:38.412Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ai-write/linkedin-post-generator/: rate_limited",
+    "url": "https://easyworktools.online/tools/ai-write/linkedin-post-generator/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:30:38.412Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ai-write/meta-description-generator/-2026-12-17T22:30:38.412Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ai-write/meta-description-generator/: rate_limited",
+    "url": "https://easyworktools.online/tools/ai-write/meta-description-generator/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:30:38.412Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ai-write/nda-generator/-2026-12-17T22:30:38.412Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ai-write/nda-generator/: rate_limited",
+    "url": "https://easyworktools.online/tools/ai-write/nda-generator/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:30:38.412Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ai-write/paragraph-completer/-2026-12-17T22:30:38.412Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ai-write/paragraph-completer/: rate_limited",
+    "url": "https://easyworktools.online/tools/ai-write/paragraph-completer/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:30:38.412Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ai-write/paragraph-rewriter/-2026-12-17T22:30:38.412Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ai-write/paragraph-rewriter/: rate_limited",
+    "url": "https://easyworktools.online/tools/ai-write/paragraph-rewriter/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:30:38.412Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ai-write/paragraph-writer/-2026-12-17T22:30:38.412Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ai-write/paragraph-writer/: rate_limited",
+    "url": "https://easyworktools.online/tools/ai-write/paragraph-writer/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:30:38.412Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ai-write/podcast-script-writer/-2026-12-17T22:30:38.412Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ai-write/podcast-script-writer/: rate_limited",
+    "url": "https://easyworktools.online/tools/ai-write/podcast-script-writer/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:30:38.412Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ai-write/poll-generator/-2026-12-17T22:30:38.412Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ai-write/poll-generator/: rate_limited",
+    "url": "https://easyworktools.online/tools/ai-write/poll-generator/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:30:38.412Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ai-write/post-writer/-2026-12-17T22:30:38.412Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ai-write/post-writer/: rate_limited",
+    "url": "https://easyworktools.online/tools/ai-write/post-writer/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:30:38.412Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ai-write/press-release-generator/-2026-12-17T22:30:38.412Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ai-write/press-release-generator/: rate_limited",
+    "url": "https://easyworktools.online/tools/ai-write/press-release-generator/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:30:38.412Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ai-write/privacy-policy-generator/-2026-12-17T22:30:38.412Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ai-write/privacy-policy-generator/: rate_limited",
+    "url": "https://easyworktools.online/tools/ai-write/privacy-policy-generator/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:30:38.412Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ai-write/purchase-agreement/-2026-12-17T22:30:38.412Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ai-write/purchase-agreement/: rate_limited",
+    "url": "https://easyworktools.online/tools/ai-write/purchase-agreement/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:30:38.412Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ai-write/real-estate-descriptions/-2026-12-17T22:30:38.412Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ai-write/real-estate-descriptions/: rate_limited",
+    "url": "https://easyworktools.online/tools/ai-write/real-estate-descriptions/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:30:38.412Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ai-write/search/-2026-12-17T22:30:38.412Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ai-write/search/: rate_limited",
+    "url": "https://easyworktools.online/tools/ai-write/search/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:30:38.412Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ai-write/sentence-rewriter/-2026-12-17T22:30:38.412Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ai-write/sentence-rewriter/: rate_limited",
+    "url": "https://easyworktools.online/tools/ai-write/sentence-rewriter/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:30:38.412Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ai-write/story-generator/-2026-12-17T22:30:38.412Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ai-write/story-generator/: rate_limited",
+    "url": "https://easyworktools.online/tools/ai-write/story-generator/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:30:38.412Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ai-write/summarize-youtube/-2026-12-17T22:30:38.412Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ai-write/summarize-youtube/: rate_limited",
+    "url": "https://easyworktools.online/tools/ai-write/summarize-youtube/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:30:38.412Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ai-write/tiktok-script-writer/-2026-12-17T22:30:38.412Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ai-write/tiktok-script-writer/: rate_limited",
+    "url": "https://easyworktools.online/tools/ai-write/tiktok-script-writer/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:30:38.412Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ai-write/title-rewriter/-2026-12-17T22:30:38.412Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ai-write/title-rewriter/: rate_limited",
+    "url": "https://easyworktools.online/tools/ai-write/title-rewriter/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:30:38.412Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ai-write/tone-of-voice/-2026-12-17T22:30:38.412Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ai-write/tone-of-voice/: rate_limited",
+    "url": "https://easyworktools.online/tools/ai-write/tone-of-voice/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:30:38.412Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ai-write/translate/-2026-12-17T22:30:38.412Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ai-write/translate/: rate_limited",
+    "url": "https://easyworktools.online/tools/ai-write/translate/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:30:38.412Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ai-write/trivia-generator/-2026-12-17T22:30:38.412Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ai-write/trivia-generator/: rate_limited",
+    "url": "https://easyworktools.online/tools/ai-write/trivia-generator/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:30:38.412Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ai-write/twitter-generator/-2026-12-17T22:30:38.412Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ai-write/twitter-generator/: rate_limited",
+    "url": "https://easyworktools.online/tools/ai-write/twitter-generator/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:30:38.412Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ai-write/word-counter/-2026-12-17T22:30:38.412Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ai-write/word-counter/: rate_limited",
+    "url": "https://easyworktools.online/tools/ai-write/word-counter/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:30:38.412Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ai-write/youtube-script-writer/-2026-12-17T22:30:38.412Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ai-write/youtube-script-writer/: rate_limited",
+    "url": "https://easyworktools.online/tools/ai-write/youtube-script-writer/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:30:38.412Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/amps-per-meter-to-oersted/-2026-12-17T22:30:38.412Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/amps-per-meter-to-oersted/: rate_limited",
+    "url": "https://easyworktools.online/tools/amps-per-meter-to-oersted/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:30:38.412Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/audio-converter/-2026-12-17T22:30:38.412Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/audio-converter/: rate_limited",
+    "url": "https://easyworktools.online/tools/audio-converter/",
+    "category": "tool",
+    "createdAt": "2026-12-17T22:30:38.412Z",
+    "acknowledged": false
   }
 ]
