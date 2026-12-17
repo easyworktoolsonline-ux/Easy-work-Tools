@@ -208,9 +208,6 @@ export function applyInspectionsToInventory(inventory, inspectionResults) {
     const data = result.data;
     const inspectionResult = data.inspectionResult || {};
 
-    // Import classifyInspection and applyInspectionResult from state-machine
-    // We inline the logic here to avoid circular imports; alternatively,
-    // the caller passes pre-classified results.
     const entry = inventory[url];
     if (!entry) continue;
 
@@ -298,6 +295,36 @@ export function applyInspectionsToInventory(inventory, inspectionResults) {
         });
       }
     }
+
+    // Update next scheduled inspection based on state
+    const intervals = {
+      indexed: 7 * 24 * 60 * 60 * 1000,
+      unknown_to_google: 3 * 24 * 60 * 60 * 1000,
+      discovered_not_indexed: 3 * 24 * 60 * 60 * 1000,
+      crawled_not_indexed: 7 * 24 * 60 * 60 * 1000,
+      canonical_exclusion: 7 * 24 * 60 * 60 * 1000,
+      crawl_problem: 3 * 24 * 60 * 60 * 1000,
+      blocked: 7 * 24 * 60 * 60 * 1000,
+      server_failure: 3 * 24 * 60 * 60 * 1000,
+      api_error: 1 * 24 * 60 * 60 * 1000,
+      not_inspected: 0,
+    };
+    entry.nextScheduledInspection = new Date(Date.now() + (intervals[newState] || 7 * 24 * 60 * 60 * 1000)).toISOString();
+
+    // Set recommended action based on state
+    const actions = {
+      indexed: 'monitor_weekly',
+      unknown_to_google: 'verify_sitemap_membership_and_internal_links',
+      discovered_not_indexed: 'reinspect_after_sitemap_refresh',
+      crawled_not_indexed: 'investigate_content_quality_and_duplication',
+      canonical_exclusion: 'verify_canonical_consistency',
+      crawl_problem: 'fix_technical_issue_then_reinspect',
+      blocked: 'remove_robots_or_noindex_blocker',
+      server_failure: 'fix_server_issue_then_reinspect',
+      api_error: 'retry_with_backoff',
+      not_inspected: 'inspect_via_api',
+    };
+    entry.recommendedAction = actions[newState] || 'inspect_via_api';
 
     inventory[url] = entry;
   }
@@ -422,8 +449,9 @@ export function getPriorityQueue(inventory) {
     canonical_exclusion: 40,
     api_error: 30,
     not_inspected: 10,
+    server_failure: 90,
   };
-  const categoryWeight = { tool: 20, blog: 15, homepage: 25 };
+  const categoryWeight = { tool: 20, blog: 15, homepage: 25, category: 10, resource: 10, static: 5, other: 5 };
 
   return entries
     .map((e) => ({

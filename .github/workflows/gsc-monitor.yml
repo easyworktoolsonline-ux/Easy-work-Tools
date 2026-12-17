@@ -7,8 +7,16 @@ on:
   workflow_dispatch:
     # Allow manual trigger for testing
     inputs:
+      mode:
+        description: 'Inspection mode'
+        default: 'full'
+        required: false
+        type: choice
+        options:
+          - full
+          - batch
       max_urls:
-        description: 'Maximum URLs to inspect this run'
+        description: 'Maximum URLs to inspect this run (batch mode only)'
         default: '50'
         required: false
       batch_concurrency:
@@ -28,7 +36,7 @@ concurrency:
 jobs:
   gsc-monitor:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     permissions:
       contents: write      # required to commit state to dedicated branch
       pull-requests: write # required to create/update state PR
@@ -67,6 +75,7 @@ jobs:
           GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
           GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
           GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
+          MODE: ${{ inputs.mode || 'full' }}
           MAX_URLS_PER_RUN: ${{ inputs.max_urls || 50 }}
           BATCH_CONCURRENCY: ${{ inputs.batch_concurrency || 5 }}
         run: node scripts/gsc-monitor.mjs
@@ -142,4 +151,24 @@ jobs:
               echo "$RESPONSE"
               exit 0
             fi
+          fi
+
+      - name: Upload reports as artifacts
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e9274886f43607fa02  # actions/upload-artifact@v4
+        with:
+          name: gsc-monitor-reports
+          path: |
+            reports/gsc-monitor-*.md
+            reports/gsc-monitor-*.json
+          retention-days: 30
+
+      - name: Generate job summary
+        if: always()
+        run: |
+          if [ -f reports/gsc-monitor-*.md ]; then
+            LATEST_MD=$(ls -t reports/gsc-monitor-*.md | head -1)
+            echo "## GSC Monitoring Report" >> $GITHUB_STEP_SUMMARY
+            echo "" >> $GITHUB_STEP_SUMMARY
+            cat "$LATEST_MD" >> $GITHUB_STEP_SUMMARY
           fi
