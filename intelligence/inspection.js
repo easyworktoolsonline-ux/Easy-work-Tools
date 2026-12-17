@@ -72,7 +72,7 @@ export async function inspectUrl(accessToken, siteUrl, inspectionUrl, options = 
 // Inspect a batch of URLs with controlled concurrency.
 // Returns results array in the same order as urls.
 export async function inspectBatch(accessToken, siteUrl, urls, options = {}) {
-  const concurrency = options.concurrency || 5;
+  const concurrency = Math.min(options.concurrency || 5, 5);
   const delayMs = options.delayMs || 1000;
   const results = [];
 

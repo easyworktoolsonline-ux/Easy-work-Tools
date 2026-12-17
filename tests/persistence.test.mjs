@@ -275,4 +275,205 @@ test('persistence: recordRun appends to run history', () => {
   assert.equal(updated[0].urlsProcessed, 10);
   assert.equal(updated[0].urlsIndexed, 5);
   assert.equal(updated[0].urlsNotIndexed, 5);
+  assert.equal(updated[0].urlsNotIndexed, 5);
+});
+
+test('persistence: applyInspectionsToInventory classifies all non-indexed states', () => {
+  const baseEntry = {
+    url: 'https://easyworktools.online/tools/test/',
+    category: 'tool',
+    state: 'not_inspected',
+    googleVerdict: 'NEUTRAL',
+    coverageState: 'URL is unknown to Google',
+    lastInspectionTime: null,
+    lastSuccessfulInspection: null,
+    firstDetectedNonIndexed: null,
+    updatedAt: '2026-12-01T00:00:00Z',
+  };
+
+  const testCases = [
+    { coverageState: 'Submitted and indexed', verdict: 'PASS', expectedState: 'indexed' },
+    { coverageState: 'URL is unknown to Google', verdict: 'NEUTRAL', expectedState: 'unknown_to_google' },
+    { coverageState: 'Discovered - currently not indexed', verdict: 'NEUTRAL', expectedState: 'discovered_not_indexed' },
+    { coverageState: 'Crawled - currently not indexed', verdict: 'NEUTRAL', expectedState: 'crawled_not_indexed' },
+    { coverageState: 'Alternate page with proper canonical tag', verdict: 'NEUTRAL', expectedState: 'canonical_exclusion' },
+    { coverageState: 'Crawl anomaly', verdict: 'FAIL', expectedState: 'crawl_problem' },
+    { coverageState: 'Blocked by robots.txt', verdict: 'NEUTRAL', expectedState: 'blocked' },
+    { coverageState: 'Some unknown state', verdict: 'NEUTRAL', expectedState: 'api_error' },
+  ];
+
+  for (const tc of testCases) {
+    const inventory = {
+      'https://easyworktools.online/tools/test/': { ...baseEntry, url: 'https://easyworktools.online/tools/test/' },
+    };
+    const results = [{
+      ok: true,
+      url: 'https://easyworktools.online/tools/test/',
+      data: { inspectionResult: { verdict: tc.verdict, coverageState: tc.coverageState } },
+    }];
+
+    const { inventory: updated } = applyInspectionsToInventory(inventory, results);
+    assert.equal(
+      updated['https://easyworktools.online/tools/test/'].state,
+      tc.expectedState,
+      `Expected ${tc.expectedState} for "${tc.coverageState}" but got ${updated['https://easyworktools.online/tools/test/'].state}`
+    );
+  }
+});
+
+test('persistence: applyInspectionsToInventory sets nextScheduledInspection based on state', () => {
+  const baseEntry = {
+    url: 'https://easyworktools.online/tools/test/',
+    category: 'tool',
+    state: 'not_inspected',
+    googleVerdict: 'NEUTRAL',
+    coverageState: 'URL is unknown to Google',
+    lastInspectionTime: null,
+    lastSuccessfulInspection: null,
+    firstDetectedNonIndexed: null,
+    updatedAt: '2026-12-01T00:00:00Z',
+  };
+
+  const testCases = [
+    { coverageState: 'Submitted and indexed', verdict: 'PASS', expectedInterval: 7 * 24 * 60 * 60 * 1000 },
+    { coverageState: 'URL is unknown to Google', verdict: 'NEUTRAL', expectedInterval: 3 * 24 * 60 * 60 * 1000 },
+    { coverageState: 'Discovered - currently not indexed', verdict: 'NEUTRAL', expectedInterval: 3 * 24 * 60 * 60 * 1000 },
+    { coverageState: 'Crawled - currently not indexed', verdict: 'NEUTRAL', expectedInterval: 7 * 24 * 60 * 60 * 1000 },
+    { coverageState: 'Blocked by robots.txt', verdict: 'NEUTRAL', expectedInterval: 7 * 24 * 60 * 60 * 1000 },
+    { coverageState: 'Crawl anomaly', verdict: 'FAIL', expectedInterval: 3 * 24 * 60 * 60 * 1000 },
+    { coverageState: 'Some unknown state', verdict: 'NEUTRAL', expectedInterval: 1 * 24 * 60 * 60 * 1000 },
+  ];
+
+  for (const tc of testCases) {
+    const inventory = {
+      'https://easyworktools.online/tools/test/': { ...baseEntry, url: 'https://easyworktools.online/tools/test/' },
+    };
+    const results = [{
+      ok: true,
+      url: 'https://easyworktools.online/tools/test/',
+      data: { inspectionResult: { verdict: tc.verdict, coverageState: tc.coverageState } },
+    }];
+
+    const { inventory: updated } = applyInspectionsToInventory(inventory, results);
+    const nextInspection = new Date(updated['https://easyworktools.online/tools/test/'].nextScheduledInspection).getTime();
+    const now = Date.now();
+    const diff = nextInspection - now;
+
+    // Allow small tolerance (1 second)
+    assert.ok(
+      Math.abs(diff - tc.expectedInterval) < 1000,
+      `Expected nextScheduledInspection ~${tc.expectedInterval}ms from now for "${tc.coverageState}", got ${diff}ms`
+    );
+  }
+});
+
+test('persistence: applyInspectionsToInventory sets recommendedAction based on state', () => {
+  const baseEntry = {
+    url: 'https://easyworktools.online/tools/test/',
+    category: 'tool',
+    state: 'not_inspected',
+    googleVerdict: 'NEUTRAL',
+    coverageState: 'URL is unknown to Google',
+    lastInspectionTime: null,
+    lastSuccessfulInspection: null,
+    firstDetectedNonIndexed: null,
+    updatedAt: '2026-12-01T00:00:00Z',
+  };
+
+  const testCases = [
+    { coverageState: 'Submitted and indexed', verdict: 'PASS', expectedAction: 'monitor_weekly' },
+    { coverageState: 'URL is unknown to Google', verdict: 'NEUTRAL', expectedAction: 'verify_sitemap_membership_and_internal_links' },
+    { coverageState: 'Discovered - currently not indexed', verdict: 'NEUTRAL', expectedAction: 'reinspect_after_sitemap_refresh' },
+    { coverageState: 'Crawled - currently not indexed', verdict: 'NEUTRAL', expectedAction: 'investigate_content_quality_and_duplication' },
+    { coverageState: 'Blocked by robots.txt', verdict: 'NEUTRAL', expectedAction: 'remove_robots_or_noindex_blocker' },
+    { coverageState: 'Crawl anomaly', verdict: 'FAIL', expectedAction: 'fix_technical_issue_then_reinspect' },
+  ];
+
+  for (const tc of testCases) {
+    const inventory = {
+      'https://easyworktools.online/tools/test/': { ...baseEntry, url: 'https://easyworktools.online/tools/test/' },
+    };
+    const results = [{
+      ok: true,
+      url: 'https://easyworktools.online/tools/test/',
+      data: { inspectionResult: { verdict: tc.verdict, coverageState: tc.coverageState } },
+    }];
+
+    const { inventory: updated } = applyInspectionsToInventory(inventory, results);
+    assert.equal(
+      updated['https://easyworktools.online/tools/test/'].recommendedAction,
+      tc.expectedAction,
+      `Expected action ${tc.expectedAction} for "${tc.coverageState}"`
+    );
+  }
+});
+
+test('persistence: getPriorityQueue includes all non-indexed state categories', () => {
+  const inventory = {
+    'https://easyworktools.online/tools/a/': { url: 'a', state: 'indexed', category: 'tool' },
+    'https://easyworktools.online/tools/b/': { url: 'b', state: 'unknown_to_google', category: 'tool' },
+    'https://easyworktools.online/tools/c/': { url: 'c', state: 'discovered_not_indexed', category: 'tool' },
+    'https://easyworktools.online/tools/d/': { url: 'd', state: 'crawled_not_indexed', category: 'tool' },
+    'https://easyworktools.online/tools/e/': { url: 'e', state: 'canonical_exclusion', category: 'tool' },
+    'https://easyworktools.online/tools/f/': { url: 'f', state: 'crawl_problem', category: 'tool' },
+    'https://easyworktools.online/tools/g/': { url: 'g', state: 'blocked', category: 'tool' },
+    'https://easyworktools.online/tools/h/': { url: 'h', state: 'server_failure', category: 'tool' },
+    'https://easyworktools.online/tools/i/': { url: 'i', state: 'api_error', category: 'tool' },
+    'https://easyworktools.online/tools/j/': { url: 'j', state: 'not_inspected', category: 'tool' },
+  };
+
+  const queue = getPriorityQueue(inventory);
+
+  // Should have 9 entries (all except indexed)
+  assert.equal(queue.length, 9);
+
+  // Verify all non-indexed states are represented
+  const statesInQueue = new Set(queue.map(e => e.state));
+  assert.ok(statesInQueue.has('unknown_to_google'));
+  assert.ok(statesInQueue.has('discovered_not_indexed'));
+  assert.ok(statesInQueue.has('crawled_not_indexed'));
+  assert.ok(statesInQueue.has('canonical_exclusion'));
+  assert.ok(statesInQueue.has('crawl_problem'));
+  assert.ok(statesInQueue.has('blocked'));
+  assert.ok(statesInQueue.has('server_failure'));
+  assert.ok(statesInQueue.has('api_error'));
+  assert.ok(statesInQueue.has('not_inspected'));
+  assert.ok(!statesInQueue.has('indexed'));
+});
+
+test('persistence: duplicate transition prevention — same state does not create transition', () => {
+  const inventory = {
+    'https://easyworktools.online/tools/test-page/': {
+      url: 'https://easyworktools.online/tools/test-page/',
+      category: 'tool',
+      state: 'indexed',
+      googleVerdict: 'PASS',
+      coverageState: 'Submitted and indexed',
+      lastInspectionTime: null,
+      lastSuccessfulInspection: null,
+      firstDetectedNonIndexed: null,
+      updatedAt: '2026-12-01T00:00:00Z',
+    },
+  };
+
+  const results = [
+    {
+      ok: true,
+      url: 'https://easyworktools.online/tools/test-page/',
+      data: {
+        inspectionResult: {
+          verdict: 'PASS',
+          coverageState: 'Submitted and indexed',
+          googleCanonical: 'https://easyworktools.online/tools/test-page/',
+          lastCrawlTime: '2026-12-17T00:00:00Z',
+        },
+      },
+    },
+  ];
+
+  const { inventory: updated, transitions } = applyInspectionsToInventory(inventory, results);
+
+  // Same state (indexed -> indexed) should not create a transition
+  assert.equal(transitions.length, 0);
+  assert.equal(updated['https://easyworktools.online/tools/test-page/'].state, 'indexed');
 });
