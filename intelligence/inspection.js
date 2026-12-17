@@ -1,3 +1,5 @@
+import fs from 'node:fs';
+
 // Search Console URL Inspection API client.
 //
 // Endpoint: POST https://searchconsole.googleapis.com/v1/urlInspection/index:inspect
@@ -7,6 +9,26 @@
 const INSPECTION_ENDPOINT = 'https://searchconsole.googleapis.com/v1/urlInspection/index:inspect';
 const MAX_RETRIES = 3;
 const INITIAL_BACKOFF_MS = 2000;
+let debugLogged = false;
+let debugCount = 0;
+const MAX_DEBUG_LOGS = 5;
+const DEBUG_LOG_FILE = 'reports/gsc-api-debug.json';
+
+function saveDebugLog(entry) {
+  try {
+    let logs = [];
+    try {
+      const existing = fs.readFileSync(DEBUG_LOG_FILE, 'utf8');
+      logs = JSON.parse(existing);
+    } catch (e) {
+      // File doesn't exist or invalid JSON
+    }
+    logs.push(entry);
+    fs.writeFileSync(DEBUG_LOG_FILE, JSON.stringify(logs, null, 2), 'utf8');
+  } catch (e) {
+    // Ignore file write errors
+  }
+}
 
 // Inspect a single URL via the URL Inspection API.
 // Returns { ok: true, data } or { ok: false, error, status, retryable }.
@@ -30,6 +52,46 @@ export async function inspectUrl(accessToken, siteUrl, inspectionUrl, options = 
 
     if (resp.ok) {
       const data = await resp.json();
+      if (!debugLogged) {
+        const debugEntry = {
+          type: 'first_successful_response',
+          url: inspectionUrl,
+          timestamp: new Date().toISOString(),
+          status: resp.status,
+          hasInspectionResult: !!data.inspectionResult,
+          inspectionResultKeys: data.inspectionResult ? Object.keys(data.inspectionResult) : null,
+          hasIndexStatusResult: !!data.inspectionResult?.indexStatusResult,
+          indexStatusResultKeys: data.inspectionResult?.indexStatusResult ? Object.keys(data.inspectionResult.indexStatusResult) : null,
+          fullResponseKeys: Object.keys(data),
+          fullInspectionResult: data.inspectionResult,
+          indexStatusResultSample: data.inspectionResult?.indexStatusResult ? {
+            verdict: data.inspectionResult.indexStatusResult.verdict,
+            coverageState: data.inspectionResult.indexStatusResult.coverageState,
+            indexingState: data.inspectionResult.indexStatusResult.indexingState,
+            googleCanonical: data.inspectionResult.indexStatusResult.googleCanonical,
+            lastCrawlTime: data.inspectionResult.indexStatusResult.lastCrawlTime,
+          } : null,
+        };
+        console.log('[DEBUG] First successful API response structure:', JSON.stringify(debugEntry, null, 2));
+        saveDebugLog(debugEntry);
+        debugLogged = true;
+      }
+      if (debugCount < MAX_DEBUG_LOGS) {
+        const debugEntry = {
+          type: 'response_sample',
+          url: inspectionUrl,
+          timestamp: new Date().toISOString(),
+          status: resp.status,
+          hasInspectionResult: !!data.inspectionResult,
+          hasIndexStatusResult: !!data.inspectionResult?.indexStatusResult,
+          verdict: data.inspectionResult?.indexStatusResult?.verdict,
+          coverageState: data.inspectionResult?.indexStatusResult?.coverageState,
+          indexingState: data.inspectionResult?.indexStatusResult?.indexingState,
+        };
+        console.log(`[DEBUG] Response ${debugCount + 1} for ${inspectionUrl}:`, JSON.stringify(debugEntry, null, 2));
+        saveDebugLog(debugEntry);
+        debugCount++;
+      }
       return { ok: true, data, status: resp.status };
     }
 
