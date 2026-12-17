@@ -1,0 +1,14 @@
+[
+  {
+    "id": "url_inspection-2026-12-17T05:31:30.741Z",
+    "jobType": "url_inspection",
+    "startedAt": "2026-12-17T05:31:30.741Z",
+    "completedAt": "2026-12-17T05:32:46.591Z",
+    "status": "completed",
+    "urlsProcessed": 50,
+    "urlsIndexed": 0,
+    "urlsNotIndexed": 50,
+    "errors": 0,
+    "errorDetail": null
+  }
+]
