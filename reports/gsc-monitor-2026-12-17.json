@@ -1,11 +1,11 @@
 {
-  "runId": "run-1797547181431",
-  "startedAt": "2026-12-17T22:39:41.431Z",
-  "completedAt": "2026-12-17T22:39:41.651Z",
+  "runId": "run-1797547340390",
+  "startedAt": "2026-12-17T22:42:20.390Z",
+  "completedAt": "2026-12-17T22:42:20.581Z",
   "site": "sc-domain:easyworktools.online",
   "status": "idle",
   "config": {
-    "maxUrlsPerRun": 10,
+    "maxUrlsPerRun": 373,
     "batchConcurrency": 5,
     "oauthScope": "https://www.googleapis.com/auth/webmasters.readonly"
   },

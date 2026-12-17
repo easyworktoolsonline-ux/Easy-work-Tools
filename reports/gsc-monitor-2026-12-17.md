@@ -1,8 +1,8 @@
 # GSC Indexing Monitor — Execution Report
 
-**Run ID:** run-1797547181431
-**Started:** 2026-12-17T22:39:41.431Z
-**Completed:** 2026-12-17T22:39:41.651Z
+**Run ID:** run-1797547340390
+**Started:** 2026-12-17T22:42:20.390Z
+**Completed:** 2026-12-17T22:42:20.581Z
 **Site:** sc-domain:easyworktools.online
 **Status:** idle
 
@@ -25,7 +25,7 @@
 
 ## Quota & Safety
 
-- Max URLs per run: 10
+- Max URLs per run: 373
 - Batch concurrency: 5
 - OAuth scope: webmasters.readonly (URL Inspection only)
 - No Google Indexing API calls made
