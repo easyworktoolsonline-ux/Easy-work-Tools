@@ -207,19 +207,20 @@ export function applyInspectionsToInventory(inventory, inspectionResults) {
     const { url } = result;
     const data = result.data;
     const inspectionResult = data.inspectionResult || {};
+    const indexStatus = inspectionResult.indexStatusResult || {};
 
     const entry = inventory[url];
     if (!entry) continue;
 
     const previousState = entry.state;
 
-    // Update entry fields from inspection result
-    entry.googleVerdict = inspectionResult.verdict || null;
-    entry.coverageState = inspectionResult.coverageState || null;
-    entry.indexingState = inspectionResult.indexingState || null;
-    entry.lastCrawlTime = inspectionResult.lastCrawlTime || null;
-    entry.googleCanonical = inspectionResult.googleCanonical || null;
-    entry.userCanonical = inspectionResult.userCanonical || null;
+    // Update entry fields from inspection result (nested under indexStatusResult)
+    entry.googleVerdict = indexStatus.verdict || null;
+    entry.coverageState = indexStatus.coverageState || null;
+    entry.indexingState = indexStatus.indexingState || null;
+    entry.lastCrawlTime = indexStatus.lastCrawlTime || indexStatus.indexingTime || null;
+    entry.googleCanonical = indexStatus.googleCanonical || null;
+    entry.userCanonical = indexStatus.userCanonical || indexStatus.claimedCanonical || null;
     entry.lastInspectionTime = now;
     entry.lastSuccessfulInspection = now;
     entry.lastError = null;

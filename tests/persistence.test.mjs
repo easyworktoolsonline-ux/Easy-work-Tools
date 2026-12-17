@@ -110,10 +110,12 @@ test('persistence: applyInspectionsToInventory detects indexed transition', () =
       url: 'https://easyworktools.online/tools/test-page/',
       data: {
         inspectionResult: {
-          verdict: 'PASS',
-          coverageState: 'Submitted and indexed',
-          googleCanonical: 'https://easyworktools.online/tools/test-page/',
-          lastCrawlTime: '2026-12-17T00:00:00Z',
+          indexStatusResult: {
+            verdict: 'PASS',
+            coverageState: 'Submitted and indexed',
+            googleCanonical: 'https://easyworktools.online/tools/test-page/',
+            lastCrawlTime: '2026-12-17T00:00:00Z',
+          },
         },
       },
     },
@@ -153,8 +155,10 @@ test('persistence: applyInspectionsToInventory detects regression', () => {
       url: 'https://easyworktools.online/tools/test-page/',
       data: {
         inspectionResult: {
-          verdict: 'NEUTRAL',
-          coverageState: 'URL is unknown to Google',
+          indexStatusResult: {
+            verdict: 'NEUTRAL',
+            coverageState: 'URL is unknown to Google',
+          },
         },
       },
     },
@@ -309,7 +313,7 @@ test('persistence: applyInspectionsToInventory classifies all non-indexed states
     const results = [{
       ok: true,
       url: 'https://easyworktools.online/tools/test/',
-      data: { inspectionResult: { verdict: tc.verdict, coverageState: tc.coverageState } },
+      data: { inspectionResult: { indexStatusResult: { verdict: tc.verdict, coverageState: tc.coverageState } } },
     }];
 
     const { inventory: updated } = applyInspectionsToInventory(inventory, results);
@@ -351,7 +355,7 @@ test('persistence: applyInspectionsToInventory sets nextScheduledInspection base
     const results = [{
       ok: true,
       url: 'https://easyworktools.online/tools/test/',
-      data: { inspectionResult: { verdict: tc.verdict, coverageState: tc.coverageState } },
+      data: { inspectionResult: { indexStatusResult: { verdict: tc.verdict, coverageState: tc.coverageState } } },
     }];
 
     const { inventory: updated } = applyInspectionsToInventory(inventory, results);
@@ -396,7 +400,7 @@ test('persistence: applyInspectionsToInventory sets recommendedAction based on s
     const results = [{
       ok: true,
       url: 'https://easyworktools.online/tools/test/',
-      data: { inspectionResult: { verdict: tc.verdict, coverageState: tc.coverageState } },
+      data: { inspectionResult: { indexStatusResult: { verdict: tc.verdict, coverageState: tc.coverageState } } },
     }];
 
     const { inventory: updated } = applyInspectionsToInventory(inventory, results);
@@ -462,10 +466,12 @@ test('persistence: duplicate transition prevention — same state does not creat
       url: 'https://easyworktools.online/tools/test-page/',
       data: {
         inspectionResult: {
-          verdict: 'PASS',
-          coverageState: 'Submitted and indexed',
-          googleCanonical: 'https://easyworktools.online/tools/test-page/',
-          lastCrawlTime: '2026-12-17T00:00:00Z',
+          indexStatusResult: {
+            verdict: 'PASS',
+            coverageState: 'Submitted and indexed',
+            googleCanonical: 'https://easyworktools.online/tools/test-page/',
+            lastCrawlTime: '2026-12-17T00:00:00Z',
+          },
         },
       },
     },

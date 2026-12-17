@@ -76,7 +76,7 @@ jobs:
           GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
           GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
           MODE: ${{ inputs.mode || 'full' }}
-          MAX_URLS_PER_RUN: ${{ inputs.max_urls || 50 }}
+          MAX_URLS_PER_RUN: ${{ inputs.mode == 'full' && '373' || inputs.max_urls || '50' }}
           BATCH_CONCURRENCY: ${{ inputs.batch_concurrency || 5 }}
         run: node scripts/gsc-monitor.mjs
 
