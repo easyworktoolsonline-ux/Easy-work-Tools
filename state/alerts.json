@@ -3728,5 +3728,185 @@
     "category": "tool",
     "createdAt": "2026-12-17T22:31:36.658Z",
     "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/tools/age-calculator/-2026-12-18T19:53:34.084Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/tools/age-calculator/",
+    "url": "https://easyworktools.online/tools/age-calculator/",
+    "category": "tool",
+    "createdAt": "2026-12-18T19:53:34.084Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/tools/ai-write/ai-detector/-2026-12-18T19:53:34.084Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/tools/ai-write/ai-detector/",
+    "url": "https://easyworktools.online/tools/ai-write/ai-detector/",
+    "category": "tool",
+    "createdAt": "2026-12-18T19:53:34.084Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/tools/ai-write/ai-humanizer/-2026-12-18T19:53:34.084Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/tools/ai-write/ai-humanizer/",
+    "url": "https://easyworktools.online/tools/ai-write/ai-humanizer/",
+    "category": "tool",
+    "createdAt": "2026-12-18T19:53:34.084Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/tools/ai-write/ai-rephraser/-2026-12-18T19:53:34.084Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/tools/ai-write/ai-rephraser/",
+    "url": "https://easyworktools.online/tools/ai-write/ai-rephraser/",
+    "category": "tool",
+    "createdAt": "2026-12-18T19:53:34.084Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/tools/ai-write/article-generator/-2026-12-18T19:53:34.084Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/tools/ai-write/article-generator/",
+    "url": "https://easyworktools.online/tools/ai-write/article-generator/",
+    "category": "tool",
+    "createdAt": "2026-12-18T19:53:34.084Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/tools/ai-write/article-rewriter/-2026-12-18T19:53:34.084Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/tools/ai-write/article-rewriter/",
+    "url": "https://easyworktools.online/tools/ai-write/article-rewriter/",
+    "category": "tool",
+    "createdAt": "2026-12-18T19:53:34.084Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/tools/ai-write/article-writer/-2026-12-18T19:53:34.084Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/tools/ai-write/article-writer/",
+    "url": "https://easyworktools.online/tools/ai-write/article-writer/",
+    "category": "tool",
+    "createdAt": "2026-12-18T19:53:34.084Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/tools/ai-write/bill-of-sale/-2026-12-18T19:53:34.084Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/tools/ai-write/bill-of-sale/",
+    "url": "https://easyworktools.online/tools/ai-write/bill-of-sale/",
+    "category": "tool",
+    "createdAt": "2026-12-18T19:53:34.084Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/tools/ai-write/blog-post-generator/-2026-12-18T19:53:34.084Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/tools/ai-write/blog-post-generator/",
+    "url": "https://easyworktools.online/tools/ai-write/blog-post-generator/",
+    "category": "tool",
+    "createdAt": "2026-12-18T19:53:34.084Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/tools/ai-write/blog-post-ideas/-2026-12-18T19:53:34.084Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/tools/ai-write/blog-post-ideas/",
+    "url": "https://easyworktools.online/tools/ai-write/blog-post-ideas/",
+    "category": "tool",
+    "createdAt": "2026-12-18T19:53:34.084Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/tools/ai-write/business-plan-generator/-2026-12-18T19:53:34.084Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/tools/ai-write/business-plan-generator/",
+    "url": "https://easyworktools.online/tools/ai-write/business-plan-generator/",
+    "category": "tool",
+    "createdAt": "2026-12-18T19:53:34.084Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/tools/ai-write/content-improver/-2026-12-18T19:53:34.084Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/tools/ai-write/content-improver/",
+    "url": "https://easyworktools.online/tools/ai-write/content-improver/",
+    "category": "tool",
+    "createdAt": "2026-12-18T19:53:34.084Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/tools/ai-write/content-planner/-2026-12-18T19:53:34.084Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/tools/ai-write/content-planner/",
+    "url": "https://easyworktools.online/tools/ai-write/content-planner/",
+    "category": "tool",
+    "createdAt": "2026-12-18T19:53:34.084Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/tools/ai-write/content-shortener/-2026-12-18T19:53:34.084Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/tools/ai-write/content-shortener/",
+    "url": "https://easyworktools.online/tools/ai-write/content-shortener/",
+    "category": "tool",
+    "createdAt": "2026-12-18T19:53:34.084Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/tools/ai-write/content-summarizer/-2026-12-18T19:53:34.084Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/tools/ai-write/content-summarizer/",
+    "url": "https://easyworktools.online/tools/ai-write/content-summarizer/",
+    "category": "tool",
+    "createdAt": "2026-12-18T19:53:34.084Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/tools/ai-write/nda-generator/-2026-12-18T19:53:34.084Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/tools/ai-write/nda-generator/",
+    "url": "https://easyworktools.online/tools/ai-write/nda-generator/",
+    "category": "tool",
+    "createdAt": "2026-12-18T19:53:34.084Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/tools/ai-write/purchase-agreement/-2026-12-18T19:53:34.084Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/tools/ai-write/purchase-agreement/",
+    "url": "https://easyworktools.online/tools/ai-write/purchase-agreement/",
+    "category": "tool",
+    "createdAt": "2026-12-18T19:53:34.084Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/tools/ai-write/real-estate-descriptions/-2026-12-18T19:53:34.084Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/tools/ai-write/real-estate-descriptions/",
+    "url": "https://easyworktools.online/tools/ai-write/real-estate-descriptions/",
+    "category": "tool",
+    "createdAt": "2026-12-18T19:53:34.084Z",
+    "acknowledged": false
   }
 ]
