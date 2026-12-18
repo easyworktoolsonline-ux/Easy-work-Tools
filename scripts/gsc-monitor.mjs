@@ -49,13 +49,14 @@ const BLOG_URLS_FILE = 'urls-blog.json';
 const PRIORITY_REPORT_FILE = 'reports/gsc-priority-non-indexed.json';
 
 const DEFAULT_MAX_URLS = 373; // Full site: 243 tools + 130 blogs
-const DEFAULT_CONCURRENCY = 5;
+const DEFAULT_CONCURRENCY = 1;
 const MAX_CONCURRENCY = 5;
 const DAILY_QUOTA = 2000; // Google's published daily quota
 
 const MODE = process.env.MODE || 'full';
 const MAX_URLS_PER_RUN = parseInt(process.env.MAX_URLS_PER_RUN || String(DEFAULT_MAX_URLS), 10);
 const BATCH_CONCURRENCY = Math.min(parseInt(process.env.BATCH_CONCURRENCY || String(DEFAULT_CONCURRENCY), 10), MAX_CONCURRENCY);
+const BATCH_DELAY_MS = parseInt(process.env.BATCH_DELAY_MS || '5000', 10);
 
 let runId = null;
 let startedAt = null;
@@ -488,7 +489,7 @@ async function main() {
   try {
     results = await inspectBatch(accessToken, SITE_URL, dueUrls, {
       concurrency: BATCH_CONCURRENCY,
-      delayMs: 1000,
+      delayMs: BATCH_DELAY_MS || 5000,
     });
   } catch (e) {
     console.error('Batch inspection failed:', sanitizeForLog({ message: e.message }));
