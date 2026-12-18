@@ -93,17 +93,30 @@ jobs:
           GIT_COMMITTER_NAME: github-actions[bot]
           GIT_COMMITTER_EMAIL: github-actions[bot]@users.noreply.github.com
         run: |
+          set -e
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
 
-          # Checkout or create state branch for committing
-          git fetch origin ${{ env.STATE_BRANCH }}
+          # Use a linked worktree so committing to the state branch does not
+          # conflict with the dirty main working tree (restored state/ + script
+          # output). This was failing with "local changes would be overwritten".
+          git fetch origin ${{ env.STATE_BRANCH }} || true
+          WT="${{ runner.temp }}/state-branch"
           if git show-ref --verify --quiet refs/remotes/origin/${{ env.STATE_BRANCH }}; then
-            git checkout -b ${{ env.STATE_BRANCH }} origin/${{ env.STATE_BRANCH }}
+            git worktree add "$WT" origin/${{ env.STATE_BRANCH }}
           else
-            git checkout -b ${{ env.STATE_BRANCH }}
+            git worktree add "$WT" --detach HEAD
+            (
+              cd "$WT"
+              git checkout -b ${{ env.STATE_BRANCH }}
+            )
           fi
 
+          # Bring over the updated state and reports produced by the run
+          cp -r "$GITHUB_WORKSPACE"/state/. "$WT"/state/
+          cp "$GITHUB_WORKSPACE"/reports/gsc-monitor-*.md "$GITHUB_WORKSPACE"/reports/gsc-monitor-*.json "$WT"/ 2>/dev/null || true
+
+          cd "$WT"
           git add state/
           git add reports/gsc-monitor-*.md reports/gsc-monitor-*.json 2>/dev/null || true
           if git diff --staged --quiet; then
@@ -111,6 +124,7 @@ jobs:
           else
             git commit -m "chore(gsc-monitor): update state and reports $(date -u +%Y-%m-%dT%H:%M:%SZ)"
             git push origin ${{ env.STATE_BRANCH }}
+            echo "Committed state and reports to ${{ env.STATE_BRANCH }}"
           fi
 
       - name: Create or update state PR (non-fatal)
