@@ -9,6 +9,7 @@ import fs from 'node:fs';
 const INSPECTION_ENDPOINT = 'https://searchconsole.googleapis.com/v1/urlInspection/index:inspect';
 const MAX_RETRIES = 3;
 const INITIAL_BACKOFF_MS = 5000;
+const REQUEST_TIMEOUT_MS = 30000;
 let debugLogged = false;
 let debugCount = 0;
 const MAX_DEBUG_LOGS = 5;
@@ -36,6 +37,10 @@ export async function inspectUrl(accessToken, siteUrl, inspectionUrl, options = 
   const attempt = options.attempt || 1;
   const signal = options.signal;
 
+  // Per-request timeout so a hung API connection can never block the batch indefinitely.
+  const timeoutSignal = AbortSignal.timeout(REQUEST_TIMEOUT_MS);
+  const fetchSignal = signal ? AbortSignal.any([signal, timeoutSignal]) : timeoutSignal;
+
   try {
     const resp = await fetch(INSPECTION_ENDPOINT, {
       method: 'POST',
@@ -47,7 +52,7 @@ export async function inspectUrl(accessToken, siteUrl, inspectionUrl, options = 
         inspectionUrl: inspectionUrl,
         siteUrl,
       }),
-      signal,
+      signal: fetchSignal,
     });
 
     if (resp.ok) {
@@ -122,7 +127,7 @@ export async function inspectUrl(accessToken, siteUrl, inspectionUrl, options = 
     return { ok: false, error: `HTTP ${resp.status}`, status: resp.status, retryable: false, detail: bodyText.substring(0, 200) };
   } catch (e) {
     // Network errors — retry with backoff
-    if (attempt <= MAX_RETRIES && (e.name === 'AbortError' || e.message.includes('fetch'))) {
+    if (attempt <= MAX_RETRIES && (e.name === 'AbortError' || e.name === 'TimeoutError' || e.message.includes('fetch'))) {
       const delay = INITIAL_BACKOFF_MS * Math.pow(2, attempt - 1);
       await sleep(delay);
       return inspectUrl(accessToken, siteUrl, inspectionUrl, { ...options, attempt: attempt + 1 });
