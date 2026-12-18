@@ -8,7 +8,7 @@ import fs from 'node:fs';
 
 const INSPECTION_ENDPOINT = 'https://searchconsole.googleapis.com/v1/urlInspection/index:inspect';
 const MAX_RETRIES = 3;
-const INITIAL_BACKOFF_MS = 2000;
+const INITIAL_BACKOFF_MS = 5000;
 let debugLogged = false;
 let debugCount = 0;
 const MAX_DEBUG_LOGS = 5;
@@ -134,8 +134,8 @@ export async function inspectUrl(accessToken, siteUrl, inspectionUrl, options = 
 // Inspect a batch of URLs with controlled concurrency.
 // Returns results array in the same order as urls.
 export async function inspectBatch(accessToken, siteUrl, urls, options = {}) {
-  const concurrency = Math.min(options.concurrency || 5, 5);
-  const delayMs = options.delayMs || 1000;
+  const concurrency = Math.min(options.concurrency || 1, 5);
+  const delayMs = options.delayMs || 5000;
   const results = [];
 
   for (let i = 0; i < urls.length; i += concurrency) {
@@ -146,7 +146,9 @@ export async function inspectBatch(accessToken, siteUrl, urls, options = {}) {
     results.push(...batchResults);
 
     if (i + concurrency < urls.length) {
-      await sleep(delayMs);
+      // Add jitter to delay: delayMs ± 20%
+      const jitter = delayMs * 0.2 * (Math.random() * 2 - 1);
+      await sleep(delayMs + jitter);
     }
   }
 
