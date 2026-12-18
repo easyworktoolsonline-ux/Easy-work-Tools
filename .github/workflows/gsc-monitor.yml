@@ -80,7 +80,7 @@ jobs:
           GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
           GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
           MODE: ${{ inputs.mode || 'full' }}
-          MAX_URLS_PER_RUN: ${{ inputs.mode == 'full' && '373' || inputs.max_urls || '50' }}
+          MAX_URLS_PER_RUN: ${{ inputs.mode == 'batch' && (inputs.max_urls || '50') || '373' }}
           BATCH_CONCURRENCY: ${{ inputs.batch_concurrency || 1 }}
           BATCH_DELAY_MS: ${{ inputs.batch_delay_ms || 5000 }}
         run: node scripts/gsc-monitor.mjs
