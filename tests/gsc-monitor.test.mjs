@@ -72,9 +72,9 @@ test('gsc-monitor: sanitizeForLog redacts secrets', () => {
 // Test URL filtering logic
 test('gsc-monitor: URL due-for-inspection filtering', () => {
   const now = new Date();
-  // Use hardcoded dates to avoid any timing issues
-  const past = '2026-12-16T00:00:00Z';  // yesterday
-  const future = '2026-12-18T00:00:00Z'; // tomorrow
+  // Use relative dates so the fixture stays valid regardless of when it runs.
+  const past = new Date(now.getTime() - 2 * 24 * 60 * 60 * 1000).toISOString();  // 2 days ago
+  const future = new Date(now.getTime() + 2 * 24 * 60 * 60 * 1000).toISOString(); // 2 days ahead
 
   const inventory = {
     'https://easyworktools.online/tools/due/': {
@@ -149,10 +149,12 @@ test('gsc-monitor: quota exhaustion detection', () => {
 test('gsc-monitor: mode selection (full vs batch)', () => {
   const MODE_FULL = 'full';
   const MODE_BATCH = 'batch';
+  // 'a' is indexed with a future nextScheduledInspection, so not due.
+  const futureDate = new Date(Date.now() + 2 * 24 * 60 * 60 * 1000).toISOString();
 
-  // Full mode: all URLs sorted by priority
+  // Full mode: all URLs, sorted by state priority (not_inspected first)
   const inventory = {
-    a: { url: 'a', state: 'indexed', nextScheduledInspection: '2026-12-18T00:00:00Z' }, // future = not due
+    a: { url: 'a', state: 'indexed', nextScheduledInspection: futureDate }, // future = not due
     b: { url: 'b', state: 'unknown_to_google', nextScheduledInspection: null },
     c: { url: 'c', state: 'not_inspected', nextScheduledInspection: null },
   };

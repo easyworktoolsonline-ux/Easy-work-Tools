@@ -97,6 +97,8 @@ export class OAuthTokenStore {
   }
 }
 
+import { fetchWithTimeout } from './http.js';
+
 // Refresh an access token using a stored refresh token.
 // Returns the new access token string, or throws with a sanitized error.
 export async function refreshAccessToken(tokenUri, clientId, clientSecret, refreshToken) {
@@ -107,11 +109,11 @@ export async function refreshAccessToken(tokenUri, clientId, clientSecret, refre
     grant_type: 'refresh_token',
   });
 
-  const resp = await fetch(tokenUri, {
+  const resp = await fetchWithTimeout(tokenUri, {
     method: 'POST',
     headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
     body,
-  });
+  }, 20000);
 
   if (!resp.ok) {
     const bodyText = await resp.text().catch(() => '');

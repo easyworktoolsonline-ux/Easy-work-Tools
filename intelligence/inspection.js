@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import { fetchWithTimeout } from './http.js';
 
 // Search Console URL Inspection API client.
 //
@@ -9,6 +10,7 @@ import fs from 'node:fs';
 const INSPECTION_ENDPOINT = 'https://searchconsole.googleapis.com/v1/urlInspection/index:inspect';
 const MAX_RETRIES = 3;
 const INITIAL_BACKOFF_MS = 5000;
+const REQUEST_TIMEOUT_MS = 30000;
 let debugLogged = false;
 let debugCount = 0;
 const MAX_DEBUG_LOGS = 5;
@@ -37,7 +39,7 @@ export async function inspectUrl(accessToken, siteUrl, inspectionUrl, options = 
   const signal = options.signal;
 
   try {
-    const resp = await fetch(INSPECTION_ENDPOINT, {
+    const resp = await fetchWithTimeout(INSPECTION_ENDPOINT, {
       method: 'POST',
       headers: {
         Authorization: `Bearer ${accessToken}`,
@@ -48,7 +50,7 @@ export async function inspectUrl(accessToken, siteUrl, inspectionUrl, options = 
         siteUrl,
       }),
       signal,
-    });
+    }, REQUEST_TIMEOUT_MS);
 
     if (resp.ok) {
       const data = await resp.json();
@@ -122,7 +124,7 @@ export async function inspectUrl(accessToken, siteUrl, inspectionUrl, options = 
     return { ok: false, error: `HTTP ${resp.status}`, status: resp.status, retryable: false, detail: bodyText.substring(0, 200) };
   } catch (e) {
     // Network errors — retry with backoff
-    if (attempt <= MAX_RETRIES && (e.name === 'AbortError' || e.message.includes('fetch'))) {
+    if (attempt <= MAX_RETRIES && (e.name === 'AbortError' || e.name === 'TimeoutError' || e.message.includes('fetch'))) {
       const delay = INITIAL_BACKOFF_MS * Math.pow(2, attempt - 1);
       await sleep(delay);
       return inspectUrl(accessToken, siteUrl, inspectionUrl, { ...options, attempt: attempt + 1 });
@@ -131,12 +133,20 @@ export async function inspectUrl(accessToken, siteUrl, inspectionUrl, options = 
   }
 }
 
+function logProgress(entry) {
+  try {
+    console.log(`[PROGRESS] ${entry.msg}`);
+    saveDebugLog({ type: 'progress', timestamp: new Date().toISOString(), ...entry });
+  } catch (e) { /* ignore */ }
+}
+
 // Inspect a batch of URLs with controlled concurrency.
 // Returns results array in the same order as urls.
 export async function inspectBatch(accessToken, siteUrl, urls, options = {}) {
   const concurrency = Math.min(options.concurrency || 1, 5);
   const delayMs = options.delayMs || 5000;
   const results = [];
+  const total = urls.length;
 
   for (let i = 0; i < urls.length; i += concurrency) {
     const batch = urls.slice(i, i + concurrency);
@@ -144,6 +154,18 @@ export async function inspectBatch(accessToken, siteUrl, urls, options = {}) {
       batch.map((url) => inspectUrl(accessToken, siteUrl, url))
     );
     results.push(...batchResults);
+
+    batchResults.forEach((r, idx) => {
+      const url = batch[idx];
+      logProgress({
+        done: results.length,
+        total,
+        url,
+        ok: r.ok,
+        error: r.ok ? null : (r.error || r.status),
+        verdict: r.data?.inspectionResult?.indexStatusResult?.verdict || null,
+      });
+    });
 
     if (i + concurrency < urls.length) {
       // Add jitter to delay: delayMs ± 20%
