@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import { fetchWithTimeout } from './http.js';
 
 // Search Console URL Inspection API client.
 //
@@ -37,12 +38,8 @@ export async function inspectUrl(accessToken, siteUrl, inspectionUrl, options = 
   const attempt = options.attempt || 1;
   const signal = options.signal;
 
-  // Per-request timeout so a hung API connection can never block the batch indefinitely.
-  const timeoutSignal = AbortSignal.timeout(REQUEST_TIMEOUT_MS);
-  const fetchSignal = signal ? AbortSignal.any([signal, timeoutSignal]) : timeoutSignal;
-
   try {
-    const resp = await fetch(INSPECTION_ENDPOINT, {
+    const resp = await fetchWithTimeout(INSPECTION_ENDPOINT, {
       method: 'POST',
       headers: {
         Authorization: `Bearer ${accessToken}`,
@@ -52,8 +49,8 @@ export async function inspectUrl(accessToken, siteUrl, inspectionUrl, options = 
         inspectionUrl: inspectionUrl,
         siteUrl,
       }),
-      signal: fetchSignal,
-    });
+      signal,
+    }, REQUEST_TIMEOUT_MS);
 
     if (resp.ok) {
       const data = await resp.json();
@@ -136,12 +133,20 @@ export async function inspectUrl(accessToken, siteUrl, inspectionUrl, options = 
   }
 }
 
+function logProgress(entry) {
+  try {
+    console.log(`[PROGRESS] ${entry.msg}`);
+    saveDebugLog({ type: 'progress', timestamp: new Date().toISOString(), ...entry });
+  } catch (e) { /* ignore */ }
+}
+
 // Inspect a batch of URLs with controlled concurrency.
 // Returns results array in the same order as urls.
 export async function inspectBatch(accessToken, siteUrl, urls, options = {}) {
   const concurrency = Math.min(options.concurrency || 1, 5);
   const delayMs = options.delayMs || 5000;
   const results = [];
+  const total = urls.length;
 
   for (let i = 0; i < urls.length; i += concurrency) {
     const batch = urls.slice(i, i + concurrency);
@@ -149,6 +154,18 @@ export async function inspectBatch(accessToken, siteUrl, urls, options = {}) {
       batch.map((url) => inspectUrl(accessToken, siteUrl, url))
     );
     results.push(...batchResults);
+
+    batchResults.forEach((r, idx) => {
+      const url = batch[idx];
+      logProgress({
+        done: results.length,
+        total,
+        url,
+        ok: r.ok,
+        error: r.ok ? null : (r.error || r.status),
+        verdict: r.data?.inspectionResult?.indexStatusResult?.verdict || null,
+      });
+    });
 
     if (i + concurrency < urls.length) {
       // Add jitter to delay: delayMs ± 20%
