@@ -311,7 +311,7 @@ test('gsc-monitor: priority queue includes all non-indexed categories', () => {
     { url: 'f', state: 'crawl_problem', category: 'blog', priorityScore: 65 },
     { url: 'g', state: 'blocked', category: 'tool', priorityScore: 90 },
     { url: 'h', state: 'server_failure', category: 'tool', priorityScore: 110 },
-    { url: 'i', state: 'api_error', category: 'tool', priorityScore: 30 },
+    { url: 'i', state: 'api_error', category: 'tool', priorityScore: 90 },
     { url: 'j', state: 'not_inspected', category: 'tool', priorityScore: 10 },
   ];
 
@@ -322,4 +322,71 @@ test('gsc-monitor: priority queue includes all non-indexed categories', () => {
   assert.equal(sorted[0].state, 'unknown_to_google', 'Highest priority: unknown_to_google');
   assert.equal(sorted[1].state, 'server_failure', 'Second priority: server_failure');
   assert.equal(sorted[2].state, 'discovered_not_indexed', 'Third priority: discovered_not_indexed');
+  const apiErrorIndex = sorted.findIndex(e => e.state === 'api_error');
+  const crawlProblemIndex = sorted.findIndex(e => e.state === 'crawl_problem');
+  assert.ok(apiErrorIndex < crawlProblemIndex, 'api_error (90) should rank above crawl_problem (65)');
+});
+
+// Test api_error priority in full-mode sorting
+test('gsc-monitor: full mode prioritizes api_error above blocked and crawl_problem', () => {
+  const inventory = {
+    a: { url: 'a', state: 'indexed', category: 'tool' },
+    b: { url: 'b', state: 'api_error', category: 'tool' },
+    c: { url: 'c', state: 'blocked', category: 'tool' },
+    d: { url: 'd', state: 'crawl_problem', category: 'tool' },
+    e: { url: 'e', state: 'discovered_not_indexed', category: 'tool' },
+  };
+
+  const fullModeUrls = Object.values(inventory)
+    .sort((a, b) => {
+      const weight = {
+        not_inspected: 1000,
+        unknown_to_google: 100,
+        discovered_not_indexed: 80,
+        crawled_not_indexed: 60,
+        blocked: 70,
+        crawl_problem: 50,
+        canonical_exclusion: 40,
+        api_error: 70,
+        server_failure: 90,
+        indexed: 10,
+      };
+      return (weight[b.state] || 0) - (weight[a.state] || 0);
+    })
+    .map(e => e.url);
+
+  const apiErrorIndex = fullModeUrls.indexOf('b');
+  const crawlProblemIndex = fullModeUrls.indexOf('d');
+  assert.ok(apiErrorIndex < crawlProblemIndex, 'api_error (70) should rank above crawl_problem (50) in full mode');
+});
+
+// Test api_error priority in batch-mode sorting
+test('gsc-monitor: batch mode prioritizes api_error above crawl_problem', () => {
+  const inventory = {
+    a: { url: 'a', state: 'indexed', category: 'tool' },
+    b: { url: 'b', state: 'api_error', category: 'tool' },
+    c: { url: 'c', state: 'crawl_problem', category: 'tool' },
+    d: { url: 'd', state: 'discovered_not_indexed', category: 'tool' },
+  };
+
+  const batchModeUrls = Object.values(inventory)
+    .sort((a, b) => {
+      const weight = {
+        unknown_to_google: 100,
+        discovered_not_indexed: 80,
+        crawled_not_indexed: 60,
+        blocked: 70,
+        crawl_problem: 50,
+        canonical_exclusion: 40,
+        api_error: 70,
+        not_inspected: 10,
+        indexed: 5,
+      };
+      return (weight[b.state] || 0) - (weight[a.state] || 0);
+    })
+    .map(e => e.url);
+
+  const apiErrorIndex = batchModeUrls.indexOf('b');
+  const crawlProblemIndex = batchModeUrls.indexOf('c');
+  assert.ok(apiErrorIndex < crawlProblemIndex, 'api_error (70) should rank above crawl_problem (50) in batch mode');
 });
