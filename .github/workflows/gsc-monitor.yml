@@ -40,7 +40,7 @@ concurrency:
 jobs:
   gsc-monitor:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 120
     permissions:
       contents: write      # required to commit state to dedicated branch
       pull-requests: write # required to create/update state PR
