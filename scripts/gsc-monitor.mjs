@@ -57,6 +57,9 @@ const MODE = process.env.MODE || 'full';
 const MAX_URLS_PER_RUN = parseInt(process.env.MAX_URLS_PER_RUN || String(DEFAULT_MAX_URLS), 10);
 const BATCH_CONCURRENCY = Math.min(parseInt(process.env.BATCH_CONCURRENCY || String(DEFAULT_CONCURRENCY), 10), MAX_CONCURRENCY);
 const BATCH_DELAY_MS = parseInt(process.env.BATCH_DELAY_MS || '5000', 10);
+const CLIENT_ID = process.env.GOOGLE_CLIENT_ID;
+const CLIENT_SECRET = process.env.GOOGLE_CLIENT_SECRET;
+const REFRESH_TOKEN = process.env.GOOGLE_REFRESH_TOKEN;
 
 let runId = null;
 let startedAt = null;
@@ -402,7 +405,7 @@ async function main() {
           blocked: 70,
           crawl_problem: 50,
           canonical_exclusion: 40,
-          api_error: 30,
+          api_error: 70,
           server_failure: 90,
           indexed: 10,
         };
@@ -425,7 +428,7 @@ async function main() {
           blocked: 70,
           crawl_problem: 50,
           canonical_exclusion: 40,
-          api_error: 30,
+          api_error: 70,
           not_inspected: 10,
           indexed: 5,
         };
@@ -490,6 +493,9 @@ async function main() {
     results = await inspectBatch(accessToken, SITE_URL, dueUrls, {
       concurrency: BATCH_CONCURRENCY,
       delayMs: BATCH_DELAY_MS || 5000,
+      clientId: CLIENT_ID,
+      clientSecret: CLIENT_SECRET,
+      refreshToken: REFRESH_TOKEN,
     });
   } catch (e) {
     console.error('Batch inspection failed:', sanitizeForLog({ message: e.message }));

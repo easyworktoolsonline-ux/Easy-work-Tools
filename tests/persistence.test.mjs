@@ -445,6 +445,43 @@ test('persistence: getPriorityQueue includes all non-indexed state categories', 
   assert.ok(!statesInQueue.has('indexed'));
 });
 
+test('persistence: getPriorityQueue gives api_error priority weight of 70', () => {
+  const inventory = {
+    'https://easyworktools.online/tools/api-error-tool/': {
+      url: 'https://easyworktools.online/tools/api-error-tool/',
+      state: 'api_error',
+      category: 'tool',
+    },
+    'https://easyworktools.online/tools/crawl-problem-tool/': {
+      url: 'https://easyworktools.online/tools/crawl-problem-tool/',
+      state: 'crawl_problem',
+      category: 'tool',
+    },
+    'https://easyworktools.online/blog/api-error-blog/': {
+      url: 'https://easyworktools.online/blog/api-error-blog/',
+      state: 'api_error',
+      category: 'blog',
+    },
+  };
+
+  const queue = getPriorityQueue(inventory);
+
+  // api_error tool: stateWeight 70 + categoryWeight 20 = 90
+  // api_error blog: stateWeight 70 + categoryWeight 15 = 85
+  // crawl_problem tool: stateWeight 50 + categoryWeight 20 = 70
+  const apiErrorTool = queue.find((e) => e.url === 'https://easyworktools.online/tools/api-error-tool/');
+  const apiErrorBlog = queue.find((e) => e.url === 'https://easyworktools.online/blog/api-error-blog/');
+  const crawlProblem = queue.find((e) => e.url === 'https://easyworktools.online/tools/crawl-problem-tool/');
+
+  assert.ok(apiErrorTool, 'api_error tool should be in queue');
+  assert.ok(apiErrorBlog, 'api_error blog should be in queue');
+  assert.ok(crawlProblem, 'crawl_problem tool should be in queue');
+  assert.ok(apiErrorTool.priorityScore > crawlProblem.priorityScore, 'api_error tool (90) > crawl_problem tool (70)');
+  assert.ok(apiErrorBlog.priorityScore > crawlProblem.priorityScore, 'api_error blog (85) > crawl_problem tool (70)');
+  assert.equal(apiErrorTool.priorityScore, 90, 'api_error tool priority = 70 + 20 = 90');
+  assert.equal(apiErrorBlog.priorityScore, 85, 'api_error blog priority = 70 + 15 = 85');
+});
+
 test('persistence: duplicate transition prevention — same state does not create transition', () => {
   const inventory = {
     'https://easyworktools.online/tools/test-page/': {

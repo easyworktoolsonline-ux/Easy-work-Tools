@@ -448,7 +448,7 @@ export function getPriorityQueue(inventory) {
     blocked: 70,
     crawl_problem: 50,
     canonical_exclusion: 40,
-    api_error: 30,
+    api_error: 70,
     not_inspected: 10,
     server_failure: 90,
   };
