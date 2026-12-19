@@ -7668,5 +7668,15 @@
     "category": "tool",
     "createdAt": "2026-12-19T18:38:29.298Z",
     "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/tools/pdf-page-numbers/-2026-12-19T20:40:08.705Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/tools/pdf-page-numbers/",
+    "url": "https://easyworktools.online/tools/pdf-page-numbers/",
+    "category": "tool",
+    "createdAt": "2026-12-19T20:40:08.705Z",
+    "acknowledged": false
   }
 ]
