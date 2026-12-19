@@ -8,7 +8,7 @@ import { fetchWithTimeout } from './http.js';
 // Implements exponential backoff, 429/5xx handling, and auth-refresh integration.
 
 const INSPECTION_ENDPOINT = 'https://searchconsole.googleapis.com/v1/urlInspection/index:inspect';
-const MAX_RETRIES = 3;
+const MAX_RETRIES = 6;
 const INITIAL_BACKOFF_MS = 5000;
 const REQUEST_TIMEOUT_MS = 30000;
 let debugLogged = false;

@@ -402,7 +402,7 @@ async function main() {
           blocked: 70,
           crawl_problem: 50,
           canonical_exclusion: 40,
-          api_error: 30,
+          api_error: 70,
           server_failure: 90,
           indexed: 10,
         };
@@ -425,7 +425,7 @@ async function main() {
           blocked: 70,
           crawl_problem: 50,
           canonical_exclusion: 40,
-          api_error: 30,
+          api_error: 70,
           not_inspected: 10,
           indexed: 5,
         };
