@@ -12,6 +12,7 @@ const INSPECTION_ENDPOINT = 'https://searchconsole.googleapis.com/v1/urlInspecti
 const MAX_RETRIES = 6;
 const INITIAL_BACKOFF_MS = 5000;
 const REQUEST_TIMEOUT_MS = 30000;
+const MAX_RETRY_AFTER_MS = 60 * 60 * 1000; // 1 hour safe maximum wait for Retry-After
 let debugLogged = false;
 let debugCount = 0;
 const MAX_DEBUG_LOGS = 5;
@@ -107,9 +108,20 @@ export async function inspectUrl(accessToken, siteUrl, inspectionUrl, options = 
       let delay;
       if (retryAfter) {
         const retryAfterSeconds = parseInt(retryAfter, 10);
-        delay = Number.isNaN(retryAfterSeconds)
-          ? INITIAL_BACKOFF_MS * Math.pow(2, attempt - 1)
-          : retryAfterSeconds * 1000;
+        if (!Number.isNaN(retryAfterSeconds)) {
+          // Seconds format (e.g., "120") — cap at safe maximum
+          delay = Math.min(retryAfterSeconds * 1000, MAX_RETRY_AFTER_MS);
+        } else {
+          // HTTP-date format (e.g., "Wed, 21 Oct 2015 07:28:00 GMT")
+          const retryAfterDate = new Date(retryAfter);
+          if (!Number.isNaN(retryAfterDate.getTime())) {
+            delay = Math.max(0, retryAfterDate.getTime() - Date.now());
+            delay = Math.min(delay, MAX_RETRY_AFTER_MS);
+          } else {
+            // Unparseable value — fallback to exponential backoff
+            delay = INITIAL_BACKOFF_MS * Math.pow(2, attempt - 1);
+          }
+        }
       } else {
         delay = INITIAL_BACKOFF_MS * Math.pow(2, attempt - 1);
       }
