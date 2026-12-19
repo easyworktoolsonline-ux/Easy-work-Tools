@@ -6188,5 +6188,1485 @@
     "category": "tool",
     "createdAt": "2026-12-18T23:08:50.549Z",
     "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/tools/pdf-compressor/-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/tools/pdf-compressor/",
+    "url": "https://easyworktools.online/tools/pdf-compressor/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/tools/png-to-svg/-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/tools/png-to-svg/",
+    "url": "https://easyworktools.online/tools/png-to-svg/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/tools/unix-timestamp-converter/-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/tools/unix-timestamp-converter/",
+    "url": "https://easyworktools.online/tools/unix-timestamp-converter/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/tools/url-encoder-decoder/-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/tools/url-encoder-decoder/",
+    "url": "https://easyworktools.online/tools/url-encoder-decoder/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/tools/webp-to-pdf/-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/tools/webp-to-pdf/",
+    "url": "https://easyworktools.online/tools/webp-to-pdf/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/tools/xml-formatter/-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/tools/xml-formatter/",
+    "url": "https://easyworktools.online/tools/xml-formatter/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/tools/youtube-tag-generator/-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/tools/youtube-tag-generator/",
+    "url": "https://easyworktools.online/tools/youtube-tag-generator/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/tools/-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/tools/",
+    "url": "https://easyworktools.online/tools/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/ai-detector-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/ai-detector",
+    "url": "https://easyworktools.online/blog/ai-detector",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/ai-humanizer-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/ai-humanizer",
+    "url": "https://easyworktools.online/blog/ai-humanizer",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/ai-rephraser-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/ai-rephraser",
+    "url": "https://easyworktools.online/blog/ai-rephraser",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/article-generator-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/article-generator",
+    "url": "https://easyworktools.online/blog/article-generator",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/article-rewriter-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/article-rewriter",
+    "url": "https://easyworktools.online/blog/article-rewriter",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/article-writer-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/article-writer",
+    "url": "https://easyworktools.online/blog/article-writer",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/bill-of-sale-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/bill-of-sale",
+    "url": "https://easyworktools.online/blog/bill-of-sale",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/binary-vs-decimal-storage-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/binary-vs-decimal-storage",
+    "url": "https://easyworktools.online/blog/binary-vs-decimal-storage",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/blog-outline-generator-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/blog-outline-generator",
+    "url": "https://easyworktools.online/blog/blog-outline-generator",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/blog-post-generator-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/blog-post-generator",
+    "url": "https://easyworktools.online/blog/blog-post-generator",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/blog-post-ideas-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/blog-post-ideas",
+    "url": "https://easyworktools.online/blog/blog-post-ideas",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/blog-post-rewriter-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/blog-post-rewriter",
+    "url": "https://easyworktools.online/blog/blog-post-rewriter",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/business-name-generator-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/business-name-generator",
+    "url": "https://easyworktools.online/blog/business-name-generator",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/business-plan-generator-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/business-plan-generator",
+    "url": "https://easyworktools.online/blog/business-plan-generator",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/business-slogan-generator-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/business-slogan-generator",
+    "url": "https://easyworktools.online/blog/business-slogan-generator",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/cm-to-inches-explained-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/cm-to-inches-explained",
+    "url": "https://easyworktools.online/blog/cm-to-inches-explained",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/content-brief-generator-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/content-brief-generator",
+    "url": "https://easyworktools.online/blog/content-brief-generator",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/content-improver-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/content-improver",
+    "url": "https://easyworktools.online/blog/content-improver",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/content-paraphraser-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/content-paraphraser",
+    "url": "https://easyworktools.online/blog/content-paraphraser",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/content-planner-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/content-planner",
+    "url": "https://easyworktools.online/blog/content-planner",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/content-summarizer-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/content-summarizer",
+    "url": "https://easyworktools.online/blog/content-summarizer",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/does-minifying-code-improve-page-speed-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/does-minifying-code-improve-page-speed",
+    "url": "https://easyworktools.online/blog/does-minifying-code-improve-page-speed",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/explain-it-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/explain-it",
+    "url": "https://easyworktools.online/blog/explain-it",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/fb-headline-generator-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/fb-headline-generator",
+    "url": "https://easyworktools.online/blog/fb-headline-generator",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/heic-to-jpg-iphone-photos-guide-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/heic-to-jpg-iphone-photos-guide",
+    "url": "https://easyworktools.online/blog/heic-to-jpg-iphone-photos-guide",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/how-to-add-a-watermark-to-your-photos-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/how-to-add-a-watermark-to-your-photos",
+    "url": "https://easyworktools.online/blog/how-to-add-a-watermark-to-your-photos",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/how-to-add-watermark-to-pdf-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/how-to-add-watermark-to-pdf",
+    "url": "https://easyworktools.online/blog/how-to-add-watermark-to-pdf",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/how-to-clean-text-before-publishing-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/how-to-clean-text-before-publishing",
+    "url": "https://easyworktools.online/blog/how-to-clean-text-before-publishing",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/how-to-clean-up-copied-text-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/how-to-clean-up-copied-text",
+    "url": "https://easyworktools.online/blog/how-to-clean-up-copied-text",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/how-to-compare-two-texts-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/how-to-compare-two-texts",
+    "url": "https://easyworktools.online/blog/how-to-compare-two-texts",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/how-to-compress-jpeg-to-target-size-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/how-to-compress-jpeg-to-target-size",
+    "url": "https://easyworktools.online/blog/how-to-compress-jpeg-to-target-size",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/how-to-convert-image-formats-online-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/how-to-convert-image-formats-online",
+    "url": "https://easyworktools.online/blog/how-to-convert-image-formats-online",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/how-to-convert-markdown-to-html-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/how-to-convert-markdown-to-html",
+    "url": "https://easyworktools.online/blog/how-to-convert-markdown-to-html",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/how-to-convert-pdf-to-images-and-back-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/how-to-convert-pdf-to-images-and-back",
+    "url": "https://easyworktools.online/blog/how-to-convert-pdf-to-images-and-back",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/how-to-convert-units-online-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/how-to-convert-units-online",
+    "url": "https://easyworktools.online/blog/how-to-convert-units-online",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/how-to-create-a-favicon-for-your-website-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/how-to-create-a-favicon-for-your-website",
+    "url": "https://easyworktools.online/blog/how-to-create-a-favicon-for-your-website",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/how-to-create-seo-url-slugs-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/how-to-create-seo-url-slugs",
+    "url": "https://easyworktools.online/blog/how-to-create-seo-url-slugs",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/how-to-edit-pdf-metadata-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/how-to-edit-pdf-metadata",
+    "url": "https://easyworktools.online/blog/how-to-edit-pdf-metadata",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/how-to-escape-html-special-characters-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/how-to-escape-html-special-characters",
+    "url": "https://easyworktools.online/blog/how-to-escape-html-special-characters",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/how-to-find-a-color-from-an-image-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/how-to-find-a-color-from-an-image",
+    "url": "https://easyworktools.online/blog/how-to-find-a-color-from-an-image",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/how-to-generate-youtube-tags-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/how-to-generate-youtube-tags",
+    "url": "https://easyworktools.online/blog/how-to-generate-youtube-tags",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/how-to-make-a-photo-collage-online-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/how-to-make-a-photo-collage-online",
+    "url": "https://easyworktools.online/blog/how-to-make-a-photo-collage-online",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/how-to-merge-and-organize-pdf-pages-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/how-to-merge-and-organize-pdf-pages",
+    "url": "https://easyworktools.online/blog/how-to-merge-and-organize-pdf-pages",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/how-to-parse-and-read-a-url-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/how-to-parse-and-read-a-url",
+    "url": "https://easyworktools.online/blog/how-to-parse-and-read-a-url",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/how-to-reduce-pdf-file-size-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/how-to-reduce-pdf-file-size",
+    "url": "https://easyworktools.online/blog/how-to-reduce-pdf-file-size",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/how-to-reformat-a-list-of-lines-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/how-to-reformat-a-list-of-lines",
+    "url": "https://easyworktools.online/blog/how-to-reformat-a-list-of-lines",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/how-to-remove-exif-metadata-from-photos-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/how-to-remove-exif-metadata-from-photos",
+    "url": "https://easyworktools.online/blog/how-to-remove-exif-metadata-from-photos",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/how-to-resize-images-online-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/how-to-resize-images-online",
+    "url": "https://easyworktools.online/blog/how-to-resize-images-online",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/how-to-resize-vs-compress-images-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/how-to-resize-vs-compress-images",
+    "url": "https://easyworktools.online/blog/how-to-resize-vs-compress-images",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/how-to-split-an-image-into-a-grid-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/how-to-split-an-image-into-a-grid",
+    "url": "https://easyworktools.online/blog/how-to-split-an-image-into-a-grid",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/how-to-test-regular-expressions-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/how-to-test-regular-expressions",
+    "url": "https://easyworktools.online/blog/how-to-test-regular-expressions",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/how-to-write-seo-meta-tags-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/how-to-write-seo-meta-tags",
+    "url": "https://easyworktools.online/blog/how-to-write-seo-meta-tags",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/instagram-story-idea-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/instagram-story-idea",
+    "url": "https://easyworktools.online/blog/instagram-story-idea",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/kg-to-lbs-explained-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/kg-to-lbs-explained",
+    "url": "https://easyworktools.online/blog/kg-to-lbs-explained",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/landing-page-copy-generator-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/landing-page-copy-generator",
+    "url": "https://easyworktools.online/blog/landing-page-copy-generator",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/linkedin-post-generator-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/linkedin-post-generator",
+    "url": "https://easyworktools.online/blog/linkedin-post-generator",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/md5-vs-sha256-hashing-explained-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/md5-vs-sha256-hashing-explained",
+    "url": "https://easyworktools.online/blog/md5-vs-sha256-hashing-explained",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/paragraph-rewriter-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/paragraph-rewriter",
+    "url": "https://easyworktools.online/blog/paragraph-rewriter",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/paragraph-writer-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/paragraph-writer",
+    "url": "https://easyworktools.online/blog/paragraph-writer",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/pinterest-pin-thumbnail-downloader-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/pinterest-pin-thumbnail-downloader",
+    "url": "https://easyworktools.online/blog/pinterest-pin-thumbnail-downloader",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/poll-generator-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/poll-generator",
+    "url": "https://easyworktools.online/blog/poll-generator",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/post-writer-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/post-writer",
+    "url": "https://easyworktools.online/blog/post-writer",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/privacy-policy-generator-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/privacy-policy-generator",
+    "url": "https://easyworktools.online/blog/privacy-policy-generator",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/purchase-agreement-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/purchase-agreement",
+    "url": "https://easyworktools.online/blog/purchase-agreement",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/search-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/search",
+    "url": "https://easyworktools.online/blog/search",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/sentence-rewriter-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/sentence-rewriter",
+    "url": "https://easyworktools.online/blog/sentence-rewriter",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/temperature-scales-explained-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/temperature-scales-explained",
+    "url": "https://easyworktools.online/blog/temperature-scales-explained",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/tiktok-script-writer-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/tiktok-script-writer",
+    "url": "https://easyworktools.online/blog/tiktok-script-writer",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/tiktok-thumbnail-downloader-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/tiktok-thumbnail-downloader",
+    "url": "https://easyworktools.online/blog/tiktok-thumbnail-downloader",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/title-rewriter-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/title-rewriter",
+    "url": "https://easyworktools.online/blog/title-rewriter",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/tone-of-voice-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/tone-of-voice",
+    "url": "https://easyworktools.online/blog/tone-of-voice",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/torque-units-explained-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/torque-units-explained",
+    "url": "https://easyworktools.online/blog/torque-units-explained",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/translate-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/translate",
+    "url": "https://easyworktools.online/blog/translate",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/trivia-generator-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/trivia-generator",
+    "url": "https://easyworktools.online/blog/trivia-generator",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/unix-timestamp-explained-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/unix-timestamp-explained",
+    "url": "https://easyworktools.online/blog/unix-timestamp-explained",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/us-vs-uk-fluid-ounces-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/us-vs-uk-fluid-ounces",
+    "url": "https://easyworktools.online/blog/us-vs-uk-fluid-ounces",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/uuid-versions-explained-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/uuid-versions-explained",
+    "url": "https://easyworktools.online/blog/uuid-versions-explained",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/vimeo-thumbnail-downloader-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/vimeo-thumbnail-downloader",
+    "url": "https://easyworktools.online/blog/vimeo-thumbnail-downloader",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/what-is-keyword-density-seo-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/what-is-keyword-density-seo",
+    "url": "https://easyworktools.online/blog/what-is-keyword-density-seo",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/what-is-lorem-ipsum-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/what-is-lorem-ipsum",
+    "url": "https://easyworktools.online/blog/what-is-lorem-ipsum",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/word-counter-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/word-counter",
+    "url": "https://easyworktools.online/blog/word-counter",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/youtube-script-writer-2026-12-19T18:38:29.297Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/youtube-script-writer",
+    "url": "https://easyworktools.online/blog/youtube-script-writer",
+    "category": "blog",
+    "createdAt": "2026-12-19T18:38:29.297Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/base64-encoder-decoder/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/base64-encoder-decoder/: auth_failed",
+    "url": "https://easyworktools.online/tools/base64-encoder-decoder/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/btu-to-kwh/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/btu-to-kwh/: auth_failed",
+    "url": "https://easyworktools.online/tools/btu-to-kwh/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/celsius-to-fahrenheit/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/celsius-to-fahrenheit/: auth_failed",
+    "url": "https://easyworktools.online/tools/celsius-to-fahrenheit/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/chart-maker/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/chart-maker/: auth_failed",
+    "url": "https://easyworktools.online/tools/chart-maker/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/cm-to-feet/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/cm-to-feet/: auth_failed",
+    "url": "https://easyworktools.online/tools/cm-to-feet/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/cm-to-inches/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/cm-to-inches/: auth_failed",
+    "url": "https://easyworktools.online/tools/cm-to-inches/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/easy-image-resizer/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/easy-image-resizer/: auth_failed",
+    "url": "https://easyworktools.online/tools/easy-image-resizer/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/fahrenheit-to-kelvin/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/fahrenheit-to-kelvin/: auth_failed",
+    "url": "https://easyworktools.online/tools/fahrenheit-to-kelvin/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/favicon-generator/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/favicon-generator/: auth_failed",
+    "url": "https://easyworktools.online/tools/favicon-generator/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/feet-head-to-psi/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/feet-head-to-psi/: auth_failed",
+    "url": "https://easyworktools.online/tools/feet-head-to-psi/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/font-awesome-to-png/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/font-awesome-to-png/: auth_failed",
+    "url": "https://easyworktools.online/tools/font-awesome-to-png/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/fraction-to-mm/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/fraction-to-mm/: auth_failed",
+    "url": "https://easyworktools.online/tools/fraction-to-mm/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/fuel-l100km-to-mpg/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/fuel-l100km-to-mpg/: auth_failed",
+    "url": "https://easyworktools.online/tools/fuel-l100km-to-mpg/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/gif-to-apng/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/gif-to-apng/: auth_failed",
+    "url": "https://easyworktools.online/tools/gif-to-apng/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/grams-to-pounds/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/grams-to-pounds/: auth_failed",
+    "url": "https://easyworktools.online/tools/grams-to-pounds/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/heic-to-png/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/heic-to-png/: auth_failed",
+    "url": "https://easyworktools.online/tools/heic-to-png/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/hp-to-kw/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/hp-to-kw/: auth_failed",
+    "url": "https://easyworktools.online/tools/hp-to-kw/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/image-border-rounded/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/image-border-rounded/: auth_failed",
+    "url": "https://easyworktools.online/tools/image-border-rounded/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/image-editor/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/image-editor/: auth_failed",
+    "url": "https://easyworktools.online/tools/image-editor/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/image-hash-checker/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/image-hash-checker/: auth_failed",
+    "url": "https://easyworktools.online/tools/image-hash-checker/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/inches-to-feet/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/inches-to-feet/: auth_failed",
+    "url": "https://easyworktools.online/tools/inches-to-feet/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/jpeg-compressor/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/jpeg-compressor/: auth_failed",
+    "url": "https://easyworktools.online/tools/jpeg-compressor/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/jpg-to-gif/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/jpg-to-gif/: auth_failed",
+    "url": "https://easyworktools.online/tools/jpg-to-gif/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/jpg-to-tiff/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/jpg-to-tiff/: auth_failed",
+    "url": "https://easyworktools.online/tools/jpg-to-tiff/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/json-formatter/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/json-formatter/: auth_failed",
+    "url": "https://easyworktools.online/tools/json-formatter/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/kg-m3-to-g-cm3/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/kg-m3-to-g-cm3/: auth_failed",
+    "url": "https://easyworktools.online/tools/kg-m3-to-g-cm3/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/khz-to-hz/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/khz-to-hz/: auth_failed",
+    "url": "https://easyworktools.online/tools/khz-to-hz/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/knots-to-mph/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/knots-to-mph/: auth_failed",
+    "url": "https://easyworktools.online/tools/knots-to-mph/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/lbs-to-kg/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/lbs-to-kg/: auth_failed",
+    "url": "https://easyworktools.online/tools/lbs-to-kg/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/liters-to-uk-gallons/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/liters-to-uk-gallons/: auth_failed",
+    "url": "https://easyworktools.online/tools/liters-to-uk-gallons/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/lorem-ipsum-generator/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/lorem-ipsum-generator/: auth_failed",
+    "url": "https://easyworktools.online/tools/lorem-ipsum-generator/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/lpm-to-gpm/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/lpm-to-gpm/: auth_failed",
+    "url": "https://easyworktools.online/tools/lpm-to-gpm/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/make-background-transparent/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/make-background-transparent/: auth_failed",
+    "url": "https://easyworktools.online/tools/make-background-transparent/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/markdown-previewer/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/markdown-previewer/: auth_failed",
+    "url": "https://easyworktools.online/tools/markdown-previewer/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/mbps-to-mbs/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/mbps-to-mbs/: auth_failed",
+    "url": "https://easyworktools.online/tools/mbps-to-mbs/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/miles-to-km/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/miles-to-km/: auth_failed",
+    "url": "https://easyworktools.online/tools/miles-to-km/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/ml-to-oz/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/ml-to-oz/: auth_failed",
+    "url": "https://easyworktools.online/tools/ml-to-oz/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/mph-to-kph/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/mph-to-kph/: auth_failed",
+    "url": "https://easyworktools.online/tools/mph-to-kph/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/newtons-to-pounds-force/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/newtons-to-pounds-force/: auth_failed",
+    "url": "https://easyworktools.online/tools/newtons-to-pounds-force/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/online-text-case-converter/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/online-text-case-converter/: auth_failed",
+    "url": "https://easyworktools.online/tools/online-text-case-converter/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/pace-to-mph/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/pace-to-mph/: auth_failed",
+    "url": "https://easyworktools.online/tools/pace-to-mph/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/pdf-extract-images/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/pdf-extract-images/: auth_failed",
+    "url": "https://easyworktools.online/tools/pdf-extract-images/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/pdf-to-jpg/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/pdf-to-jpg/: auth_failed",
+    "url": "https://easyworktools.online/tools/pdf-to-jpg/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/pdf-to-text/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/pdf-to-text/: auth_failed",
+    "url": "https://easyworktools.online/tools/pdf-to-text/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/pdf-to-tiff/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/pdf-to-tiff/: auth_failed",
+    "url": "https://easyworktools.online/tools/pdf-to-tiff/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/pdf-to-word/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/pdf-to-word/: auth_failed",
+    "url": "https://easyworktools.online/tools/pdf-to-word/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/pdf-watermark/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/pdf-watermark/: auth_failed",
+    "url": "https://easyworktools.online/tools/pdf-watermark/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/pixels-to-inches/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/pixels-to-inches/: auth_failed",
+    "url": "https://easyworktools.online/tools/pixels-to-inches/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/png-to-pdf/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/png-to-pdf/: auth_failed",
+    "url": "https://easyworktools.online/tools/png-to-pdf/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/pounds-to-stone/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/pounds-to-stone/: auth_failed",
+    "url": "https://easyworktools.online/tools/pounds-to-stone/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/profile-photo-maker/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/profile-photo-maker/: auth_failed",
+    "url": "https://easyworktools.online/tools/profile-photo-maker/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/psi-to-bar/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/psi-to-bar/: auth_failed",
+    "url": "https://easyworktools.online/tools/psi-to-bar/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/qr-code-generator/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/qr-code-generator/: auth_failed",
+    "url": "https://easyworktools.online/tools/qr-code-generator/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/serp-snippet-preview/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/serp-snippet-preview/: auth_failed",
+    "url": "https://easyworktools.online/tools/serp-snippet-preview/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/social-share-preview/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/social-share-preview/: auth_failed",
+    "url": "https://easyworktools.online/tools/social-share-preview/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/square-feet-to-square-meters/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/square-feet-to-square-meters/: auth_failed",
+    "url": "https://easyworktools.online/tools/square-feet-to-square-meters/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/tb-to-gb/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/tb-to-gb/: auth_failed",
+    "url": "https://easyworktools.online/tools/tb-to-gb/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
+  },
+  {
+    "id": "inspection_error-https://easyworktools.online/tools/time-converter/-2026-12-19T18:38:29.298Z",
+    "type": "inspection_error",
+    "severity": "medium",
+    "message": "Inspection failed for https://easyworktools.online/tools/time-converter/: auth_failed",
+    "url": "https://easyworktools.online/tools/time-converter/",
+    "category": "tool",
+    "createdAt": "2026-12-19T18:38:29.298Z",
+    "acknowledged": false
   }
 ]

@@ -202,5 +202,17 @@
     "urlsNotIndexed": 145,
     "errors": 167,
     "errorDetail": "Some inspections failed"
+  },
+  {
+    "id": "url_inspection-2026-12-19T17:33:29.283Z",
+    "jobType": "url_inspection",
+    "startedAt": "2026-12-19T17:33:29.283Z",
+    "completedAt": "2026-12-19T18:38:29.299Z",
+    "status": "completed",
+    "urlsProcessed": 373,
+    "urlsIndexed": 111,
+    "urlsNotIndexed": 204,
+    "errors": 58,
+    "errorDetail": "Some inspections failed"
   }
 ]

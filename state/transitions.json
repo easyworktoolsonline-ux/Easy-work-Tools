@@ -4862,5 +4862,1717 @@
     "fromState": "api_error",
     "toState": "indexed",
     "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/tools/ai-write/content-brief-generator/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "unknown_to_google",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from unknown_to_google to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/tools/ai-write/landing-page-copy-generator/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "unknown_to_google",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from unknown_to_google to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/tools/ai-write/privacy-policy-generator/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "unknown_to_google",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from unknown_to_google to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/tools/ai-write/sentence-rewriter/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "unknown_to_google",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from unknown_to_google to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/tools/ai-write/tone-of-voice/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "unknown_to_google",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from unknown_to_google to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/tools/ai-write/youtube-script-writer/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "unknown_to_google",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from unknown_to_google to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/tools/audio-trimmer/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "unknown_to_google",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from unknown_to_google to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/tools/canonical-robots-checker/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "unknown_to_google",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from unknown_to_google to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/tools/color-picker-converter/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "unknown_to_google",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from unknown_to_google to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/tools/find-and-replace/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "unknown_to_google",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from unknown_to_google to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/tools/free-image-compressor/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "unknown_to_google",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from unknown_to_google to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/tools/hash-generator/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "unknown_to_google",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from unknown_to_google to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/tools/http-header-checker/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "unknown_to_google",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from unknown_to_google to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/tools/image-compare/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "unknown_to_google",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from unknown_to_google to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/tools/image-dimensions-checker/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "unknown_to_google",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from unknown_to_google to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/tools/image-splitter/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "unknown_to_google",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from unknown_to_google to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/tools/json-diff-checker/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "unknown_to_google",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from unknown_to_google to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/tools/liters-to-milliliters/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "unknown_to_google",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from unknown_to_google to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/tools/markdown-html-converter/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "unknown_to_google",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from unknown_to_google to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/tools/password-generator/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "unknown_to_google",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from unknown_to_google to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/tools/pdf-delete-pages/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "unknown_to_google",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from unknown_to_google to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/tools/pdf-extract-text/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "unknown_to_google",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from unknown_to_google to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/tools/pdf-merge/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "unknown_to_google",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from unknown_to_google to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/tools/pdf-page-numbers/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "unknown_to_google",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from unknown_to_google to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/tools/pdf-to-ppt/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "unknown_to_google",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from unknown_to_google to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/tools/percentage-calculator/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "unknown_to_google",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from unknown_to_google to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/tools/png-to-avif/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "unknown_to_google",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from unknown_to_google to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/tools/png-to-gif/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "unknown_to_google",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from unknown_to_google to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/tools/readability-checker/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "unknown_to_google",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from unknown_to_google to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/tools/robots-txt-generator/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "unknown_to_google",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from unknown_to_google to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/tools/svg-optimizer/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "unknown_to_google",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from unknown_to_google to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/tools/text-cleaner/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "unknown_to_google",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from unknown_to_google to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/tools/text-compare/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "unknown_to_google",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from unknown_to_google to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/tools/tiff-to-png/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "unknown_to_google",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from unknown_to_google to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/tools/ai-write/essay-writer/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "discovered_not_indexed",
+    "toState": "unknown_to_google",
+    "reason": "Transitioned from discovered_not_indexed to unknown_to_google"
+  },
+  {
+    "url": "https://easyworktools.online/tools/ai-write/grammar-fixer/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "discovered_not_indexed",
+    "toState": "unknown_to_google",
+    "reason": "Transitioned from discovered_not_indexed to unknown_to_google"
+  },
+  {
+    "url": "https://easyworktools.online/tools/ai-write/instagram-caption-generator/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "discovered_not_indexed",
+    "toState": "unknown_to_google",
+    "reason": "Transitioned from discovered_not_indexed to unknown_to_google"
+  },
+  {
+    "url": "https://easyworktools.online/tools/ai-write/instagram-story-idea/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "discovered_not_indexed",
+    "toState": "unknown_to_google",
+    "reason": "Transitioned from discovered_not_indexed to unknown_to_google"
+  },
+  {
+    "url": "https://easyworktools.online/tools/ai-write/paragraph-completer/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "discovered_not_indexed",
+    "toState": "unknown_to_google",
+    "reason": "Transitioned from discovered_not_indexed to unknown_to_google"
+  },
+  {
+    "url": "https://easyworktools.online/tools/ai-write/poll-generator/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "discovered_not_indexed",
+    "toState": "unknown_to_google",
+    "reason": "Transitioned from discovered_not_indexed to unknown_to_google"
+  },
+  {
+    "url": "https://easyworktools.online/tools/ai-write/story-generator/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "discovered_not_indexed",
+    "toState": "unknown_to_google",
+    "reason": "Transitioned from discovered_not_indexed to unknown_to_google"
+  },
+  {
+    "url": "https://easyworktools.online/tools/ai-write/summarize-youtube/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "discovered_not_indexed",
+    "toState": "unknown_to_google",
+    "reason": "Transitioned from discovered_not_indexed to unknown_to_google"
+  },
+  {
+    "url": "https://easyworktools.online/tools/ai-write/trivia-generator/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "discovered_not_indexed",
+    "toState": "unknown_to_google",
+    "reason": "Transitioned from discovered_not_indexed to unknown_to_google"
+  },
+  {
+    "url": "https://easyworktools.online/tools/bmi-calculator/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "discovered_not_indexed",
+    "toState": "unknown_to_google",
+    "reason": "Transitioned from discovered_not_indexed to unknown_to_google"
+  },
+  {
+    "url": "https://easyworktools.online/tools/cubic-inches-to-cc/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "discovered_not_indexed",
+    "toState": "unknown_to_google",
+    "reason": "Transitioned from discovered_not_indexed to unknown_to_google"
+  },
+  {
+    "url": "https://easyworktools.online/tools/heic-to-avif/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "discovered_not_indexed",
+    "toState": "unknown_to_google",
+    "reason": "Transitioned from discovered_not_indexed to unknown_to_google"
+  },
+  {
+    "url": "https://easyworktools.online/tools/heic-to-pdf/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "discovered_not_indexed",
+    "toState": "unknown_to_google",
+    "reason": "Transitioned from discovered_not_indexed to unknown_to_google"
+  },
+  {
+    "url": "https://easyworktools.online/tools/html-css-js-minifier/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "discovered_not_indexed",
+    "toState": "unknown_to_google",
+    "reason": "Transitioned from discovered_not_indexed to unknown_to_google"
+  },
+  {
+    "url": "https://easyworktools.online/tools/image-format-converter/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "discovered_not_indexed",
+    "toState": "unknown_to_google",
+    "reason": "Transitioned from discovered_not_indexed to unknown_to_google"
+  },
+  {
+    "url": "https://easyworktools.online/tools/kb-to-mb/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "discovered_not_indexed",
+    "toState": "unknown_to_google",
+    "reason": "Transitioned from discovered_not_indexed to unknown_to_google"
+  },
+  {
+    "url": "https://easyworktools.online/tools/keyword-density-checker/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "discovered_not_indexed",
+    "toState": "unknown_to_google",
+    "reason": "Transitioned from discovered_not_indexed to unknown_to_google"
+  },
+  {
+    "url": "https://easyworktools.online/tools/mm-to-inches/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "discovered_not_indexed",
+    "toState": "unknown_to_google",
+    "reason": "Transitioned from discovered_not_indexed to unknown_to_google"
+  },
+  {
+    "url": "https://easyworktools.online/tools/pdf-compressor/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "discovered_not_indexed",
+    "toState": "indexed",
+    "reason": "Transitioned from discovered_not_indexed to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/tools/pdf-edit/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "discovered_not_indexed",
+    "toState": "unknown_to_google",
+    "reason": "Transitioned from discovered_not_indexed to unknown_to_google"
+  },
+  {
+    "url": "https://easyworktools.online/tools/pdf-organizer/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "discovered_not_indexed",
+    "toState": "unknown_to_google",
+    "reason": "Transitioned from discovered_not_indexed to unknown_to_google"
+  },
+  {
+    "url": "https://easyworktools.online/tools/pdf-overlay/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "discovered_not_indexed",
+    "toState": "unknown_to_google",
+    "reason": "Transitioned from discovered_not_indexed to unknown_to_google"
+  },
+  {
+    "url": "https://easyworktools.online/tools/pdf-rearrange/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "discovered_not_indexed",
+    "toState": "unknown_to_google",
+    "reason": "Transitioned from discovered_not_indexed to unknown_to_google"
+  },
+  {
+    "url": "https://easyworktools.online/tools/png-to-svg/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "discovered_not_indexed",
+    "toState": "indexed",
+    "reason": "Transitioned from discovered_not_indexed to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/tools/redirect-rules-generator/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "discovered_not_indexed",
+    "toState": "unknown_to_google",
+    "reason": "Transitioned from discovered_not_indexed to unknown_to_google"
+  },
+  {
+    "url": "https://easyworktools.online/tools/regex-tester/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "discovered_not_indexed",
+    "toState": "unknown_to_google",
+    "reason": "Transitioned from discovered_not_indexed to unknown_to_google"
+  },
+  {
+    "url": "https://easyworktools.online/tools/schema-markup-generator/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "discovered_not_indexed",
+    "toState": "unknown_to_google",
+    "reason": "Transitioned from discovered_not_indexed to unknown_to_google"
+  },
+  {
+    "url": "https://easyworktools.online/tools/seo-page-analyzer/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "discovered_not_indexed",
+    "toState": "unknown_to_google",
+    "reason": "Transitioned from discovered_not_indexed to unknown_to_google"
+  },
+  {
+    "url": "https://easyworktools.online/tools/text-sorter-line-counter/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "discovered_not_indexed",
+    "toState": "unknown_to_google",
+    "reason": "Transitioned from discovered_not_indexed to unknown_to_google"
+  },
+  {
+    "url": "https://easyworktools.online/tools/tiff-to-jpg/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "discovered_not_indexed",
+    "toState": "unknown_to_google",
+    "reason": "Transitioned from discovered_not_indexed to unknown_to_google"
+  },
+  {
+    "url": "https://easyworktools.online/tools/tiff-to-svg/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "discovered_not_indexed",
+    "toState": "unknown_to_google",
+    "reason": "Transitioned from discovered_not_indexed to unknown_to_google"
+  },
+  {
+    "url": "https://easyworktools.online/tools/unit-converter/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from api_error to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/tools/unix-timestamp-converter/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/tools/url-encoder-decoder/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/tools/url-parser/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from api_error to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/tools/url-slug-generator/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from api_error to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/tools/utm-builder/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from api_error to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/tools/uuid-generator/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "unknown_to_google",
+    "reason": "Transitioned from api_error to unknown_to_google"
+  },
+  {
+    "url": "https://easyworktools.online/tools/video-compressor/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from api_error to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/tools/video-thumbnail-extractor/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "unknown_to_google",
+    "reason": "Transitioned from api_error to unknown_to_google"
+  },
+  {
+    "url": "https://easyworktools.online/tools/video-trimmer/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from api_error to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/tools/watts-to-amps/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "unknown_to_google",
+    "reason": "Transitioned from api_error to unknown_to_google"
+  },
+  {
+    "url": "https://easyworktools.online/tools/webp-to-avif/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "unknown_to_google",
+    "reason": "Transitioned from api_error to unknown_to_google"
+  },
+  {
+    "url": "https://easyworktools.online/tools/webp-to-pdf/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/tools/word-character-counter/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "unknown_to_google",
+    "reason": "Transitioned from api_error to unknown_to_google"
+  },
+  {
+    "url": "https://easyworktools.online/tools/xml-formatter/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/tools/xml-sitemap-generator/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "unknown_to_google",
+    "reason": "Transitioned from api_error to unknown_to_google"
+  },
+  {
+    "url": "https://easyworktools.online/tools/yaml-json-converter/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from api_error to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/tools/youtube-tag-generator/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/tools/",
+    "category": "tool",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/ai-detector",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/ai-humanizer",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/ai-rephraser",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/article-generator",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/article-rewriter",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/article-writer",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/bill-of-sale",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/binary-vs-decimal-storage",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/blog-outline-generator",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/blog-post-generator",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/blog-post-ideas",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/blog-post-rewriter",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/business-name-generator",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/business-plan-generator",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/business-slogan-generator",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/cm-to-inches-explained",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/cold-email-writer",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "unknown_to_google",
+    "reason": "Transitioned from api_error to unknown_to_google"
+  },
+  {
+    "url": "https://easyworktools.online/blog/content-brief-generator",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/content-improver",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/content-paraphraser",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/content-planner",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/content-shortener",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "unknown_to_google",
+    "reason": "Transitioned from api_error to unknown_to_google"
+  },
+  {
+    "url": "https://easyworktools.online/blog/content-summarizer",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/does-minifying-code-improve-page-speed",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/essay-writer",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from api_error to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/explain-it",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/facebook-video-thumbnail-downloader",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "unknown_to_google",
+    "reason": "Transitioned from api_error to unknown_to_google"
+  },
+  {
+    "url": "https://easyworktools.online/blog/faq-generator",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from api_error to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/fb-headline-generator",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/grammar-fixer",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "unknown_to_google",
+    "reason": "Transitioned from api_error to unknown_to_google"
+  },
+  {
+    "url": "https://easyworktools.online/blog/heic-to-jpg-iphone-photos-guide",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/hex-rgb-hsl-color-conversion-guide",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "unknown_to_google",
+    "reason": "Transitioned from api_error to unknown_to_google"
+  },
+  {
+    "url": "https://easyworktools.online/blog/how-to-add-a-watermark-to-your-photos",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/how-to-add-background-color-to-transparent-png",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "unknown_to_google",
+    "reason": "Transitioned from api_error to unknown_to_google"
+  },
+  {
+    "url": "https://easyworktools.online/blog/how-to-add-border-and-rounded-corners-to-image",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "unknown_to_google",
+    "reason": "Transitioned from api_error to unknown_to_google"
+  },
+  {
+    "url": "https://easyworktools.online/blog/how-to-add-watermark-to-pdf",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/how-to-check-image-dimensions-and-aspect-ratio",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "unknown_to_google",
+    "reason": "Transitioned from api_error to unknown_to_google"
+  },
+  {
+    "url": "https://easyworktools.online/blog/how-to-clean-text-before-publishing",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/how-to-clean-up-copied-text",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/how-to-compare-two-images-online",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from api_error to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/how-to-compare-two-texts",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/how-to-compress-jpeg-to-target-size",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/how-to-compress-pdf-file-size",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from api_error to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/how-to-convert-image-formats-online",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/how-to-convert-image-to-base64",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from api_error to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/how-to-convert-jpg-to-pdf",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from api_error to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/how-to-convert-json-to-csv",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from api_error to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/how-to-convert-markdown-to-html",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/how-to-convert-pdf-to-images-and-back",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/how-to-convert-text-case-online",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from api_error to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/how-to-convert-units-online",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/how-to-count-words-and-characters",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "unknown_to_google",
+    "reason": "Transitioned from api_error to unknown_to_google"
+  },
+  {
+    "url": "https://easyworktools.online/blog/how-to-create-a-favicon-for-your-website",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/how-to-create-seo-url-slugs",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/how-to-crop-and-rotate-a-photo-online",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from api_error to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/how-to-edit-pdf-metadata",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/how-to-edit-photos-online-free",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "unknown_to_google",
+    "reason": "Transitioned from api_error to unknown_to_google"
+  },
+  {
+    "url": "https://easyworktools.online/blog/how-to-escape-html-special-characters",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/how-to-extract-emails-and-urls-from-text",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "unknown_to_google",
+    "reason": "Transitioned from api_error to unknown_to_google"
+  },
+  {
+    "url": "https://easyworktools.online/blog/how-to-find-a-color-from-an-image",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/how-to-find-and-replace-text",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from api_error to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/how-to-generate-youtube-tags",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/how-to-make-a-photo-collage-online",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/how-to-merge-and-organize-pdf-pages",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/how-to-merge-or-stitch-images-together",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from api_error to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/how-to-merge-split-pdf-files",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from api_error to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/how-to-optimize-svg-files",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from api_error to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/how-to-parse-and-read-a-url",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/how-to-prepare-images-for-web",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "unknown_to_google",
+    "reason": "Transitioned from api_error to unknown_to_google"
+  },
+  {
+    "url": "https://easyworktools.online/blog/how-to-reduce-pdf-file-size",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/how-to-reformat-a-list-of-lines",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/how-to-remove-duplicate-lines-from-a-list",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "unknown_to_google",
+    "reason": "Transitioned from api_error to unknown_to_google"
+  },
+  {
+    "url": "https://easyworktools.online/blog/how-to-remove-exif-metadata-from-photos",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/how-to-resize-images-for-every-social-platform",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "unknown_to_google",
+    "reason": "Transitioned from api_error to unknown_to_google"
+  },
+  {
+    "url": "https://easyworktools.online/blog/how-to-resize-images-online",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/how-to-resize-vs-compress-images",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/how-to-sort-a-list-alphabetically-online",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "unknown_to_google",
+    "reason": "Transitioned from api_error to unknown_to_google"
+  },
+  {
+    "url": "https://easyworktools.online/blog/how-to-split-an-image-into-a-grid",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/how-to-test-regular-expressions",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/how-to-verify-an-image-file-is-genuine",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "unknown_to_google",
+    "reason": "Transitioned from api_error to unknown_to_google"
+  },
+  {
+    "url": "https://easyworktools.online/blog/how-to-write-seo-meta-tags",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/instagram-caption-generator",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from api_error to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/instagram-reel-post-cover-downloader",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from api_error to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/instagram-story-idea",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/kg-to-lbs-explained",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/landing-page-copy-generator",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/linkedin-post-generator",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/md5-vs-sha256-hashing-explained",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/meta-description-generator",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from api_error to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/mph-to-kph-explained",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from api_error to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/nda-generator",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "unknown_to_google",
+    "reason": "Transitioned from api_error to unknown_to_google"
+  },
+  {
+    "url": "https://easyworktools.online/blog/paragraph-completer",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from api_error to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/paragraph-rewriter",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/paragraph-writer",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/pinterest-pin-thumbnail-downloader",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/podcast-script-writer",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from api_error to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/poll-generator",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/post-writer",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/press-release-generator",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from api_error to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/privacy-policy-generator",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/purchase-agreement",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/real-estate-descriptions",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from api_error to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/search",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/sentence-rewriter",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/story-generator",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from api_error to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/summarize-youtube",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from api_error to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/temperature-scales-explained",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/tiktok-script-writer",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/tiktok-thumbnail-downloader",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/title-rewriter",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/tone-of-voice",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/torque-units-explained",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/translate",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/trivia-generator",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/twitter-generator",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from api_error to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/unix-timestamp-explained",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/uppercase-lowercase-title-case-guide",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from api_error to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/url-encoding-explained",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "unknown_to_google",
+    "reason": "Transitioned from api_error to unknown_to_google"
+  },
+  {
+    "url": "https://easyworktools.online/blog/us-vs-uk-fluid-ounces",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/us-vs-uk-gallons",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from api_error to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/uuid-versions-explained",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/vimeo-thumbnail-downloader",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/what-is-base64-encoding",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from api_error to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/what-is-flesch-reading-ease-score",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "unknown_to_google",
+    "reason": "Transitioned from api_error to unknown_to_google"
+  },
+  {
+    "url": "https://easyworktools.online/blog/what-is-keyword-density-seo",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/what-is-lorem-ipsum",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/word-counter",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/youtube-script-writer",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "indexed",
+    "reason": "Transitioned from api_error to indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/youtube-thumbnail-downloader",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from api_error to discovered_not_indexed"
+  },
+  {
+    "url": "https://easyworktools.online/blog/",
+    "category": "blog",
+    "transitionedAt": "2026-12-19T18:38:29.297Z",
+    "fromState": "api_error",
+    "toState": "discovered_not_indexed",
+    "reason": "Transitioned from api_error to discovered_not_indexed"
   }
 ]
