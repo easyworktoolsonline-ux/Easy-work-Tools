@@ -1,14 +1,14 @@
 // AI Edit — Cloudflare Pages Function.
 // Route: POST /api/ai/edit
 // Body: { contentType: "tool"|"blog", slug, instructions, currentContent }
-// Calls Workers AI (@cf/meta/llama-3.1-8b-instruct) to rewrite/improve content.
+// Calls Workers AI (@cf/google/gemma-4-26b-a4b-it) to rewrite/improve content.
 // Returns suggested new content for user review.
 // Auth: ADMIN_TOKEN via X-Admin-Token header or Authorization: Bearer.
 // Workers AI binding: AI (configured in Cloudflare Pages dashboard).
 
 import { checkAdminAuth } from '../admin-auth.js';
 
-const MODEL = '@cf/meta/llama-3.1-8b-instruct';
+const MODEL = '@cf/google/gemma-4-26b-a4b-it';
 
 function buildPrompt(contentType, instructions, currentContent) {
   return `You are an expert content editor for EasyWorkTools.online, a free online tools website.
@@ -63,14 +63,19 @@ export async function onRequestPost({ request, env }) {
   try {
     const prompt = buildPrompt(contentType, instructions, currentContent);
     const response = await ai.run(MODEL, {
-      prompt,
-      max_tokens: 2000,
+      messages: [
+        { role: 'system', content: 'You are a helpful content editor.' },
+        { role: 'user', content: prompt },
+      ],
+      max_completion_tokens: 2000,
       temperature: 0.7,
     });
 
     let suggestedContent = '';
     if (response && response.response) {
       suggestedContent = response.response;
+    } else if (response && response.choices && response.choices[0]?.message?.content) {
+      suggestedContent = response.choices[0].message.content;
     } else if (typeof response === 'string') {
       suggestedContent = response;
     } else {
