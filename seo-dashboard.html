@@ -1,0 +1,408 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SEO Dashboard — EasyWorkTools.online</title><meta name="description" content="SEO monitoring dashboard for EasyWorkTools.online — Search Console, PageSpeed Insights, indexing status, Core Web Vitals."><meta name="robots" content="index,follow"><link rel="canonical" href="https://easyworktools.online/seo-dashboard"><link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png"><link rel="icon" type="image/svg+xml" href="assets/favicon.svg"><link rel="shortcut icon" href="assets/favicon.ico"><link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png"><meta property="og:site_name" content="EasyWorkTools.online"><meta property="og:type" content="website"><meta property="og:title" content="SEO Dashboard — EasyWorkTools.online"><meta property="og:description" content="SEO monitoring dashboard for EasyWorkTools.online"><meta property="og:url" content="https://easyworktools.online/seo-dashboard"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="SEO Dashboard — EasyWorkTools.online"><link rel="stylesheet" href="assets/styles.css?v=3" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="assets/styles.css?v=3"></noscript><style>
+/* SEO Dashboard — extends existing design system */
+.dash-section{margin:24px 0;padding:20px;border:1px solid var(--border);border-radius:var(--radius);background:#fff}
+.dash-section h2{font-size:18px;margin-bottom:12px;display:flex;align-items:center;gap:8px}
+.dash-section h2 .kick{font-size:12px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.dash-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.dash-card{background:var(--soft);border:1px solid var(--border);border-radius:12px;padding:16px}
+.dash-card .big{font-size:32px;font-weight:800;color:var(--black);line-height:1.1}
+.dash-card .label{font-size:13px;color:var(--muted);margin-top:4px}
+.dash-card .delta{font-size:12px;margin-top:6px}
+.dash-card .delta.up{color:#15803D}.dash-card .delta.down{color:#B91C1C}.dash-card .delta.neutral{color:var(--muted)}
+.status-tag{display:inline-block;font-size:11px;font-weight:800;padding:2px 8px;border-radius:999px;text-transform:uppercase;letter-spacing:.04em}
+.status-tag.live{background:#DCFCE7;color:#15803D}.status-tag.cached{background:#FEF3C7;color:#B45309}.status-tag.unavailable{background:#E5E7EB;color:#4B5563}.status-tag.error{background:#FEE2E2;color:#B91C1C}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:10px 16px;border:1px solid var(--border);border-radius:10px;background:#fff;color:var(--text);font:inherit;font-weight:700;cursor:pointer}
+.btn:hover{border-color:#c99e00}.btn:disabled{opacity:.6;cursor:not-allowed}
+.btn.primary{background:#0f172a;color:#fff;border-color:#0f172a}.btn.primary:hover{background:#1e293b}
+.btn.secondary{background:#f8fafc}.btn.danger{border-color:#FEE2E2;color:#B91C1C}.btn.danger:hover{background:#FEE2E2}
+.btn.small{padding:6px 10px;font-size:13px;font-weight:700}
+.table-wrap{overflow-x:auto;margin-top:12px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--border)}
+th{font-weight:800;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.04em}
+tr:hover td{background:#f8fafc}
+.empty{text-align:center;padding:32px;color:var(--muted)}
+.alert-list{list-style:none;padding:0;margin:0}
+.alert-list li{padding:10px 12px;border:1px solid var(--border);border-radius:8px;margin-bottom:8px;background:#fff}
+.alert-list li.warn{border-left:3px solid #F59E0B;background:#FFFBEB}
+.alert-list li.error{border-left:3px solid #B91C1C;background:#FEF2F2}
+.alert-list li.info{border-left:3px solid #3B82F6;background:#EFF6FF}
+.alert-list .time{font-size:11px;color:var(--muted)}
+.grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;font-size:12px}
+.badge{display:inline-block;font-size:11px;padding:2px 6px;border-radius:6px;border:1px solid var(--border);margin-right:4px}
+.badge.ok{background:#DCFCE7;color:#15803D;border-color:#86EFAC}.badge.bad{background:#FEE2E2;color:#B91C1C;border-color:#FECACA}
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.cwv-card{background:var(--soft);border:1px solid var(--border);border-radius:12px;padding:16px}
+.cwv-card .metric{font-size:24px;font-weight:800}.cwv-card .unit{font-size:12px;color:var(--muted)}
+.cwv-card .status{font-size:11px;font-weight:800;text-transform:uppercase;margin-top:4px}
+.cwv-card .status.good{color:#15803D}.cwv-card .status.ni{color:#B45309}.cwv-card .status.poor{color:#B91C1C}
+.sitemap-row{display:flex;align-items:center;justify-content:space-between;padding:10px 12px;border:1px solid var(--border);border-radius:8px;margin-bottom:8px;background:#fff}
+.sitemap-row .path{font-family:ui-monospace,monospace;font-size:12px}
+.sitemap-row .stats{font-size:12px;color:var(--muted)}
+.endpoint-card{background:#f8fafc;border:1px solid var(--border);border-radius:10px;padding:14px;margin-bottom:10px}
+.endpoint-card h4{font-size:13px;margin:0 0 6px 0;color:var(--black)}
+.endpoint-card .url{font-family:ui-monospace,monospace;font-size:12px;color:#2563EB;word-break:break-all}
+.endpoint-card .status{font-size:11px;margin-top:4px}
+@media (max-width:640px){.dash-grid{grid-template-columns:1fr}.grid-3{grid-template-columns:1fr}}
+</style></head><body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="navbar"><div class="container nav-inner">
+<a class="site-logo" href="./" aria-label="EasyWorkTools.online home">EasyWorkTools<span class="site-logo-domain">.online</span></a>
+<nav class="nav-links" aria-label="Primary navigation"><a href="./">Home</a><a href="tools/">Tools</a><a href="blog/">Guides</a><a href="resources/">Resources</a><a href="seo-dashboard" aria-current="page">SEO Dashboard</a></nav>
+<button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode"><svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.2 15.1A8.4 8.4 0 0 1 8.9 3.8 8.5 8.5 0 1 0 20.2 15.1Z"/></svg><svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.5"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg></button>
+<span class="nav-divider" aria-hidden="true"></span>
+<div class="nav-search"><input id="navSearch" type="search" placeholder="Global Search..." aria-label="Search tools, guides and pages" autocomplete="off"></div>
+<button class="menu-btn" type="button" onclick="document.querySelector('.nav-links').classList.toggle('mobile-show')" aria-label="Menu">☰</button>
+</div></header>
+<div class="search-panel" id="searchPanel"><div class="container search-inner"><div class="search-meta"><span id="searchStatus">Start typing to search the whole site.</span><button class="search-close" type="button" onclick="closeSearch()">Close ✕</button></div><div class="search-results" id="searchResults"></div></div></div>
+<main id="main-content">
+<div class="container">
+<span class="kicker">SEO Dashboard</span><h1>SEO Monitoring &amp; Management Dashboard</h1>
+<section class="dash-section" id="seo-overview">
+<h2><span class="kick">SEO Overview</span>Search Performance</h2>
+<div class="dash-grid">
+<div class="dash-card"><div class="big" id="ov-clicks">—</div><div class="label">Total Clicks</div><div class="delta neutral" id="ov-clicks-delta">—</div></div>
+<div class="dash-card"><div class="big" id="ov-impressions">—</div><div class="label">Total Impressions</div><div class="delta neutral" id="ov-impressions-delta">—</div></div>
+<div class="dash-card"><div class="big" id="ov-ctr">—</div><div class="label">Average CTR</div><div class="delta neutral" id="ov-ctr-delta">—</div></div>
+<div class="dash-card"><div class="big" id="ov-position">—</div><div class="label">Avg. Search Position</div><div class="delta neutral" id="ov-position-delta">—</div></div>
+</div>
+<p class="empty" id="ov-analytics-nodata" style="display:none">Search Analytics data unavailable — <span class="mono">GA4_PROPERTY_ID</span> not configured or GSC credentials missing.</p>
+</section>
+
+<section class="dash-section" id="indexing-status">
+<h2><span class="kick">Indexing</span>URL Indexing Status</h2>
+<div class="grid-2">
+<div class="dash-card"><div class="big" id="idx-indexed">—</div><div class="label">Indexed URLs</div><div class="delta neutral" id="idx-indexed-delta">—</div></div>
+<div class="dash-card"><div class="big" id="idx-not-indexed">—</div><div class="label">Not Indexed URLs</div><div class="delta neutral" id="idx-not-indexed-delta">—</div></div>
+<div class="dash-card"><div class="big" id="idx-percentage">—%</div><div class="label">Indexing Rate</div><div class="delta neutral" id="idx-percentage-delta">—</div></div>
+<div class="dash-card"><div class="big" id="idx-changes">—</div><div class="label">Indexing Changes</div><div class="delta neutral" id="idx-changes-delta">—</div></div>
+<div class="dash-card"><div class="big" id="idx-alerts">—</div><div class="label">Recovery Alerts</div><div class="delta neutral" id="idx-alerts-delta">—</div></div>
+<div class="dash-card"><div class="big" id="idx-last-run">—</div><div class="label">Last Scan</div><div class="delta neutral" id="idx-last-run-delta">—</div></div>
+</div>
+</section>
+
+<section class="dash-section" id="pagespeed-section">
+<h2><span class="kick">PageSpeed Insights</span>Core Web Vitals &amp; Performance</h2>
+<div class="grid-3">
+<div class="cwv-card"><div style="display:flex;justify-content:space-between;align-items:baseline"><div><div class="big" id="ps-performance">—</div><div class="label">Performance Score</div></div><span class="status-tag" id="ps-performance-tag">—</span></div><div class="unit">Lighthouse score (mobile)</div></div>
+<div class="cwv-card"><div class="metric" id="ps-lcp">—</div><div class="unit">LCP</div><div class="status" id="ps-lcp-status">—</div></div>
+<div class="cwv-card"><div class="metric" id="ps-cls">—</div><div class="unit">CLS</div><div class="status" id="ps-cls-status">—</div></div>
+<div class="cwv-card"><div class="metric" id="ps-inp">—</div><div class="unit">INP</div><div class="status" id="ps-inp-status">—</div></div>
+<div class="cwv-card"><div class="metric" id="ps-accessibility">—</div><div class="unit">Accessibility</div><div class="status good" id="ps-accessibility-status">—</div></div>
+<div class="cwv-card"><div class="metric" id="ps-seo">—</div><div class="unit">SEO Score</div><div class="status good" id="ps-seo-status">—</div></div>
+</div>
+<p class="empty" id="ps-nodata" style="display:none">PageSpeed data unavailable — <span class="mono">PAGESPEED_API_KEY</span> not configured.</p>
+</section>
+
+<section class="dash-section" id="sitemap-section">
+<h2><span class="kick">Sitemaps</span>Sitemap Monitor</h2>
+<div id="sitemap-list" class="empty">Loading sitemaps…</div>
+</section>
+
+<section class="dash-section" id="alerts-section">
+<h2><span class="kick">Alerts</span>Recent Indexing Alerts</h2>
+<ul class="alert-list" id="alert-list">
+<li class="info"><div style="font-weight:700">No alerts</div><div class="time">All systems normal</div></li>
+</ul>
+</section>
+
+<section class="dash-section" id="api-status-section">
+<h2><span class="kick">API Connection</span>Service Health</h2>
+<div class="grid-3">
+<div class="endpoint-card"><h4>Google Search Console</h4><div class="url">/api/gsc-inspect</div><div class="status"><span class="status-tag" id="api-gsc">—</span> <span class="mono" id="api-gsc-detail">checking…</span></div></div>
+<div class="endpoint-card"><h4>PageSpeed Insights</h4><div class="url">/api/pagespeed</div><div class="status"><span class="status-tag" id="api-ps">—</span> <span class="mono" id="api-ps-detail">checking…</span></div></div>
+<div class="endpoint-card"><h4>Search Analytics</h4><div class="url">/api/gsc-analytics</div><div class="status"><span class="status-tag" id="api-an">—</span> <span class="mono" id="api-an-detail">checking…</span></div></div>
+<div class="endpoint-card"><h4>Sitemaps API</h4><div class="url">/api/gsc-sitemaps</div><div class="status"><span class="status-tag" id="api-sm">—</span> <span class="mono" id="api-sm-detail">checking…</span></div></div>
+<div class="endpoint-card"><h4>GA4 Data API</h4><div class="url">/api/seo-dashboard</div><div class="status"><span class="status-tag unavailable">unavailable</span> <span class="mono" id="api-ga4-detail">Awaiting GA4_PROPERTY_ID configuration</span></div></div>
+<div class="endpoint-card"><h4>Combined Dashboard</h4><div class="url">/api/seo-dashboard</div><div class="status"><span class="status-tag" id="api-sd">—</span> <span class="mono" id="api-sd-detail">checking…</span></div></div>
+</div>
+</section>
+
+<section class="dash-section" id="manual-controls-section">
+<h2><span class="kick">Controls</span>Manual Refresh &amp; Scan</h2>
+<p>Trigger an on-demand indexing check for specific URLs. Each URL is inspected via the Google Search Console URL Inspection API server-side.</p>
+<div style="display:flex;gap:10px;align-items:flex-end;margin-bottom:12px;flex-wrap:wrap">
+<input type="url" id="scan-url" placeholder="https://easyworktools.online/tools/..." aria-label="URL to inspect" style="flex:1;padding:10px 12px;border:1px solid var(--border);border-radius:10px;font:inherit;font-size:14px">
+<button class="btn primary" id="btn-scan-url">Inspect URL</button>
+<button class="btn secondary" id="btn-refresh-all">Refresh All Data</button>
+</div>
+<div id="scan-result" style="margin-top:12px"></div>
+<div style="margin-top:12px;padding:12px;border:1px solid var(--border);border-radius:8px;background:#f8fafc;font-size:13px;color:var(--muted)">
+<strong>Rate limits:</strong> Max 10 URLs per batch request. Inspections are spaced 2 seconds apart to respect Google API quotas. Results are live (not cached).
+</div>
+</section>
+
+<section class="dash-section" id="ga4-section">
+<h2><span class="kick">Google Analytics 4</span>GA4 Integration</h2>
+<div style="border:1px solid var(--border);border-radius:12px;padding:24px;background:#fff;text-align:center">
+<span class="status-tag unavailable">awaiting configuration</span>
+<h3 style="margin-top:12px">GA4 Not Yet Configured</h3>
+<p>The <span class="mono">GA4_PROPERTY_ID</span> secret has not been added to Cloudflare Pages. Once provided, this section will show active users, sessions, page views, engagement rate, traffic sources, and organic traffic trends.</p>
+<p class="mono" style="margin-top:8px;color:var(--muted)">Endpoint: <span class="mono">/api/seo-dashboard</span> (GA4 block included when <span class="mono">GA4_PROPERTY_ID</span> is set)</p>
+</div>
+</section>
+
+</div>
+</main>
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <div class="site-footer-top">
+      <div class="site-footer-brand">
+        <a class="site-logo" href="./" aria-label="EasyWorkTools.online home">EasyWorkTools<span class="site-logo-domain">.online</span></a>
+        <p class="site-footer-description">SEO monitoring dashboard — Search Console, PageSpeed Insights, Core Web Vitals.</p>
+      </div>
+      <div class="site-footer-col"><h3>Dashboard</h3><a href="#seo-overview">SEO Overview</a><a href="#indexing-status">Indexing Status</a><a href="#pagespeed-section">PageSpeed</a><a href="#sitemap-section">Sitemaps</a><a href="#alerts-section">Alerts</a></div>
+      <div class="site-footer-col"><h3>Tools</h3><a href="tools/">All Tools</a><a href="blog/">Guides</a><a href="resources/">Resources</a></div>
+      <div class="site-footer-col"><h3>Legal</h3><a href="security">Security &amp; Data Handling</a><a href="terms">Terms &amp; Conditions</a><a href="privacy">Privacy Policy</a><a href="disclaimer">Disclaimer</a></div>
+      <div class="site-footer-col site-footer-support"><h3>Support</h3><a class="support-email" href="mailto:info@easyworktools.online">info@easyworktools.online</a></div>
+    </div>
+    <div class="site-footer-bottom"><span>© 2026 EasyWorkTools.online — All rights reserved.</span><nav class="site-footer-legal" aria-label="Footer policies"><a href="cookies">Cookies</a><span aria-hidden="true">|</span><a href="privacy">Privacy</a><span aria-hidden="true">|</span><a href="terms">Terms</a><span aria-hidden="true">|</span><a href="contact">Contact</a></nav></div>
+  </div>
+</footer>
+<script>
+// SEO Dashboard — frontend logic. All API calls are server-side (Cloudflare Pages Functions).
+// No credentials or secrets are exposed in frontend JavaScript.
+
+const API_BASE = '';
+const state = {
+  lastSync: null,
+  scanInProgress: false,
+};
+
+function $ (id){return document.getElementById(id)}
+function setText(id, html){const el=$(id);if(el)el.textContent=html}
+function setStatus(id, tagClass, label){const el=$(id);if(!el)return;el.className='status-tag '+tagClass;el.textContent=label}
+function fmtDate(iso){if(!iso)return '—';try{return new Date(iso).toLocaleString(undefined,{dateStyle:'short',timeStyle:'short'})}catch(e){return iso}}
+function fmtDelta(cur, prev){if(cur===null||prev===null||prev===0)return '—';const pct=((cur-prev)/prev*100).toFixed(1);const dir=pct>0?'up':pct<0?'down':'neutral';const sign=pct>0?'+':'';return `${sign}${pct}% vs previous`}
+function statusTag(kind){switch(kind){case'live':return['live','Live'];case'cached':return['cached','Cached'];case'unavailable':return['unavailable','Unavailable'];case'error':return['error','Error'];default:return['unavailable','—']}}
+
+// --- Admin token handling ---
+function getTokenFromUrl(){
+  try{return new URL(location.href).searchParams.get('token')||null}catch(e){return null}
+}
+function getTokenFromCookie(){
+  const m=document.cookie.match(/(?:^|;\s*)ewt_admin_token=([^;]+)/);
+  return m?m[1]:null;
+}
+function setTokenCookie(token){
+  document.cookie=`ewt_admin_token=${token}; path=/; SameSite=Strict; max-age=${7*24*60*60}`;
+}
+function initAdminToken(){
+  const stored=localStorage.getItem('ewt-admin-token');
+  const fromUrl=getTokenFromUrl();
+  const fromCookie=getTokenFromCookie();
+  const token=stored||fromUrl||fromCookie;
+  if(token){
+    localStorage.setItem('ewt-admin-token',token);
+    setTokenCookie(token);
+    if(fromUrl){
+      history.replaceState({},document.title,location.pathname);
+    }
+    return token;
+  }
+  const entered=prompt('SEO Dashboard requires an admin token. Please enter your ADMIN_TOKEN:');
+  if(entered&&entered.trim()){
+    const t=entered.trim();
+    localStorage.setItem('ewt-admin-token',t);
+    setTokenCookie(t);
+    return t;
+  }
+  return null;
+}
+const ADMIN_TOKEN=initAdminToken();
+
+async function fetchJson(path, opts={}){
+  const token=localStorage.getItem('ewt-admin-token')||'';
+  const headers={
+    'Accept':'application/json',
+    'Content-Type':'application/json',
+    ...(token?{'Authorization':`Bearer ${token}`}:{}),
+    ...(opts.headers||{}),
+  };
+  try{
+    const resp=await fetch(path,{headers,...opts});
+    if(!resp.ok)return{ok:false,status:resp.status,error:`HTTP ${resp.status}`};
+    return await resp.json();
+  }catch(err){return{ok:false,error:err.message}}
+}
+
+async function loadSeoDashboard(){
+  const data=await fetchJson(`${API_BASE}/api/seo-dashboard`);
+  if(!data.ok){
+    setStatus('api-sd','error','Error');setText('api-sd-detail',data.error||'Failed');
+    return;
+  }
+  setStatus('api-sd','live','Live');setText('api-sd-detail','Combined GSC + PageSpeed');
+
+  const gsc=data.gsc;
+  if(gsc&&gsc.ok){
+    setStatus('api-gsc','live','Live');setText('api-gsc-detail','GSC URL Inspection OK');
+    const idx=gsc.indexStatusResult||{};
+    setText('idx-last-run',fmtDate(idx.lastCrawlTime));
+    setText('idx-last-run-delta','—');
+    const indexed = (idx.verdict==='PASS')?1:0;
+    setText('idx-indexed',indexed);
+    setText('idx-not-indexed',indexed?0:1);
+    setText('idx-percentage',indexed?100:0);
+    setText('idx-indexed-delta','—');
+    setText('idx-not-indexed-delta','—');
+    setText('idx-percentage-delta','—');
+  }else{
+    setStatus('api-gsc','error','Error');setText('api-gsc-detail',gsc&&gsc.error?gsc.error:'GSC not configured');
+  }
+
+  const ps=data.pagespeed;
+  if(ps&&ps.ok){
+    setStatus('api-ps','live','Live');setText('api-ps-detail','PageSpeed OK');
+    const s=ps.score||{};
+    setText('ps-performance',s.performance??'—');
+    setText('ps-accessibility',s.accessibility??'—');
+    setText('ps-seo',s.seo??'—');
+    const cwv=ps.coreWebVitals||{};
+    const lcp=cwv.lcp??null;const cls=cwv.cls??null;const inp=cwv.inp??null;
+    setText('ps-lcp',lcp!==null?(lcp/1000).toFixed(2)+'s':'—');
+    setText('ps-lcp-status',lcp!==null?(lcp<=2500?'good':lcp<=4000?'ni':'poor'):'—');
+    setText('ps-cls',cls!==null?cls.toFixed(3):'—');
+    setText('ps-cls-status',cls!==null?(cls<=0.1?'good':cls<=0.25?'ni':'poor'):'—');
+    setText('ps-inp',inp!==null?(inp/1000).toFixed(2)+'s':'—');
+    setText('ps-inp-status',inp!==null?(inp<=200?'good':inp<=500?'ni':'poor'):'—');
+  }else{
+    setStatus('api-ps','error','Error');setText('api-ps-detail',ps&&ps.error?ps.error:'PageSpeed not configured');
+    $('ps-nodata').style.display='';
+  }
+
+  const ga4=data.ga4;
+  if(ga4&&ga4.ok){
+    setStatus('api-ga4','live','Live');setText('api-ga4-detail','GA4 OK');
+  }else{
+    setStatus('api-ga4','unavailable','Unavailable');setText('api-ga4-detail','GA4_PROPERTY_ID not configured (optional)');
+  }
+
+  state.lastSync=new Date().toISOString();
+  setText('ov-last-sync',fmtDate(state.lastSync));
+}
+
+async function loadGscAnalytics(){
+  const endDate=new Date();endDate.setDate(endDate.getDate()-1);
+  const startDate=new Date(endDate);startDate.setDate(startDate.getDate()-28);
+  const toISO=d=>d.toISOString().slice(0,10);
+  const data=await fetchJson(`${API_BASE}/api/gsc-analytics?startDate=${toISO(startDate)}&endDate=${toISO(endDate)}&dimensions=date&rowLimit=28`);
+  if(!data.ok){
+    setStatus('api-an','error','Error');setText('api-an-detail',data.error||'Failed');
+    $('ov-analytics-nodata').style.display='';
+    return;
+  }
+  setStatus('api-an','live','Live');setText('api-an-detail','Search Analytics OK');
+  const rows=data.rows||[];
+  let totalClicks=0,totalImpressions=0;
+  for(const r of rows){totalClicks+=r.clicks||0;totalImpressions+=r.impressions||0}
+  const ctr=totalImpressions>0?(totalClicks/totalImpressions*100).toFixed(1):0;
+  setText('ov-clicks',totalClicks.toLocaleString());
+  setText('ov-impressions',totalImpressions.toLocaleString());
+  setText('ov-ctr',ctr+'%');
+  setText('ov-position','—');
+  setText('ov-clicks-delta','—');setText('ov-impressions-delta','—');setText('ov-ctr-delta','—');setText('ov-position-delta','—');
+}
+
+async function loadSitemaps(){
+  const data=await fetchJson(`${API_BASE}/api/gsc-sitemaps`);
+  const container=$('sitemap-list');
+  if(!data.ok){
+    container.innerHTML=`<div class="empty">Sitemap data unavailable: ${data.error||'Not configured'}</div>`;
+    setStatus('api-sm','error','Error');setText('api-sm-detail',data.error||'Failed');
+    return;
+  }
+  setStatus('api-sm','live','Live');setText('api-sm-detail','Sitemaps OK');
+  const sitemaps=data.sitemaps||[];
+  if(sitemaps.length===0){container.innerHTML='<div class="empty">No sitemaps submitted to Google Search Console.</div>';return;}
+  container.innerHTML=sitemaps.map(s=>`
+    <div class="sitemap-row">
+      <div><div class="path">${escapeHtml(s.path||'—')}</div><div style="font-size:11px;color:var(--muted);margin-top:2px">${s.type||'—'} ${s.isPending?'<span class="badge" style="background:#FEF3C7;color:#B45309">pending</span>':''}</div></div>
+      <div class="stats">
+        <div>URLs: <strong>${s.urls??'—'}</strong></div>
+        <div>Errors: <strong>${s.errors??'—'}</strong></div>
+        <div>Warnings: <strong>${s.warnings??'—'}</strong></div>
+        <div>Last submitted: <span class="mono">${fmtDate(s.lastSubmitted)}</span></div>
+      </div>
+    </div>
+  `).join('');
+}
+
+async function loadAlerts(){
+  const data=await fetchJson(`${API_BASE}/api/seo-dashboard`);
+  const list=$('alert-list');
+  if(!data.ok||!data.gsc||!data.gsc.ok){
+    list.innerHTML='<li class="info"><div style="font-weight:700">Alerts unavailable</div><div class="time">GSC not configured</div></li>';
+    return;
+  }
+  const idx=data.gsc.indexStatusResult||{};
+  const verdict=(idx.verdict||'').toUpperCase();
+  const coverage=(idx.coverageState||'').toLowerCase();
+  const items=[];
+  if(coverage.includes('not indexed')||coverage.includes('discovered')||coverage.includes('crawled')){
+    items.push({type:'warn',title:'URL not indexed',detail:`Google reports: ${coverage||'not indexed'}. Request indexing or verify sitemap membership.`,time:fmtDate(idx.lastCrawlTime)});
+  }
+  if(coverage.includes('blocked')||coverage.includes('noindex')||coverage.includes('robots')){
+    items.push({type:'error',title:'URL blocked',detail:'URL is blocked by robots.txt or noindex directive. Remove the blocker and re-inspect.',time:fmtDate(idx.lastCrawlTime)});
+  }
+  if(verdict==='FAIL'){
+    items.push({type:'error',title:'Crawl failure',detail:'Google reports a crawl or indexing problem. Investigate and fix the issue.',time:fmtDate(idx.lastCrawlTime)});
+  }
+  if(items.length===0){
+    list.innerHTML='<li class="info"><div style="font-weight:700">No alerts</div><div class="time">All systems normal</div></li>';
+  }else{
+    list.innerHTML=items.map(i=>`<li class="${i.type}"><div style="font-weight:700">${escapeHtml(i.title)}</div><div>${escapeHtml(i.detail)}</div><div class="time">${i.time}</div></li>`).join('');
+  }
+  setText('idx-alerts',items.length);
+  setText('idx-alerts-delta','—');
+}
+
+function escapeHtml(s){return String(s??'').replace(/[&<>"']/g,c=>({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":"&#39;" }[c]))}
+
+async function inspectSingleUrl(){
+  const url=$('scan-url').value.trim();
+  if(!url){alert('Please enter a URL');return}
+  const btn=$('btn-scan-url');const result=$('scan-result');
+  btn.disabled=true;btn.textContent='Inspecting…';result.innerHTML='';
+  try{
+    const data=await fetchJson(`${API_BASE}/api/gsc-inspect?url=${encodeURIComponent(url)}`);
+    if(data.ok){
+      result.innerHTML=`
+        <div style="padding:12px;border:1px solid var(--border);border-radius:8px;background:#fff">
+          <div style="font-weight:700;margin-bottom:6px">Inspection Result</div>
+          <div><strong>URL:</strong> ${escapeHtml(data.url)}</div>
+          <div><strong>Verdict:</strong> <span class="badge ${data.verdict==='PASS'?'ok':'bad'}">${data.verdict??'—'}</span></div>
+          <div><strong>Coverage:</strong> ${escapeHtml(data.coverageState??'—')}</div>
+          <div><strong>Indexing State:</strong> ${escapeHtml(data.indexingState??'—')}</div>
+          <div><strong>Last Crawl:</strong> ${fmtDate(data.lastCrawlTime)}</div>
+          <div><strong>Google Canonical:</strong> ${escapeHtml(data.googleCanonical??'—')}</div>
+        </div>`;
+    }else{
+      result.innerHTML=`<div style="padding:12px;border:1px solid var(--border);border-radius:8px;background:#FEF2F2;color:#B91C1C">Inspection failed: ${escapeHtml(data.error||'Unknown error')}</div>`;
+    }
+  }catch(err){result.innerHTML=`<div style="padding:12px;color:#B91C1C">Request failed: ${escapeHtml(err.message)}</div>`;}
+  finally{btn.disabled=false;btn.textContent='Inspect URL'}
+}
+
+async function refreshAll(){
+  const btn=$('btn-refresh-all');btn.disabled=true;btn.textContent='Refreshing…';
+  await Promise.all([loadSeoDashboard(),loadGscAnalytics(),loadSitemaps(),loadAlerts()]);
+  btn.disabled=false;btn.textContent='Refresh All Data';
+}
+
+$('btn-scan-url').addEventListener('click',inspectSingleUrl);
+$('scan-url').addEventListener('keypress',e=>{if(e.key==='Enter')inspectSingleUrl()});
+$('btn-refresh-all').addEventListener('click',refreshAll);
+
+// Initial load
+Promise.all([loadSeoDashboard(),loadGscAnalytics(),loadSitemaps(),loadAlerts()]).then(()=>{
+  setText('ov-last-sync',fmtDate(state.lastSync));
+});
+
+// Theme toggle (mirrors existing site behavior)
+(function(){const root=document.documentElement;const toggle=$('themeToggle');let theme=localStorage.getItem('ewt-theme')==='dark'?'dark':'light';const apply=()=>{const dark=theme==='dark';root.dataset.theme=theme;if(toggle){toggle.classList.toggle('is-dark',dark);toggle.setAttribute('aria-pressed',dark?'true':'false');toggle.setAttribute('aria-label',dark?'Switch to light mode':'Switch to dark mode');toggle.title=dark?'Switch to light mode':'Switch to dark mode'}};apply();if(toggle)toggle.addEventListener('click',()=>{theme=theme==='dark'?'light':'dark';apply();try{localStorage.setItem('ewt-theme',theme)}catch(e){}})})();
+
+// Search panel (minimal — mirror existing site)
+function closeSearch(){const p=$('searchPanel');if(p)p.style.display='none'}
+</script></body></html>
