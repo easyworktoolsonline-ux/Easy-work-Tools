@@ -1,43 +1,13 @@
-// Content Management CRUD — Cloudflare Pages Function (catch-all).
-// Routes (all under /api/content/):
-//   GET    /api/content/tools                  List all tools
-//   GET    /api/content/tools/:slug            Get single tool
-//   PUT    /api/content/tools/:slug            Update tool
-//   POST   /api/content/tools                  Create new tool
-//   DELETE /api/content/tools/:slug            Soft-delete tool
-//   Same for /api/content/blogs and /api/content/resources
-//   POST   /api/content/seed                   Seed KV from manifests
-//   GET    /api/content/indexing-status        List indexing statuses
-//   POST   /api/content/indexing-status        Set indexing status
-// Auth: ADMIN_TOKEN via X-Admin-Token header or Authorization: Bearer.
-// KV binding: CONTENT_KV (configured in Cloudflare Pages dashboard).
+// Shared helpers for content management CRUD routes.
+// Used by tools.js, blogs.js, resources.js, and their [id] sub-routes.
 
-import { checkAdminAuth } from '../admin-auth.js';
+export const CONTENT_TYPES = new Set(['tools', 'blogs', 'resources']);
 
-const CONTENT_TYPES = new Set(['tools', 'blogs', 'resources']);
-
-function parsePath(pathname) {
-  const parts = pathname.replace(/^\/api\/content\/?/, '').split('/').filter(Boolean);
-  if (parts.length === 0) return { type: null, slug: null, action: 'invalid' };
-
-  const first = parts[0];
-
-  if (first === 'seed') return { type: null, slug: null, action: 'seed' };
-  if (first === 'indexing-status') return { type: null, slug: null, action: 'indexing-status' };
-
-  if (CONTENT_TYPES.has(first)) {
-    if (parts.length === 1) return { type: first, slug: null, action: 'list' };
-    if (parts.length === 2) return { type: first, slug: parts[1], action: 'item' };
-  }
-
-  return { type: null, slug: null, action: 'invalid' };
-}
-
-function kvKey(type, slug) {
+export function kvKey(type, slug) {
   return `${type.slice(0, -1)}:${slug}`; // tool:<slug>, blog:<slug>, resource:<slug>
 }
 
-function defaultMetadata(type, slug, body = {}) {
+export function defaultMetadata(type, slug, body = {}) {
   const now = new Date().toISOString();
   const base = {
     slug,
@@ -60,7 +30,7 @@ function defaultMetadata(type, slug, body = {}) {
   return base;
 }
 
-async function handleList({ request, env, parsed }) {
+export async function handleList({ request, env, parsed }) {
   const kv = env.CONTENT_KV;
   if (!kv) {
     return Response.json({ ok: false, error: 'CONTENT_KV binding not configured' }, { status: 503 });
@@ -80,7 +50,7 @@ async function handleList({ request, env, parsed }) {
   }
 }
 
-async function handleItemGet({ request, env, parsed }) {
+export async function handleItemGet({ request, env, parsed }) {
   const kv = env.CONTENT_KV;
   if (!kv) {
     return Response.json({ ok: false, error: 'CONTENT_KV binding not configured' }, { status: 503 });
@@ -96,7 +66,7 @@ async function handleItemGet({ request, env, parsed }) {
   }
 }
 
-async function handleItemPut({ request, env, parsed }) {
+export async function handleItemPut({ request, env, parsed }) {
   const kv = env.CONTENT_KV;
   if (!kv) {
     return Response.json({ ok: false, error: 'CONTENT_KV binding not configured' }, { status: 503 });
@@ -125,7 +95,7 @@ async function handleItemPut({ request, env, parsed }) {
   }
 }
 
-async function handleItemDelete({ request, env, parsed }) {
+export async function handleItemDelete({ request, env, parsed }) {
   const kv = env.CONTENT_KV;
   if (!kv) {
     return Response.json({ ok: false, error: 'CONTENT_KV binding not configured' }, { status: 503 });
@@ -145,7 +115,7 @@ async function handleItemDelete({ request, env, parsed }) {
   }
 }
 
-async function handleCreate({ request, env, parsed }) {
+export async function handleCreate({ request, env, parsed }) {
   const kv = env.CONTENT_KV;
   if (!kv) {
     return Response.json({ ok: false, error: 'CONTENT_KV binding not configured' }, { status: 503 });
@@ -180,7 +150,7 @@ async function handleCreate({ request, env, parsed }) {
   }
 }
 
-async function handleSeed(env) {
+export async function handleSeed(env) {
   const kv = env.CONTENT_KV;
   if (!kv) {
     return Response.json({ ok: false, error: 'CONTENT_KV binding not configured' }, { status: 503 });
@@ -244,7 +214,7 @@ async function handleSeed(env) {
   return Response.json({ ok: true, seeded, errors });
 }
 
-async function handleIndexingStatusPost({ request, env }) {
+export async function handleIndexingStatusPost({ request, env }) {
   const kv = env.CONTENT_KV;
   if (!kv) {
     return Response.json({ ok: false, error: 'CONTENT_KV binding not configured' }, { status: 503 });
@@ -278,7 +248,7 @@ async function handleIndexingStatusPost({ request, env }) {
   }
 }
 
-async function handleIndexingStatusGet({ env }) {
+export async function handleIndexingStatusGet({ env }) {
   const kv = env.CONTENT_KV;
   if (!kv) {
     return Response.json({ ok: false, error: 'CONTENT_KV binding not configured' }, { status: 503 });
@@ -295,82 +265,4 @@ async function handleIndexingStatusGet({ env }) {
   } catch (err) {
     return Response.json({ ok: false, error: err.message }, { status: 500 });
   }
-}
-
-export async function onRequestGet({ request, env }) {
-  const authResponse = checkAdminAuth(env, request);
-  if (authResponse) return authResponse;
-
-  const url = new URL(request.url);
-  const parsed = parsePath(url.pathname);
-
-  if (parsed.action === 'invalid') {
-    return Response.json({ ok: false, error: 'invalid-path' }, { status: 400 });
-  }
-  if (parsed.action === 'seed') {
-    return Response.json({ ok: false, error: 'use-POST' }, { status: 405 });
-  }
-  if (parsed.action === 'indexing-status') {
-    return handleIndexingStatusGet({ env });
-  }
-  if (parsed.action === 'list') {
-    return handleList({ request, env, parsed });
-  }
-  if (parsed.action === 'item') {
-    return handleItemGet({ request, env, parsed });
-  }
-
-  return Response.json({ ok: false, error: 'invalid-path' }, { status: 400 });
-}
-
-export async function onRequestPost({ request, env }) {
-  const authResponse = checkAdminAuth(env, request);
-  if (authResponse) return authResponse;
-
-  const url = new URL(request.url);
-  const parsed = parsePath(url.pathname);
-
-  if (parsed.action === 'invalid') {
-    return Response.json({ ok: false, error: 'invalid-path' }, { status: 400 });
-  }
-  if (parsed.action === 'seed') {
-    return handleSeed(env);
-  }
-  if (parsed.action === 'indexing-status') {
-    return handleIndexingStatusPost({ request, env });
-  }
-  if (parsed.action === 'list') {
-    return handleCreate({ request, env, parsed });
-  }
-  if (parsed.action === 'item') {
-    return Response.json({ ok: false, error: 'use-PUT-or-DELETE' }, { status: 405 });
-  }
-
-  return Response.json({ ok: false, error: 'invalid-path' }, { status: 400 });
-}
-
-export async function onRequestPut({ request, env }) {
-  const authResponse = checkAdminAuth(env, request);
-  if (authResponse) return authResponse;
-
-  const url = new URL(request.url);
-  const parsed = parsePath(url.pathname);
-
-  if (parsed.action !== 'item') {
-    return Response.json({ ok: false, error: 'invalid-path' }, { status: 400 });
-  }
-  return handleItemPut({ request, env, parsed });
-}
-
-export async function onRequestDelete({ request, env }) {
-  const authResponse = checkAdminAuth(env, request);
-  if (authResponse) return authResponse;
-
-  const url = new URL(request.url);
-  const parsed = parsePath(url.pathname);
-
-  if (parsed.action !== 'item') {
-    return Response.json({ ok: false, error: 'invalid-path' }, { status: 400 });
-  }
-  return handleItemDelete({ request, env, parsed });
 }
