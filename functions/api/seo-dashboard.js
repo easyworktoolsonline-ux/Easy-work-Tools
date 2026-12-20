@@ -5,6 +5,10 @@
 // Auth: Requires ADMIN_TOKEN via Authorization Bearer header or X-Admin-Token header.
 
 import { checkAdminAuth } from './admin-auth.js';
+import { googleAuthHeaders } from './seo-utils.js';
+
+const GSC_INSPECTION_ENDPOINT = 'https://searchconsole.googleapis.com/webmasters/v3/sites';
+const PAGESPEED_ENDPOINT = 'https://pagespeedonline.googleapis.com/pagespeedonline/v5/runPagespeed';
 
 export async function onRequestGet({ request, env }) {
   const authResponse = checkAdminAuth(env, request);
@@ -20,18 +24,17 @@ export async function onRequestGet({ request, env }) {
     ga4: null,
   };
 
-  // --- GSC: URL Inspection ---
+  // --- GSC: URL Inspection (call Google API directly, not via /api/gsc-inspect) ---
   const saKeyJson = env.GOOGLE_SERVICE_ACCOUNT_JSON;
   if (saKeyJson) {
     try {
-      const gscResp = await fetch(
-        `${url.origin}/api/gsc-inspect?url=${encodeURIComponent(targetUrl)}&siteUrl=sc-domain:easyworktools.online`,
-        { headers: { Authorization: `Bearer ${await (async () => {
-          const { googleAuthHeaders } = await import('./seo-utils.js');
-          const h = await googleAuthHeaders(saKeyJson, ['https://www.googleapis.com/auth/webmasters.readonly']);
-          return h.Authorization.replace('Bearer ', '');
-        })()}` } }
-      );
+      const headers = await googleAuthHeaders(saKeyJson, [
+        'https://www.googleapis.com/auth/webmasters.readonly',
+      ]);
+      const encodedSite = encodeURIComponent('sc-domain:easyworktools.online');
+      const encodedUrl = encodeURIComponent(targetUrl);
+      const gscUrl = `${GSC_INSPECTION_ENDPOINT}/${encodedSite}/urlInspection/index?url=${encodedUrl}`;
+      const gscResp = await fetch(gscUrl, { headers });
       if (gscResp.ok) results.gsc = await gscResp.json();
       else results.gsc = { ok: false, error: `HTTP ${gscResp.status}` };
     } catch (err) {
@@ -41,13 +44,15 @@ export async function onRequestGet({ request, env }) {
     results.gsc = { ok: false, error: 'GOOGLE_SERVICE_ACCOUNT_JSON not configured' };
   }
 
-  // --- PageSpeed Insights ---
+  // --- PageSpeed Insights (call PageSpeed API directly, not via /api/pagespeed) ---
   const apiKey = env.PAGESPEED_API_KEY;
   if (apiKey) {
     try {
-      const psResp = await fetch(
-        `${url.origin}/api/pagespeed?url=${encodeURIComponent(targetUrl)}&strategy=mobile`
-      );
+      const psUrl = new URL(PAGESPEED_ENDPOINT);
+      psUrl.searchParams.set('url', targetUrl);
+      psUrl.searchParams.set('strategy', 'mobile');
+      psUrl.searchParams.set('key', apiKey);
+      const psResp = await fetch(psUrl.toString());
       if (psResp.ok) results.pagespeed = await psResp.json();
       else results.pagespeed = { ok: false, error: `HTTP ${psResp.status}` };
     } catch (err) {
