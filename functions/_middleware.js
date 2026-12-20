@@ -182,8 +182,8 @@ const CONVERSION_SCRIPT = '<script src="/assets/conversion-tracking.js" defer></
 const CONVERSION_SCRIPT_MARKER = 'conversion-tracking.js';
 
 // Paths protected by admin token authentication.
-const PROTECTED_EXACT = ['/seo-dashboard'];
-const PROTECTED_PREFIXES = ['/api/gsc-', '/api/pagespeed', '/api/seo-dashboard'];
+const PROTECTED_EXACT = ['/seo-dashboard', '/admin'];
+const PROTECTED_PREFIXES = ['/api/gsc-', '/api/pagespeed', '/api/seo-dashboard', '/api/content', '/api/ai'];
 
 function isProtectedPath(pathname) {
   if (PROTECTED_EXACT.includes(pathname)) return true;
