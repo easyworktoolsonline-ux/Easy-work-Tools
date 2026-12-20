@@ -6,7 +6,7 @@
 // Auth: ADMIN_TOKEN via X-Admin-Token header or Authorization: Bearer.
 // Workers AI binding: AI (configured in Cloudflare Pages dashboard).
 
-import { checkAdminAuth } from './admin-auth.js';
+import { checkAdminAuth } from '../admin-auth.js';
 
 const MODEL = '@cf/meta/llama-3.1-8b-instruct';
 
