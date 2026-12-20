@@ -174,8 +174,21 @@ function reportNotFound() {
   });
 }
 
+import {
+  checkAdminAuth,
+} from './api/admin-auth.js';
+
 const CONVERSION_SCRIPT = '<script src="/assets/conversion-tracking.js" defer></script>';
 const CONVERSION_SCRIPT_MARKER = 'conversion-tracking.js';
+
+// Paths protected by admin token authentication.
+const PROTECTED_EXACT = ['/seo-dashboard'];
+const PROTECTED_PREFIXES = ['/api/gsc-', '/api/pagespeed', '/api/seo-dashboard'];
+
+function isProtectedPath(pathname) {
+  if (PROTECTED_EXACT.includes(pathname)) return true;
+  return PROTECTED_PREFIXES.some(prefix => pathname.startsWith(prefix));
+}
 
 function injectConversionScript(html) {
   // Avoid duplicate injection if the page already references the script.
@@ -187,7 +200,7 @@ function injectConversionScript(html) {
 }
 
 export async function onRequest(context) {
-  const { request, next } = context;
+  const { request, next, env } = context;
   const url = new URL(request.url);
 
   if (url.hostname === CANONICAL_HOST
@@ -196,6 +209,15 @@ export async function onRequest(context) {
     const path = normalizedPath(url.pathname);
     if (isInternalReport(path)) return reportNotFound();
     if (isPrivateFile(path)) return gone();
+
+    // Admin auth check for protected routes (before calling next()).
+    if (isProtectedPath(path)) {
+      if (request.method === 'OPTIONS') {
+        return next(); // Allow CORS preflight without auth
+      }
+      const authResponse = checkAdminAuth(env, request);
+      if (authResponse) return authResponse;
+    }
 
     // Only turn a genuine missing-asset 404 into 410, so _redirects wildcards
     // and real pages keep their existing behaviour.
