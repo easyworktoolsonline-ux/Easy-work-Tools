@@ -96,7 +96,18 @@ export function cleanAll() {
     const before = raw.toString('utf8');
     const after = f.endsWith('.html') ? cleanHtml(before) : cleanText(before);
     files++;
-    if (after !== before) { fs.writeFileSync(f, after); changed++; }
+    if (after !== before) {
+      let wrote = false;
+      for (let attempt = 0; attempt < 5 && !wrote; attempt++) {
+        try {
+          fs.writeFileSync(f, after);
+          wrote = true;
+          changed++;
+        } catch {
+          if (attempt < 4) { /* brief pause then retry */ const start = Date.now(); while (Date.now() - start < 50) {} }
+        }
+      }
+    }
   }
   return { files, changed };
 }

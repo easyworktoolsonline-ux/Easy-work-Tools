@@ -1,5 +1,6 @@
 import { promises as fs, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
+import { execSync } from 'node:child_process';
 import { cleanAll, dirtyShell } from './clean-urls.mjs';
 import { ensureOgMetadata } from './og-metadata.mjs';
 import { meta } from './meta-tag.mjs';
@@ -603,6 +604,97 @@ for (const c of CATEGORIES) {
 }
 console.log(`Wrote ${categoryPagesWritten} category pages under /categories/.`);
 
+const today = new Date().toISOString().slice(0, 10);
+
+function lastModDate(file) {
+  try {
+    const out = execSync('git log -1 --format=%ai -- ' + file, {
+      cwd: root, encoding: 'utf8', stdio: ['pipe', 'pipe', 'pipe'],
+    }).trim();
+    if (out) return out.slice(0, 10);
+  } catch { /* fall through to today */ }
+  return today;
+}
+
+function firstCommitDate(file) {
+  try {
+    const out = execSync('git log --format=%ai --reverse -1 -- ' + file, {
+      cwd: root, encoding: 'utf8', stdio: ['pipe', 'pipe', 'pipe'],
+    }).trim();
+    if (out) return out.slice(0, 10);
+  } catch { /* fall through to today */ }
+  return today;
+}
+
+function injectBlogPosting(html, relFile) {
+  if (!relFile.startsWith('blog/') || relFile === 'blog/index.html') return html;
+
+  // Skip if a complete BlogPosting (with both dates) already exists.
+  let complete = false;
+  for (const m of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/gi)) {
+    try {
+      const p = JSON.parse(m[1]);
+      if (p['@type'] === 'BlogPosting' && p.datePublished && p.dateModified) { complete = true; break; }
+    } catch {}
+  }
+  if (complete) return html;
+
+  const sourceFile = path.join(root, relFile);
+  const datePublished = firstCommitDate(sourceFile);
+  const dateModified = lastModDate(sourceFile);
+
+  const titleMatch = html.match(/<title>([\s\S]*?)<\/title>/i);
+  const descMatch = html.match(/<meta name="description" content="([^"]*)"/i);
+  const canonMatch = html.match(/<link rel="canonical" href="([^"]*)"/i);
+  const h1Match = html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i);
+
+  const rawTitle = (titleMatch ? titleMatch[1] : (h1Match ? h1Match[1] : relFile))
+    .replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim()
+    .replace(/\s*\|\s*EasyWorkTools\.online\s*$/i, '');
+  const desc = (descMatch ? descMatch[1] : '').replace(/\s+/g, ' ').trim();
+  const url = canonMatch ? canonMatch[1] : (SITE_ORIGIN + relFile.replace(/index\.html$/, ''));
+
+  const extraFields = { datePublished, dateModified };
+
+  // Enhance an existing BlogPosting block missing one or both dates.
+  const result = html.replace(
+    /<script type="application\/ld\+json">([\s\S]*?)<\/script>/gi,
+    (match, json) => {
+      try {
+        const parsed = JSON.parse(json);
+        if (parsed['@type'] !== 'BlogPosting') return match;
+        const enhanced = { ...parsed, ...extraFields };
+        return '<script type="application/ld+json">' + JSON.stringify(enhanced) + '</script>';
+      } catch {
+        return match;
+      }
+    }
+  );
+  if (result !== html) return result;
+
+  // No existing BlogPosting: inject a new one before </head>.
+  const schema = {
+    '@context': 'https://schema.org',
+    '@type': 'BlogPosting',
+    headline: rawTitle,
+    description: desc,
+    datePublished,
+    dateModified,
+    author: { '@type': 'Organization', name: 'EasyWorkTools.online', url: SITE_ORIGIN.slice(0, -1) },
+    publisher: {
+      '@type': 'Organization',
+      name: 'EasyWorkTools.online',
+      url: SITE_ORIGIN.slice(0, -1),
+      logo: { '@type': 'ImageObject', url: SITE_ORIGIN + 'assets/easyworktools-og.png' }
+    },
+    mainEntityOfPage: { '@type': 'WebPage', '@id': url },
+    image: SITE_ORIGIN + 'assets/easyworktools-og.png'
+  };
+
+  const tag = '<script type="application/ld+json">' + JSON.stringify(schema) + '</script>';
+  return html.replace('</head>', () => tag + '</head>');
+}
+
 const allHtml = await walk(root);
 for (const f of allHtml) {
   if (f.includes(`${path.sep}ads${path.sep}`)) continue;
@@ -627,6 +719,7 @@ for (const f of allHtml) {
   text = updateFooter(text, prefix, relFile);
   const breadcrumbItems = breadcrumbItemsForPage(text, relFile);
   text = injectBreadcrumbSchema(text, relFile, breadcrumbItems);
+  text = injectBlogPosting(text, relFile);
   // Strip the generated nav on every run; schema above stays intact.
   text = removeVisibleBreadcrumbs(text);
   text = text.replace(/<button class="search-close" type="button" onclick="closeSearch\(\)">Close(?:\s*\?)?<\/button>/gi, '<button class="search-close" type="button" onclick="closeSearch()">Close ✕</button>');
@@ -1286,34 +1379,43 @@ const tabsSrc = `${prefix}assets/tool-tabs.js`;
 // Clean, valid sitemap URLs (HTML pages only). llms.txt and ai-catalog.json
 // are not listed here and are not referenced from robots.txt.
 //
-// <lastmod> is deliberately NOT emitted. It used to be the file's mtime, which
-// in a fresh checkout/deploy artifact is the checkout time rather than the date
-// the content actually changed, so every URL advertised the same build date.
-// There is no reliable per-page modification date available at build time
-// (the deployed tree has no meaningful source-control history), and publishing
-// a guessed date is worse than publishing none. Search engines fall back to
-// their own crawl signals when lastmod is absent.
+// <lastmod> is emitted using the last git commit date for each page's source
+// file, so search engines get a meaningful per-URL modification signal instead
+// of a uniform build date. Untracked files fall back to today's date.
+
+// Build a clean-URL -> lastmod map from every HTML source file.
+const lastModByUrl = new Map();
+for (const f of await walk(root)) {
+  if (f.includes(`${path.sep}ads${path.sep}`)) continue;
+  const relFile = path.relative(root, f).split(path.sep).join('/');
+  const url = relUrl(f).replace(/\.html$/, '');
+  lastModByUrl.set('https://easyworktools.online/' + url.replace(/^\/+/, ''), lastModDate(f));
+}
+
 const urls = [
   'https://easyworktools.online/',
   'https://easyworktools.online/tools/',
   'https://easyworktools.online/blog/',
   'https://easyworktools.online/resources/',
-  'https://easyworktools.online/about.html',
-  'https://easyworktools.online/privacy.html',
-  'https://easyworktools.online/cookies.html',
-  'https://easyworktools.online/disclaimer.html',
-  'https://easyworktools.online/terms.html',
-  'https://easyworktools.online/contact.html',
-  'https://easyworktools.online/security.html',
+  'https://easyworktools.online/about',
+  'https://easyworktools.online/privacy',
+  'https://easyworktools.online/cookies',
+  'https://easyworktools.online/disclaimer',
+  'https://easyworktools.online/terms',
+  'https://easyworktools.online/contact',
+  'https://easyworktools.online/security',
   // Dedicated category landing pages.
   ...CATEGORIES
     .filter(c => tools.some(t => catSlug(t.category) === c.slug))
     .map(c => 'https://easyworktools.online/categories/' + c.slug + '/'),
   ...tools.map(x => 'https://easyworktools.online/' + x.url),
-  ...posts.map(x => 'https://easyworktools.online/' + x.url)
+  ...posts.map(x => 'https://easyworktools.online/' + x.url.replace(/\.html$/, ''))
 ];
 
-const sitemapEntries = urls.map(u => `<url><loc>${u}</loc></url>`);
+const sitemapEntries = urls.map(u => {
+  const lastmod = lastModByUrl.get(u) || today;
+  return `<url><loc>${u}</loc><lastmod>${lastmod}</lastmod></url>`;
+});
 
 await fs.writeFile(
   path.join(root, 'sitemap.xml'),
@@ -1399,7 +1501,7 @@ const catalog = {
   })),
   articles: posts.map(p => ({
     title: p.title,
-    url: absolute(p.url),
+    url: absolute(p.url.replace(/\.html$/, '')),
     description: p.description,
     type: 'Article',
     structuredData: jsonLdTypes(path.join(root, p.url)),

@@ -17,3 +17,23 @@ Sitemap: https://easyworktools.online/sitemap.xml
 # Google AdSense crawler
 User-agent: Mediapartners-Google
 Allow: /
+
+# AI crawlers — allow indexing for AI search results (ChatGPT, Claude, Perplexity, Google)
+User-agent: ChatGPT-User
+Allow: /
+User-agent: Claude-User
+Allow: /
+User-agent: Perplexity-User
+Allow: /
+User-agent: GPTBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: CCBot
+Allow: /
+User-agent: anthropic-ai
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
