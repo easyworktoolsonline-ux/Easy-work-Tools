@@ -7678,5 +7678,105 @@
     "category": "tool",
     "createdAt": "2026-12-19T20:40:08.705Z",
     "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/how-to-compress-pdf-file-size-2026-12-20T08:52:25.636Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/how-to-compress-pdf-file-size",
+    "url": "https://easyworktools.online/blog/how-to-compress-pdf-file-size",
+    "category": "blog",
+    "createdAt": "2026-12-20T08:52:25.636Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/uppercase-lowercase-title-case-guide-2026-12-20T08:52:25.636Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/uppercase-lowercase-title-case-guide",
+    "url": "https://easyworktools.online/blog/uppercase-lowercase-title-case-guide",
+    "category": "blog",
+    "createdAt": "2026-12-20T08:52:25.636Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/tools/cp-to-pa-s/-2026-12-20T08:52:25.636Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/tools/cp-to-pa-s/",
+    "url": "https://easyworktools.online/tools/cp-to-pa-s/",
+    "category": "tool",
+    "createdAt": "2026-12-20T08:52:25.636Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/tools/heic-to-avif/-2026-12-20T08:52:25.636Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/tools/heic-to-avif/",
+    "url": "https://easyworktools.online/tools/heic-to-avif/",
+    "category": "tool",
+    "createdAt": "2026-12-20T08:52:25.636Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/cold-email-writer-2026-12-20T08:52:25.636Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/cold-email-writer",
+    "url": "https://easyworktools.online/blog/cold-email-writer",
+    "category": "blog",
+    "createdAt": "2026-12-20T08:52:25.636Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/how-to-convert-image-to-base64-2026-12-20T08:52:25.636Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/how-to-convert-image-to-base64",
+    "url": "https://easyworktools.online/blog/how-to-convert-image-to-base64",
+    "category": "blog",
+    "createdAt": "2026-12-20T08:52:25.636Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/how-to-convert-jpg-to-pdf-2026-12-20T08:52:25.636Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/how-to-convert-jpg-to-pdf",
+    "url": "https://easyworktools.online/blog/how-to-convert-jpg-to-pdf",
+    "category": "blog",
+    "createdAt": "2026-12-20T08:52:25.636Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/how-to-optimize-svg-files-2026-12-20T08:52:25.636Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/how-to-optimize-svg-files",
+    "url": "https://easyworktools.online/blog/how-to-optimize-svg-files",
+    "category": "blog",
+    "createdAt": "2026-12-20T08:52:25.636Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/paragraph-completer-2026-12-20T08:52:25.636Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/paragraph-completer",
+    "url": "https://easyworktools.online/blog/paragraph-completer",
+    "category": "blog",
+    "createdAt": "2026-12-20T08:52:25.636Z",
+    "acknowledged": false
+  },
+  {
+    "id": "recovery-https://easyworktools.online/blog/real-estate-descriptions-2026-12-20T08:52:25.636Z",
+    "type": "indexing_recovery",
+    "severity": "medium",
+    "message": "URL recovered to indexed: https://easyworktools.online/blog/real-estate-descriptions",
+    "url": "https://easyworktools.online/blog/real-estate-descriptions",
+    "category": "blog",
+    "createdAt": "2026-12-20T08:52:25.636Z",
+    "acknowledged": false
   }
 ]
