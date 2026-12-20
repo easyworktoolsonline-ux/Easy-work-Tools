@@ -24,7 +24,7 @@ function mockEnv(secrets = {}) {
 // ---------------------------------------------------------------------------
 
 test('content: GET /api/content/tools returns 401 without ADMIN_TOKEN', async () => {
-  const { onRequestGet } = await import('../functions/api/content.js');
+  const { onRequestGet } = await import('../functions/api/content/[...slug].js');
   const request = mockRequest('http://localhost/api/content/tools');
   const env = mockEnv({});
   const response = await onRequestGet({ request, env });
@@ -34,7 +34,7 @@ test('content: GET /api/content/tools returns 401 without ADMIN_TOKEN', async ()
 });
 
 test('content: GET /api/content/blogs returns 401 without ADMIN_TOKEN', async () => {
-  const { onRequestGet } = await import('../functions/api/content.js');
+  const { onRequestGet } = await import('../functions/api/content/[...slug].js');
   const request = mockRequest('http://localhost/api/content/blogs');
   const env = mockEnv({});
   const response = await onRequestGet({ request, env });
@@ -42,7 +42,7 @@ test('content: GET /api/content/blogs returns 401 without ADMIN_TOKEN', async ()
 });
 
 test('content: GET /api/content/resources returns 401 without ADMIN_TOKEN', async () => {
-  const { onRequestGet } = await import('../functions/api/content.js');
+  const { onRequestGet } = await import('../functions/api/content/[...slug].js');
   const request = mockRequest('http://localhost/api/content/resources');
   const env = mockEnv({});
   const response = await onRequestGet({ request, env });
@@ -50,7 +50,7 @@ test('content: GET /api/content/resources returns 401 without ADMIN_TOKEN', asyn
 });
 
 test('content: PUT /api/content/tools/:slug returns 401 without ADMIN_TOKEN', async () => {
-  const { onRequestPut } = await import('../functions/api/content.js');
+  const { onRequestPut } = await import('../functions/api/content/[...slug].js');
   const request = mockRequest('http://localhost/api/content/tools/test-slug', {
     method: 'PUT',
     body: JSON.stringify({ title: 'Test' }),
@@ -61,7 +61,7 @@ test('content: PUT /api/content/tools/:slug returns 401 without ADMIN_TOKEN', as
 });
 
 test('content: POST /api/content/tools returns 401 without ADMIN_TOKEN', async () => {
-  const { onRequestPost } = await import('../functions/api/content.js');
+  const { onRequestPost } = await import('../functions/api/content/[...slug].js');
   const request = mockRequest('http://localhost/api/content/tools', {
     method: 'POST',
     body: JSON.stringify({ slug: 'new-tool', title: 'New Tool' }),
@@ -72,7 +72,7 @@ test('content: POST /api/content/tools returns 401 without ADMIN_TOKEN', async (
 });
 
 test('content: DELETE /api/content/tools/:slug returns 401 without ADMIN_TOKEN', async () => {
-  const { onRequestDelete } = await import('../functions/api/content.js');
+  const { onRequestDelete } = await import('../functions/api/content/[...slug].js');
   const request = mockRequest('http://localhost/api/content/tools/test-slug', {
     method: 'DELETE',
   });
@@ -82,7 +82,7 @@ test('content: DELETE /api/content/tools/:slug returns 401 without ADMIN_TOKEN',
 });
 
 test('content: POST /api/content/seed returns 401 without ADMIN_TOKEN', async () => {
-  const { onRequestPost } = await import('../functions/api/content.js');
+  const { onRequestPost } = await import('../functions/api/content/[...slug].js');
   const request = mockRequest('http://localhost/api/content/seed', {
     method: 'POST',
   });
@@ -92,7 +92,7 @@ test('content: POST /api/content/seed returns 401 without ADMIN_TOKEN', async ()
 });
 
 test('content: GET /api/content/indexing-status returns 401 without ADMIN_TOKEN', async () => {
-  const { onRequestGet } = await import('../functions/api/content.js');
+  const { onRequestGet } = await import('../functions/api/content/[...slug].js');
   const request = mockRequest('http://localhost/api/content/indexing-status');
   const env = mockEnv({});
   const response = await onRequestGet({ request, env });
@@ -100,7 +100,7 @@ test('content: GET /api/content/indexing-status returns 401 without ADMIN_TOKEN'
 });
 
 test('content: POST /api/content/indexing-status returns 401 without ADMIN_TOKEN', async () => {
-  const { onRequestPost } = await import('../functions/api/content.js');
+  const { onRequestPost } = await import('../functions/api/content/[...slug].js');
   const request = mockRequest('http://localhost/api/content/indexing-status', {
     method: 'POST',
     body: JSON.stringify({ url: 'https://example.com/' }),
@@ -126,7 +126,7 @@ test('ai: POST /api/ai/edit returns 401 without ADMIN_TOKEN', async () => {
 // ---------------------------------------------------------------------------
 
 test('content: GET /api/content/tools returns 503 when CONTENT_KV not configured', async () => {
-  const { onRequestGet } = await import('../functions/api/content.js');
+  const { onRequestGet } = await import('../functions/api/content/[...slug].js');
   const request = mockRequest('http://localhost/api/content/tools?token=test-admin-token');
   const env = mockEnv({ ADMIN_TOKEN: 'test-admin-token' });
   const response = await onRequestGet({ request, env });
@@ -136,7 +136,7 @@ test('content: GET /api/content/tools returns 503 when CONTENT_KV not configured
 });
 
 test('content: GET /api/content/tools/:slug returns 503 when CONTENT_KV not configured', async () => {
-  const { onRequestGet } = await import('../functions/api/content.js');
+  const { onRequestGet } = await import('../functions/api/content/[...slug].js');
   const request = mockRequest('http://localhost/api/content/tools/age-calculator?token=test-admin-token');
   const env = mockEnv({ ADMIN_TOKEN: 'test-admin-token' });
   const response = await onRequestGet({ request, env });
@@ -144,7 +144,7 @@ test('content: GET /api/content/tools/:slug returns 503 when CONTENT_KV not conf
 });
 
 test('content: PUT /api/content/tools/:slug returns 503 when CONTENT_KV not configured', async () => {
-  const { onRequestPut } = await import('../functions/api/content.js');
+  const { onRequestPut } = await import('../functions/api/content/[...slug].js');
   const request = mockRequest('http://localhost/api/content/tools/age-calculator?token=test-admin-token', {
     method: 'PUT',
     body: JSON.stringify({ title: 'Updated' }),
@@ -155,7 +155,7 @@ test('content: PUT /api/content/tools/:slug returns 503 when CONTENT_KV not conf
 });
 
 test('content: POST /api/content/tools returns 503 when CONTENT_KV not configured', async () => {
-  const { onRequestPost } = await import('../functions/api/content.js');
+  const { onRequestPost } = await import('../functions/api/content/[...slug].js');
   const request = mockRequest('http://localhost/api/content/tools?token=test-admin-token', {
     method: 'POST',
     body: JSON.stringify({ slug: 'new-tool', title: 'New Tool' }),
@@ -166,7 +166,7 @@ test('content: POST /api/content/tools returns 503 when CONTENT_KV not configure
 });
 
 test('content: DELETE /api/content/tools/:slug returns 503 when CONTENT_KV not configured', async () => {
-  const { onRequestDelete } = await import('../functions/api/content.js');
+  const { onRequestDelete } = await import('../functions/api/content/[...slug].js');
   const request = mockRequest('http://localhost/api/content/tools/age-calculator?token=test-admin-token', {
     method: 'DELETE',
   });
@@ -176,7 +176,7 @@ test('content: DELETE /api/content/tools/:slug returns 503 when CONTENT_KV not c
 });
 
 test('content: POST /api/content/seed returns 503 when CONTENT_KV not configured', async () => {
-  const { onRequestPost } = await import('../functions/api/content.js');
+  const { onRequestPost } = await import('../functions/api/content/[...slug].js');
   const request = mockRequest('http://localhost/api/content/seed?token=test-admin-token', {
     method: 'POST',
   });
@@ -186,7 +186,7 @@ test('content: POST /api/content/seed returns 503 when CONTENT_KV not configured
 });
 
 test('content: GET /api/content/indexing-status returns 503 when CONTENT_KV not configured', async () => {
-  const { onRequestGet } = await import('../functions/api/content.js');
+  const { onRequestGet } = await import('../functions/api/content/[...slug].js');
   const request = mockRequest('http://localhost/api/content/indexing-status?token=test-admin-token');
   const env = mockEnv({ ADMIN_TOKEN: 'test-admin-token' });
   const response = await onRequestGet({ request, env });
@@ -194,7 +194,7 @@ test('content: GET /api/content/indexing-status returns 503 when CONTENT_KV not 
 });
 
 test('content: POST /api/content/indexing-status returns 503 when CONTENT_KV not configured', async () => {
-  const { onRequestPost } = await import('../functions/api/content.js');
+  const { onRequestPost } = await import('../functions/api/content/[...slug].js');
   const request = mockRequest('http://localhost/api/content/indexing-status?token=test-admin-token', {
     method: 'POST',
     body: JSON.stringify({ url: 'https://example.com/' }),
@@ -222,7 +222,7 @@ test('ai: POST /api/ai/edit returns 503 when AI binding not configured', async (
 // ---------------------------------------------------------------------------
 
 test('content: POST /api/content/tools returns 400 for missing slug', async () => {
-  const { onRequestPost } = await import('../functions/api/content.js');
+  const { onRequestPost } = await import('../functions/api/content/[...slug].js');
   const request = mockRequest('http://localhost/api/content/tools?token=test-admin-token', {
     method: 'POST',
     body: JSON.stringify({ title: 'No Slug' }),
@@ -235,7 +235,7 @@ test('content: POST /api/content/tools returns 400 for missing slug', async () =
 });
 
 test('content: PUT /api/content/tools/:slug returns 400 for invalid path (no slug)', async () => {
-  const { onRequestPut } = await import('../functions/api/content.js');
+  const { onRequestPut } = await import('../functions/api/content/[...slug].js');
   const request = mockRequest('http://localhost/api/content/tools?token=test-admin-token', {
     method: 'PUT',
     body: JSON.stringify({ title: 'Test' }),
@@ -246,7 +246,7 @@ test('content: PUT /api/content/tools/:slug returns 400 for invalid path (no slu
 });
 
 test('content: DELETE /api/content/tools/:slug returns 400 for invalid path (no slug)', async () => {
-  const { onRequestDelete } = await import('../functions/api/content.js');
+  const { onRequestDelete } = await import('../functions/api/content/[...slug].js');
   const request = mockRequest('http://localhost/api/content/tools?token=test-admin-token', {
     method: 'DELETE',
   });
@@ -256,7 +256,7 @@ test('content: DELETE /api/content/tools/:slug returns 400 for invalid path (no 
 });
 
 test('content: invalid content type returns 400', async () => {
-  const { onRequestGet } = await import('../functions/api/content.js');
+  const { onRequestGet } = await import('../functions/api/content/[...slug].js');
   const request = mockRequest('http://localhost/api/content/invalid?token=test-admin-token');
   const env = mockEnv({ ADMIN_TOKEN: 'test-admin-token' });
   const response = await onRequestGet({ request, env });
@@ -299,7 +299,7 @@ test('ai: POST /api/ai/edit returns 400 for missing currentContent', async () =>
 });
 
 test('content: indexing-status POST returns 400 for missing url', async () => {
-  const { onRequestPost } = await import('../functions/api/content.js');
+  const { onRequestPost } = await import('../functions/api/content/[...slug].js');
   const request = mockRequest('http://localhost/api/content/indexing-status?token=test-admin-token', {
     method: 'POST',
     body: JSON.stringify({ indexed: true }),
@@ -315,8 +315,8 @@ test('content: indexing-status POST returns 400 for missing url', async () => {
 // Source code verification
 // ---------------------------------------------------------------------------
 
-test('content: content.js imports checkAdminAuth', () => {
-  const source = fs.readFileSync('functions/api/content.js', 'utf8');
+test('content: [...slug].js imports checkAdminAuth', () => {
+  const source = fs.readFileSync('functions/api/content/[...slug].js', 'utf8');
   assert.ok(source.includes('checkAdminAuth'), 'Imports checkAdminAuth');
   assert.ok(source.includes('CONTENT_KV'), 'Uses CONTENT_KV binding');
   assert.ok(source.includes('kvKey'), 'Has kvKey helper');
