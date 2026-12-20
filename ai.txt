@@ -1,0 +1,4 @@
+# EasyWorkTools.online AI crawler policy
+# All AI crawlers are allowed to crawl this site.
+User-agent: *
+Allow: /
