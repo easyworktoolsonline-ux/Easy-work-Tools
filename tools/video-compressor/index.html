@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -242,7 +242,8 @@ html[data-theme="dark"] .tiff-preview-wrap{background:#0b1220;border-color:#3341
 
     <section class="tool-hero" aria-labelledby="toolTitle">
 <h1 id="toolTitle">Video Compressor &amp; Resizer</h1>
-      <p class="lede">Reduce video file size by adjusting resolution, target bitrate, and audio directly in your browser using Canvas and MediaRecorder.</p>
+<div class="direct-answer"><p><strong>A video compressor reduces video file size by adjusting resolution, bitrate, and audio — entirely in your browser using Canvas and MediaRecorder, with no uploads.</strong></p></div>
+<p class="lede">Reduce video file size by adjusting resolution, target bitrate, and audio directly in your browser using Canvas and MediaRecorder.</p>
       
     <div class="dropzone" id="dropzone" tabindex="0" role="button" aria-label="Upload a video to compress">
       <strong>Click to choose a video, or drag and drop</strong>
@@ -283,7 +284,16 @@ html[data-theme="dark"] .tiff-preview-wrap{background:#0b1220;border-color:#3341
       <h3>Limitations &amp; assumptions</h3>
       <p>This Video Compressor & Resizer Online Free | EasyWorkTools processes data locally in your browser. Results depend on input accuracy and standard algorithms. Displayed values may be rounded. For professional or critical applications, verify results independently.
 
-      <div class="faq">
+      
+<table class="spec-table">
+<thead><tr><th>Setting</th><th>Effect</th><th>Use case</th></tr></thead>
+<tbody>
+<tr><td>Resolution</td><td>Downscales video</td><td>Smaller file, lower quality</td></tr>
+<tr><td>Bitrate</td><td>Reduces data rate</td><td>Smaller file, visible compression</td></tr>
+<tr><td>Audio</td><td>Optional strip</td><td>Remove soundtrack to save space</td></tr>
+</tbody>
+</table>
+<div class="faq">
         <h3>Frequently Asked Questions</h3>
         <details><summary>How does browser-based video compression work?</summary><p>Your browser decodes the source video, scales each frame onto an HTML5 Canvas at your chosen resolution, and re-encodes it with MediaRecorder at the selected bitrate.</p></details>
 <details><summary>Why does compression run in real time?</summary><p>Browser MediaRecorder encodes video frames at 1x playback speed to keep video and audio tracks synchronized.</p></details>
@@ -304,6 +314,9 @@ html[data-theme="dark"] .tiff-preview-wrap{background:#0b1220;border-color:#3341
 
 
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://easyworktools.online/tools/video-compressor/#faq","mainEntity":[{"@type":"Question","name":"How does browser-based video compression work?","acceptedAnswer":{"@type":"Answer","text":"Your browser decodes the source video, scales each frame onto an HTML5 Canvas at your chosen resolution, and re-encodes it with MediaRecorder at the selected bitrate."}},{"@type":"Question","name":"Why does compression run in real time?","acceptedAnswer":{"@type":"Answer","text":"Browser MediaRecorder encodes video frames at 1x playback speed to keep video and audio tracks synchronized."}},{"@type":"Question","name":"What output format does Video Compressor produce?","acceptedAnswer":{"@type":"Answer","text":"It outputs a widely supported WebM (VP9/VP8) video file playable in all modern browsers and media players."}},{"@type":"Question","name":"Are my videos uploaded anywhere?","acceptedAnswer":{"@type":"Answer","text":"No. Compression runs 100% locally on your device."}}]}</script>
+<script type="application/ld+json">{"name":"How to use Video Compressor","@context":"https://schema.org","description":"Upload a video, adjust resolution and bitrate, click Compress, then download the smaller file.","step":[{"name":"Step 1","@type":"HowToStep","text":"Upload a video file"},{"name":"Step 2","@type":"HowToStep","text":"Adjust resolution and bitrate"},{"name":"Step 3","@type":"HowToStep","text":"Click Compress"},{"name":"Step 4","@type":"HowToStep","text":"Download the compressed video"}],"@type":"HowTo","tool":{"name":"Video Compressor","applicationCategory":"BusinessApplication","@type":"SoftwareApplication"},"url":"https://easyworktools.online/tools/video/video-compressor/"}</script>
+
+
 <footer class="site-footer">
   <div class="site-footer-inner">
     <div class="site-footer-top">
