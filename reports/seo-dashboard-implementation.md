@@ -37,12 +37,12 @@ Build a complete, professional SEO Monitoring & Management Web Dashboard inside 
 | PageSpeed API key active | SKIPPED | Key saved to `F:\easyworktools.online\pagespeed-api-key.txt` (gitignored); HTTP 200 verified |
 | DNS TXT verification `google-site-verification=c3hGMSTnUKCo4wgQADQaBLlB75E4YEV7ukJQ7BcdX8w` | SKIPPED | Confirmed propagated via nslookup against 8.8.8.8 |
 | PR #62 (`fix/gsc-api-error-retry-priority`) merged on `origin/main` @ `c1ab626b` | SKIPPED | Already merged; fixes Retry-After parsing, 401 token refresh, MAX_RETRIES=6, api_error weight 30→70 |
-| Live GSC monitoring workflow run `50529519634` completed/success | SKIPPED | 373 URLs processed, 170 indexed, 203 not indexed, 0 errors |
-| State committed to `automation/gsc-monitor-state` branch | SKIPPED | Artifact ID: 17329108706 |
+| Live GSC monitoring workflow run `50529519634` completed/success | REMOVED | Workflow `.github/workflows/gsc-monitor.yml` deleted; GSC monitoring moved to local SEO ops tools |
+| State committed to `automation/gsc-monitor-state` branch | REMOVED | GSC monitor state branch decommissioned |
 | Existing Cloudflare Pages Functions (`_middleware.js`, `feedback.js`, `thumbnail.js`, `track.js`, `traffic.js`, `reports/`) | SKIPPED | Unchanged, preserved |
 | Existing `seo-utils.js`, `gsc-inspect.js`, `pagespeed.js`, `seo-dashboard.js` | SKIPPED | Already created on branch; verified correct |
-| Intelligence modules (`oauth.js`, `inspection.js`, `sitemaps.js`, `persistence.mjs`, `state-machine.js`, `http.js`) | SKIPPED | Already exist; reused by new functions |
-| State files (`url-inventory.json`, `inspection-history.json`, `transitions.json`, `runs.json`, `alerts.json`) | SKIPPED | Already exist; empty arrays/objects, ready for use |
+| Intelligence modules (`oauth.js`, `inspection.js`, `sitemaps.js`, `persistence.mjs`, `state-machine.js`, `http.js`) | REMOVED | `intelligence/` directory deleted |
+| State files (`url-inventory.json`, `inspection-history.json`, `transitions.json`, `runs.json`, `alerts.json`) | REMOVED | `state/` directory deleted |
 | `ads.txt` SHA-256 `4435B02125B2B2C5DAA6904B70ED69640A2C20750E180FCB9EBB9317266A0EEA` | SKIPPED | Verified unchanged; protected file |
 
 ---
