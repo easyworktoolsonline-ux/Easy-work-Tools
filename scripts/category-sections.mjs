@@ -304,6 +304,62 @@ const CATEGORY_GUIDES = {
   }
 };
 
+/* Per-category FAQ data: 3-5 natural, answer-ready questions per category.
+   Used for both the visible FAQ section and the FAQPage JSON-LD schema. */
+const CATEGORY_FAQS = {
+  'ai-write': [
+    { q: 'What is an AI writing tool?', a: 'A free online utility that helps draft, rewrite, summarize, or check text using rule-based processing in your browser — no hosted language model is called.' },
+    { q: 'Are AI write tools free to use?', a: 'Yes. All AI writing utilities on EasyWorkTools.online are free with no sign-up or account required.' },
+    { q: 'Is my text sent to a server?', a: 'No. All AI write processing happens locally in your browser; nothing you type is uploaded or stored.' },
+    { q: 'Can I use the output for commercial projects?', a: 'Yes. The generated text is yours to use in any document, CMS, or social post.' }
+  ],
+  'image': [
+    { q: 'Are image tools private?', a: 'Yes. Image processing runs locally in your browser using Canvas and WebAssembly — photos never leave your device.' },
+    { q: 'What image formats are supported?', a: 'JPG, PNG, WebP, AVIF, HEIC, TIFF, GIF, BMP, SVG and other common formats.' },
+    { q: 'Do I need to install software?', a: 'No. All image utilities run in your browser with no installation or account required.' }
+  ],
+  'pdf': [
+    { q: 'Are PDF tools secure?', a: 'Yes. PDF processing happens locally whenever possible — files are not uploaded to third-party servers.' },
+    { q: 'Can I merge multiple PDFs?', a: 'Yes. Use the PDF Merge tool to combine multiple PDFs into a single document.' },
+    { q: 'Do PDF tools require an account?', a: 'No. All PDF utilities are free with no sign-up required.' }
+  ],
+  'developer': [
+    { q: 'Are developer tools free?', a: 'Yes. All developer utilities are free to use with no registration required.' },
+    { q: 'Is my code sent to a server?', a: 'No. All processing happens client-side in your browser.' },
+    { q: 'What formats are supported?', a: 'JSON, CSV, Base64, JWT, UUID, regex, hashes, and more.' }
+  ],
+  'seo': [
+    { q: 'Are SEO tools free?', a: 'Yes. All SEO utilities are free with no account needed.' },
+    { q: 'Can I generate meta tags?', a: 'Yes. Use the Meta Tag Generator to create title tags, meta descriptions, and Open Graph tags.' },
+    { q: 'Do I need technical knowledge?', a: 'No. The tools are designed to be simple and beginner-friendly.' }
+  ],
+  'text': [
+    { q: 'Are text tools free?', a: 'Yes. All text utilities are free with no sign-up required.' },
+    { q: 'Is text processed locally?', a: 'Yes. All text processing happens in your browser.' },
+    { q: 'What can I do with text tools?', a: 'Count words, convert case, sort lines, compare texts, extract emails or URLs, and more.' }
+  ],
+  'converter': [
+    { q: 'Are converter tools free?', a: 'Yes. All unit converters are free to use.' },
+    { q: 'What conversions are supported?', a: 'Length, weight, temperature, area, volume, speed, and digital storage.' },
+    { q: 'Do results update live?', a: 'Yes. Results update instantly as you type, with no page reloads.' }
+  ],
+  'calculator': [
+    { q: 'Are calculator tools free?', a: 'Yes. All calculators are free with no account needed.' },
+    { q: 'Is calculation data private?', a: 'Yes. All calculations happen in your browser — nothing is sent to a server.' },
+    { q: 'What calculators are available?', a: 'Age, percentage, discount, date difference, BMI, loan/EMI, compound interest, and more.' }
+  ],
+  'video-audio': [
+    { q: 'Are video and audio tools free?', a: 'Yes. All media utilities are free with no sign-up required.' },
+    { q: 'Are media files uploaded?', a: 'No. Processing happens locally in your browser — nothing is sent to a server.' },
+    { q: 'What formats are supported?', a: 'MP4, WebM, MOV, and common audio formats.' }
+  ],
+  'utility': [
+    { q: 'Are utility tools free?', a: 'Yes. All utilities are free to use.' },
+    { q: 'Are passwords generated securely?', a: 'Yes. Passwords use your browser\'s Web Crypto API and are never transmitted over the network.' },
+    { q: 'What utilities are available?', a: 'Password generator, HEX/RGB/HSL color converter, and more everyday browser utilities.' }
+  ]
+};
+
 /* Contextual category -> guide links. Slugs come from the blog manifest at build
    time; no new page or tool is created. Each guide was selected because it
    already links to tools in that category or its title/URL matches the category
@@ -417,6 +473,20 @@ export function renderCategoryPageBody({ category, tools, iconSvg, cardHref, int
 
   body += renderCategoryGuideLinks({ category: c, posts });
 
+  // FAQ section with FAQPage JSON-LD schema for AEO
+  const faqs = CATEGORY_FAQS[c.slug];
+  if (faqs && faqs.length) {
+    body += ''
+      + '<section class="section" aria-labelledby="catFaqHeading">'
+      +   '<div class="container">'
+      +     '<div class="section-head"><div><h2 id="catFaqHeading">Frequently Asked Questions</h2></div></div>'
+      +     '<div class="prose" style="max-width:74ch">'
+      +       faqs.map((f) => '<details><summary>' + esc(f.q) + '</summary><p>' + esc(f.a) + '</p></details>').join('')
+      +     '</div>'
+      +   '</div>'
+      + '</section>';
+  }
+
   // Other categories, so the page is not a dead end and the whole taxonomy is
   // reachable from any of them.
   body += ''
@@ -481,6 +551,22 @@ export function renderCategorySchema({ category, tools, origin, intro: introFor 
       }
     ]
   };
+
+  // FAQPage JSON-LD for AEO
+  const faqs = CATEGORY_FAQS[c.slug];
+  if (faqs && faqs.length) {
+    data['@graph'].push({
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      '@id': url + '#faq',
+      mainEntity: faqs.map((f) => ({
+        '@type': 'Question',
+        name: f.q,
+        acceptedAnswer: { '@type': 'Answer', text: f.a }
+      }))
+    });
+  }
+
   return '<script type="application/ld+json">' + JSON.stringify(data) + '</script>';
 }
 
