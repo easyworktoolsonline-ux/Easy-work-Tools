@@ -4,7 +4,7 @@
   "url": "https://easyworktools.online/",
   "description": "Free browser-based tools for everyday digital work. Text, image, PDF and developer utilities that mostly run in the visitor browser, with a short list of what does leave it published at https://easyworktools.online/security",
   "version": "1.0.0",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "operator": {
     "name": "EasyWorkTools.online",
     "email": "info@easyworktools.online"
@@ -5275,7 +5275,7 @@
       ]
     },
     {
-      "title": "AI Humanizer - How to Use AI Humanizer | EasyWorkTools.online",
+      "title": "AI Humanizer - How to Use AI Humanizer | EasyWorkTools",
       "url": "https://easyworktools.online/blog/ai-humanizer",
       "description": "Humanize AI-generated text to sound more natural and clear with this free AI humanizer. Refine tone, improve flow, and make content read like it was written by a person.",
       "type": "Article",
@@ -5286,7 +5286,7 @@
       ]
     },
     {
-      "title": "AI Rephraser - How to Use AI Rephraser | EasyWorkTools.online",
+      "title": "AI Rephraser - How to Use AI Rephraser | EasyWorkTools",
       "url": "https://easyworktools.online/blog/ai-rephraser",
       "description": "Rewrite text across 7 tone presets (neutral, professional, friendly, formal, casual, confident, persuasive) using rule-based transforms: filler removal, contraction insertion, sentence-rhythm variation, and vocabulary leveling. See exact rule-count changes before/after. Runs locally; no upload.",
       "type": "Article",
@@ -5308,9 +5308,9 @@
       ]
     },
     {
-      "title": "Article Rewriter Guide — Rewrite Articles | EasyWorkTools",
+      "title": "Article Rewriter Guide — How to Rewrite Articles Without...",
       "url": "https://easyworktools.online/blog/article-rewriter",
-      "description": "Diagnose an article before rewriting: receive a readability score (Flesch-Kincaid, Gunning Fog), passive-voice count, sentence-length distribution, and a section-by-section keep/revise/expand recommendation list tied to your goal (SEO, clarity, tone, length). You execute the edits.",
+      "description": "Diagnose an article before rewriting: readability score, passive-voice count, sentence-length distribution, and keep/revise/expand recommendations tied to your goal. Guide for using the free Article Rewriter tool.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -5319,7 +5319,7 @@
       ]
     },
     {
-      "title": "Article Writer - How to Use Article Writer | EasyWorkTools.online",
+      "title": "Article Writer - How to Use Article Writer | EasyWorkTools",
       "url": "https://easyworktools.online/blog/article-writer",
       "description": "Produce a detailed article scaffold from any topic or existing brief: get a logical section breakdown, suggested transitions, and word-count targets per section. The outline is editable; the writing is yours.",
       "type": "Article",
@@ -5330,7 +5330,7 @@
       ]
     },
     {
-      "title": "Bill of Sale - How to Use Bill of Sale | EasyWorkTools.online",
+      "title": "Bill of Sale - How to Use Bill of Sale | EasyWorkTools",
       "url": "https://easyworktools.online/blog/bill-of-sale",
       "description": "Learn which bill-of-sale fields buyers and insurers ask for, including serial numbers, condition, deposit, balance and warranty scope.",
       "type": "Article",
@@ -5528,7 +5528,7 @@
       ]
     },
     {
-      "title": "Essay Writer - How to Use Essay Writer | EasyWorkTools.online",
+      "title": "Essay Writer - How to Use Essay Writer | EasyWorkTools",
       "url": "https://easyworktools.online/blog/essay-writer",
       "description": "Outline an essay with academic structure: receive a thesis statement template, introduction hook options, body paragraph frameworks with evidence slots, counterargument sections, and conclusion structure. The argument and evidence are yours to supply.",
       "type": "Article",
@@ -5546,7 +5546,8 @@
       "structuredData": [
         "BlogPosting",
         "FAQPage",
-        "BreadcrumbList"
+        "BreadcrumbList",
+        "Article"
       ]
     },
     {
@@ -5561,7 +5562,7 @@
       ]
     },
     {
-      "title": "FAQ Generator - How to Use FAQ Generator | EasyWorkTools.online",
+      "title": "FAQ Generator - How to Use FAQ Generator | EasyWorkTools",
       "url": "https://easyworktools.online/blog/faq-generator",
       "description": "Learn how to choose the questions people actually ask about a topic, from cost and timing to beginner fit, then write useful answers.",
       "type": "Article",
@@ -5583,7 +5584,7 @@
       ]
     },
     {
-      "title": "Grammar Fixer - How to Use Grammar Fixer | EasyWorkTools.online",
+      "title": "Grammar Fixer - How to Use Grammar Fixer | EasyWorkTools",
       "url": "https://easyworktools.online/blog/grammar-fixer",
       "description": "Learn how to catch mechanical grammar errors by eye: punctuation spacing, repeated whitespace, 'I' casing, common misspellings and after-then.",
       "type": "Article",
@@ -5649,7 +5650,7 @@
       ]
     },
     {
-      "title": "How to Add a Watermark or Logo to a PDF | EasyWorkTools.online",
+      "title": "How to Add a Watermark or Logo to a PDF | EasyWorkTools",
       "url": "https://easyworktools.online/blog/how-to-add-watermark-to-pdf",
       "description": "Learn how to add a text watermark like DRAFT or CONFIDENTIAL, or your own logo, to every page of a PDF for free, with control over position, opacity and size.",
       "type": "Article",
@@ -5671,7 +5672,7 @@
       ]
     },
     {
-      "title": "How to Clean Text Before Publishing It Online | EasyWorkTools",
+      "title": "How to Clean Text Before Publishing It Online",
       "url": "https://easyworktools.online/blog/how-to-clean-text-before-publishing",
       "description": "Learn a practical workflow for cleaning copied text, standardizing capitalization, checking formatting and preparing text for websites and documents.",
       "type": "Article",
@@ -5693,9 +5694,9 @@
       ]
     },
     {
-      "title": "Compare Two Images Online: Slider and Diff | EasyWorkTools",
+      "title": "How to Compare Two Images Online — Slider &amp; Pixel...",
       "url": "https://easyworktools.online/blog/how-to-compare-two-images-online",
-      "description": "Learn how to compare two images side by side with a slider, or highlight exact pixel differences, using EasyWorkTools.online.",
+      "description": "Step-by-step guide to comparing two images side by side with a slider or highlighting exact pixel differences using EasyWorkTools.online's free Image Compare tool.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -5715,7 +5716,7 @@
       ]
     },
     {
-      "title": "How to Compress a JPEG to an Exact File Size (KB) | EasyWorkTools",
+      "title": "How to Compress a JPEG to an Exact File Size (KB)",
       "url": "https://easyworktools.online/blog/how-to-compress-jpeg-to-target-size",
       "description": "Learn how to compress a JPEG image to a specific file size in KB for upload limits, using EasyWorkTools.online's free JPEG Compressor.",
       "type": "Article",
@@ -5726,7 +5727,7 @@
       ]
     },
     {
-      "title": "How to Shrink a PDF That&#x27;s Too Big to Email | EasyWorkTools",
+      "title": "How to Shrink a PDF That&#x27;s Too Big to Email",
       "url": "https://easyworktools.online/blog/how-to-compress-pdf-file-size",
       "description": "Why scanned and image-heavy PDFs get so large, and how to compress a PDF to fit under email or upload-form size limits, for free and in your browser.",
       "type": "Article",
@@ -5737,7 +5738,7 @@
       ]
     },
     {
-      "title": "How to Convert Between JPG, PNG and WebP Online | EasyWorkTools",
+      "title": "How to Convert Between JPG, PNG and WebP Online",
       "url": "https://easyworktools.online/blog/how-to-convert-image-formats-online",
       "description": "Learn how to convert JPG, PNG, WebP, GIF, BMP and SVG images to JPG, PNG or WebP for free using EasyWorkTools.online's Image Format Converter.",
       "type": "Article",
@@ -5770,7 +5771,7 @@
       ]
     },
     {
-      "title": "How to Convert JSON to CSV Without Losing Data | EasyWorkTools",
+      "title": "How to Convert JSON to CSV Without Losing Data",
       "url": "https://easyworktools.online/blog/how-to-convert-json-to-csv",
       "description": "A practical guide to converting JSON arrays to CSV spreadsheets (and back), including how nested values, missing fields and quoting are handled correctly.",
       "type": "Article",
@@ -5803,7 +5804,7 @@
       ]
     },
     {
-      "title": "Text Case Converter: Upper, Lower, Title Case | EasyWorkTools",
+      "title": "Text Case Converter: Upper, Lower, Title Case",
       "url": "https://easyworktools.online/blog/how-to-convert-text-case-online",
       "description": "Learn how to convert text case online for free using EasyWorkTools.online. Step-by-step guide for uppercase, lowercase, title case, slug case and snake case.",
       "type": "Article",
@@ -5858,7 +5859,7 @@
       ]
     },
     {
-      "title": "How to Crop and Rotate a Photo Online for Free | EasyWorkTools",
+      "title": "How to Crop and Rotate a Photo Online for Free",
       "url": "https://easyworktools.online/blog/how-to-crop-and-rotate-a-photo-online",
       "description": "Learn how to crop an image to a custom or fixed aspect ratio, and rotate or flip it, using EasyWorkTools.online's free Image Crop & Rotate tool.",
       "type": "Article",
@@ -5869,7 +5870,7 @@
       ]
     },
     {
-      "title": "How to View, Edit or Remove PDF Metadata | EasyWorkTools.online",
+      "title": "How to View, Edit or Remove PDF Metadata | EasyWorkTools",
       "url": "https://easyworktools.online/blog/how-to-edit-pdf-metadata",
       "description": "Learn how to check what's stored in your PDF's title, author and other hidden properties, and how to edit or clear them before sharing a document.",
       "type": "Article",
@@ -5891,7 +5892,7 @@
       ]
     },
     {
-      "title": "How to Display Special Characters Safely in HTML | EasyWorkTools",
+      "title": "How to Display Special Characters Safely in HTML",
       "url": "https://easyworktools.online/blog/how-to-escape-html-special-characters",
       "description": "Why characters like &lt; &gt; and &amp; need to be converted to HTML entities before displaying them on a page, and how encoding helps prevent broken markup and XSS.",
       "type": "Article",
@@ -5913,7 +5914,7 @@
       ]
     },
     {
-      "title": "How to Find the Exact Color From a Photo or Logo | EasyWorkTools",
+      "title": "How to Find the Exact Color From a Photo or Logo",
       "url": "https://easyworktools.online/blog/how-to-find-a-color-from-an-image",
       "description": "Learn how to pick an exact HEX, RGB or HSL color from any image, or extract a dominant palette, using EasyWorkTools.online's free Image Color Picker.",
       "type": "Article",
@@ -5968,7 +5969,7 @@
       ]
     },
     {
-      "title": "How to Merge or Stitch Images Together Online | EasyWorkTools",
+      "title": "How to Merge or Stitch Images Together Online",
       "url": "https://easyworktools.online/blog/how-to-merge-or-stitch-images-together",
       "description": "Learn how to join two or more images edge to edge, horizontally or vertically, free online with EasyWorkTools.online—no account required.",
       "type": "Article",
@@ -6067,7 +6068,7 @@
       ]
     },
     {
-      "title": "How to Resize Images for Every Social Platform | EasyWorkTools",
+      "title": "How to Resize Images for Every Social Platform",
       "url": "https://easyworktools.online/blog/how-to-resize-images-for-every-social-platform",
       "description": "Learn how to crop and resize a photo to the exact size for Instagram, YouTube, Facebook, LinkedIn and profile pictures, using EasyWorkTools.online.",
       "type": "Article",
@@ -6089,7 +6090,7 @@
       ]
     },
     {
-      "title": "Resize vs Compress Images: What's the Difference? | EasyWorkTools",
+      "title": "Resize vs Compress Images: What's the Difference?",
       "url": "https://easyworktools.online/blog/how-to-resize-vs-compress-images",
       "description": "Understand the difference between resizing an image and compressing an image, when each method is useful, and how to choose a practical workflow.",
       "type": "Article",
@@ -6155,7 +6156,7 @@
       ]
     },
     {
-      "title": "How to Use Instagram Caption Generator | EasyWorkTools.online",
+      "title": "How to Use Instagram Caption Generator | EasyWorkTools",
       "url": "https://easyworktools.online/blog/instagram-caption-generator",
       "description": "Generate Instagram captions with platform-native structure: hook-first opening line, value/body section, engagement question or CTA, line-break formatting, and hashtag clusters (branded, niche, broad, location). Toggle between carousel, Reel, and single-image formats. Copy-ready.",
       "type": "Article",
@@ -6166,7 +6167,7 @@
       ]
     },
     {
-      "title": "Instagram Reel & Post Cover Downloader | EasyWorkTools.online",
+      "title": "Instagram Reel & Post Cover Downloader | EasyWorkTools",
       "url": "https://easyworktools.online/blog/instagram-reel-post-cover-downloader",
       "description": "Download the cover image of a public Instagram Reel or post in HD for free. Step-by-step guide using EasyWorkTools.online's Instagram cover downloader.",
       "type": "Article",
@@ -6254,7 +6255,7 @@
       ]
     },
     {
-      "title": "NDA Generator - How to Use NDA Generator | EasyWorkTools.online",
+      "title": "NDA Generator - How to Use NDA Generator | EasyWorkTools",
       "url": "https://easyworktools.online/blog/nda-generator",
       "description": "Understand the NDA clauses that matter most: what is confidential, what is excluded, compelled disclosure, term length and return-or-destroy duties.",
       "type": "Article",
@@ -6298,7 +6299,7 @@
       ]
     },
     {
-      "title": "Pinterest Pin & Video Thumbnail Downloader | EasyWorkTools.online",
+      "title": "Pinterest Pin & Video Thumbnail Downloader | EasyWorkTools",
       "url": "https://easyworktools.online/blog/pinterest-pin-thumbnail-downloader",
       "description": "Download the cover image of a public Pinterest Pin or video Pin for free. Simple step-by-step guide using EasyWorkTools.online's Pinterest thumbnail downloader.",
       "type": "Article",
@@ -6320,7 +6321,7 @@
       ]
     },
     {
-      "title": "Poll Generator - How to Use Poll Generator | EasyWorkTools.online",
+      "title": "Poll Generator - How to Use Poll Generator | EasyWorkTools",
       "url": "https://easyworktools.online/blog/poll-generator",
       "description": "Design methodologically sound polls: choose question type (single-choice, multiple-choice, ranking, Likert, Net Promoter), get bias-reduced wording templates, balanced answer scales, and &quot;none of the above&quot; logic. Export to Google Forms, Typeform, or Pollfish CSV format.",
       "type": "Article",
@@ -6463,7 +6464,7 @@
       ]
     },
     {
-      "title": "Title Rewriter - How to Use Title Rewriter | EasyWorkTools.online",
+      "title": "Title Rewriter - How to Use Title Rewriter | EasyWorkTools",
       "url": "https://easyworktools.online/blog/title-rewriter",
       "description": "Craft high-CTR headlines with a repeatable framework: learn the 5 headline archetypes (how-to, list, question, promise, curiosity), the pixel-width reality behind &quot;60 characters,&quot; power-word placement rules, and a 3-step validation checklist (search intent match, specificity, click-worthiness) before you publish.",
       "type": "Article",
@@ -6474,7 +6475,7 @@
       ]
     },
     {
-      "title": "Tone of Voice - How to Use Tone of Voice | EasyWorkTools.online",
+      "title": "Tone of Voice - How to Use Tone of Voice | EasyWorkTools",
       "url": "https://easyworktools.online/blog/tone-of-voice",
       "description": "Analyze tone across 6 dimensions (professional, friendly, confident, formal, casual, persuasive) using measurable markers: contraction rate, hedging frequency, sentence-length variance, vocabulary complexity, and pronoun distribution. Get a radar-chart visualization and specific rule-based edits to shift toward your target tone.",
       "type": "Article",
@@ -6540,7 +6541,7 @@
       ]
     },
     {
-      "title": "Uppercase, Lowercase and Title Case Explained | EasyWorkTools",
+      "title": "Uppercase, Lowercase and Title Case Explained",
       "url": "https://easyworktools.online/blog/uppercase-lowercase-title-case-guide",
       "description": "A practical guide to common text case styles, including uppercase, lowercase, title case, sentence case and when each is useful.",
       "type": "Article",
@@ -6584,7 +6585,7 @@
       ]
     },
     {
-      "title": "UUID Versions Explained: v1 vs v4 Differences | EasyWorkTools",
+      "title": "UUID Versions Explained: v1 vs v4 Differences",
       "url": "https://easyworktools.online/blog/uuid-versions-explained",
       "description": "What a UUID actually is, the difference between version 1 (time-based) and version 4 (random), and how to generate or inspect one for free.",
       "type": "Article",
@@ -6628,7 +6629,7 @@
       ]
     },
     {
-      "title": "Keyword Density: Does It Still Matter for SEO? | EasyWorkTools",
+      "title": "Keyword Density: Does It Still Matter for SEO?",
       "url": "https://easyworktools.online/blog/what-is-keyword-density-seo",
       "description": "What keyword density actually measures, why old-school density targets are outdated advice, and how to use a density checker sensibly before publishing.",
       "type": "Article",
@@ -6650,9 +6651,9 @@
       ]
     },
     {
-      "title": "Word Counter - How to Use Word Counter | EasyWorkTools.online",
+      "title": "Word Counter — How to Count Words and Characters |...",
       "url": "https://easyworktools.online/blog/word-counter",
-      "description": "Learn which text metrics matter for drafts, from characters with and without spaces to unique words, sentence length and reading or speaking time.",
+      "description": "Learn which text metrics matter for drafts, from characters with and without spaces to unique words, sentence length and reading or speaking time. Use our free Word Counter tool for live counts.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
