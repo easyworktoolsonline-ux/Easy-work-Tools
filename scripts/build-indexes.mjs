@@ -19,7 +19,7 @@ import { featuredToolIcon } from './featured-tool-icons.mjs';
    shell so each of the nine pages gets unique, keyword-accurate text instead of
    nine copies of one sentence. */
 const CATEGORY_INTRO = {
-  'ai-write': 'Browser-based text utilities for drafting, cleaning, summarizing and checking copy. These are rule-based tools that run locally; no hosted language model is called.',
+  'ai-write': 'Browser-based text tools for drafting, cleaning, summarizing and checking copy. All tools run locally in your browser — no hosted language model is called.',
   'image': 'Resize, convert, compress, edit and inspect images online. Everything runs in your browser, so your photos never leave your device.',
   'pdf': 'Convert, merge, split, compress, reorder, and watermark PDF files free in your browser—no account, no uploads, and nothing to install.',
   'developer': 'Format, encode, decode, validate and generate the things developers need constantly: JSON, Base64, JWT, regex, hashes and slugs.',
