@@ -284,7 +284,8 @@ const CATEGORY_GUIDES = {
     heading: "Quick Everyday Calculators for Numbers & Dates",
     paragraphs: [
       "Whether you are calculating exact age in years, months, and days, figuring out percentage increases and discounts, or checking date differences for project planning, having fast, distraction-free calculators saves time.",
-      "Each calculator runs directly in your browser with instant results as you enter values, making it easy to verify figures on desktop or mobile without installing a separate app."
+      "Each calculator runs directly in your browser with instant results as you enter values, making it easy to verify figures on desktop or mobile without installing a separate app.",
+      "The set includes an age calculator for exact years/months/days between two dates, a percentage calculator for increase or decrease between two values, a discount calculator that derives the sale price from an original price and a percentage off, and a date-difference calculator for project planning and deadline tracking. Every tool accepts typed input, updates results instantly as values change, and works entirely client-side so no calculation data is sent to a server."
     ]
   },
   "video-audio": {
