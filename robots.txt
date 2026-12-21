@@ -9,6 +9,9 @@ Allow: /
 # API endpoints are per-request traffic counters and page-view writes, never
 # indexable content.
 Disallow: /api/
+# Cloudflare Email Obfuscation injects /cdn-cgi/l/email-protection links at the edge;
+# these are not real pages and return 404. Disallow to prevent crawling wasted budget.
+Disallow: /cdn-cgi/
 # Internal audit, remediation and owner-action documents are not public pages.
 Disallow: /reports/
 
