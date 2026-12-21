@@ -27,7 +27,7 @@ See https://easyworktools.online/security for the exact details.
 
 Every tool is also reachable from a per-category page that lists the whole set:
 
-- [AI Write](https://easyworktools.online/categories/ai-write/) - Browser-based text utilities for drafting, cleaning, summarizing and checking copy. These are rule-based tools that run locally; no hosted language model is called. (54 tools)
+- [AI Write](https://easyworktools.online/categories/ai-write/) - Browser-based text tools for drafting, cleaning, summarizing and checking copy. All tools run locally in your browser — no hosted language model is called. (54 tools)
 - [Image Tools](https://easyworktools.online/categories/image/) - Resize, convert, compress, edit and inspect images online. Everything runs in your browser, so your photos never leave your device. (46 tools)
 - [PDF Tools](https://easyworktools.online/categories/pdf/) - Convert, merge, split, compress, reorder, and watermark PDF files free in your browser—no account, no uploads, and nothing to install. (37 tools)
 - [Developer Tools](https://easyworktools.online/categories/developer/) - Format, encode, decode, validate and generate the things developers need constantly: JSON, Base64, JWT, regex, hashes and slugs. (19 tools)
@@ -345,7 +345,7 @@ readers ask in the comments.
 - [Does Minifying Code Improve Page Speed? | EasyWorkTools](https://easyworktools.online/blog/does-minifying-code-improve-page-speed) - What code minification actually removes, how much it typically saves, and where it fits alongside compression and caching for real page speed gains.
 - [Edit Photos Online Free: Filters and Fixes | EasyWorkTools](https://easyworktools.online/blog/how-to-edit-photos-online-free) - Learn how to adjust brightness, contrast and saturation, and apply filters like grayscale and blur, using EasyWorkTools.online's free Image Editor.
 - [Essay Writer - How to Use Essay Writer | EasyWorkTools](https://easyworktools.online/blog/essay-writer) - Outline an essay with academic structure: receive a thesis statement template, introduction hook options, body paragraph frameworks with evidence slots, counterargument sections, and conclusion structure. The argument and evidence are yours to supply.
-- [Explain It: Turn Complicated Text Into Plain English](https://easyworktools.online/blog/explain-it) - Paste text into Explain It for plain English: shorter sentences, flagged jargon, and three steps - what it is, why it matters, what to do. Free and private.
+- [Explain It: Plain English Guide & ELI5 Tool](https://easyworktools.online/blog/explain-it) - Paste text into Explain It for plain English: shorter sentences, flagged jargon, and three steps - what it is, why it matters, what to do. Free and private.
 - [Extract Emails and URLs From Text | EasyWorkTools](https://easyworktools.online/blog/how-to-extract-emails-and-urls-from-text) - How to extract every email address, URL, phone number, hashtag or date from a block of text online for free, without scanning it line by line.
 - [Facebook Video Thumbnail Downloader](https://easyworktools.online/blog/facebook-video-thumbnail-downloader) - Download the thumbnail or cover image of a public Facebook video for free. Simple steps using EasyWorkTools.online's Facebook video thumbnail downloader.
 - [FAQ Generator - How to Use FAQ Generator | EasyWorkTools](https://easyworktools.online/blog/faq-generator) - Learn how to choose the questions people actually ask about a topic, from cost and timing to beginner fit, then write useful answers.
