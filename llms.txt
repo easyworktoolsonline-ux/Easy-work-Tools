@@ -4,7 +4,7 @@
 > developer utilities that mostly run in the visitor's browser, with a short and
 > specific list of what does leave it.
 
-EasyWorkTools.online is a static site of 242 free online tools and 129
+EasyWorkTools.online is a static site of 246 free online tools and 133
 how-to guides. Most tools run client-side: the text, images and files you use are
 not uploaded, and there is no account or paywall. A small number of features do
 contact a server - the Thumbnail Downloader sends the link you paste to this site
@@ -16,8 +16,8 @@ See https://easyworktools.online/security for the exact details.
 
 ## Index
 
-- [Tools](#tools) - 242 utilities, listed by category
-- [Guides](#guides) - 129 how-to guides
+- [Tools](#tools) - 246 utilities, listed by category
+- [Guides](#guides) - 133 how-to guides
 - [Legal and informational pages](#legal-and-informational-pages)
 - [How the tools work](#how-the-tools-work)
 - [Machine-readable data](#machine-readable-data)
@@ -29,7 +29,7 @@ Every tool is also reachable from a per-category page that lists the whole set:
 
 - [AI Write](https://easyworktools.online/categories/ai-write/) - Browser-based text tools for drafting, cleaning, summarizing and checking copy. All tools run locally in your browser — no hosted language model is called. (54 tools)
 - [Image Tools](https://easyworktools.online/categories/image/) - Resize, convert, compress, edit and inspect images online. Everything runs in your browser, so your photos never leave your device. (46 tools)
-- [PDF Tools](https://easyworktools.online/categories/pdf/) - Convert, merge, split, compress, reorder, and watermark PDF files free in your browser—no account, no uploads, and nothing to install. (37 tools)
+- [PDF Tools](https://easyworktools.online/categories/pdf/) - Convert, merge, split, compress, reorder, and watermark PDF files free in your browser—no account, no uploads, and nothing to install. (41 tools)
 - [Developer Tools](https://easyworktools.online/categories/developer/) - Format, encode, decode, validate and generate the things developers need constantly: JSON, Base64, JWT, regex, hashes and slugs. (19 tools)
 - [SEO Tools](https://easyworktools.online/categories/seo/) - Check and improve page SEO with free generators for meta tags, schema markup, sitemaps and robots.txt, plus on-page analysis. (14 tools)
 - [Text Tools](https://easyworktools.online/categories/text/) - Count, clean, reformat, compare and extract text with fast utilities for lists, line endings, letter case and word statistics. (12 tools)
@@ -163,12 +163,13 @@ Browse all tools: https://easyworktools.online/tools/
 - [TIFF to SVG Converter](https://easyworktools.online/tools/tiff-to-svg/) - Trace TIFF scans and artwork into real SVG vector shapes online, free and in your browser.
 - [WEBP to AVIF Converter](https://easyworktools.online/tools/webp-to-avif/) - Convert WebP images to the even smaller AVIF format. Free, private, in your browser.
 
-### PDF (37)
+### PDF (41)
 
 - [Add Images to PDF](https://easyworktools.online/tools/pdf-add-images/) - Add JPG, PNG or WebP images to an existing PDF as extra pages - at the end or after any page number, sized to match the document or to each image.
 - [Add Page Numbers to PDF](https://easyworktools.online/tools/pdf-page-numbers/) - Add page numbers to a PDF online for free. Choose the position, starting number, font size and format, preview page 1, then download
 - [Add Text to PDF](https://easyworktools.online/tools/pdf-add-text/) - Add text to a PDF online for free. Type your wording, choose a position, colour and size, then write it onto one page or every page in your browser.
 - [Annotate PDF](https://easyworktools.online/tools/pdf-annotate/) - Annotate a PDF online free. Draw, highlight and mark up any page with a pen, highlighter or box, then download the annotated PDF in your browser.
+- [BMP to PDF](https://easyworktools.online/tools/bmp-to-pdf/) - Convert BMP images into one PDF, one picture per page, decoded in your browser. Free, private and no upload required
 - [Create PDF](https://easyworktools.online/tools/pdf-create/) - Create a new PDF from your own text with control over page size, margins, font and line spacing - built right in your browser.
 - [Crop PDF](https://easyworktools.online/tools/pdf-crop/) - Crop PDF pages online for free. Trim the top, right, bottom and left margins, preview the crop area, and download the trimmed PDF in your browser.
 - [Delete Pages from PDF](https://easyworktools.online/tools/pdf-delete-pages/) - Delete pages from a PDF online for free. Tick the pages to remove and download a new PDF without them, right in your browser
@@ -186,6 +187,7 @@ Browse all tools: https://easyworktools.online/tools/
 - [PDF Organizer](https://easyworktools.online/tools/pdf-organizer/) - Merge multiple PDFs, reorder, rotate, delete or extract pages, all in your browser for free.
 - [PDF Overlay](https://easyworktools.online/tools/pdf-overlay/) - Overlay one PDF onto another online free. Apply vector letterheads, templates, or watermarks in foreground or background with adjustable opacity.
 - [PDF Page Size Checker](https://easyworktools.online/tools/pdf-page-size-checker/) - Check PDF page size online free. Inspect every page width, height, standard paper format (A4, Letter, Legal), rotation, and PDF metadata in your browser.
+- [PDF Protect](https://easyworktools.online/tools/pdf-protect/) - Add password encryption to PDF files online for free. Set a user password that must be entered to open the document — entirely in your browser, nothing uploaded.
 - [PDF Repair](https://easyworktools.online/tools/pdf-repair/) - Repair corrupted PDF files online free. Rebuild broken xref tables and recover readable pages from damaged PDFs directly in your browser.
 - [PDF to EPUB](https://easyworktools.online/tools/pdf-to-epub/) - Convert a PDF to EPUB online free. Rebuild a PDF as a reflowable EPUB 3 e-book with chapters, ready for Kindle, Kobo, Apple Books and Calibre - all in your browser.
 - [PDF to JPG](https://easyworktools.online/tools/pdf-to-jpg/) - Convert PDF to JPG online for free. Turn every page or a chosen page range into a high quality JPG image and download one file or a ZIP in your browser
@@ -194,6 +196,7 @@ Browse all tools: https://easyworktools.online/tools/
 - [PDF to Text](https://easyworktools.online/tools/pdf-to-text/) - Convert a PDF to text online for free - turn one or many PDFs into plain .txt files, with page markers and a choice of one file per PDF or a single combined file.
 - [PDF to TIFF](https://easyworktools.online/tools/pdf-to-tiff/) - Convert a PDF to TIFF online free. Render every page as a lossless baseline TIFF - one multi-page file or a ZIP of single-page TIFFs - at 72, 150 or 300 DPI, entirely in your browser.
 - [PDF to Word](https://easyworktools.online/tools/pdf-to-word/) - Convert a PDF to Word online free. Rebuild a PDF as an editable .docx with headings and bold preserved, ready for Microsoft Word, Google Docs, LibreOffice and Apple Pages - all in your browser.
+- [PDF Unlock](https://easyworktools.online/tools/pdf-unlock/) - Remove password protection from PDF files online for free. Unlock owner and user passwords entirely in your browser — nothing is uploaded.
 - [PDF Watermark & Branding](https://easyworktools.online/tools/pdf-watermark/) - Add a text or image watermark to every page of a PDF — control opacity, size, rotation and position, free in your browser.
 - [PNG to PDF](https://easyworktools.online/tools/png-to-pdf/) - Convert PNG images into one PDF, one picture per page, keeping transparency on a white background. Free, private and fully in your browser
 - [Rearrange PDF Pages](https://easyworktools.online/tools/pdf-rearrange/) - Rearrange PDF pages online for free. Drag thumbnails or use Move left and Move right to reorder pages, then download the reordered PDF
@@ -201,6 +204,7 @@ Browse all tools: https://easyworktools.online/tools/
 - [Sign PDF](https://easyworktools.online/tools/pdf-sign/) - Sign a PDF online free. Draw your signature or type your name, place it on the page, and download the signed PDF in your browser.
 - [Split PDF](https://easyworktools.online/tools/pdf-split/) - Split PDF files online for free. Extract pages into one PDF or separate every page into its own file, downloaded as a PDF or ZIP.
 - [Summarize PDF](https://easyworktools.online/tools/pdf-summarize/) - Summarize a PDF in your browser - the tool scores every sentence, keeps the most important ones and gives you a short summary to copy or download.
+- [TIFF to PDF](https://easyworktools.online/tools/tiff-to-pdf/) - Convert TIFF images into one PDF, one picture per page, decoded in your browser. Free, private and no upload required
 - [WebP to PDF](https://easyworktools.online/tools/webp-to-pdf/) - Convert WebP images into one PDF, one picture per page. Each WebP is decoded in your browser and placed on its own page, free and private
 
 ### Developer (19)
@@ -365,17 +369,21 @@ readers ask in the comments.
 - [How to Compress a JPEG to an Exact File Size (KB)](https://easyworktools.online/blog/how-to-compress-jpeg-to-target-size) - Learn how to compress a JPEG image to a specific file size in KB for upload limits, using EasyWorkTools.online's free JPEG Compressor.
 - [How to Convert an Image to Base64 (and Back) | EasyWorkTools](https://easyworktools.online/blog/how-to-convert-image-to-base64) - Learn how to convert an image to a Base64 data URI for HTML/CSS, or decode Base64 back into an image, using EasyWorkTools.online.
 - [How to Convert Between JPG, PNG and WebP Online](https://easyworktools.online/blog/how-to-convert-image-formats-online) - Learn how to convert JPG, PNG, WebP, GIF, BMP and SVG images to JPG, PNG or WebP for free using EasyWorkTools.online's Image Format Converter.
+- [How to Convert BMP to PDF | EasyWorkTools](https://easyworktools.online/blog/how-to-convert-bmp-to-pdf) - A step-by-step guide to turning BMP images into a single PDF document, for free. Includes page sizing and privacy details.
 - [How to Convert JSON to CSV Without Losing Data](https://easyworktools.online/blog/how-to-convert-json-to-csv) - A practical guide to converting JSON arrays to CSV spreadsheets (and back), including how nested values, missing fields and quoting are handled correctly.
+- [How to Convert TIFF to PDF | EasyWorkTools](https://easyworktools.online/blog/how-to-convert-tiff-to-pdf) - A step-by-step guide to combining TIFF images into one PDF document, for free. Includes page sizing, multi-page TIFF handling, and privacy details.
 - [How to Create a Favicon for Your Website | EasyWorkTools](https://easyworktools.online/blog/how-to-create-a-favicon-for-your-website) - Step-by-step guide to creating a favicon.ico and PNG site icons for your website using our free browser-based Favicon Generator.
 - [How to Crop and Rotate a Photo Online for Free](https://easyworktools.online/blog/how-to-crop-and-rotate-a-photo-online) - Learn how to crop an image to a custom or fixed aspect ratio, and rotate or flip it, using EasyWorkTools.online's free Image Crop & Rotate tool.
 - [How to Display Special Characters Safely in HTML](https://easyworktools.online/blog/how-to-escape-html-special-characters) - Why characters like &lt; &gt; and &amp; need to be converted to HTML entities before displaying them on a page, and how encoding helps prevent broken markup and XSS.
 - [How to Find the Exact Color From a Photo or Logo](https://easyworktools.online/blog/how-to-find-a-color-from-an-image) - Learn how to pick an exact HEX, RGB or HSL color from any image, or extract a dominant palette, using EasyWorkTools.online's free Image Color Picker.
 - [How to Make a Photo Collage Online for Free | EasyWorkTools](https://easyworktools.online/blog/how-to-make-a-photo-collage-online) - Learn how to combine multiple photos into one grid collage for free using EasyWorkTools.online's Image Collage Maker.
 - [How to Merge or Stitch Images Together Online](https://easyworktools.online/blog/how-to-merge-or-stitch-images-together) - Learn how to join two or more images edge to edge, horizontally or vertically, free online with EasyWorkTools.online—no account required.
+- [How to Protect a PDF with a Password | EasyWorkTools](https://easyworktools.online/blog/how-to-protect-pdf) - A step-by-step guide to adding password encryption to PDF files, for free. Includes user password details, privacy information, and limitations.
 - [How to Remove EXIF Metadata From Your Photos | EasyWorkTools](https://easyworktools.online/blog/how-to-remove-exif-metadata-from-photos) - Learn how to view hidden EXIF data and strip GPS, camera and date metadata from your photos for privacy, using EasyWorkTools.online.
 - [How to Resize Images for Every Social Platform](https://easyworktools.online/blog/how-to-resize-images-for-every-social-platform) - Learn how to crop and resize a photo to the exact size for Instagram, YouTube, Facebook, LinkedIn and profile pictures, using EasyWorkTools.online.
 - [How to Shrink a PDF That&#x27;s Too Big to Email](https://easyworktools.online/blog/how-to-compress-pdf-file-size) - Why scanned and image-heavy PDFs get so large, and how to compress a PDF to fit under email or upload-form size limits, for free and in your browser.
 - [How to Test a Regular Expression Before Use | EasyWorkTools](https://easyworktools.online/blog/how-to-test-regular-expressions) - How to test a regex pattern against real sample text, what the global, case-insensitive and multiline flags actually change, and common mistakes to check for.
+- [How to Unlock a PDF Online for Free | EasyWorkTools](https://easyworktools.online/blog/how-to-unlock-pdf) - A step-by-step guide to removing password protection from PDF files, for free. Includes owner vs user passwords, privacy details, and limitations.
 - [How to Use Article Generator](https://easyworktools.online/blog/article-generator) - Generate a ready-to-write SEO article brief: enter a topic and target keyword, and get a full structure with H2/H3 headings, keyword placement map, per-section word budgets, and meta tags. You write the content; the brief handles the architecture.
 - [How to Use Blog Outline Generator](https://easyworktools.online/blog/blog-outline-generator) - Create a structured blog outline in seconds: input a topic and receive a nested heading hierarchy (H2/H3), key talking points per section, and suggested word allocations. No account, no upload, runs entirely in your browser.
 - [How to Use Blog Post Ideas](https://easyworktools.online/blog/blog-post-ideas) - Learn how to turn keywords into blog post ideas with a deterministic rule set, build a content calendar, and keep every suggestion relevant to your topics.

@@ -175,7 +175,7 @@ export const CATEGORIES = [
           '/tools/pdf-compressor/', '/tools/pdf-metadata-editor/',
           '/tools/pdf-watermark/',
           '/tools/pdf-add-text/', '/tools/pdf-annotate/', '/tools/pdf-crop/',
-          '/tools/pdf-sign/', '/tools/pdf-edit/', '/tools/pdf-flatten/', '/tools/pdf-overlay/', '/tools/pdf-page-size-checker/'
+          '/tools/pdf-sign/', '/tools/pdf-edit/', '/tools/pdf-flatten/', '/tools/pdf-overlay/', '/tools/pdf-page-size-checker/', '/tools/pdf-unlock/', '/tools/pdf-protect/', '/tools/tiff-to-pdf/', '/tools/bmp-to-pdf/'
         ]
       }
     ]
