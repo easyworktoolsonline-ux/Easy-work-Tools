@@ -46,6 +46,8 @@
     'pdf.min.js': 'pdfjsLib',
     'jszip.min.js': 'JSZip',
     'heic2any.min.js': 'heic2any',
+    'pako.min.js': 'pako',
+    'utif.min.js': 'UTIF',
     'pdf.worker.min.js': null       // worker, loaded by pdf.js itself
   };
 

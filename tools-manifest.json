@@ -796,6 +796,19 @@
     "category": "Calculator Tools"
   },
   {
+    "title": "BMP to PDF",
+    "description": "Convert BMP images into one PDF, one picture per page, decoded in your browser. Free, private and no upload required",
+    "url": "tools/bmp-to-pdf/",
+    "iconKey": "jpg-pdf",
+    "tags": [
+      "bmp to pdf",
+      "convert bmp to pdf online free",
+      "bitmap to pdf",
+      "turn bmp images into pdf"
+    ],
+    "category": "PDF Tools"
+  },
+  {
     "title": "BTU to kWh Converter",
     "description": "Free BTU to kWh converter. Convert 1 kWh to BTU, BTU in kWh, MJ to J and other energy values with exact factors.",
     "url": "tools/btu-to-kwh/",
@@ -2377,6 +2390,19 @@
     "category": "PDF Tools"
   },
   {
+    "title": "PDF Protect",
+    "description": "Add password encryption to PDF files online for free. Set a user password that must be entered to open the document — entirely in your browser, nothing uploaded.",
+    "url": "tools/pdf-protect/",
+    "iconKey": "pdf-merge",
+    "tags": [
+      "protect pdf",
+      "add password to pdf",
+      "encrypt pdf online free",
+      "pdf password protection"
+    ],
+    "category": "PDF Tools"
+  },
+  {
     "title": "Rearrange PDF Pages",
     "description": "Rearrange PDF pages online for free. Drag thumbnails or use Move left and Move right to reorder pages, then download the reordered PDF",
     "url": "tools/pdf-rearrange/",
@@ -2553,6 +2579,19 @@
       "convert pdf to word free",
       "pdf to editable word",
       "pdf to doc"
+    ],
+    "category": "PDF Tools"
+  },
+  {
+    "title": "PDF Unlock",
+    "description": "Remove password protection from PDF files online for free. Unlock owner and user passwords entirely in your browser — nothing is uploaded.",
+    "url": "tools/pdf-unlock/",
+    "iconKey": "pdf-merge",
+    "tags": [
+      "unlock pdf",
+      "remove pdf password",
+      "unlock pdf online free",
+      "pdf password remover"
     ],
     "category": "PDF Tools"
   },
@@ -3004,6 +3043,19 @@
       "tiff converter"
     ],
     "category": "Image Tools"
+  },
+  {
+    "title": "TIFF to PDF",
+    "description": "Convert TIFF images into one PDF, one picture per page, decoded in your browser. Free, private and no upload required",
+    "url": "tools/tiff-to-pdf/",
+    "iconKey": "jpg-pdf",
+    "tags": [
+      "tiff to pdf",
+      "convert tiff to pdf online free",
+      "tif to pdf",
+      "turn tiff images into pdf"
+    ],
+    "category": "PDF Tools"
   },
   {
     "title": "TIFF to PNG Converter",

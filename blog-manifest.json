@@ -215,6 +215,11 @@
     "url": "blog/how-to-compress-pdf-file-size"
   },
   {
+    "title": "How to Convert BMP to PDF | EasyWorkTools",
+    "description": "A step-by-step guide to turning BMP images into a single PDF document, for free. Includes page sizing and privacy details.",
+    "url": "blog/how-to-convert-bmp-to-pdf"
+  },
+  {
     "title": "How to Convert Between JPG, PNG and WebP Online",
     "description": "Learn how to convert JPG, PNG, WebP, GIF, BMP and SVG images to JPG, PNG or WebP for free using EasyWorkTools.online's Image Format Converter.",
     "url": "blog/how-to-convert-image-formats-online"
@@ -248,6 +253,11 @@
     "title": "Text Case Converter: Upper, Lower, Title Case",
     "description": "Learn how to convert text case online for free using EasyWorkTools.online. Step-by-step guide for uppercase, lowercase, title case, slug case and snake case.",
     "url": "blog/how-to-convert-text-case-online"
+  },
+  {
+    "title": "How to Convert TIFF to PDF | EasyWorkTools",
+    "description": "A step-by-step guide to combining TIFF images into one PDF document, for free. Includes page sizing, multi-page TIFF handling, and privacy details.",
+    "url": "blog/how-to-convert-tiff-to-pdf"
   },
   {
     "title": "Convert Units Online: Metric to Imperial | EasyWorkTools",
@@ -345,6 +355,11 @@
     "url": "blog/how-to-prepare-images-for-web"
   },
   {
+    "title": "How to Protect a PDF with a Password | EasyWorkTools",
+    "description": "A step-by-step guide to adding password encryption to PDF files, for free. Includes user password details, privacy information, and limitations.",
+    "url": "blog/how-to-protect-pdf"
+  },
+  {
     "title": "Reduce PDF File Size Without Losing Text | EasyWorkTools",
     "description": "Learn the difference between optimizing a PDF's structure and compressing its images, and how to pick the right approach so you don't lose more than you need to.",
     "url": "blog/how-to-reduce-pdf-file-size"
@@ -393,6 +408,11 @@
     "title": "How to Test a Regular Expression Before Use | EasyWorkTools",
     "description": "How to test a regex pattern against real sample text, what the global, case-insensitive and multiline flags actually change, and common mistakes to check for.",
     "url": "blog/how-to-test-regular-expressions"
+  },
+  {
+    "title": "How to Unlock a PDF Online for Free | EasyWorkTools",
+    "description": "A step-by-step guide to removing password protection from PDF files, for free. Includes owner vs user passwords, privacy details, and limitations.",
+    "url": "blog/how-to-unlock-pdf"
   },
   {
     "title": "Verify an Image File's Real Format | EasyWorkTools",

@@ -13,6 +13,8 @@ previously loaded from jsDelivr and cdnjs.
 | `pdf-lib.min.js` | 1.17.1 | https://github.com/Hopding/pdf-lib |
 | `pdf.min.js` | 3.11.174 (pdfjs-dist) | https://github.com/mozilla/pdf.js |
 | `pdf.worker.min.js` | 3.11.174 (pdfjs-dist) | https://github.com/mozilla/pdf.js |
+| `pako.min.js` | 1.0.11 | https://github.com/nodeca/pako |
+| `utif.min.js` | 3.1.0 | https://github.com/photopea/UTIF.js |
 
 `lazy-libs.js` is **not** a vendored library — it is first-party site code, and
 lives here only because it exists to load the files above.
@@ -39,7 +41,7 @@ Not with `<script src>`. None of these libraries is needed until the visitor has
 chosen a file, so a plain tag would put 260 KiB — and for `heic2any`, 1.4 MB — on
 the critical path of a page whose first paint is a form.
 
-Instead each of the nine tools loads one script, `lazy-libs.js`, and asks for
+Instead each tool that needs one loads `lazy-libs.js` and asks for
 libraries as it needs them:
 
 ```js
@@ -47,7 +49,7 @@ EwtLibs.preload('pdf-lib.min.js');   // on file selection or drop - start the fe
 await EwtLibs.load('pdf.min.js');    // in the handler that needs it
 ```
 
-`lazy-libs.js` is the single definition of that behaviour for all nine tools, so
+`lazy-libs.js` is the single definition of that behaviour for every tool, so
 they cannot drift apart. It provides a per-source promise cache (a second
 `load()` returns the first promise, so three files wait for one download), caches
 a failure as a failure rather than retrying forever, and attaches a no-op
@@ -77,12 +79,14 @@ Effect, measured on the heaviest of the nine: `/tools/pdf-organizer/` went from
 
 ## Licences
 
-All five libraries are permissively licensed and permit redistribution:
+All seven libraries are permissively licensed and permit redistribution:
 
 - **heic2any** - MIT
 - **JSZip** - MIT or GPL-3.0 (dual-licensed; the MIT terms apply here)
 - **pdf-lib** - MIT
 - **pdf.js / pdfjs-dist** - Apache-2.0
+- **pako** - MIT
+- **utif** - MIT
 
 The upstream licence headers are preserved inside each minified file, as required
 by those licences.

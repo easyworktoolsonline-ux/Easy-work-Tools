@@ -4,7 +4,7 @@
   "url": "https://easyworktools.online/",
   "description": "Free browser-based tools for everyday digital work. Text, image, PDF and developer utilities that mostly run in the visitor browser, with a short list of what does leave it published at https://easyworktools.online/security",
   "version": "1.0.0",
-  "updated": "2026-12-21",
+  "updated": "2026-12-23",
   "operator": {
     "name": "EasyWorkTools.online",
     "email": "info@easyworktools.online"
@@ -18,8 +18,8 @@
     "cookies": "See https://easyworktools.online/cookies"
   },
   "counts": {
-    "tools": 242,
-    "articles": 129
+    "tools": 246,
+    "articles": 133
   },
   "indexes": {
     "home": "https://easyworktools.online/",
@@ -1308,6 +1308,27 @@
         "bmr calculator",
         "calorie calculator",
         "tdee"
+      ],
+      "pricing": "free",
+      "browserOnly": true,
+      "requiresAccount": false,
+      "requiresUpload": false,
+      "structuredData": [
+        "BreadcrumbList",
+        "SoftwareApplication",
+        "FAQPage"
+      ]
+    },
+    {
+      "name": "BMP to PDF",
+      "url": "https://easyworktools.online/tools/bmp-to-pdf/",
+      "description": "Convert BMP images into one PDF, one picture per page, decoded in your browser. Free, private and no upload required",
+      "category": "PDF Tools",
+      "keywords": [
+        "bmp to pdf",
+        "convert bmp to pdf online free",
+        "bitmap to pdf",
+        "turn bmp images into pdf"
       ],
       "pricing": "free",
       "browserOnly": true,
@@ -3824,6 +3845,28 @@
       ]
     },
     {
+      "name": "PDF Protect",
+      "url": "https://easyworktools.online/tools/pdf-protect/",
+      "description": "Add password encryption to PDF files online for free. Set a user password that must be entered to open the document — entirely in your browser, nothing uploaded.",
+      "category": "PDF Tools",
+      "keywords": [
+        "protect pdf",
+        "add password to pdf",
+        "encrypt pdf online free",
+        "pdf password protection"
+      ],
+      "pricing": "free",
+      "browserOnly": true,
+      "requiresAccount": false,
+      "requiresUpload": false,
+      "structuredData": [
+        "BreadcrumbList",
+        "SoftwareApplication",
+        "FAQPage",
+        "HowTo"
+      ]
+    },
+    {
       "name": "Rearrange PDF Pages",
       "url": "https://easyworktools.online/tools/pdf-rearrange/",
       "description": "Rearrange PDF pages online for free. Drag thumbnails or use Move left and Move right to reorder pages, then download the reordered PDF",
@@ -4106,6 +4149,28 @@
         "BreadcrumbList",
         "SoftwareApplication",
         "FAQPage"
+      ]
+    },
+    {
+      "name": "PDF Unlock",
+      "url": "https://easyworktools.online/tools/pdf-unlock/",
+      "description": "Remove password protection from PDF files online for free. Unlock owner and user passwords entirely in your browser — nothing is uploaded.",
+      "category": "PDF Tools",
+      "keywords": [
+        "unlock pdf",
+        "remove pdf password",
+        "unlock pdf online free",
+        "pdf password remover"
+      ],
+      "pricing": "free",
+      "browserOnly": true,
+      "requiresAccount": false,
+      "requiresUpload": false,
+      "structuredData": [
+        "BreadcrumbList",
+        "SoftwareApplication",
+        "FAQPage",
+        "HowTo"
       ]
     },
     {
@@ -4812,6 +4877,27 @@
         "tif to jpg",
         "convert tiff",
         "tiff converter"
+      ],
+      "pricing": "free",
+      "browserOnly": true,
+      "requiresAccount": false,
+      "requiresUpload": false,
+      "structuredData": [
+        "BreadcrumbList",
+        "SoftwareApplication",
+        "FAQPage"
+      ]
+    },
+    {
+      "name": "TIFF to PDF",
+      "url": "https://easyworktools.online/tools/tiff-to-pdf/",
+      "description": "Convert TIFF images into one PDF, one picture per page, decoded in your browser. Free, private and no upload required",
+      "category": "PDF Tools",
+      "keywords": [
+        "tiff to pdf",
+        "convert tiff to pdf online free",
+        "tif to pdf",
+        "turn tiff images into pdf"
       ],
       "pricing": "free",
       "browserOnly": true,
@@ -5758,6 +5844,17 @@
       ]
     },
     {
+      "title": "How to Convert BMP to PDF | EasyWorkTools",
+      "url": "https://easyworktools.online/blog/how-to-convert-bmp-to-pdf",
+      "description": "A step-by-step guide to turning BMP images into a single PDF document, for free. Includes page sizing and privacy details.",
+      "type": "Article",
+      "structuredData": [
+        "BlogPosting",
+        "FAQPage",
+        "BreadcrumbList"
+      ]
+    },
+    {
       "title": "How to Convert Between JPG, PNG and WebP Online",
       "url": "https://easyworktools.online/blog/how-to-convert-image-formats-online",
       "description": "Learn how to convert JPG, PNG, WebP, GIF, BMP and SVG images to JPG, PNG or WebP for free using EasyWorkTools.online's Image Format Converter.",
@@ -5827,6 +5924,17 @@
       "title": "Text Case Converter: Upper, Lower, Title Case",
       "url": "https://easyworktools.online/blog/how-to-convert-text-case-online",
       "description": "Learn how to convert text case online for free using EasyWorkTools.online. Step-by-step guide for uppercase, lowercase, title case, slug case and snake case.",
+      "type": "Article",
+      "structuredData": [
+        "BlogPosting",
+        "FAQPage",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "title": "How to Convert TIFF to PDF | EasyWorkTools",
+      "url": "https://easyworktools.online/blog/how-to-convert-tiff-to-pdf",
+      "description": "A step-by-step guide to combining TIFF images into one PDF document, for free. Includes page sizing, multi-page TIFF handling, and privacy details.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -6044,6 +6152,17 @@
       ]
     },
     {
+      "title": "How to Protect a PDF with a Password | EasyWorkTools",
+      "url": "https://easyworktools.online/blog/how-to-protect-pdf",
+      "description": "A step-by-step guide to adding password encryption to PDF files, for free. Includes user password details, privacy information, and limitations.",
+      "type": "Article",
+      "structuredData": [
+        "BlogPosting",
+        "FAQPage",
+        "BreadcrumbList"
+      ]
+    },
+    {
       "title": "Reduce PDF File Size Without Losing Text | EasyWorkTools",
       "url": "https://easyworktools.online/blog/how-to-reduce-pdf-file-size",
       "description": "Learn the difference between optimizing a PDF's structure and compressing its images, and how to pick the right approach so you don't lose more than you need to.",
@@ -6146,6 +6265,17 @@
       "title": "How to Test a Regular Expression Before Use | EasyWorkTools",
       "url": "https://easyworktools.online/blog/how-to-test-regular-expressions",
       "description": "How to test a regex pattern against real sample text, what the global, case-insensitive and multiline flags actually change, and common mistakes to check for.",
+      "type": "Article",
+      "structuredData": [
+        "BlogPosting",
+        "FAQPage",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "title": "How to Unlock a PDF Online for Free | EasyWorkTools",
+      "url": "https://easyworktools.online/blog/how-to-unlock-pdf",
+      "description": "A step-by-step guide to removing password protection from PDF files, for free. Includes owner vs user passwords, privacy details, and limitations.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
