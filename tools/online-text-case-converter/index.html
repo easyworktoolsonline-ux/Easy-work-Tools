@@ -492,7 +492,7 @@
     <!-- DRAG OVERLAY WITH YELLOW BG AND BLACK DASHED BORDERS -->
     <div id="dropOverlay">
         <div class="drop-box-content">
-            <div style="font-size: 52px; margin-bottom: 8px;">ðŸ“‚</div>
+            <div style="font-size: 52px; margin-bottom: 8px;">📂</div>
             <h2>Drop Text Anywhere</h2>
             <p>Release to open editor</p>
         </div>
@@ -504,9 +504,9 @@
 <a class="site-logo" href="../../" aria-label="EasyWorkTools.online home">EasyWorkTools<span class="site-logo-domain">.online</span></a>
 <nav class="nav-links" aria-label="Primary navigation"><a href="../../">Home</a><a href="../../tools/">Tools</a><a href="../../blog/">Guides</a><a href="../../resources/">Resources</a></nav><button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode"><svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.2 15.1A8.4 8.4 0 0 1 8.9 3.8 8.5 8.5 0 1 0 20.2 15.1Z"/></svg><svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.5"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg></button><button class="share-button" id="shareButton" type="button" aria-label="Share EasyWorkTools.online" title="Share EasyWorkTools.online"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.7 10.6 6.6-4.2m-6.6 7 6.6 4.2"/></svg></button><span class="nav-divider" aria-hidden="true"></span><div class="nav-search"><input id="navSearch" type="search" placeholder="Global Search..." aria-label="Search tools, guides and pages" autocomplete="off"></div>
 
-<button class="menu-btn" type="button" onclick="document.querySelector('.nav-links').classList.toggle('mobile-show')" aria-label="Menu">â˜°</button>
+<button class="menu-btn" type="button" onclick="document.querySelector('.nav-links').classList.toggle('mobile-show')" aria-label="Menu">☰</button>
 </div></header>
-<div class="search-panel" id="searchPanel"><div class="container search-inner"><div class="search-meta"><span id="searchStatus">Start typing to search the whole site.</span><button class="search-close" type="button" onclick="closeSearch()">Close âœ•</button></div><div class="search-results" id="searchResults"></div></div></div><!-- Paste the exact Google-provided ad unit markup for this placement here after approval. Do not add visible labels. -->
+<div class="search-panel" id="searchPanel"><div class="container search-inner"><div class="search-meta"><span id="searchStatus">Start typing to search the whole site.</span><button class="search-close" type="button" onclick="closeSearch()">Close ✕</button></div><div class="search-results" id="searchResults"></div></div></div><!-- Paste the exact Google-provided ad unit markup for this placement here after approval. Do not add visible labels. -->
 
     <main id="main-content">
 
@@ -521,13 +521,13 @@
             <p class="hero-subtitle">A fast, clean, and essential tool to transform your text cases instantly.</p>
 
             <div class="hero-badges">
-                <div class="badge-pill"><span>âœ“</span> Capitalized Words</div>
-                <div class="badge-pill"><span>âœ“</span> Alternating Case</div>
-                <div class="badge-pill"><span>âœ“</span> Slug Case</div>
-                <div class="badge-pill"><span>âœ“</span> Snake Case</div>
-                <div class="badge-pill"><span>âœ“</span> UPPERCASE</div>
-                <div class="badge-pill"><span>âœ“</span> lowercase</div>
-                <div class="badge-pill"><span>âœ“</span> Title Case</div>
+                <div class="badge-pill"><span>✓</span> Capitalized Words</div>
+                <div class="badge-pill"><span>✓</span> Alternating Case</div>
+                <div class="badge-pill"><span>✓</span> Slug Case</div>
+                <div class="badge-pill"><span>✓</span> Snake Case</div>
+                <div class="badge-pill"><span>✓</span> UPPERCASE</div>
+                <div class="badge-pill"><span>✓</span> lowercase</div>
+                <div class="badge-pill"><span>✓</span> Title Case</div>
             </div>
 
             <button class="btn-start" onclick="goToToolPage()">Start Converting Text</button>
@@ -552,7 +552,7 @@
                     
                     <!-- FILE IMPORT BUTTON -->
                     <label class="file-dropzone" for="txtFileInput">
-                        ðŸ“‚ <span>Click here or drop a file to import text (<strong>.txt files</strong>)</span>
+                        📂 <span>Click here or drop a file to import text (<strong>.txt files</strong>)</span>
                         <input type="file" id="txtFileInput" accept=".txt,text/plain" style="display: none;" onchange="handleFileSelect(event)">
                     </label>
 
@@ -580,9 +580,9 @@
                         <button class="btn-action" onclick="convertText('dotcase')">dot.case</button>
                         <button class="btn-action" onclick="convertText('pathcase')">path/case</button>
                         
-                        <button class="btn-action btn-dark-action" onclick="copyText()">ðŸ“‹ Copy Text</button>
-                        <button class="btn-action btn-dark-action" onclick="downloadText()">ðŸ“¥ Download Text</button>
-                        <button class="btn-action btn-dark-action" onclick="clearText()">ðŸ—‘ï¸ Clear</button>
+                        <button class="btn-action btn-dark-action" onclick="copyText()">📋 Copy Text</button>
+                        <button class="btn-action btn-dark-action" onclick="downloadText()">📥 Download Text</button>
+                        <button class="btn-action btn-dark-action" onclick="clearText()">🗑️ Clear</button>
                     </div>
                 </div>
 

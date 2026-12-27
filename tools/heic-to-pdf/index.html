@@ -223,12 +223,12 @@ input[type=file]{display:none}
 <a class="site-logo" href="../../" aria-label="EasyWorkTools.online home">EasyWorkTools<span class="site-logo-domain">.online</span></a>
 <nav class="nav-links" aria-label="Primary navigation"><a href="../../">Home</a><a href="../../tools/">Tools</a><a href="../../blog/">Guides</a><a href="../../resources/">Resources</a></nav><button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode"><svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.2 15.1A8.4 8.4 0 0 1 8.9 3.8 8.5 8.5 0 1 0 20.2 15.1Z"/></svg><svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.5"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg></button><button class="share-button" id="shareButton" type="button" aria-label="Share EasyWorkTools.online" title="Share EasyWorkTools.online"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.7 10.6 6.6-4.2m-6.6 7 6.6 4.2"/></svg></button><span class="nav-divider" aria-hidden="true"></span><div class="nav-search"><input id="navSearch" type="search" placeholder="Global Search..." aria-label="Search tools, guides and pages" autocomplete="off"></div>
 
-<button class="menu-btn" type="button" onclick="document.querySelector('.nav-links').classList.toggle('mobile-show')" aria-label="Menu">â˜°</button>
+<button class="menu-btn" type="button" onclick="document.querySelector('.nav-links').classList.toggle('mobile-show')" aria-label="Menu">☰</button>
 </div></header>
 
 <div class="search-panel" id="searchPanel">
   <div class="container search-inner">
-    <div class="search-meta"><span id="searchStatus">Start typing to search the whole site.</span><button class="search-close" type="button" onclick="closeSearch()">Close âœ•</button></div>
+    <div class="search-meta"><span id="searchStatus">Start typing to search the whole site.</span><button class="search-close" type="button" onclick="closeSearch()">Close ✕</button></div>
     <div class="search-results" id="searchResults"></div>
   </div>
 </div>
@@ -281,7 +281,7 @@ input[type=file]{display:none}
     <ol>
       <li>Click the upload box and choose one or more .heic / .heif files, or drag them onto it.</li>
       <li>Wait a moment while each photo is decoded; it then appears as a chip with its dimensions.</li>
-      <li>Reorder the pages with the arrow buttons or remove a photo with the âœ•.</li>
+      <li>Reorder the pages with the arrow buttons or remove a photo with the ✕.</li>
       <li>Pick a page size, then click <b>Download images.pdf</b> to save your document.</li>
     </ol>
 
@@ -376,7 +376,7 @@ document.addEventListener("DOMContentLoaded", function(){
   }
   function escapeHtml(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]})}
   function fmtBytes(n){return n<1024?n+" B":n<1048576?(n/1024).toFixed(1)+" KB":(n/1048576).toFixed(2)+" MB"}
-  function shortName(s){s=String(s);return s.length>22?s.slice(0,10)+"â€¦"+s.slice(-9):s}
+  function shortName(s){s=String(s);return s.length>22?s.slice(0,10)+"…"+s.slice(-9):s}
   function preload(){EwtLibs.preload("pdf-lib.min.js");if(CFG.method==="heic")EwtLibs.preload("heic2any.min.js")}
 
   dropzone.addEventListener("click",function(){fileInput.click()});
@@ -457,7 +457,7 @@ document.addEventListener("DOMContentLoaded", function(){
     var files=Array.prototype.filter.call(list||[],accepted);
     if(!files.length){showStatus(CFG.acceptMsg,"error");fileInput.value="";return}
     busy=true;updateActions();
-    showStatus("Reading "+files.length+" image"+(files.length===1?"":"s")+"â€¦","info");
+    showStatus("Reading "+files.length+" image"+(files.length===1?"":"s")+"…","info");
     var failed=[];
     var chain=Promise.resolve();
     files.forEach(function(f){
@@ -485,10 +485,10 @@ document.addEventListener("DOMContentLoaded", function(){
       chip.className="file-chip";
       var thumb=it.thumbUrl?'<img class="chip-thumb" src="'+it.thumbUrl+'" alt="Selected file preview">':"";
       chip.innerHTML=thumb+"<b title=\""+escapeHtml(it.file.name)+"\">"+escapeHtml(shortName(it.file.name))+"</b>"+
-        '<span class="chip-dim">'+it.width+"Ã—"+it.height+" Â· "+fmtBytes(it.file.size)+"</span>";
-      chip.appendChild(chipBtn("â†","Move earlier",idx===0,function(){moveItem(idx,idx-1)}));
+        '<span class="chip-dim">'+it.width+"×"+it.height+" Â· "+fmtBytes(it.file.size)+"</span>";
+      chip.appendChild(chipBtn("←","Move earlier",idx===0,function(){moveItem(idx,idx-1)}));
       chip.appendChild(chipBtn("→","Move later",idx===items.length-1,function(){moveItem(idx,idx+1)}));
-      chip.appendChild(chipBtn("âœ•","Remove "+it.file.name,false,function(){removeItem(idx)}));
+      chip.appendChild(chipBtn("✕","Remove "+it.file.name,false,function(){removeItem(idx)}));
       chipList.appendChild(chip);
     });
   }
@@ -554,7 +554,7 @@ document.addEventListener("DOMContentLoaded", function(){
     if(busy)return;
     if(!items.length){showStatus("Add at least one image first.","error");return}
     downloadBtn.disabled=true;
-    showStatus("Building your PDFâ€¦","info");
+    showStatus("Building your PDF…","info");
     need_pdf_lib_min_js().then(function(){
       return buildPdf();
     }).then(function(bytes){
