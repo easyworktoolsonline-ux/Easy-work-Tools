@@ -337,11 +337,11 @@ input[type=file]{display:none}
 <a class="site-logo" href="../../" aria-label="EasyWorkTools.online home">EasyWorkTools<span class="site-logo-domain">.online</span></a>
 <nav class="nav-links" aria-label="Primary navigation"><a href="../../">Home</a><a href="../../tools/">Tools</a><a href="../../blog/">Guides</a><a href="../../resources/">Resources</a></nav><button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode"><svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.2 15.1A8.4 8.4 0 0 1 8.9 3.8 8.5 8.5 0 1 0 20.2 15.1Z"/></svg><svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.5"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg></button><button class="share-button" id="shareButton" type="button" aria-label="Share EasyWorkTools.online" title="Share EasyWorkTools.online"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.7 10.6 6.6-4.2m-6.6 7 6.6 4.2"/></svg></button><span class="nav-divider" aria-hidden="true"></span><div class="nav-search"><input id="navSearch" type="search" placeholder="Global Search..." aria-label="Search tools, guides and pages" autocomplete="off"></div>
 
-<button class="menu-btn" type="button" onclick="document.querySelector('.nav-links').classList.toggle('mobile-show')" aria-label="Menu">â˜°</button>
+<button class="menu-btn" type="button" onclick="document.querySelector('.nav-links').classList.toggle('mobile-show')" aria-label="Menu">☰</button>
 </div></header>
 <div class="search-panel" id="searchPanel">
   <div class="container search-inner">
-    <div class="search-meta"><span id="searchStatus">Start typing to search the whole site.</span><button class="search-close" type="button" onclick="closeSearch()">Close âœ•</button></div>
+    <div class="search-meta"><span id="searchStatus">Start typing to search the whole site.</span><button class="search-close" type="button" onclick="closeSearch()">Close ✕</button></div>
     <div class="search-results" id="searchResults"></div>
   </div>
 </div>
@@ -369,8 +369,8 @@ input[type=file]{display:none}
       </div>
       
       <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px">
-        <button class="btn-ghost" type="button" id="swapBtn">â‡„ Swap units</button>
-        <button class="btn-ghost" type="button" id="resetBtn">â†º Reset</button>
+        <button class="btn-ghost" type="button" id="swapBtn">⇄ Swap units</button>
+        <button class="btn-ghost" type="button" id="resetBtn">↺ Reset</button>
       </div>
       <div class="status-msg" id="statusMsg" role="alert" aria-live="polite"></div>
     </section>
@@ -380,7 +380,7 @@ input[type=file]{display:none}
         <h2 id="seoHeading">Area conversion squares the length factor</h2>
         <p>Because area is two-dimensional, the length conversion factor is squared. One foot is exactly 0.3048 metres, so one square foot is 0.3048Â² square metres, or 0.09290304 mÂ².</p>
         <h3>Conversion formula</h3>
-        <p>mÂ² = ftÂ² Ã— 0.09290304; ftÂ² = mÂ² Ã· 0.09290304. One acre is exactly 4,046.8564224 mÂ².</p>
+        <p>mÂ² = ftÂ² × 0.09290304; ftÂ² = mÂ² Ã· 0.09290304. One acre is exactly 4,046.8564224 mÂ².</p>
         <h3>Common conversions</h3>
 <table class="spec-table">
   <thead><tr><th>Enter</th><th>From</th><th>To</th><th>Result</th></tr></thead>
@@ -455,14 +455,14 @@ if(!input||!fromSel||!toSel||!out)return;
 
 function fmt(n){
   if(n===null||n===undefined)return '—';
-  if(n===Infinity)return 'âˆž';if(n===-Infinity)return '-âˆž';
+  if(n===Infinity)return '∞';if(n===-Infinity)return '-∞';
   if(!isFinite(n))return '—';
   if(Math.abs(n)>=1e12||(Math.abs(n)<1e-9&&n!==0))return n.toExponential(6);
   return String(Number(n.toPrecision(12)));
 }
 function parseNumber(raw){
-  var map={'Â½':'1/2','â…“':'1/3','â…”':'2/3','Â¼':'1/4','Â¾':'3/4','â…•':'1/5','â…–':'2/5','â…—':'3/5','â…˜':'4/5','â…™':'1/6','â…š':'5/6','â…›':'1/8','â…œ':'3/8','â…':'5/8','â…ž':'7/8'};
-  var s=String(raw||'').trim().replace(/,/g,'').replace(/[Â¼-Â¾â…-â…ž]/g,function(ch){return map[ch]||ch});
+  var map={'Â½':'1/2','⅓':'1/3','⅔':'2/3','Â¼':'1/4','Â¾':'3/4','⅕':'1/5','⅖':'2/5','⅗':'3/5','⅘':'4/5','⅙':'1/6','⅚':'5/6','⅛':'1/8','⅜':'3/8','⅝':'5/8','⅞':'7/8'};
+  var s=String(raw||'').trim().replace(/,/g,'').replace(/[Â¼-¾⅐-⅞]/g,function(ch){return map[ch]||ch});
   if(!s)return null;
   if(/^[+-]?(?:\d+\.?\d*|\.\d+)(?:[eE][+-]?\d+)?$/.test(s)){var n=Number(s);return isFinite(n)?n:null}
   var m=/^([+-]?)(\d+)?(?:\s+(\d+)\/(\d+)|(\d+)\/(\d+))$/.exec(s);
@@ -521,7 +521,7 @@ function compute(){
   }
   var v=cfg.type==='pace'?null:parseNumber(input.value);
   if(cfg.type!=='pace'&&v===null){out.textContent='—';setStatus('Enter a valid number. Decimals and scientific notation are allowed.');return null}
-  if(cfg.type==='temperature'&&toC(v,fromSel.value)<-273.15){out.textContent='—';setStatus('Temperature cannot be below absolute zero (âˆ’273.15 Â°C / 0 K).');return null}
+  if(cfg.type==='temperature'&&toC(v,fromSel.value)<-273.15){out.textContent='—';setStatus('Temperature cannot be below absolute zero (−273.15 Â°C / 0 K).');return null}
   var result;
   if(cfg.type==='temperature'){result=fromC(toC(v,fromSel.value),toSel.value)}
   else if(cfg.type==='fuel'){
@@ -582,7 +582,7 @@ toSel.addEventListener('change',render);
 if(swap)swap.addEventListener('click',function(){
   var old=compute(),a=fromSel.value;
   fromSel.value=toSel.value;toSel.value=a;
-  if(old!==null&&!/NaN|Infinity|âˆž|—/.test(old))input.value=old;
+  if(old!==null&&!/NaN|Infinity|∞|—/.test(old))input.value=old;
   render();input.focus();
 });
 if(reset)reset.addEventListener('click',function(){

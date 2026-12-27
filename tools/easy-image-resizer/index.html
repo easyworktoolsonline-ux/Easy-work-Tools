@@ -890,9 +890,9 @@
 <a class="site-logo" href="../../" aria-label="EasyWorkTools.online home">EasyWorkTools<span class="site-logo-domain">.online</span></a>
 <nav class="nav-links" aria-label="Primary navigation"><a href="../../">Home</a><a href="../../tools/">Tools</a><a href="../../blog/">Guides</a><a href="../../resources/">Resources</a></nav><button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode"><svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.2 15.1A8.4 8.4 0 0 1 8.9 3.8 8.5 8.5 0 1 0 20.2 15.1Z"/></svg><svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.5"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg></button><button class="share-button" id="shareButton" type="button" aria-label="Share EasyWorkTools.online" title="Share EasyWorkTools.online"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.7 10.6 6.6-4.2m-6.6 7 6.6 4.2"/></svg></button><span class="nav-divider" aria-hidden="true"></span><div class="nav-search"><input id="navSearch" type="search" placeholder="Global Search..." aria-label="Search tools, guides and pages" autocomplete="off"></div>
 
-<button class="menu-btn" type="button" onclick="document.querySelector('.nav-links').classList.toggle('mobile-show')" aria-label="Menu">â˜°</button>
+<button class="menu-btn" type="button" onclick="document.querySelector('.nav-links').classList.toggle('mobile-show')" aria-label="Menu">☰</button>
 </div></header>
-<div class="search-panel" id="searchPanel"><div class="container search-inner"><div class="search-meta"><span id="searchStatus">Start typing to search the whole site.</span><button class="search-close" type="button" onclick="closeSearch()">Close âœ•</button></div><div class="search-results" id="searchResults"></div></div></div><!-- Paste the exact Google-provided ad unit markup for this placement here after approval. Do not add visible labels. -->
+<div class="search-panel" id="searchPanel"><div class="container search-inner"><div class="search-meta"><span id="searchStatus">Start typing to search the whole site.</span><button class="search-close" type="button" onclick="closeSearch()">Close ✕</button></div><div class="search-results" id="searchResults"></div></div></div><!-- Paste the exact Google-provided ad unit markup for this placement here after approval. Do not add visible labels. -->
 
     <main id="main-content">
 
@@ -915,7 +915,7 @@
                 <div class="hero-right">
                     <div class="animation-preview-box">
                         <img id="animatedImage" class="animated-img" src="../../assets/img/resizer-sample-preview.jpg" alt="Sample Preview">
-                        <div class="dimension-badge" id="dimensionBadge">1920 Ã— 1080 px</div>
+                        <div class="dimension-badge" id="dimensionBadge">1920 × 1080 px</div>
                     </div>
                     <div style="font-size: 11px; color: var(--text-muted); margin-top: 10px; font-weight: 500;">Live Multi-Scale Resizing Preview</div>
                 </div>
@@ -944,7 +944,7 @@
 
             <!-- TOOL WORKSPACE SECTION -->
             <div id="toolWorkspace">
-                <a class="back-link" onclick="navigateToView('landing', true)">â† Upload a different image</a>
+                <a class="back-link" onclick="navigateToView('landing', true)">← Upload a different image</a>
                 
                 <div class="preview-container">
                     <div class="preview-wrapper">
@@ -972,7 +972,7 @@
                     <div class="custom-dropdown" id="customDropdown">
                         <div class="dropdown-select-box" id="dropdownSelectBox" onclick="toggleDropdown()">
                             <span id="selectedDropdownText">-- Custom Size / Original --</span>
-                            <span>â–¼</span>
+                            <span>▼</span>
                         </div>
                         <div class="dropdown-options-container" id="dropdownOptionsContainer">
                             <div class="dropdown-option" data-value="custom" onclick="selectPreset('custom', '-- Custom Size / Original --')">-- Custom Size / Original --</div>
@@ -1057,7 +1057,7 @@
 
             <!-- SUCCESS BOX -->
             <div id="successPage">
-                <div class="success-icon-circle">âœ“</div>
+                <div class="success-icon-circle">✓</div>
                 <div class="success-title" id="successTitleText">Image Downloaded Successfully!</div>
                 <div class="success-desc" id="successDescText">Your processed file has been successfully downloaded to your device storage.</div>
                 
@@ -1090,10 +1090,10 @@
   function need_jszip_min_js(){ return EwtLibs.load('jszip.min.js'); }
 
         const scales = [
-            { w: '1920px', h: '1080px', label: '1920 Ã— 1080 px (Landscape)' },
-            { w: '1080px', h: '1080px', label: '1080 Ã— 1080 px (Square)' },
-            { w: '1080px', h: '1920px', label: '1080 Ã— 1920 px (Shorts/Reels)' },
-            { w: '1600px', h: '1600px', label: '1600 Ã— 1600 px (Shopify)' }
+            { w: '1920px', h: '1080px', label: '1920 × 1080 px (Landscape)' },
+            { w: '1080px', h: '1080px', label: '1080 × 1080 px (Square)' },
+            { w: '1080px', h: '1920px', label: '1080 × 1920 px (Shorts/Reels)' },
+            { w: '1600px', h: '1600px', label: '1600 × 1600 px (Shopify)' }
         ];
         let scaleIndex = 0;
         const animatedImg = document.getElementById('animatedImage');
