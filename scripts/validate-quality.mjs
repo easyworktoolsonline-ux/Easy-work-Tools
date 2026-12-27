@@ -25,7 +25,7 @@ const stats = { pages: 0, tools: 0, blog: 0, jsonldBlocks: 0, jsonldErrors: 0 };
 
 function walk(dir, out = []) {
   for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
-    if (e.name.startsWith('.') || e.name === 'node_modules') continue;
+    if (e.name.startsWith('.') || e.name === 'node_modules' || e.name === '_work') continue;
     const p = path.join(dir, e.name);
     if (e.isDirectory()) walk(p, out);
     else if (e.isFile() && e.name.toLowerCase().endsWith('.html')) out.push(p);
