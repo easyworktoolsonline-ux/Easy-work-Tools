@@ -21,7 +21,7 @@
 ### Tool-Help Pages (80) - 10/11 score, missing FAQ>=3
 All 80 tool-help pages have visible FAQ with 5-7 questions (`<dl><dt><dd>`) but FAQPage schema only has 1-2 entries.
 
-### How-to Guides (22) - 14/15 score, missing FAQ>=3  
+### How-to Guides (22) - 14/15 score, missing FAQ>=3
 These have visible FAQ with 5-7 questions but schema only has partial coverage.
 
 ---
@@ -33,7 +33,7 @@ These have visible FAQ with 5-7 questions but schema only has partial coverage.
 
 ### Missing Criteria (3 each):
 1. `datePublished` - Not in BlogPosting schema
-2. `dateModified` - Not in BlogPosting schema  
+2. `dateModified` - Not in BlogPosting schema
 3. `RelatedGuides` contextual links OR `Eyebrow` category label
 
 ### Pages (27):
