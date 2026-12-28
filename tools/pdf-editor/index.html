@@ -172,7 +172,7 @@
     </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Dancing+Script:wght@600;700&family=JetBrains+Mono:wght@400;500&family=Pacifico&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Dancing+Script:wght@600;700&family=JetBrains+Mono:wght@400;500&family=Pacifico&display=swap" rel="stylesheet" />
     <script type="module" crossorigin src="../../tools/pdf-editor/assets/index-x--wIZgC.js"></script>
     <!-- The mounted editor uses scoped site styles to avoid global layout overrides. -->
     <noscript><link rel="stylesheet" href="../../assets/styles.css?v=3"></noscript>
@@ -203,7 +203,25 @@ position:sticky;top:0;z-index:100;align-self:stretch;background:#fffffff5;border
 min-height:72px;display:flex;align-items:center;gap:16px
 }
 
+@font-face{font-family:"Plus Jakarta Sans";font-style:normal;font-weight:400;font-display:swap;src:url("../../assets/fonts/plus-jakarta-sans-latin.woff2") format("woff2")}
+@font-face{font-family:"Plus Jakarta Sans";font-style:normal;font-weight:500;font-display:swap;src:url("../../assets/fonts/plus-jakarta-sans-latin.woff2") format("woff2")}
+@font-face{font-family:"Plus Jakarta Sans";font-style:normal;font-weight:600;font-display:swap;src:url("../../assets/fonts/plus-jakarta-sans-latin.woff2") format("woff2")}
+@font-face{font-family:"Plus Jakarta Sans";font-style:normal;font-weight:700;font-display:swap;src:url("../../assets/fonts/plus-jakarta-sans-latin.woff2") format("woff2")}
+@font-face{font-family:"Plus Jakarta Sans";font-style:normal;font-weight:800;font-display:swap;src:url("../../assets/fonts/plus-jakarta-sans-latin.woff2") format("woff2")}
+@font-face{font-family:"Space Grotesk";font-style:normal;font-weight:500;font-display:swap;src:url("../../assets/fonts/space-grotesk-latin.woff2") format("woff2")}
+@font-face{font-family:"Space Grotesk";font-style:normal;font-weight:700;font-display:swap;src:url("../../assets/fonts/space-grotesk-latin.woff2") format("woff2")}
+.navbar,.site-footer{
+  --border:#e5e7eb;
+  color:#1f2937;
+  font-family:"Plus Jakarta Sans",system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  line-height:1.55;
+}
+html[data-theme="dark"] :is(.navbar,.site-footer){
+  --border:#334155;
+  color:#e2e8f0;
+}
 .site-logo{
+font-family:"Plus Jakarta Sans",system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.55;
 font-size:24px;font-weight:900;letter-spacing:-.8px;white-space:nowrap;color:#0f172a;display:inline-flex;align-items:baseline;gap:2px
 }
 
@@ -326,7 +344,7 @@ max-width:430px;margin:10px 0 0;color:#64748b;font-size:13px;line-height:1.7
 }
 
 .site-footer-col h3{
-font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:#0f172a;margin:0 0 10px
+font-weight:700;font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:#0f172a;margin:0 0 10px
 }
 
 .site-footer-col a{
@@ -878,9 +896,13 @@ html[data-theme="dark"] .navbar{background:#0b1220f5 !important;border-color:#33
 html[data-theme="dark"] .nav-links a{color:#e2e8f0 !important}
 html[data-theme="dark"] .theme-toggle{border-color:#64748b !important;color:#facc15 !important}
 html[data-theme="dark"] .share-button{border-color:#475569 !important}
+/* Keep the same section grouping as the light landing page. */
+html[data-theme="dark"] #root main section.w-full.bg-white{background:#0f172a !important}
+html[data-theme="dark"] #root main section.w-full[class~="bg-[#f8fafc]"]{background:#0b1220 !important}
 /* Footer dark mode */
+html[data-theme="dark"] .site-footer .site-footer-col h3{color:#e2e8f0 !important}
 html[data-theme="dark"] .site-footer{background:#0b1220 !important;border-color:#334155 !important}
-html[data-theme="dark"] .site-footer-col a,html[data-theme="dark"] .site-footer-description,html[data-theme="dark"] .site-footer-bottom{color:#94a3b8 !important}
+html[data-theme="dark"] .site-footer-description,html[data-theme="dark"] .site-footer-bottom{color:#94a3b8 !important}
 html[data-theme="dark"] .site-footer-legal a:hover{color:#e2e8f0 !important}
 html[data-theme="dark"] .nav-search input{border-color:#475569 !important}/* Search input border visible in both modes */
 .nav-search input{border:1px solid #cbd5e1 !important}
