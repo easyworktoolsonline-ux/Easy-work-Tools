@@ -173,7 +173,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Dancing+Script:wght@600;700&family=JetBrains+Mono:wght@400;500&family=Pacifico&display=swap" rel="stylesheet" />
-    <script type="module" crossorigin src="../../tools/pdf-editor/assets/index-x--wIZgC.js"></script>
+    <script type="module" crossorigin src="../../tools/pdf-editor/assets/index-x--wIZgC.js?v=2"></script>
     <!-- The mounted editor uses scoped site styles to avoid global layout overrides. -->
     <noscript><link rel="stylesheet" href="../../assets/styles.css?v=3"></noscript>
     <link rel="stylesheet" crossorigin href="../../tools/pdf-editor/assets/index-C2lVagPW.css">
@@ -870,9 +870,9 @@ html[data-theme="dark"] #root [class*="bg-white"] button{color:#0f172a !importan
 html[data-theme="dark"] #root [class*="text-sky-600"],html[data-theme="dark"] #root [class*="text-sky-700"],html[data-theme="dark"] #root [class*="text-sky-800"]{color:#38bdf8 !important}
 html[data-theme="dark"] #root [class*="bg-black"],html[data-theme="dark"] #root [class*="bg-[#000]"],html[data-theme="dark"] #root [class*="bg-neutral-900"]{background:transparent !important}
 html[data-theme="dark"] #root [class*="text-sky-400"]{color:#38bdf8 !important}/* Remove black boxes behind text + fix search border in dark mode */
-html[data-theme="dark"] #root h1,html[data-theme="dark"] #root h2,html[data-theme="dark"] #root h3,html[data-theme="dark"] #root h4,html[data-theme="dark"] #root h5,html[data-theme="dark"] #root h6,html[data-theme="dark"] #root p,html[data-theme="dark"] #root li,html[data-theme="dark"] #root span,html[data-theme="dark"] #root a{background:transparent !important}
+html[data-theme="dark"] #root h1,html[data-theme="dark"] #root h2,html[data-theme="dark"] #root h3,html[data-theme="dark"] #root h4,html[data-theme="dark"] #root h5,html[data-theme="dark"] #root h6,html[data-theme="dark"] #root p,html[data-theme="dark"] #root li,html[data-theme="dark"] #root span:not(:where(.scroll-mt-8 .shadow-sm *)),html[data-theme="dark"] #root a{background:transparent !important}
 html[data-theme="dark"] .nav-search input{border-color:#475569 !important}/* Final: text elements transparent (no black boxes) + broader dark-bg overrides + search border */
-html[data-theme="dark"] #root h1,html[data-theme="dark"] #root h2,html[data-theme="dark"] #root h3,html[data-theme="dark"] #root h4,html[data-theme="dark"] #root h5,html[data-theme="dark"] #root h6,html[data-theme="dark"] #root p,html[data-theme="dark"] #root li,html[data-theme="dark"] #root span,html[data-theme="dark"] #root a,html[data-theme="dark"] #root div{background:transparent !important}
+html[data-theme="dark"] #root h1,html[data-theme="dark"] #root h2,html[data-theme="dark"] #root h3,html[data-theme="dark"] #root h4,html[data-theme="dark"] #root h5,html[data-theme="dark"] #root h6,html[data-theme="dark"] #root p,html[data-theme="dark"] #root li,html[data-theme="dark"] #root span:not(:where(.scroll-mt-8 .shadow-sm *)),html[data-theme="dark"] #root a,html[data-theme="dark"] #root div:not(:where(.scroll-mt-8 .shadow-sm *)){background:transparent !important}
 html[data-theme="dark"] #root [class*="bg-zinc-"],html[data-theme="dark"] #root [class*="bg-slate-9"],html[data-theme="dark"] #root [class*="bg-neutral-9"],html[data-theme="dark"] #root [class*="bg-gray-9"]{background:transparent !important}
 /* PURPLE text visible in dark mode (restore text-purple-500 etc.) - Issue #4 */
 html[data-theme="dark"] #root [class*="text-purple-500"],html[data-theme="dark"] #root [class*="text-purple-600"],html[data-theme="dark"] #root [class*="text-purple-700"]{color:#a855f7 !important}
@@ -933,6 +933,45 @@ html[data-theme="dark"] #root [class*="bg-slate-50"] .undo-redo-download-btn,
 html[data-theme="dark"] #root [class*="bg-neutral-50"] .undo-redo-download-btn{background:#1e293b !important;color:#e2e8f0 !important;border-color:#475569 !important}
 html[data-theme="dark"] .nav-search input{border-color:#475569 !important}</style>
 <style id="pdf-guide-dark">
+/* Guide copy follows the site font. Keep signature samples in their script faces. */
+#root .scroll-mt-8, #root .scroll-mt-8 .font-mono {
+  font-family: "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+#root .scroll-mt-8 > div > ul {
+  list-style: disc outside;
+  padding-inline-start: 1.15em;
+}
+#root .scroll-mt-8 > div > ul > li::marker { color: #64748b; }
+html[data-theme="dark"] #root .scroll-mt-8 > div > ul > li::marker { color: #cbd5e1; }
+
+/* Keep the document, signature dialog and moving stamp visually distinct. */
+html[data-theme="dark"] #root #tool-sign .shadow-sm .guide-pop-in.shadow-xl {
+  background: #1e293b !important;
+  border-color: #64748b !important;
+}
+html[data-theme="dark"] #root .scroll-mt-8 .shadow-sm .bg-neutral-300,
+html[data-theme="dark"] #root .scroll-mt-8 .shadow-sm .bg-neutral-400 {
+  background: #94a3b8 !important;
+}
+html[data-theme="dark"] #root #tool-highlight .shadow-sm .origin-left[style*="background-color"] {
+  opacity: .3;
+}
+html[data-theme="dark"] #root #tool-text .shadow-sm :is(.bg-emerald-100,[class*="bg-orange-200"],[class*="bg-amber-200"]) {
+  color: #0f172a !important;
+}
+html[data-theme="dark"] #root #tool-text .shadow-sm .bg-emerald-100 { background: #a7f3d0 !important; }
+html[data-theme="dark"] #root #tool-sign .guide-pop-in .text-center.border-black,
+html[data-theme="dark"] #root #tool-sign .guide-pop-in .border-sky-600 {
+  background: #0c3049 !important;
+  border-color: #38bdf8 !important;
+}
+html[data-theme="dark"] #root .scroll-mt-8 .guide-click-ring {
+  border-color: #7dd3fc !important;
+}
+html[data-theme="dark"] #root .scroll-mt-8 .shadow-sm [class~="bg-[#eef2f7]"] {
+  background: #334155 !important;
+}
+
 html[data-theme="dark"] #root .divide-y:has(> details),
 html[data-theme="dark"] #root .divide-y > details {
   border-color: #64748b !important;
