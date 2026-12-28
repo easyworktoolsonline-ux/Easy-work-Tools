@@ -2253,17 +2253,15 @@
     "category": "PDF Tools"
   },
   {
-    "title": "Edit PDF",
-    "description": "Edit a PDF online free. Add text, images, shapes and highlights, white out content, draw or sign, then rotate, reorder or delete pages and download - all in your browser, nothing uploaded.",
-    "url": "tools/pdf-edit/",
+    "title": "PDF Editor — Edit PDF Files Online | EasyWorkTools",
+    "description": "Edit PDF files online for free right in your browser. Add or change PDF text, sign documents, insert images, highlight, whiteout, and organize pages privately.",
+    "url": "tools/pdf-editor/",
     "iconKey": "text-clean",
     "tags": [
       "edit pdf online",
       "pdf editor free",
-      "add text to pdf and edit",
-      "white out pdf text",
-      "pdf page editor",
-      "change pdf pages"
+      "add text to pdf",
+      "sign pdf"
     ],
     "category": "PDF Tools"
   },
