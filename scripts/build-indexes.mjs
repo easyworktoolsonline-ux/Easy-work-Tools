@@ -332,7 +332,9 @@ try {
   let idxHtml = await fs.readFile(indexHtmlPath, 'utf8');
   idxHtml = idxHtml
     .replace(/<strong id="toolCount">[^<]*<\/strong>/, `<strong id="toolCount">${tools.length}+</strong>`)
-    .replace(/<strong id="blogCount">[^<]*<\/strong>/, `<strong id="blogCount">${posts.length}+</strong>`);
+    .replace(/<strong id="blogCount">[^<]*<\/strong>/, `<strong id="blogCount">${posts.length}+</strong>`)
+    .replace(/<strong id="guideStatCount">[^<]*<\/strong>/, `<strong id="guideStatCount">${posts.length}+</strong>`)
+    .replace(/<strong id="utilityCount">[^<]*<\/strong>/, `<strong id="utilityCount">${tools.length + resourceCount}+</strong>`);
   await fs.writeFile(indexHtmlPath, idxHtml, 'utf8');
 } catch (_) {}
 await fs.writeFile(path.join(root, 'blog-manifest.json'), JSON.stringify(posts, null, 2) + '\n');
