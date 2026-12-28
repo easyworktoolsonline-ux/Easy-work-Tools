@@ -4,7 +4,7 @@
   "url": "https://easyworktools.online/",
   "description": "Free browser-based tools for everyday digital work. Text, image, PDF and developer utilities that mostly run in the visitor browser, with a short list of what does leave it published at https://easyworktools.online/security",
   "version": "1.0.0",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "operator": {
     "name": "EasyWorkTools.online",
     "email": "info@easyworktools.online"
@@ -3627,26 +3627,22 @@
       ]
     },
     {
-      "name": "Edit PDF",
-      "url": "https://easyworktools.online/tools/pdf-edit/",
-      "description": "Edit a PDF online free. Add text, images, shapes and highlights, white out content, draw or sign, then rotate, reorder or delete pages and download - all in your browser, nothing uploaded.",
+      "name": "PDF Editor — Edit PDF Files Online | EasyWorkTools",
+      "url": "https://easyworktools.online/tools/pdf-editor/",
+      "description": "Edit PDF files online for free right in your browser. Add or change PDF text, sign documents, insert images, highlight, whiteout, and organize pages privately.",
       "category": "PDF Tools",
       "keywords": [
         "edit pdf online",
         "pdf editor free",
-        "add text to pdf and edit",
-        "white out pdf text",
-        "pdf page editor",
-        "change pdf pages"
+        "add text to pdf",
+        "sign pdf"
       ],
       "pricing": "free",
       "browserOnly": true,
       "requiresAccount": false,
       "requiresUpload": false,
       "structuredData": [
-        "BreadcrumbList",
-        "SoftwareApplication",
-        "FAQPage"
+        "BreadcrumbList"
       ]
     },
     {

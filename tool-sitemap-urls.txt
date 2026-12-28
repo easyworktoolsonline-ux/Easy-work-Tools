@@ -164,7 +164,7 @@ https://easyworktools.online/tools/pdf-compressor/
 https://easyworktools.online/tools/pdf-create/
 https://easyworktools.online/tools/pdf-crop/
 https://easyworktools.online/tools/pdf-delete-pages/
-https://easyworktools.online/tools/pdf-edit/
+https://easyworktools.online/tools/pdf-editor/
 https://easyworktools.online/tools/pdf-extract-images/
 https://easyworktools.online/tools/pdf-extract-text/
 https://easyworktools.online/tools/pdf-flatten/

@@ -173,7 +173,6 @@ Browse all tools: https://easyworktools.online/tools/
 - [Create PDF](https://easyworktools.online/tools/pdf-create/) - Create a new PDF from your own text with control over page size, margins, font and line spacing - built right in your browser.
 - [Crop PDF](https://easyworktools.online/tools/pdf-crop/) - Crop PDF pages online for free. Trim the top, right, bottom and left margins, preview the crop area, and download the trimmed PDF in your browser.
 - [Delete Pages from PDF](https://easyworktools.online/tools/pdf-delete-pages/) - Delete pages from a PDF online for free. Tick the pages to remove and download a new PDF without them, right in your browser
-- [Edit PDF](https://easyworktools.online/tools/pdf-edit/) - Edit a PDF online free. Add text, images, shapes and highlights, white out content, draw or sign, then rotate, reorder or delete pages and download - all in your browser, nothing uploaded.
 - [Extract Images from PDF](https://easyworktools.online/tools/pdf-extract-images/) - Extract images from PDF online for free. Download the original embedded photos and graphics from every page as PNG files, right in your browser
 - [Extract Text from PDF](https://easyworktools.online/tools/pdf-extract-text/) - Extract text from PDF online for free. Pull the words out of every page into a plain text file you can copy or download, all inside your browser
 - [GIF to PDF](https://easyworktools.online/tools/gif-to-pdf/) - Convert GIF images into a single PDF, one picture per page, using the first frame of each file. Free, private and fully in your browser
@@ -182,6 +181,7 @@ Browse all tools: https://easyworktools.online/tools/
 - [Merge PDF](https://easyworktools.online/tools/pdf-merge/) - Combine multiple PDF files into one document online for free. Add PDFs, arrange the order, then merge and download, all in your browser.
 - [PDF Booklet Maker](https://easyworktools.online/tools/pdf-booklet/) - Create printable PDF booklets online free. Automatic saddle-stitch 2-up page imposition with blank-page padding, sheet size, and fold margin.
 - [PDF Compressor](https://easyworktools.online/tools/pdf-compressor/) - Compress PDF files online for free to reduce file size for email, uploads and storage limits. Adjust the compression level and download the smaller PDF instantly.
+- [PDF Editor — Edit PDF Files Online | EasyWorkTools](https://easyworktools.online/tools/pdf-editor/) - Edit PDF files online for free right in your browser. Add or change PDF text, sign documents, insert images, highlight, whiteout, and organize pages privately.
 - [PDF Flatten](https://easyworktools.online/tools/pdf-flatten/) - Flatten PDF online free. Convert interactive form fields, annotations, and transparent layers into static non-editable PDF pages in your browser.
 - [PDF Metadata Editor](https://easyworktools.online/tools/pdf-metadata-editor/) - View and edit a PDF's title, author, subject, keywords and other document properties, or clear them entirely, free in your browser.
 - [PDF Organizer](https://easyworktools.online/tools/pdf-organizer/) - Merge multiple PDFs, reorder, rotate, delete or extract pages, all in your browser for free.
