@@ -1040,6 +1040,100 @@ html[data-theme="dark"] #root .border-dashed:has(> h2) button.w-full.bg-white {
   background: #111c2e !important;
 }
 </style>
+<style id="pdf-pre-upload-layout">
+/* The initial heading and uploader are siblings. Scope both to the landing view. */
+#root main:has(> section.pt-7 + div > section:first-child > .max-w-3xl > .border-dashed) {
+  --upload-paper: #fff;
+  --upload-tint: #f1f5f9;
+  --upload-edge: #cbd5e1;
+  --upload-stripe: #000;
+  --upload-title: #0f172a;
+  --upload-padding: 42px;
+  --upload-space: 38px;
+  --upload-gap: 26px;
+  --upload-gutter: 32px;
+  --upload-dash: #808080;
+  --upload-shadow: 0 12px 35px rgba(0,0,0,.06);
+
+  html[data-theme="dark"] & {
+    --upload-paper: #111c2e;
+    --upload-tint: #252d3c;
+    --upload-edge: rgba(203,213,225,.36);
+    --upload-stripe: #e2e8f0;
+    --upload-title: #f8fafc;
+    --upload-dash: #94a3b8;
+    --upload-shadow: 0 12px 35px rgba(0,0,0,.2);
+  }
+  @media (max-width:767px) {
+    --upload-padding: 22px;
+    --upload-space: 28px;
+  }
+  @media (max-width:560px) {
+    --upload-gap: 18px;
+    --upload-gutter: 22px;
+  }
+  & > section.pt-7,
+  & > section.pt-7 + div > section:first-child {
+    box-sizing: border-box;
+    width: min(100% - var(--upload-gutter), 1000px);
+    margin-inline: auto;
+    border: 1px solid var(--upload-edge);
+    background: linear-gradient(var(--upload-stripe),var(--upload-stripe)) left / 6px 100% no-repeat,
+                var(--upload-paper) !important;
+  }
+  & > section.pt-7 {
+    margin-top: var(--upload-gap);
+    padding: var(--upload-space) var(--upload-padding) 24px;
+    border-radius: 24px 24px 0 0;
+    border-bottom: 0;
+    box-shadow: 0 0 28px rgba(0,0,0,.04);
+  }
+  & > section.pt-7 > h1 {
+    font-size: clamp(27px,4vw,38px);
+    font-weight: 900;
+    line-height: 1.15;
+    letter-spacing: -.9px;
+    color: var(--upload-title);
+  }
+  & > section.pt-7 > h1::after {
+    content: "";
+    display: block;
+    width: 52px;
+    height: 4px;
+    border-radius: 999px;
+    background: var(--upload-stripe);
+    margin: 12px auto 14px;
+  }
+  & > section.pt-7 > p {
+    margin: 0 auto;
+    max-width: 66ch;
+    font-size: 15.5px;
+    line-height: 1.7;
+  }
+  & > section.pt-7 + div > section:first-child {
+    padding: 0 var(--upload-padding) var(--upload-space);
+    border-radius: 0 0 24px 24px;
+    border-top: 0;
+    background: linear-gradient(var(--upload-stripe),var(--upload-stripe)) left / 6px 100% no-repeat,
+                linear-gradient(var(--upload-paper),var(--upload-tint)) !important;
+    box-shadow: var(--upload-shadow);
+    margin-bottom: 34px;
+    & > .max-w-3xl { max-width: none; }
+    & > .max-w-3xl > .border-dashed {
+      padding: 28px 20px;
+      border-radius: 18px;
+      &.bg-white {
+        background: var(--upload-tint) !important;
+        border-color: var(--upload-dash) !important;
+      }
+      & > .rounded-xl { margin-bottom: 12px; }
+      & > h2 { font-size: 18px; line-height: 1.45; }
+      & > h2 + p { max-width: 66ch; font-size: 14px; margin-bottom: 18px; }
+      & > p:last-child { margin-top: 16px; }
+    }
+  }
+}
+</style>
   <!-- EASYWORKTOOLS_AD_HEAD_START -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3298442828407277"
      crossorigin="anonymous"></script>
