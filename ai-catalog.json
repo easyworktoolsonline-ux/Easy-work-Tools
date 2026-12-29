@@ -18,7 +18,7 @@
     "cookies": "See https://easyworktools.online/cookies"
   },
   "counts": {
-    "tools": 246,
+    "tools": 247,
     "articles": 133
   },
   "indexes": {
@@ -1639,6 +1639,28 @@
         "days between dates",
         "business days",
         "date calculator"
+      ],
+      "pricing": "free",
+      "browserOnly": true,
+      "requiresAccount": false,
+      "requiresUpload": false,
+      "structuredData": [
+        "BreadcrumbList",
+        "SoftwareApplication",
+        "FAQPage"
+      ]
+    },
+    {
+      "name": "Download Time Calculator",
+      "url": "https://easyworktools.online/tools/download-time-calculator/",
+      "description": "Estimate download and upload times from file size and internet speed. Compare connections and adjust for network overhead and partial transfers.",
+      "category": "Calculator Tools",
+      "keywords": [
+        "download time calculator",
+        "upload time",
+        "file transfer time",
+        "internet speed",
+        "Mbps to MB/s"
       ],
       "pricing": "free",
       "browserOnly": true,
@@ -6601,7 +6623,7 @@
     {
       "title": "TikTok Thumbnail Downloader | EasyWorkTools.online",
       "url": "https://easyworktools.online/blog/tiktok-thumbnail-downloader",
-      "description": "Download the cover image (thumbnail) of any public TikTok video for free. Step-by-step guide using EasyWorkTools.online's TikTok thumbnail downloader.",
+      "description": "Paste a public TikTok video link to preview the available cover, check its dimensions and save the thumbnail as an original image, JPG or PNG.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",

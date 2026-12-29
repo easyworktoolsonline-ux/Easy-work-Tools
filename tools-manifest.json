@@ -1006,6 +1006,20 @@
     "category": "Calculator Tools"
   },
   {
+    "title": "Download Time Calculator",
+    "description": "Estimate download and upload times from file size and internet speed. Compare connections and adjust for network overhead and partial transfers.",
+    "url": "tools/download-time-calculator/",
+    "iconKey": "transfer-time",
+    "tags": [
+      "download time calculator",
+      "upload time",
+      "file transfer time",
+      "internet speed",
+      "Mbps to MB/s"
+    ],
+    "category": "Calculator Tools"
+  },
+  {
     "title": "Easy Image Resizer",
     "description": "Resize and edit images online for free in your browser.",
     "url": "tools/easy-image-resizer/",
