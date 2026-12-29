@@ -302,7 +302,15 @@ async function viaOEmbed(target, platform, deadline) {
   }, OEMBED_HOSTS, deadline);
   if (!response.ok) return { error: 'upstream-error' };
 
-  const data = await readLimitedJson(response, MAX_JSON_BYTES, deadline);
+  let data;
+  try {
+    data = await readLimitedJson(response, MAX_JSON_BYTES, deadline);
+  } catch (error) {
+    // TikTok sometimes responds with HTML instead of an oEmbed document.
+    // Continue only on a parse failure, never after a size or redirect rejection.
+    if (platform === 'tiktok' && error.code === 'upstream-error') return { error: 'no-image' };
+    throw error;
+  }
   if (!data || !data.thumbnail_url) return { error: 'no-image' };
 
   let raw = String(data.thumbnail_url);
@@ -341,7 +349,13 @@ async function viaScrape(target, deadline) {
       'Accept-Language': 'en-US,en;q=0.9'
     }
   }, PAGE_HOSTS, deadline);
-  if (!response.ok) return { error: 'upstream-error' };
+  if (!response.ok) {
+    if (platformOf(finalUrl.hostname) === 'tiktok') {
+      if (response.status === 404) return { error: 'no-image' };
+      return { error: 'video-page-unavailable', status: response.status };
+    }
+    return { error: 'upstream-error' };
+  }
 
   const html = await readLimitedText(response, MAX_PAGE_BYTES, deadline);
   if (platformOf(finalUrl.hostname) === 'tiktok') {
@@ -497,6 +511,9 @@ export async function onRequestGet({ request }) {
       result = await viaScrape(target.toString(), deadline);
     }
 
+    if (result?.error === 'video-page-unavailable') {
+      return json({ ok: false, platform, error: result.error, upstreamStatus: result.status }, 424);
+    }
     if (result && result.error) return resultErrorResponse(result.error, platform);
 
     // Root-cause fix: the final image is parsed and re-emitted, not returned raw.

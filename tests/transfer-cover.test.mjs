@@ -63,3 +63,19 @@ test('TikTok metadata fallback reads escaped cover for the requested public vide
   item.video.cover='https://example.org/unapproved.jpg';
   assert.equal((await lookup()).ok,false);
 });
+
+test('TikTok can recover from non-JSON embed metadata using the public video page', async t => {
+  const image = 'https://p19-common-sign.tiktokcdn.com/public/cover.jpg';
+  const target = 'https://www.tiktok.com/@sample/video/1234567890123456789';
+  const calls = [];
+  t.mock.method(globalThis, 'fetch', async url => {
+    calls.push(url);
+    if (url.includes('/oembed?')) return new Response('<html>Unavailable</html>');
+    return new Response('<meta property="og:image" content="' + image + '">');
+  });
+  const response = await onRequestGet({request:new Request('https://easyworktools.online/api/thumbnail?url='+encodeURIComponent(target))});
+  assert.equal(response.status, 200);
+  assert.equal((await response.json()).image, image);
+  assert.equal(calls.length, 2);
+  assert.equal(calls[1], target);
+});
