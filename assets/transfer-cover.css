@@ -1,0 +1,61 @@
+.ew-widget{
+  --ew-surface:#fff;--ew-soft:#f5f8fb;--ew-line:#d3dce6;--ew-ink:#0f172a;
+  --ew-note:#475569;--ew-focus:#2563eb;--ew-accent:#067361;
+  box-sizing:border-box;color:var(--ew-ink);background:var(--ew-surface);
+  border:1px solid var(--ew-line);border-radius:20px;padding:clamp(16px,3vw,30px);
+  font:500 15px/1.5 "Plus Jakarta Sans",system-ui,sans-serif;
+  box-shadow:0 8px 30px #0f172a08;text-align:left;margin:20px 0 30px;
+}
+html[data-theme="dark"] .ew-widget{
+  --ew-surface:#111c2e;--ew-soft:#18273b;--ew-line:#40516a;--ew-ink:#f1f5f9;
+  --ew-note:#cbd5e1;--ew-focus:#93c5fd;--ew-accent:#5eead4;color-scheme:dark;
+}
+.ew-widget *{min-width:0;box-sizing:border-box}
+.ew-widget [hidden]{display:none!important}
+.ew-widget :is(input,select,button,a.ew-button){
+  font:inherit;color:var(--ew-ink);background:var(--ew-surface);border:1px solid var(--ew-line);
+  padding:10px 13px;border-radius:10px;min-height:46px;margin:0;
+}
+.ew-widget :is(button,a.ew-button){display:inline-flex;align-items:center;justify-content:center;font-size:14px;font-weight:750;cursor:pointer;text-decoration:none}
+.ew-widget :is(button,a.ew-button):hover{background:var(--ew-soft);border-color:var(--ew-note)}
+.ew-widget :is(input,button,select,a):focus-visible{outline:3px solid var(--ew-focus);outline-offset:2px}
+.ew-widget :is(button.ew-primary,a.ew-primary){background:#0f172a;color:white;border-color:#526580}
+.ew-widget :is(button.ew-primary,a.ew-primary):hover{background:#263951;color:white}
+.ew-widget button:disabled{cursor:progress;opacity:.75}
+.ew-widget label{display:block;font:700 14px/1.45 "Plus Jakarta Sans",system-ui,sans-serif;color:var(--ew-ink);margin:0 0 7px}
+.ew-widget .ew-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.ew-widget .ew-pair{display:grid;grid-template-columns:minmax(0,1fr) 110px;gap:8px}
+.ew-widget .ew-pair :is(input,select),.ew-widget .ew-two input{width:100%}
+.ew-widget .ew-small{display:block;font-size:13px;color:var(--ew-note);line-height:1.6;margin:8px 0 0}
+.ew-widget .ew-small:empty{margin:0}
+.ew-widget .ew-two,.ew-transfer{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.ew-transfer{gap:clamp(18px,3vw,38px);align-items:start}
+.ew-transfer form{display:grid;gap:16px}
+.ew-widget .ew-presets button{font-size:12px;min-height:36px;padding:6px 10px;background:var(--ew-soft)}
+.ew-widget .ew-presets button:hover{border-color:var(--ew-accent)}
+.ew-widget .ew-result{background:var(--ew-soft);padding:18px;border-radius:14px}
+.ew-widget .ew-primary-result{background:#102c35;color:#fff;border-radius:14px;padding:20px}
+.ew-primary-result .ew-time,.ew-result .ew-time{display:block;font-size:clamp(20px,2.5vw,31px);font-weight:800;line-height:1.25;margin:6px 0;letter-spacing:-.035em;font-variant-numeric:tabular-nums}
+.ew-widget .ew-primary-result .ew-small{color:#bbeddf}
+.ew-widget .ew-result-label{font-weight:700;font-size:13px}
+.ew-widget .ew-primary-result .ew-result-label{color:#72f2d7}
+.ew-widget .ew-result-label span{font-size:18px;margin-right:5px}
+.ew-widget .ew-results{display:grid;gap:12px}
+.ew-widget details{margin-top:12px}
+.ew-widget summary{font-weight:750;color:var(--ew-accent);cursor:pointer;padding:10px 0}
+.ew-widget table{width:100%;font-size:14px;border-collapse:collapse}
+.ew-widget :is(th,td){text-align:left;padding:9px 4px;border-bottom:1px solid var(--ew-line);color:var(--ew-ink);background:transparent}
+.ew-widget td:last-child,.ew-widget th:last-child{text-align:right}
+.ew-widget #transferError:not(:empty){color:var(--ew-ink);background:var(--ew-soft);padding:16px;border-left:4px solid #db8b1f}
+.ew-widget #coverUrl{flex:1 1 210px;width:100%}
+.ew-widget #coverPreview{display:grid;grid-template-columns:minmax(120px,34%) 1fr;gap:20px;align-items:center;margin-top:18px;border-top:1px solid var(--ew-line);padding-top:18px}
+.ew-widget #coverImage{display:block;width:100%;max-height:350px;object-fit:contain;border-radius:12px;margin:0;background:var(--ew-soft)}
+.ew-widget #coverMeta{margin:8px 0 18px}
+.ew-widget #coverTitle{overflow-wrap:anywhere;display:block;font-size:17px}
+@media(max-width:760px){
+  .ew-transfer,.ew-widget #coverPreview{grid-template-columns:minmax(0,1fr)}
+  .ew-widget #coverUrl{flex-basis:100%}
+  .ew-widget #coverSubmit{flex:1}
+  .ew-widget .ew-two{gap:10px}
+  .ew-widget .ew-two label{font-size:13px}
+}

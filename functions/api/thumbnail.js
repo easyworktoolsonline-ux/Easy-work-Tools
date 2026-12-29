@@ -314,8 +314,27 @@ async function viaOEmbed(target, platform, deadline) {
   return { image, title: normalizeTitle(data.title) };
 }
 
+// TikTok can return an embed without a thumbnail. Its public page stores
+// JSON-escaped image URLs alongside data for other posts. Read only this post.
+function publicTikTokCover(html, finalUrl) {
+  const match = html.match(/<script\b[^>]*\bid=["']__UNIVERSAL_DATA_FOR_REHYDRATION__["'][^>]*>([\s\S]*?)<\/script>/i);
+  if (!match) return null;
+  const id = finalUrl.pathname.match(/\/(?:video\/(\d+)|v\/(\d+)\.html)\/?$/);
+  if (!id) return { error: 'no-image' };
+  let state;
+  try { state = JSON.parse(match[1]); } catch { return { error: 'no-image' }; }
+  const item = state?.__DEFAULT_SCOPE__?.['webapp.video-detail']?.itemInfo?.itemStruct;
+  if (!item || item.id !== (id[1] || id[2])) return { error: 'no-image' };
+  if (item.privateItem || item.secret || item.author?.privateAccount) return { error: 'private' };
+  const cover = item.video?.cover || item.video?.originCover;
+  if (!cover) return { error: 'no-image' };
+  const image = normalizeImageUrl(cover);
+  if (!image) return { error: 'image-host-not-allowed' };
+  return { image, title: normalizeTitle(item.desc || scrapeTitle(html)) };
+}
+
 async function viaScrape(target, deadline) {
-  const { response } = await fetchValidated(target, {
+  const { response, finalUrl } = await fetchValidated(target, {
     headers: {
       'User-Agent': UA,
       'Accept': 'text/html,application/xhtml+xml',
@@ -325,6 +344,10 @@ async function viaScrape(target, deadline) {
   if (!response.ok) return { error: 'upstream-error' };
 
   const html = await readLimitedText(response, MAX_PAGE_BYTES, deadline);
+  if (platformOf(finalUrl.hostname) === 'tiktok') {
+    const cover = publicTikTokCover(html, finalUrl);
+    if (cover) return cover;
+  }
   const rawImage = scrapeImage(html);
   if (!rawImage) {
     return { error: /login|Log in|not available|isn't available/i.test(html) ? 'private' : 'no-image' };

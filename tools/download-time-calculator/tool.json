@@ -1,0 +1,14 @@
+{
+  "title": "Download Time Calculator",
+  "description": "Estimate download and upload times from file size and internet speed. Compare connections and adjust for network overhead and partial transfers.",
+  "tags": [
+    "download time calculator",
+    "upload time",
+    "file transfer time",
+    "internet speed",
+    "Mbps to MB/s"
+  ],
+  "url": "tools/download-time-calculator/",
+  "iconKey": "transfer-time",
+  "category": "Calculator Tools"
+}

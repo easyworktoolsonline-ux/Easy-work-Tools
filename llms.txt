@@ -4,7 +4,7 @@
 > developer utilities that mostly run in the visitor's browser, with a short and
 > specific list of what does leave it.
 
-EasyWorkTools.online is a static site of 246 free online tools and 133
+EasyWorkTools.online is a static site of 247 free online tools and 133
 how-to guides. Most tools run client-side: the text, images and files you use are
 not uploaded, and there is no account or paywall. A small number of features do
 contact a server - the Thumbnail Downloader sends the link you paste to this site
@@ -16,7 +16,7 @@ See https://easyworktools.online/security for the exact details.
 
 ## Index
 
-- [Tools](#tools) - 246 utilities, listed by category
+- [Tools](#tools) - 247 utilities, listed by category
 - [Guides](#guides) - 133 how-to guides
 - [Legal and informational pages](#legal-and-informational-pages)
 - [How the tools work](#how-the-tools-work)
@@ -34,7 +34,7 @@ Every tool is also reachable from a per-category page that lists the whole set:
 - [SEO Tools](https://easyworktools.online/categories/seo/) - Check and improve page SEO with free generators for meta tags, schema markup, sitemaps and robots.txt, plus on-page analysis. (14 tools)
 - [Text Tools](https://easyworktools.online/categories/text/) - Count, clean, reformat, compare and extract text with fast utilities for lists, line endings, letter case and word statistics. (12 tools)
 - [Converter Tools](https://easyworktools.online/categories/converter/) - Convert between metric and imperial units—length, weight, temperature, area, volume, and data—with our fast, free online unit converter. (45 tools)
-- [Calculator Tools](https://easyworktools.online/categories/calculator/) - Quick, accurate online calculators for exact age, percentages, discounts, and everyday date math—free and instant in your browser. (6 tools)
+- [Calculator Tools](https://easyworktools.online/categories/calculator/) - Quick, accurate online calculators for exact age, percentages, discounts, and everyday date math—free and instant in your browser. (7 tools)
 - [Video & Audio Tools](https://easyworktools.online/categories/video-audio/) - Compress, trim, and extract frames from videos or convert and edit audio files privately in your browser—no uploads required. (5 tools)
 - [Utility Tools](https://easyworktools.online/categories/utility/) - Practical browser utilities for generating strong random passwords locally and converting HEX, RGB, and HSL colors for web design. (4 tools)
 
@@ -294,12 +294,13 @@ Browse all tools: https://easyworktools.online/tools/
 - [Unit Converter](https://easyworktools.online/tools/unit-converter/) - Convert length, weight, temperature, volume, area and speed online for free.
 - [Watts to Amps Converter](https://easyworktools.online/tools/watts-to-amps/) - Free watts to amps calculator. Convert 1200 W at 120 V to amps, include kilowatts and see why voltage is required.
 
-### Calculator (6)
+### Calculator (7)
 
 - [Age Calculator](https://easyworktools.online/tools/age-calculator/) - Calculate exact age in years, months and days online for free.
 - [BMI & Daily Calorie (BMR/TDEE) Calculator](https://easyworktools.online/tools/bmi-calculator/) - Free BMI & BMR Calculator. Calculate Body Mass Index, healthy weight range, and daily calorie needs (Mifflin-St Jeor) in Metric or Imperial.
 - [Compound Interest Calculator](https://easyworktools.online/tools/compound-interest-calculator/) - Free Compound Interest Calculator with monthly contributions, daily/monthly/quarterly/annual compounding, and annual growth breakdown.
 - [Date & Business Days Calculator](https://easyworktools.online/tools/date-duration-calculator/) - Free Date Duration Calculator. Count exact calendar days, weeks, months, and business days between two dates in your browser.
+- [Download Time Calculator](https://easyworktools.online/tools/download-time-calculator/) - Estimate download and upload times from file size and internet speed. Compare connections and adjust for network overhead and partial transfers.
 - [Loan & EMI Calculator](https://easyworktools.online/tools/loan-emi-calculator/) - Free online Loan & EMI Calculator. Compute monthly payments, total interest, and principal breakdown with an exportable amortization table.
 - [Percentage Calculator](https://easyworktools.online/tools/percentage-calculator/) - Calculate percentages, percentage increase/decrease and ratios online for free.
 
@@ -439,7 +440,7 @@ readers ask in the comments.
 - [Search - How to Use Search](https://easyworktools.online/blog/search) - Locate an order ID in pasted text and separate exact matches from longer references using the surrounding characters.
 - [Split Image Into Squares & Grids Online | EasyWorkTools](https://easyworktools.online/blog/how-to-split-an-image-into-a-grid) - Learn how to split any photo into equal squares or a custom grid for Instagram carousels and print—free and private in your browser.
 - [Text Case Converter: Upper, Lower, Title Case](https://easyworktools.online/blog/how-to-convert-text-case-online) - Learn how to convert text case online for free using EasyWorkTools.online. Step-by-step guide for uppercase, lowercase, title case, slug case and snake case.
-- [TikTok Thumbnail Downloader](https://easyworktools.online/blog/tiktok-thumbnail-downloader) - Download the cover image (thumbnail) of any public TikTok video for free. Step-by-step guide using EasyWorkTools.online's TikTok thumbnail downloader.
+- [TikTok Thumbnail Downloader](https://easyworktools.online/blog/tiktok-thumbnail-downloader) - Paste a public TikTok video link to preview the available cover, check its dimensions and save the thumbnail as an original image, JPG or PNG.
 - [Title Rewriter - How to Use Title Rewriter | EasyWorkTools](https://easyworktools.online/blog/title-rewriter) - Compare title variants for a repair guide and check whether the first few words describe the fix on a narrow screen.
 - [Tone of Voice - How to Use Tone of Voice | EasyWorkTools](https://easyworktools.online/blog/tone-of-voice) - Compare two ways of delivering the same support update and test whether both keep the deadline clear.
 - [Torque Units Explained: Nm, Ft-Lb and In-Lb](https://easyworktools.online/blog/torque-units-explained) - Understand newton meters, foot-pounds and inch-pounds, how to convert between them and why torque is not the same as energy.
