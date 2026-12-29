@@ -124,6 +124,26 @@ function normalizeImageUrl(raw) {
   return url ? url.toString() : null;
 }
 
+// Classify rejected metadata without returning upstream URLs or signed parameters.
+function rejectedImage(value, source) {
+  const failure = { error: 'image-host-not-allowed', source };
+  const raw = decodeEntities(value);
+  try {
+    const url = new URL(raw);
+    const host = url.hostname;
+    failure.reason = url.protocol !== 'https:' ? 'protocol'
+      : raw.length > MAX_INPUT_URL ? 'length'
+      : hostAllowed(host, IMAGE_HOSTS) ? 'syntax'
+      : hostAllowed(host, ['tiktokcdn-eu.com']) ? 'eu-cdn'
+      : hostAllowed(host, ['tiktokcdn-in.com']) ? 'in-cdn'
+      : hostAllowed(host, ['tiktok.com']) ? 'platform'
+      : hostAllowed(host, ['tiktokv.com']) ? 'video-cdn'
+      : hostAllowed(host, ['muscdn.com']) ? 'mus-cdn'
+      : 'unrecognized';
+  } catch { failure.reason = 'malformed'; }
+  return failure;
+}
+
 function normalizeTitle(value) {
   const clean = String(value || '')
     .replace(/\r\n?/g, ' ')
@@ -318,7 +338,7 @@ async function viaOEmbed(target, platform, deadline) {
     raw = raw.replace(/-d_\d+x\d+$/, '-d_1920x1080').replace(/_\d+x\d+(\.\w+)?$/, '_1920$1');
   }
   const image = normalizeImageUrl(raw);
-  if (!image) return { error: 'image-host-not-allowed' };
+  if (!image) return rejectedImage(raw, 'embed');
   return { image, title: normalizeTitle(data.title) };
 }
 
@@ -337,7 +357,7 @@ function publicTikTokCover(html, finalUrl) {
   const cover = item.video?.cover || item.video?.originCover;
   if (!cover) return { error: 'no-image' };
   const image = normalizeImageUrl(cover);
-  if (!image) return { error: 'image-host-not-allowed' };
+  if (!image) return rejectedImage(cover, 'video');
   return { image, title: normalizeTitle(item.desc || scrapeTitle(html)) };
 }
 
@@ -367,7 +387,7 @@ async function viaScrape(target, deadline) {
     return { error: /login|Log in|not available|isn't available/i.test(html) ? 'private' : 'no-image' };
   }
   const image = normalizeImageUrl(rawImage);
-  if (!image) return { error: 'image-host-not-allowed' };
+  if (!image) return rejectedImage(rawImage, 'meta');
   return { image, title: normalizeTitle(scrapeTitle(html)) };
 }
 
@@ -511,6 +531,9 @@ export async function onRequestGet({ request }) {
       result = await viaScrape(target.toString(), deadline);
     }
 
+    if (platform === 'tiktok' && result?.error === 'image-host-not-allowed') {
+      return json({ ok: false, platform, ...result }, 502);
+    }
     if (result?.error === 'video-page-unavailable') {
       return json({ ok: false, platform, error: result.error, upstreamStatus: result.status }, 424);
     }
