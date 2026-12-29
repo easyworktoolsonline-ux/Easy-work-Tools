@@ -52,6 +52,9 @@
 <li>Turn case sensitivity on if you need an exact match.</li>
 <li>Set how much surrounding context to show, then press Find.</li>
 </ol>
+<h2>Read the results as line and column pairs</h2>
+<p>With the three sample lines above, a plain search for AB12 finds three matches. Whole words only finds two. On lines one and three the A is in column seven. The equals sign occupies column six, so counting from the first letter of the reference would give a misleading location.</p>
+<p>For a stricter test, add order=AB12-X on a fourth line. A hyphen creates a word boundary. To require the entire field, compare everything after the equals sign with AB12.</p>
 <h2>Frequently asked questions</h2><dl><dt>Why did AB120 appear in the results?</dt><dd>A substring search can stop after the first four characters. Switch to whole words or check the delimiter immediately following AB12.</dd><dt>Can I use a line number as a permanent reference?</dt><dd>Editing the log changes line positions. Keep the timestamp and a short excerpt with each reported match.</dd></dl></div><div class="article-ad-slot" aria-hidden="true"></div><div class="related-guides">
   <h2>Related guides</h2>
   <ul>

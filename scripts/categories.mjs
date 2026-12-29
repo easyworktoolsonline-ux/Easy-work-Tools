@@ -429,7 +429,6 @@ export function assertCategoryContrast() {
   const bad = [];
   const warnings = [];
   const seen = new Set();
-  const seenText = new Set();
   for (const c of CATEGORIES) {
     /* 1. the card colour must be one of the nine, used once each */
     const up = String(c.c1).toUpperCase();
@@ -445,26 +444,27 @@ export function assertCategoryContrast() {
       bad.push(`${c.title} has scrim ${c.scrim} - a black overlay would darken the exact palette colour, which must not happen`);
     }
 
-    /* 2. The title and tagline are painted in `text` directly on the card - the
-     *    light panel that briefly sat behind them has been removed - so the test
-     *    is `text` against the bare card colour. Four of the nine cannot clear
-     *    4.5:1 with white (#EA580C 3.56:1, #1493B3 3.59:1, #16A34A 3.30:1,
-     *    #11D6B2 1.86:1), and a scrim would fix that but would darken a palette
-     *    colour that is pinned to an exact value, so the shortfall is reported
-     *    rather than blocked.
-     *
-     *    `warnings` is kept for anything below AA: the build prints it rather
-     *    than swallowing it, so a future colour edit cannot quietly regress. */
-    if (!c.text) {
-      bad.push(`${c.title} has no "text" colour for the title and tagline`);
-    } else {
-      seenText.add(c.text);
-      for (const end of ['c1', 'c2']) {
-        const r = ratio(hexToRgb(c[end]), hexToRgb(c.text));
-        if (r < 4.5) warnings.push(`${c.title} ${c.text} text on ${end} ${c[end]} -> ${r.toFixed(2)}:1 (needs 4.5:1; accepted so the palette colour stays exact)`);
-      }
+    // The carousel uses tinted surfaces, including a stronger tint on hover.
+    // Keep these foregrounds and mix percentages in sync with assets-src/categories.css.
+    const accent = hexToRgb(c.c1);
+    const night = hexToRgb(({'#000000':'#94A3B8','#1D4ED8':'#60A5FA','#15803D':'#4ADE80','#0F766E':'#2DD4BF'})[up] || c.c1);
+    function check(label, ink, base, tint, share) {
+      const surface = hexToRgb(base).map((v, i) => v * (1 - share) + tint[i] * share);
+      const score = ratio(hexToRgb(ink), surface);
+      if (score < 4.5) bad.push(`${c.title} ${label} contrast ${score.toFixed(2)}:1 (needs 4.5:1)`);
     }
-/* 3. the featured-tool link sits on the card's white foot, inside a pill tinted
+    for (const share of [0.17, 0.22]) {
+      check('title', '#334155', '#FFFFFF', accent, share);
+      check('tagline', '#405064', '#FFFFFF', accent, share);
+    }
+    for (const share of [0.16, 0.22]) {
+      check('dark title', '#F8FAFC', '#111C2E', night, share);
+      check('dark tagline', '#CBD5E1', '#111C2E', night, share);
+    }
+    check('hover link', '#0F172A', '#FFFFFF', accent, 0.24);
+    check('dark link', '#F8FAFC', '#1E293B', night, 0.28);
+    check('dark hover link', '#FFFFFF', '#1E293B', night, 0.42);
+    /* 3. the featured-tool link sits on the card's white foot, inside a pill tinted
      *    12% with the card colour - so it is tested against THAT surface, not
      *    against pure white. Sizing it against white was a real bug: on the
      *    tinted pill the link measured 3.91:1 instead of 4.5:1. */
