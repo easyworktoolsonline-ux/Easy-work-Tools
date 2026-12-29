@@ -39,9 +39,9 @@
       var body = need(text);
       var term = String(opts.optTerm || opts.term || '').trim();
       if (!term) throw new Error('Type what you want to find in the "Find what" box.');
-      var mode = opts.mode || 'Plain text';
-      var cs = (opts.case || 'Case-insensitive') === 'Case-sensitive';
-      var ctx = parseInt(opts.context, 10) || 0;
+      var mode = opts.optMode || opts.mode || 'Plain text';
+      var cs = (opts.optCase || opts.case || 'Case-insensitive') === 'Case-sensitive';
+      var ctx = parseInt(opts.optContext || opts.context, 10) || 0;
 
       var re;
       if (mode === 'Regular expression') {
@@ -51,8 +51,8 @@
           throw new Error('That regular expression is not valid: ' + e.message);
         }
       } else {
-        var esc = term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-        re = new RegExp(mode === 'Whole words only' ? '\\b' + esc + '\\b' : esc, cs ? 'g' : 'gi');
+        var escapedTerm = term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        re = new RegExp(mode === 'Whole words only' ? '\\b' + escapedTerm + '\\b' : escapedTerm, cs ? 'g' : 'gi');
       }
 
       var found = [];

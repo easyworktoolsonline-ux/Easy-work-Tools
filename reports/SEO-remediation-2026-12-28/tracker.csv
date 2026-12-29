@@ -1,0 +1,469 @@
+ID,Area,URL,Issue,Status,Evidence
+1,Content,https://easyworktools.online/blog/title-rewriter,Guide/tool overlap 93.3% vs https://easyworktools.online/tools/ai-write/title-rewriter/,Revised locally,Six-word overlap 16.6%. FAQ pairs matched 2. See evidence-after.csv and desk-local.csv.
+2,Content,https://easyworktools.online/blog/search,Guide/tool overlap 92.5% vs https://easyworktools.online/tools/ai-write/search/,Revised locally,Six-word overlap 26.2%. FAQ pairs matched 2. See evidence-after.csv and desk-local.csv.
+3,Content,https://easyworktools.online/blog/word-counter,Guide/tool overlap 92.1% vs https://easyworktools.online/tools/ai-write/word-counter/,Revised locally,Six-word overlap 18.6%. FAQ pairs matched 2. See evidence-after.csv and desk-local.csv.
+4,Content,https://easyworktools.online/blog/summarize-youtube,Guide/tool overlap 91.8% vs https://easyworktools.online/tools/ai-write/summarize-youtube/,Revised locally,Six-word overlap 22.6%. FAQ pairs matched 2. See evidence-after.csv and desk-local.csv.
+5,Content,https://easyworktools.online/blog/paragraph-completer,Guide/tool overlap 91.4% vs https://easyworktools.online/tools/ai-write/paragraph-completer/,Revised locally,Six-word overlap 22.7%. FAQ pairs matched 2. See evidence-after.csv and desk-local.csv.
+6,Content,https://easyworktools.online/blog/paragraph-writer,Guide/tool overlap 91.4% vs https://easyworktools.online/tools/ai-write/paragraph-writer/,Revised locally,Six-word overlap 21.8%. FAQ pairs matched 2. See evidence-after.csv and desk-local.csv.
+7,Content,https://easyworktools.online/blog/post-writer,Guide/tool overlap 91.2% vs https://easyworktools.online/tools/ai-write/post-writer/,Revised locally,Six-word overlap 17.2%. FAQ pairs matched 2. See evidence-after.csv and desk-local.csv.
+8,Content,https://easyworktools.online/blog/content-planner,Guide/tool overlap 90.9% vs https://easyworktools.online/tools/ai-write/content-planner/,Revised locally,Six-word overlap 17.2%. FAQ pairs matched 2. See evidence-after.csv and desk-local.csv.
+9,Content,https://easyworktools.online/blog/privacy-policy-generator,Guide/tool overlap 90.9% vs https://easyworktools.online/tools/ai-write/privacy-policy-generator/,Revised locally,Six-word overlap 18.0%. FAQ pairs matched 2. See evidence-after.csv and desk-local.csv.
+10,Content,https://easyworktools.online/blog/meta-description-generator,Guide/tool overlap 90.8% vs https://easyworktools.online/tools/ai-write/meta-description-generator/,Revised locally,Six-word overlap 19.8%. FAQ pairs matched 2. See evidence-after.csv and desk-local.csv.
+11,Content,https://easyworktools.online/blog/youtube-script-writer,Guide/tool overlap 90.8% vs https://easyworktools.online/tools/ai-write/youtube-script-writer/,Revised locally,Six-word overlap 14.6%. FAQ pairs matched 2. See evidence-after.csv and desk-local.csv.
+12,Content,https://easyworktools.online/blog/cold-email-writer,Guide/tool overlap 90.7% vs https://easyworktools.online/tools/ai-write/cold-email-writer/,Revised locally,Six-word overlap 16.3%. FAQ pairs matched 2. See evidence-after.csv and desk-local.csv.
+13,Content,https://easyworktools.online/blog/essay-writer,Guide/tool overlap 90.6% vs https://easyworktools.online/tools/ai-write/essay-writer/,Revised locally,Six-word overlap 17.2%. FAQ pairs matched 2. See evidence-after.csv and desk-local.csv.
+14,Content,https://easyworktools.online/blog/content-paraphraser,Guide/tool overlap 90.4% vs https://easyworktools.online/tools/ai-write/content-paraphraser/,Revised locally,Six-word overlap 20.7%. FAQ pairs matched 2. See evidence-after.csv and desk-local.csv.
+15,Content,https://easyworktools.online/blog/article-generator,Guide/tool overlap 90.3% vs https://easyworktools.online/tools/ai-write/article-generator/,Revised locally,Six-word overlap 18.4%. FAQ pairs matched 2. See evidence-after.csv and desk-local.csv.
+16,Content,https://easyworktools.online/blog/content-improver,Guide/tool overlap 90.3% vs https://easyworktools.online/tools/ai-write/content-improver/,Revised locally,Six-word overlap 20.6%. FAQ pairs matched 2. See evidence-after.csv and desk-local.csv.
+17,Content,https://easyworktools.online/blog/content-brief-generator,Guide/tool overlap 90.2% vs https://easyworktools.online/tools/ai-write/content-brief-generator/,Revised locally,Six-word overlap 14.1%. FAQ pairs matched 2. See evidence-after.csv and desk-local.csv.
+18,Content,https://easyworktools.online/blog/content-shortener,Guide/tool overlap 29.2% vs https://easyworktools.online/tools/ai-write/content-shortener/,Revised locally,Six-word overlap 29.2%. FAQ pairs matched 4. See evidence-after.csv and desk-local.csv.
+19,Content,https://easyworktools.online/blog/blog-post-ideas,Guide/tool overlap 89.7% vs https://easyworktools.online/tools/ai-write/blog-post-ideas/,Revised locally,Six-word overlap 17.3%. FAQ pairs matched 2. See evidence-after.csv and desk-local.csv.
+20,Content,https://easyworktools.online/blog/linkedin-post-generator,Guide/tool overlap 89.7% vs https://easyworktools.online/tools/ai-write/linkedin-post-generator/,Revised locally,Six-word overlap 17.5%. FAQ pairs matched 2. See evidence-after.csv and desk-local.csv.
+21,Content,https://easyworktools.online/blog/press-release-generator,Guide/tool overlap 31.0% vs https://easyworktools.online/tools/ai-write/press-release-generator/,Revised locally,Six-word overlap 31.0%. FAQ pairs matched 5. See evidence-after.csv and desk-local.csv.
+22,Content,https://easyworktools.online/blog/landing-page-copy-generator,Guide/tool overlap 89.5% vs https://easyworktools.online/tools/ai-write/landing-page-copy-generator/,Revised locally,Six-word overlap 22.9%. FAQ pairs matched 2. See evidence-after.csv and desk-local.csv.
+23,Content,https://easyworktools.online/blog/content-summarizer,Guide/tool overlap 89.4% vs https://easyworktools.online/tools/ai-write/content-summarizer/,Revised locally,Six-word overlap 16.2%. FAQ pairs matched 2. See evidence-after.csv and desk-local.csv.
+24,Content,https://easyworktools.online/blog/ai-humanizer,Guide/tool overlap 89.2% vs https://easyworktools.online/tools/ai-write/ai-humanizer/,Revised locally,Six-word overlap 17.8%. FAQ pairs matched 2. See evidence-after.csv and desk-local.csv.
+25,Content,https://easyworktools.online/blog/grammar-fixer,Guide/tool overlap 89.1% vs https://easyworktools.online/tools/ai-write/grammar-fixer/,Revised locally,Six-word overlap 18.5%. FAQ pairs matched 2. See evidence-after.csv and desk-local.csv.
+26,Content,https://easyworktools.online/blog/tone-of-voice,Guide/tool overlap 89.1% vs https://easyworktools.online/tools/ai-write/tone-of-voice/,Revised locally,Six-word overlap 18.8%. FAQ pairs matched 2. See evidence-after.csv and desk-local.csv.
+27,Content,https://easyworktools.online/blog/blog-outline-generator,Guide/tool overlap 88.9% vs https://easyworktools.online/tools/ai-write/blog-outline-generator/,Revised locally,Six-word overlap 14.1%. FAQ pairs matched 2. See evidence-after.csv and desk-local.csv.
+28,Content,https://easyworktools.online/blog/translate,Guide/tool overlap 88.9% vs https://easyworktools.online/tools/ai-write/translate/,Revised locally,Six-word overlap 12.8%. FAQ pairs matched 2. See evidence-after.csv and desk-local.csv.
+29,Content,https://easyworktools.online/blog/article-writer,Guide/tool overlap 88.8% vs https://easyworktools.online/tools/ai-write/article-writer/,Revised locally,Six-word overlap 15.8%. FAQ pairs matched 2. See evidence-after.csv and desk-local.csv.
+30,Content,https://easyworktools.online/blog/business-name-generator,Guide/tool overlap 88.7% vs https://easyworktools.online/tools/ai-write/business-name-generator/,Revised locally,Six-word overlap 16.5%. FAQ pairs matched 2. See evidence-after.csv and desk-local.csv.
+31,Content,https://easyworktools.online/blog/blog-post-generator,Guide/tool overlap 88.6% vs https://easyworktools.online/tools/ai-write/blog-post-generator/,Revised locally,Six-word overlap 13.6%. FAQ pairs matched 2. See evidence-after.csv and desk-local.csv.
+32,Content,https://easyworktools.online/blog/purchase-agreement,Guide/tool overlap 88.4% vs https://easyworktools.online/tools/ai-write/purchase-agreement/,Revised locally,Six-word overlap 17.7%. FAQ pairs matched 2. See evidence-after.csv and desk-local.csv.
+33,Content,https://easyworktools.online/blog/faq-generator,Guide/tool overlap 88.3% vs https://easyworktools.online/tools/ai-write/faq-generator/,Revised locally,Six-word overlap 18.4%. FAQ pairs matched 2. See evidence-after.csv and desk-local.csv.
+34,Content,https://easyworktools.online/blog/ai-detector,Guide/tool overlap 88.1% vs https://easyworktools.online/tools/ai-write/ai-detector/,Revised locally,Six-word overlap 16.2%. FAQ pairs matched 2. See evidence-after.csv and desk-local.csv.
+35,Content,https://easyworktools.online/blog/nda-generator,Guide/tool overlap 88.1% vs https://easyworktools.online/tools/ai-write/nda-generator/,Revised locally,Six-word overlap 16.9%. FAQ pairs matched 2. See evidence-after.csv and desk-local.csv.
+36,Content,https://easyworktools.online/blog/article-rewriter,Guide/tool overlap 88.0% vs https://easyworktools.online/tools/ai-write/article-rewriter/,Revised locally,Six-word overlap 18.8%. FAQ pairs matched 2. See evidence-after.csv and desk-local.csv.
+37,Content,https://easyworktools.online/blog/story-generator,Guide/tool overlap 88.0% vs https://easyworktools.online/tools/ai-write/story-generator/,Revised locally,Six-word overlap 11.9%. FAQ pairs matched 2. See evidence-after.csv and desk-local.csv.
+38,Content,https://easyworktools.online/blog/bill-of-sale,Guide/tool overlap 87.7% vs https://easyworktools.online/tools/ai-write/bill-of-sale/,Revised locally,Six-word overlap 15.7%. FAQ pairs matched 2. See evidence-after.csv and desk-local.csv.
+39,Content,https://easyworktools.online/blog/blog-post-rewriter,Guide/tool overlap 87.7% vs https://easyworktools.online/tools/ai-write/blog-post-rewriter/,Revised locally,Six-word overlap 15.4%. FAQ pairs matched 2. See evidence-after.csv and desk-local.csv.
+40,Content,https://easyworktools.online/blog/real-estate-descriptions,Guide/tool overlap 87.7% vs https://easyworktools.online/tools/ai-write/real-estate-descriptions/,Revised locally,Six-word overlap 15.0%. FAQ pairs matched 2. See evidence-after.csv and desk-local.csv.
+41,Content,https://easyworktools.online/blog/ai-rephraser,Guide/tool overlap 87.5% vs https://easyworktools.online/tools/ai-write/ai-rephraser/,Revised locally,Six-word overlap 16.9%. FAQ pairs matched 2. See evidence-after.csv and desk-local.csv.
+42,Content,https://easyworktools.online/blog/business-plan-generator,Guide/tool overlap 87.5% vs https://easyworktools.online/tools/ai-write/business-plan-generator/,Revised locally,Six-word overlap 19.4%. FAQ pairs matched 2. See evidence-after.csv and desk-local.csv.
+43,Content,https://easyworktools.online/blog/poll-generator,Guide/tool overlap 87.1% vs https://easyworktools.online/tools/ai-write/poll-generator/,Revised locally,Six-word overlap 11.9%. FAQ pairs matched 2. See evidence-after.csv and desk-local.csv.
+44,Content,https://easyworktools.online/blog/sentence-rewriter,Guide/tool overlap 86.9% vs https://easyworktools.online/tools/ai-write/sentence-rewriter/,Revised locally,Six-word overlap 17.9%. FAQ pairs matched 2. See evidence-after.csv and desk-local.csv.
+45,Content,https://easyworktools.online/blog/podcast-script-writer,Guide/tool overlap 32.3% vs https://easyworktools.online/tools/ai-write/podcast-script-writer/,Revised locally,Six-word overlap 32.3%. FAQ pairs matched 5. See evidence-after.csv and desk-local.csv.
+46,Content,https://easyworktools.online/blog/instagram-story-idea,Guide/tool overlap 86.5% vs https://easyworktools.online/tools/ai-write/instagram-story-idea/,Revised locally,Six-word overlap 16.6%. FAQ pairs matched 2. See evidence-after.csv and desk-local.csv.
+47,Content,https://easyworktools.online/blog/twitter-generator,Guide/tool overlap 86.5% vs https://easyworktools.online/tools/ai-write/twitter-generator/,Revised locally,Six-word overlap 15.0%. FAQ pairs matched 2. See evidence-after.csv and desk-local.csv.
+48,Content,https://easyworktools.online/blog/tiktok-script-writer,Guide/tool overlap 86.1% vs https://easyworktools.online/tools/ai-write/tiktok-script-writer/,Revised locally,Six-word overlap 13.8%. FAQ pairs matched 2. See evidence-after.csv and desk-local.csv.
+49,Content,https://easyworktools.online/blog/trivia-generator,Guide/tool overlap 86.0% vs https://easyworktools.online/tools/ai-write/trivia-generator/,Revised locally,Six-word overlap 12.4%. FAQ pairs matched 2. See evidence-after.csv and desk-local.csv.
+50,Content,https://easyworktools.online/blog/fb-headline-generator,Guide/tool overlap 85.7% vs https://easyworktools.online/tools/ai-write/fb-headline-generator/,Revised locally,Six-word overlap 15.8%. FAQ pairs matched 2. See evidence-after.csv and desk-local.csv.
+51,Content,https://easyworktools.online/blog/paragraph-rewriter,Guide/tool overlap 85.6% vs https://easyworktools.online/tools/ai-write/paragraph-rewriter/,Revised locally,Six-word overlap 15.6%. FAQ pairs matched 2. See evidence-after.csv and desk-local.csv.
+52,Content,https://easyworktools.online/blog/business-slogan-generator,Guide/tool overlap 85.2% vs https://easyworktools.online/tools/ai-write/business-slogan-generator/,Revised locally,Six-word overlap 16.5%. FAQ pairs matched 2. See evidence-after.csv and desk-local.csv.
+53,Content,https://easyworktools.online/blog/instagram-caption-generator,Guide/tool overlap 84.8% vs https://easyworktools.online/tools/ai-write/instagram-caption-generator/,Revised locally,Six-word overlap 18.2%. FAQ pairs matched 2. See evidence-after.csv and desk-local.csv.
+54,Discovery,https://easyworktools.online/blog/content-shortener,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 3. URL is unknown to Google"
+55,Discovery,https://easyworktools.online/blog/facebook-video-thumbnail-downloader,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 11."
+56,Discovery,https://easyworktools.online/blog/how-to-add-border-and-rounded-corners-to-image,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 4."
+57,Discovery,https://easyworktools.online/blog/how-to-check-image-dimensions-and-aspect-ratio,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 4."
+58,Discovery,https://easyworktools.online/blog/how-to-compare-two-images-online,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 4."
+59,Discovery,https://easyworktools.online/blog/how-to-count-words-and-characters,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 5."
+60,Discovery,https://easyworktools.online/blog/how-to-edit-photos-online-free,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 7."
+61,Discovery,https://easyworktools.online/blog/how-to-extract-emails-and-urls-from-text,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 3."
+62,Discovery,https://easyworktools.online/blog/how-to-remove-duplicate-lines-from-a-list,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 5."
+63,Discovery,https://easyworktools.online/blog/how-to-resize-images-for-every-social-platform,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 4."
+64,Discovery,https://easyworktools.online/blog/how-to-sort-a-list-alphabetically-online,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 5."
+65,Discovery,https://easyworktools.online/blog/how-to-verify-an-image-file-is-genuine,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 5."
+66,Discovery,https://easyworktools.online/blog/podcast-script-writer,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 3."
+67,Discovery,https://easyworktools.online/blog/press-release-generator,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 3."
+68,Discovery,https://easyworktools.online/blog/url-encoding-explained,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 5."
+69,Discovery,https://easyworktools.online/blog/us-vs-uk-gallons,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 4."
+70,Discovery,https://easyworktools.online/blog/what-is-flesch-reading-ease-score,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 3."
+71,Discovery,https://easyworktools.online/categories/developer/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 399."
+72,Discovery,https://easyworktools.online/categories/pdf/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 399. Discovered - currently not indexed"
+73,Discovery,https://easyworktools.online/categories/seo/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 399."
+74,Discovery,https://easyworktools.online/categories/video-audio/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 399."
+75,Discovery,https://easyworktools.online/tools/ai-write/blog-post-rewriter/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 8."
+76,Discovery,https://easyworktools.online/tools/ai-write/business-name-generator/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 10."
+77,Discovery,https://easyworktools.online/tools/ai-write/business-slogan-generator/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 12."
+78,Discovery,https://easyworktools.online/tools/ai-write/cold-email-writer/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 10."
+79,Discovery,https://easyworktools.online/tools/ai-write/content-brief-generator/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 10."
+80,Discovery,https://easyworktools.online/tools/ai-write/content-paraphraser/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 11."
+81,Discovery,https://easyworktools.online/tools/ai-write/essay-writer/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 9."
+82,Discovery,https://easyworktools.online/tools/ai-write/explain-it/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 8."
+83,Discovery,https://easyworktools.online/tools/ai-write/faq-generator/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 8."
+84,Discovery,https://easyworktools.online/tools/ai-write/fb-headline-generator/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 9."
+85,Discovery,https://easyworktools.online/tools/ai-write/grammar-fixer/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 8."
+86,Discovery,https://easyworktools.online/tools/ai-write/instagram-caption-generator/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 8."
+87,Discovery,https://easyworktools.online/tools/ai-write/instagram-story-idea/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 10."
+88,Discovery,https://easyworktools.online/tools/ai-write/landing-page-copy-generator/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 10."
+89,Discovery,https://easyworktools.online/tools/ai-write/linkedin-post-generator/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 9."
+90,Discovery,https://easyworktools.online/tools/ai-write/paragraph-completer/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 9."
+91,Discovery,https://easyworktools.online/tools/ai-write/paragraph-rewriter/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 9."
+92,Discovery,https://easyworktools.online/tools/ai-write/paragraph-writer/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 10."
+93,Discovery,https://easyworktools.online/tools/ai-write/poll-generator/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 8."
+94,Discovery,https://easyworktools.online/tools/ai-write/post-writer/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 7."
+95,Discovery,https://easyworktools.online/tools/ai-write/press-release-generator/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 7."
+96,Discovery,https://easyworktools.online/tools/ai-write/search/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 7.  Corrected option keys. Whole words 2, anchored regex 1, literal dot 1."
+97,Discovery,https://easyworktools.online/tools/ai-write/sentence-rewriter/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 10."
+98,Discovery,https://easyworktools.online/tools/ai-write/story-generator/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 8."
+99,Discovery,https://easyworktools.online/tools/ai-write/summarize-youtube/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 7."
+100,Discovery,https://easyworktools.online/tools/ai-write/tiktok-script-writer/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 10."
+101,Discovery,https://easyworktools.online/tools/ai-write/trivia-generator/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 9."
+102,Discovery,https://easyworktools.online/tools/ai-write/twitter-generator/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 9."
+103,Discovery,https://easyworktools.online/tools/ai-write/youtube-script-writer/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 10."
+104,Discovery,https://easyworktools.online/tools/audio-converter/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 4."
+105,Discovery,https://easyworktools.online/tools/audio-trimmer/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 7."
+106,Discovery,https://easyworktools.online/tools/bmi-calculator/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 8."
+107,Discovery,https://easyworktools.online/tools/canonical-robots-checker/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 9."
+108,Discovery,https://easyworktools.online/tools/color-contrast-checker/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 7."
+109,Discovery,https://easyworktools.online/tools/compound-interest-calculator/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 6."
+110,Discovery,https://easyworktools.online/tools/cron-expression-parser/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 3."
+111,Discovery,https://easyworktools.online/tools/cubic-inches-to-cc/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 4."
+112,Discovery,https://easyworktools.online/tools/cups-to-tablespoons/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 7."
+113,Discovery,https://easyworktools.online/tools/date-duration-calculator/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 4."
+114,Discovery,https://easyworktools.online/tools/easy-thumbnail-downloader/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 13."
+115,Discovery,https://easyworktools.online/tools/find-and-replace/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 15."
+116,Discovery,https://easyworktools.online/tools/free-image-compressor/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 35."
+117,Discovery,https://easyworktools.online/tools/gif-to-pdf/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 5."
+118,Discovery,https://easyworktools.online/tools/hash-generator/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 9."
+119,Discovery,https://easyworktools.online/tools/heic-to-jpg-converter/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 11."
+120,Discovery,https://easyworktools.online/tools/heic-to-pdf/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 5."
+121,Discovery,https://easyworktools.online/tools/hex-to-decimal/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 6."
+122,Discovery,https://easyworktools.online/tools/hreflang-generator/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 10."
+123,Discovery,https://easyworktools.online/tools/html-css-js-minifier/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 15."
+124,Discovery,https://easyworktools.online/tools/html-entity-encoder-decoder/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 13."
+125,Discovery,https://easyworktools.online/tools/http-header-checker/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 6."
+126,Discovery,https://easyworktools.online/tools/image-color-picker/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 8."
+127,Discovery,https://easyworktools.online/tools/image-compare/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 8."
+128,Discovery,https://easyworktools.online/tools/image-filters/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 4."
+129,Discovery,https://easyworktools.online/tools/image-merge-stitch/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 10."
+130,Discovery,https://easyworktools.online/tools/image-to-base64/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 8."
+131,Discovery,https://easyworktools.online/tools/image-watermark/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 14."
+132,Discovery,https://easyworktools.online/tools/jpg-to-avif/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 4."
+133,Discovery,https://easyworktools.online/tools/jpg-to-pdf/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 8."
+134,Discovery,https://easyworktools.online/tools/jpg-to-svg/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 5."
+135,Discovery,https://easyworktools.online/tools/json-csv-converter/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 12."
+136,Discovery,https://easyworktools.online/tools/json-diff-checker/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 4."
+137,Discovery,https://easyworktools.online/tools/jwt-decoder/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 9."
+138,Discovery,https://easyworktools.online/tools/kb-to-mb/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 8."
+139,Discovery,https://easyworktools.online/tools/keyword-density-checker/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 10."
+140,Discovery,https://easyworktools.online/tools/loan-emi-calculator/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 4."
+141,Discovery,https://easyworktools.online/tools/markdown-html-converter/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 8."
+142,Discovery,https://easyworktools.online/tools/meme-generator/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 4."
+143,Discovery,https://easyworktools.online/tools/meta-tag-generator/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 10."
+144,Discovery,https://easyworktools.online/tools/mpa-to-psi/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 5."
+145,Discovery,https://easyworktools.online/tools/password-generator/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 7."
+146,Discovery,https://easyworktools.online/tools/pdf-add-images/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 3."
+147,Discovery,https://easyworktools.online/tools/pdf-add-text/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 10."
+148,Discovery,https://easyworktools.online/tools/pdf-annotate/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 5."
+149,Discovery,https://easyworktools.online/tools/pdf-booklet/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 5."
+150,Discovery,https://easyworktools.online/tools/pdf-crop/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 5."
+151,Discovery,https://easyworktools.online/tools/pdf-delete-pages/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 6."
+152,Discovery,https://easyworktools.online/tools/pdf-extract-text/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 6."
+153,Discovery,https://easyworktools.online/tools/pdf-flatten/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 5."
+154,Discovery,https://easyworktools.online/tools/pdf-merge/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 14. Crawled - currently not indexed"
+155,Discovery,https://easyworktools.online/tools/pdf-metadata-editor/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 8."
+156,Discovery,https://easyworktools.online/tools/pdf-organizer/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 35."
+157,Discovery,https://easyworktools.online/tools/pdf-overlay/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 4."
+158,Discovery,https://easyworktools.online/tools/pdf-page-size-checker/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 5."
+159,Discovery,https://easyworktools.online/tools/pdf-rearrange/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 5."
+160,Discovery,https://easyworktools.online/tools/pdf-repair/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 4."
+161,Discovery,https://easyworktools.online/tools/pdf-rotate/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 10."
+162,Discovery,https://easyworktools.online/tools/pdf-sign/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 5."
+163,Discovery,https://easyworktools.online/tools/pdf-split/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 5."
+164,Discovery,https://easyworktools.online/tools/pdf-summarize/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 4."
+165,Discovery,https://easyworktools.online/tools/pdf-to-epub/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 5."
+166,Discovery,https://easyworktools.online/tools/pdf-to-png/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 9."
+167,Discovery,https://easyworktools.online/tools/pdf-to-ppt/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 3."
+168,Discovery,https://easyworktools.online/tools/percentage-calculator/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 10."
+169,Discovery,https://easyworktools.online/tools/png-to-avif/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 7."
+170,Discovery,https://easyworktools.online/tools/png-to-tiff/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 6."
+171,Discovery,https://easyworktools.online/tools/regex-tester/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 13."
+172,Discovery,https://easyworktools.online/tools/remove-background-from-image/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 4."
+173,Discovery,https://easyworktools.online/tools/remove-duplicate-lines/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 10."
+174,Discovery,https://easyworktools.online/tools/robots-txt-generator/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 6."
+175,Discovery,https://easyworktools.online/tools/schema-markup-generator/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 6."
+176,Discovery,https://easyworktools.online/tools/seo-page-analyzer/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 8."
+177,Discovery,https://easyworktools.online/tools/sql-formatter/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 3."
+178,Discovery,https://easyworktools.online/tools/svg-optimizer/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 12."
+179,Discovery,https://easyworktools.online/tools/text-compare/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 9."
+180,Discovery,https://easyworktools.online/tools/text-extractor/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 7."
+181,Discovery,https://easyworktools.online/tools/text-sorter-line-counter/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 9."
+182,Discovery,https://easyworktools.online/tools/tiff-to-jpg/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 5."
+183,Discovery,https://easyworktools.online/tools/tiff-to-png/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 6."
+184,Discovery,https://easyworktools.online/tools/tiff-to-svg/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 5."
+185,Discovery,https://easyworktools.online/tools/unit-converter/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 5."
+186,Discovery,https://easyworktools.online/tools/url-parser/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 11."
+187,Discovery,https://easyworktools.online/tools/url-slug-generator/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 9."
+188,Discovery,https://easyworktools.online/tools/utm-builder/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 4."
+189,Discovery,https://easyworktools.online/tools/uuid-generator/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 8."
+190,Discovery,https://easyworktools.online/tools/video-compressor/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 8."
+191,Discovery,https://easyworktools.online/tools/video-trimmer/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 7."
+192,Discovery,https://easyworktools.online/tools/watts-to-amps/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 6."
+193,Discovery,https://easyworktools.online/tools/word-character-counter/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 15."
+194,Discovery,https://easyworktools.online/tools/xml-sitemap-generator/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 6."
+195,Discovery,https://easyworktools.online/tools/yaml-json-converter/,"Discovered, no crawl date in 25 Dec report",Google pending,"HTTP 200, self canonical. Local incoming pages 3."
+196,Sitemap delta,https://easyworktools.online/blog/how-to-convert-bmp-to-pdf,Current sitemap differs from GSC index snapshot,Monitor,"Present in current sitemap, absent from export. Check URL Inspection."
+197,Sitemap delta,https://easyworktools.online/blog/how-to-protect-pdf,Current sitemap differs from GSC index snapshot,Monitor,"Present in current sitemap, absent from export. Check URL Inspection."
+198,Sitemap delta,https://easyworktools.online/blog/real-estate-descriptions.html,Current sitemap differs from GSC index snapshot,Retired URL,Historical URL. See live HTTP check.
+199,Sitemap delta,https://easyworktools.online/tools/pdf-edit/,Current sitemap differs from GSC index snapshot,Retired URL,Indexed legacy URL now 404. Previous retirement requirement retained. Consider a direct 301 to /tools/pdf-editor/ if approved.
+200,Sitemap delta,https://easyworktools.online/tools/pdf-editor/,Current sitemap differs from GSC index snapshot,Monitor,"Present in current sitemap, absent from export. Check URL Inspection."
+201,Sitemap delta,https://easyworktools.online/tools/pdf-protect/,Current sitemap differs from GSC index snapshot,Monitor,"Present in current sitemap, absent from export. Check URL Inspection."
+202,Sitemap delta,https://easyworktools.online/tools/pdf-unlock/,Current sitemap differs from GSC index snapshot,Monitor,"Present in current sitemap, absent from export. Check URL Inspection."
+203,Sitemap delta,https://easyworktools.online/tools/tiff-to-pdf/,Current sitemap differs from GSC index snapshot,Monitor,"Present in current sitemap, absent from export. Check URL Inspection."
+204,Links,https://easyworktools.online/blog/how-to-convert-bmp-to-pdf,Broken link https://easyworktools.online/blog/cookies,Fixed locally,Resolved link to /cookies
+205,Links,https://easyworktools.online/blog/how-to-convert-tiff-to-pdf,Broken link https://easyworktools.online/blog/cookies,Fixed locally,Resolved link to /cookies
+206,Links,https://easyworktools.online/blog/how-to-protect-pdf,Broken link https://easyworktools.online/blog/cookies,Fixed locally,Resolved link to /cookies
+207,Links,https://easyworktools.online/blog/how-to-unlock-pdf,Broken link https://easyworktools.online/blog/cookies,Fixed locally,Resolved link to /cookies
+208,Links,https://easyworktools.online/tools/bmp-to-pdf/,Broken link https://easyworktools.online/tools/bmp-to-pdf/cookies,Fixed locally,Resolved link to /cookies
+209,Links,https://easyworktools.online/tools/mbps-to-mbs/,Broken link https://easyworktools.online/tools/gbps-to-mbps/,Fixed locally,Removed link to missing converter
+210,Links,https://easyworktools.online/tools/mbps-to-mbs/,Broken link https://easyworktools.online/tools/kbps-to-mbps/,Fixed locally,Removed link to missing converter
+211,Links,https://easyworktools.online/tools/pdf-editor/,Broken link https://easyworktools.online/tools/pdf-editor/cookies,Fixed locally,Resolved link to /cookies
+212,Links,https://easyworktools.online/tools/pdf-protect/,Broken link https://easyworktools.online/tools/pdf-protect/cookies,Fixed locally,Resolved link to /cookies
+213,Links,https://easyworktools.online/tools/pdf-unlock/,Broken link https://easyworktools.online/tools/pdf-unlock/cookies,Fixed locally,Resolved link to /cookies
+214,Links,https://easyworktools.online/tools/tiff-to-pdf/,Broken link https://easyworktools.online/tools/tiff-to-pdf/cookies,Fixed locally,Resolved link to /cookies
+215,Tool,https://easyworktools.online/tools/age-calculator/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+216,Tool,https://easyworktools.online/tools/ai-write/ai-detector/,Verify tool renders and exposes a working interface,Output observed,See editor-tests.jsonl
+217,Tool,https://easyworktools.online/tools/ai-write/ai-humanizer/,Verify tool renders and exposes a working interface,Output observed,See editor-tests.jsonl
+218,Tool,https://easyworktools.online/tools/ai-write/ai-rephraser/,Verify tool renders and exposes a working interface,Output observed,See editor-tests.jsonl
+219,Tool,https://easyworktools.online/tools/ai-write/article-generator/,Verify tool renders and exposes a working interface,Output observed,See editor-tests.jsonl
+220,Tool,https://easyworktools.online/tools/ai-write/article-rewriter/,Verify tool renders and exposes a working interface,Output observed,See editor-tests.jsonl
+221,Tool,https://easyworktools.online/tools/ai-write/article-writer/,Verify tool renders and exposes a working interface,Output observed,See editor-tests.jsonl
+222,Tool,https://easyworktools.online/tools/ai-write/bill-of-sale/,Verify tool renders and exposes a working interface,Output observed,See editor-tests.jsonl
+223,Tool,https://easyworktools.online/tools/ai-write/blog-outline-generator/,Verify tool renders and exposes a working interface,Output observed,See editor-tests.jsonl
+224,Tool,https://easyworktools.online/tools/ai-write/blog-post-generator/,Verify tool renders and exposes a working interface,Output observed,See editor-tests.jsonl
+225,Tool,https://easyworktools.online/tools/ai-write/blog-post-ideas/,Verify tool renders and exposes a working interface,Output observed,See editor-tests.jsonl
+226,Tool,https://easyworktools.online/tools/ai-write/blog-post-rewriter/,Verify tool renders and exposes a working interface,Output observed,See editor-tests.jsonl
+227,Tool,https://easyworktools.online/tools/ai-write/business-name-generator/,Verify tool renders and exposes a working interface,Output observed,See editor-tests.jsonl
+228,Tool,https://easyworktools.online/tools/ai-write/business-plan-generator/,Verify tool renders and exposes a working interface,Output observed,See editor-tests.jsonl
+229,Tool,https://easyworktools.online/tools/ai-write/business-slogan-generator/,Verify tool renders and exposes a working interface,Output observed,See editor-tests.jsonl
+230,Tool,https://easyworktools.online/tools/ai-write/cold-email-writer/,Verify tool renders and exposes a working interface,Output observed,See editor-tests.jsonl
+231,Tool,https://easyworktools.online/tools/ai-write/content-brief-generator/,Verify tool renders and exposes a working interface,Output observed,See editor-tests.jsonl
+232,Tool,https://easyworktools.online/tools/ai-write/content-improver/,Verify tool renders and exposes a working interface,Output observed,See editor-tests.jsonl
+233,Tool,https://easyworktools.online/tools/ai-write/content-paraphraser/,Verify tool renders and exposes a working interface,Output observed,See editor-tests.jsonl
+234,Tool,https://easyworktools.online/tools/ai-write/content-planner/,Verify tool renders and exposes a working interface,Output observed,See editor-tests.jsonl
+235,Tool,https://easyworktools.online/tools/ai-write/content-shortener/,Verify tool renders and exposes a working interface,Output observed,See editor-tests.jsonl
+236,Tool,https://easyworktools.online/tools/ai-write/content-summarizer/,Verify tool renders and exposes a working interface,Output observed,See editor-tests.jsonl
+237,Tool,https://easyworktools.online/tools/ai-write/essay-writer/,Verify tool renders and exposes a working interface,Output observed,See editor-tests.jsonl
+238,Tool,https://easyworktools.online/tools/ai-write/explain-it/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+239,Tool,https://easyworktools.online/tools/ai-write/faq-generator/,Verify tool renders and exposes a working interface,Output observed,See editor-tests.jsonl
+240,Tool,https://easyworktools.online/tools/ai-write/fb-headline-generator/,Verify tool renders and exposes a working interface,Output observed,See editor-tests.jsonl
+241,Tool,https://easyworktools.online/tools/ai-write/grammar-fixer/,Verify tool renders and exposes a working interface,Output observed,See editor-tests.jsonl
+242,Tool,https://easyworktools.online/tools/ai-write/instagram-caption-generator/,Verify tool renders and exposes a working interface,Output observed,See editor-tests.jsonl
+243,Tool,https://easyworktools.online/tools/ai-write/instagram-story-idea/,Verify tool renders and exposes a working interface,Output observed,See editor-tests.jsonl
+244,Tool,https://easyworktools.online/tools/ai-write/landing-page-copy-generator/,Verify tool renders and exposes a working interface,Output observed,See editor-tests.jsonl
+245,Tool,https://easyworktools.online/tools/ai-write/linkedin-post-generator/,Verify tool renders and exposes a working interface,Output observed,See editor-tests.jsonl
+246,Tool,https://easyworktools.online/tools/ai-write/meta-description-generator/,Verify tool renders and exposes a working interface,Output observed,See editor-tests.jsonl
+247,Tool,https://easyworktools.online/tools/ai-write/nda-generator/,Verify tool renders and exposes a working interface,Output observed,See editor-tests.jsonl
+248,Tool,https://easyworktools.online/tools/ai-write/paragraph-completer/,Verify tool renders and exposes a working interface,Output observed,See editor-tests.jsonl
+249,Tool,https://easyworktools.online/tools/ai-write/paragraph-rewriter/,Verify tool renders and exposes a working interface,Output observed,See editor-tests.jsonl
+250,Tool,https://easyworktools.online/tools/ai-write/paragraph-writer/,Verify tool renders and exposes a working interface,Output observed,See editor-tests.jsonl
+251,Tool,https://easyworktools.online/tools/ai-write/podcast-script-writer/,Verify tool renders and exposes a working interface,Output observed,See editor-tests.jsonl
+252,Tool,https://easyworktools.online/tools/ai-write/poll-generator/,Verify tool renders and exposes a working interface,Output observed,See editor-tests.jsonl
+253,Tool,https://easyworktools.online/tools/ai-write/post-writer/,Verify tool renders and exposes a working interface,Output observed,See editor-tests.jsonl
+254,Tool,https://easyworktools.online/tools/ai-write/press-release-generator/,Verify tool renders and exposes a working interface,Output observed,See editor-tests.jsonl
+255,Tool,https://easyworktools.online/tools/ai-write/privacy-policy-generator/,Verify tool renders and exposes a working interface,Output observed,See editor-tests.jsonl
+256,Tool,https://easyworktools.online/tools/ai-write/purchase-agreement/,Verify tool renders and exposes a working interface,Output observed,See editor-tests.jsonl
+257,Tool,https://easyworktools.online/tools/ai-write/real-estate-descriptions/,Verify tool renders and exposes a working interface,Output observed,See editor-tests.jsonl
+258,Tool,https://easyworktools.online/tools/ai-write/search/,Verify tool renders and exposes a working interface,Output observed,"Fixed variable shadowing. AB12 returned 3 matches. Corrected option keys. Whole words 2, anchored regex 1, literal dot 1."
+259,Tool,https://easyworktools.online/tools/ai-write/sentence-rewriter/,Verify tool renders and exposes a working interface,Output observed,See editor-tests.jsonl
+260,Tool,https://easyworktools.online/tools/ai-write/story-generator/,Verify tool renders and exposes a working interface,Output observed,See editor-tests.jsonl
+261,Tool,https://easyworktools.online/tools/ai-write/summarize-youtube/,Verify tool renders and exposes a working interface,Output observed,See editor-tests.jsonl
+262,Tool,https://easyworktools.online/tools/ai-write/tiktok-script-writer/,Verify tool renders and exposes a working interface,Output observed,See editor-tests.jsonl
+263,Tool,https://easyworktools.online/tools/ai-write/title-rewriter/,Verify tool renders and exposes a working interface,Output observed,See editor-tests.jsonl
+264,Tool,https://easyworktools.online/tools/ai-write/tone-of-voice/,Verify tool renders and exposes a working interface,Output observed,See editor-tests.jsonl
+265,Tool,https://easyworktools.online/tools/ai-write/translate/,Verify tool renders and exposes a working interface,Output observed,See editor-tests.jsonl
+266,Tool,https://easyworktools.online/tools/ai-write/trivia-generator/,Verify tool renders and exposes a working interface,Output observed,See editor-tests.jsonl
+267,Tool,https://easyworktools.online/tools/ai-write/twitter-generator/,Verify tool renders and exposes a working interface,Output observed,See editor-tests.jsonl
+268,Tool,https://easyworktools.online/tools/ai-write/word-counter/,Verify tool renders and exposes a working interface,Output observed,See editor-tests.jsonl
+269,Tool,https://easyworktools.online/tools/ai-write/youtube-script-writer/,Verify tool renders and exposes a working interface,Output observed,See editor-tests.jsonl
+270,Tool,https://easyworktools.online/tools/amps-per-meter-to-oersted/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+271,Tool,https://easyworktools.online/tools/amps-to-watts/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+272,Tool,https://easyworktools.online/tools/audio-converter/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+273,Tool,https://easyworktools.online/tools/audio-trimmer/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+274,Tool,https://easyworktools.online/tools/base64-encoder-decoder/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+275,Tool,https://easyworktools.online/tools/bmi-calculator/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+276,Tool,https://easyworktools.online/tools/bmp-to-pdf/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+277,Tool,https://easyworktools.online/tools/btu-to-kwh/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+278,Tool,https://easyworktools.online/tools/canonical-robots-checker/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+279,Tool,https://easyworktools.online/tools/celsius-to-fahrenheit/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+280,Tool,https://easyworktools.online/tools/chart-maker/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+281,Tool,https://easyworktools.online/tools/cm-to-feet/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+282,Tool,https://easyworktools.online/tools/cm-to-inches/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+283,Tool,https://easyworktools.online/tools/color-contrast-checker/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+284,Tool,https://easyworktools.online/tools/color-picker-converter/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+285,Tool,https://easyworktools.online/tools/compound-interest-calculator/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+286,Tool,https://easyworktools.online/tools/cp-to-pa-s/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+287,Tool,https://easyworktools.online/tools/cron-expression-parser/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+288,Tool,https://easyworktools.online/tools/cubic-inches-to-cc/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+289,Tool,https://easyworktools.online/tools/cups-to-tablespoons/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+290,Tool,https://easyworktools.online/tools/date-duration-calculator/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+291,Tool,https://easyworktools.online/tools/easy-image-resizer/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+292,Tool,https://easyworktools.online/tools/easy-thumbnail-downloader/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+293,Tool,https://easyworktools.online/tools/fahrenheit-to-kelvin/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+294,Tool,https://easyworktools.online/tools/favicon-generator/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+295,Tool,https://easyworktools.online/tools/feet-head-to-psi/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+296,Tool,https://easyworktools.online/tools/find-and-replace/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+297,Tool,https://easyworktools.online/tools/font-awesome-to-png/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+298,Tool,https://easyworktools.online/tools/fraction-to-mm/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+299,Tool,https://easyworktools.online/tools/free-image-compressor/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+300,Tool,https://easyworktools.online/tools/fuel-l100km-to-mpg/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+301,Tool,https://easyworktools.online/tools/gif-to-apng/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+302,Tool,https://easyworktools.online/tools/gif-to-pdf/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+303,Tool,https://easyworktools.online/tools/grams-to-ounces/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+304,Tool,https://easyworktools.online/tools/grams-to-pounds/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+305,Tool,https://easyworktools.online/tools/hash-generator/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+306,Tool,https://easyworktools.online/tools/heic-to-avif/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+307,Tool,https://easyworktools.online/tools/heic-to-jpg-converter/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+308,Tool,https://easyworktools.online/tools/heic-to-pdf/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+309,Tool,https://easyworktools.online/tools/heic-to-png/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+310,Tool,https://easyworktools.online/tools/hex-to-binary/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+311,Tool,https://easyworktools.online/tools/hex-to-decimal/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+312,Tool,https://easyworktools.online/tools/hp-to-kw/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+313,Tool,https://easyworktools.online/tools/hreflang-generator/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+314,Tool,https://easyworktools.online/tools/html-css-js-minifier/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+315,Tool,https://easyworktools.online/tools/html-entity-encoder-decoder/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+316,Tool,https://easyworktools.online/tools/http-header-checker/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+317,Tool,https://easyworktools.online/tools/image-background-color/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+318,Tool,https://easyworktools.online/tools/image-border-rounded/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+319,Tool,https://easyworktools.online/tools/image-collage-maker/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+320,Tool,https://easyworktools.online/tools/image-color-picker/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+321,Tool,https://easyworktools.online/tools/image-compare/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+322,Tool,https://easyworktools.online/tools/image-crop-rotate/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+323,Tool,https://easyworktools.online/tools/image-dimensions-checker/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+324,Tool,https://easyworktools.online/tools/image-editor/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+325,Tool,https://easyworktools.online/tools/image-filters/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+326,Tool,https://easyworktools.online/tools/image-format-converter/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+327,Tool,https://easyworktools.online/tools/image-hash-checker/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+328,Tool,https://easyworktools.online/tools/image-merge-stitch/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+329,Tool,https://easyworktools.online/tools/image-metadata-viewer/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+330,Tool,https://easyworktools.online/tools/image-splitter/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+331,Tool,https://easyworktools.online/tools/image-to-base64/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+332,Tool,https://easyworktools.online/tools/image-watermark/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+333,Tool,https://easyworktools.online/tools/inches-to-feet/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+334,Tool,https://easyworktools.online/tools/jpeg-compressor/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+335,Tool,https://easyworktools.online/tools/jpg-to-avif/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+336,Tool,https://easyworktools.online/tools/jpg-to-gif/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+337,Tool,https://easyworktools.online/tools/jpg-to-pdf/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+338,Tool,https://easyworktools.online/tools/jpg-to-svg/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+339,Tool,https://easyworktools.online/tools/jpg-to-tiff/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+340,Tool,https://easyworktools.online/tools/json-csv-converter/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+341,Tool,https://easyworktools.online/tools/json-diff-checker/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+342,Tool,https://easyworktools.online/tools/json-formatter/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+343,Tool,https://easyworktools.online/tools/jwt-decoder/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+344,Tool,https://easyworktools.online/tools/kb-to-mb/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+345,Tool,https://easyworktools.online/tools/keyword-density-checker/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+346,Tool,https://easyworktools.online/tools/kg-m3-to-g-cm3/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+347,Tool,https://easyworktools.online/tools/khz-to-hz/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+348,Tool,https://easyworktools.online/tools/knots-to-mph/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+349,Tool,https://easyworktools.online/tools/lbs-to-kg/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+350,Tool,https://easyworktools.online/tools/line-list-tools/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+351,Tool,https://easyworktools.online/tools/liters-to-gallons/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+352,Tool,https://easyworktools.online/tools/liters-to-milliliters/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+353,Tool,https://easyworktools.online/tools/liters-to-uk-gallons/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+354,Tool,https://easyworktools.online/tools/loan-emi-calculator/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+355,Tool,https://easyworktools.online/tools/lorem-ipsum-generator/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+356,Tool,https://easyworktools.online/tools/lpm-to-gpm/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+357,Tool,https://easyworktools.online/tools/make-background-transparent/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+358,Tool,https://easyworktools.online/tools/markdown-html-converter/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+359,Tool,https://easyworktools.online/tools/markdown-previewer/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+360,Tool,https://easyworktools.online/tools/mbps-to-mbs/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+361,Tool,https://easyworktools.online/tools/meme-generator/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+362,Tool,https://easyworktools.online/tools/meta-tag-generator/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+363,Tool,https://easyworktools.online/tools/miles-to-km/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+364,Tool,https://easyworktools.online/tools/ml-to-oz/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+365,Tool,https://easyworktools.online/tools/mm-to-inches/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+366,Tool,https://easyworktools.online/tools/mpa-to-psi/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+367,Tool,https://easyworktools.online/tools/mph-to-kph/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+368,Tool,https://easyworktools.online/tools/newtons-to-pounds-force/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+369,Tool,https://easyworktools.online/tools/nm-to-ft-lbs/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+370,Tool,https://easyworktools.online/tools/online-text-case-converter/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+371,Tool,https://easyworktools.online/tools/pace-to-mph/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+372,Tool,https://easyworktools.online/tools/password-generator/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+373,Tool,https://easyworktools.online/tools/pdf-add-images/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+374,Tool,https://easyworktools.online/tools/pdf-add-text/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+375,Tool,https://easyworktools.online/tools/pdf-annotate/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+376,Tool,https://easyworktools.online/tools/pdf-booklet/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+377,Tool,https://easyworktools.online/tools/pdf-compressor/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+378,Tool,https://easyworktools.online/tools/pdf-create/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+379,Tool,https://easyworktools.online/tools/pdf-crop/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+380,Tool,https://easyworktools.online/tools/pdf-delete-pages/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+381,Tool,https://easyworktools.online/tools/pdf-editor/,Verify tool renders and exposes a working interface,Rendered,Upload screen confirmed on delayed retry
+382,Tool,https://easyworktools.online/tools/pdf-extract-images/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+383,Tool,https://easyworktools.online/tools/pdf-extract-text/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+384,Tool,https://easyworktools.online/tools/pdf-flatten/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+385,Tool,https://easyworktools.online/tools/pdf-merge/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+386,Tool,https://easyworktools.online/tools/pdf-metadata-editor/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+387,Tool,https://easyworktools.online/tools/pdf-organizer/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+388,Tool,https://easyworktools.online/tools/pdf-overlay/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+389,Tool,https://easyworktools.online/tools/pdf-page-numbers/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+390,Tool,https://easyworktools.online/tools/pdf-page-size-checker/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+391,Tool,https://easyworktools.online/tools/pdf-protect/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+392,Tool,https://easyworktools.online/tools/pdf-rearrange/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+393,Tool,https://easyworktools.online/tools/pdf-repair/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+394,Tool,https://easyworktools.online/tools/pdf-rotate/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+395,Tool,https://easyworktools.online/tools/pdf-sign/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+396,Tool,https://easyworktools.online/tools/pdf-split/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+397,Tool,https://easyworktools.online/tools/pdf-summarize/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+398,Tool,https://easyworktools.online/tools/pdf-to-epub/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+399,Tool,https://easyworktools.online/tools/pdf-to-jpg/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+400,Tool,https://easyworktools.online/tools/pdf-to-png/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+401,Tool,https://easyworktools.online/tools/pdf-to-ppt/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+402,Tool,https://easyworktools.online/tools/pdf-to-text/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+403,Tool,https://easyworktools.online/tools/pdf-to-tiff/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+404,Tool,https://easyworktools.online/tools/pdf-to-word/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+405,Tool,https://easyworktools.online/tools/pdf-unlock/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+406,Tool,https://easyworktools.online/tools/pdf-watermark/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+407,Tool,https://easyworktools.online/tools/percentage-calculator/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+408,Tool,https://easyworktools.online/tools/pixels-to-inches/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+409,Tool,https://easyworktools.online/tools/png-to-avif/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+410,Tool,https://easyworktools.online/tools/png-to-eps/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+411,Tool,https://easyworktools.online/tools/png-to-gif/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+412,Tool,https://easyworktools.online/tools/png-to-pdf/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+413,Tool,https://easyworktools.online/tools/png-to-svg/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+414,Tool,https://easyworktools.online/tools/png-to-tiff/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+415,Tool,https://easyworktools.online/tools/pounds-to-stone/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+416,Tool,https://easyworktools.online/tools/profile-photo-maker/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+417,Tool,https://easyworktools.online/tools/psi-to-bar/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+418,Tool,https://easyworktools.online/tools/qr-code-generator/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+419,Tool,https://easyworktools.online/tools/readability-checker/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+420,Tool,https://easyworktools.online/tools/readability-score-checker/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+421,Tool,https://easyworktools.online/tools/redirect-rules-generator/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+422,Tool,https://easyworktools.online/tools/regex-tester/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+423,Tool,https://easyworktools.online/tools/remove-background-from-image/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+424,Tool,https://easyworktools.online/tools/remove-duplicate-lines/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+425,Tool,https://easyworktools.online/tools/robots-txt-generator/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+426,Tool,https://easyworktools.online/tools/schema-markup-generator/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+427,Tool,https://easyworktools.online/tools/seo-page-analyzer/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+428,Tool,https://easyworktools.online/tools/serp-snippet-preview/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+429,Tool,https://easyworktools.online/tools/social-share-preview/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+430,Tool,https://easyworktools.online/tools/sql-formatter/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+431,Tool,https://easyworktools.online/tools/square-feet-to-square-meters/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+432,Tool,https://easyworktools.online/tools/svg-optimizer/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+433,Tool,https://easyworktools.online/tools/tb-to-gb/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+434,Tool,https://easyworktools.online/tools/text-cleaner/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+435,Tool,https://easyworktools.online/tools/text-compare/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+436,Tool,https://easyworktools.online/tools/text-extractor/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+437,Tool,https://easyworktools.online/tools/text-sorter-line-counter/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+438,Tool,https://easyworktools.online/tools/tiff-to-jpg/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+439,Tool,https://easyworktools.online/tools/tiff-to-pdf/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+440,Tool,https://easyworktools.online/tools/tiff-to-png/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+441,Tool,https://easyworktools.online/tools/tiff-to-svg/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+442,Tool,https://easyworktools.online/tools/time-converter/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+443,Tool,https://easyworktools.online/tools/unit-converter/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+444,Tool,https://easyworktools.online/tools/unix-timestamp-converter/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+445,Tool,https://easyworktools.online/tools/url-encoder-decoder/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+446,Tool,https://easyworktools.online/tools/url-parser/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+447,Tool,https://easyworktools.online/tools/url-slug-generator/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+448,Tool,https://easyworktools.online/tools/utm-builder/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+449,Tool,https://easyworktools.online/tools/uuid-generator/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+450,Tool,https://easyworktools.online/tools/video-compressor/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+451,Tool,https://easyworktools.online/tools/video-thumbnail-extractor/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+452,Tool,https://easyworktools.online/tools/video-trimmer/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+453,Tool,https://easyworktools.online/tools/watts-to-amps/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+454,Tool,https://easyworktools.online/tools/webp-to-avif/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+455,Tool,https://easyworktools.online/tools/webp-to-pdf/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+456,Tool,https://easyworktools.online/tools/word-character-counter/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+457,Tool,https://easyworktools.online/tools/xml-formatter/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+458,Tool,https://easyworktools.online/tools/xml-sitemap-generator/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+459,Tool,https://easyworktools.online/tools/yaml-json-converter/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+460,Tool,https://easyworktools.online/tools/youtube-tag-generator/,Verify tool renders and exposes a working interface,Rendered,Local browser smoke check only. See browser.jsonl.
+461,Site,https://easyworktools.online,ads.txt Not found in AdSense,Google pending,Public apex HTTPS 200 with publisher record. HTTP redirects. www probe inconclusive. See ads-public.txt.
+462,Site,https://easyworktools.online,207 historical 404s,Historical,Outside sitemap. See GSC REPORT.md for breakdown and sampled checks.
+463,Site,https://easyworktools.online,112 redirect sources,Expected,Redirect sources outside current sitemap. Check targets after deployment.
+464,Site,https://easyworktools.online,3 canonical alternatives,Expected,Filtered lists and search placeholder. Keep parent canonical.
+465,Site,https://easyworktools.online,4 crawled non-HTML files,Expected,"Text, XML, JSON and favicon resources."
+466,Site,https://easyworktools.online,AdSense low-value review,Review pending,53 guide revisions local only. Google decision outstanding.
+467,Site,https://easyworktools.online,Sustained genuine interest,Monitoring,No GA4 data available through Measure Organic. Track GSC clicks over time.
+468,Site,https://easyworktools.online,Production verification,Pending deployment,Repeat public checks after release.

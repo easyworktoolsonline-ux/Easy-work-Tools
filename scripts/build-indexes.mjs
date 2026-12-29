@@ -500,6 +500,9 @@ function updateFooter(html, prefix, relFile) {
     /(<div class="site-footer-col"><h3>Legal<\/h3>[\s\S]*?<\/div>)/i,
     `${categoryColumn}${exploreColumn}$1${helpColumn}`
   );
+  // Existing footer navigation can be copied from a shallower page.
+  html = html.replace(/<a href="(?:\.\.\/|\.\/)*cookies(?:\.html)?">Cookies<\/a>/g,
+    `<a href="${prefix}cookies.html">Cookies</a>`);
   html = html.replace(/<a href=["'][^"']*cookies\.html["']>Cookie Policy<\/a>/i, '');
   html = html.replace(
     /<span class="site-footer-legal">[\s\S]*?<\/span>/i,

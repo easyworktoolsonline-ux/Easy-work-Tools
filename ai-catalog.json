@@ -4,7 +4,7 @@
   "url": "https://easyworktools.online/",
   "description": "Free browser-based tools for everyday digital work. Text, image, PDF and developer utilities that mostly run in the visitor browser, with a short list of what does leave it published at https://easyworktools.online/security",
   "version": "1.0.0",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "operator": {
     "name": "EasyWorkTools.online",
     "email": "info@easyworktools.online"
@@ -5368,7 +5368,7 @@
     {
       "title": "AI Detector - How to Use AI Detector | EasyWorkTools.online",
       "url": "https://easyworktools.online/blog/ai-detector",
-      "description": "Detect AI-generated patterns in your text with this free AI content detector. Review writing authenticity, get quick insights, and improve content quality.",
+      "description": "Compare two versions of the same passage to see how sentence length and punctuation affect a style score.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -5379,7 +5379,7 @@
     {
       "title": "AI Humanizer - How to Use AI Humanizer | EasyWorkTools",
       "url": "https://easyworktools.online/blog/ai-humanizer",
-      "description": "Humanize AI-generated text to sound more natural and clear with this free AI humanizer. Refine tone, improve flow, and make content read like it was written by a person.",
+      "description": "Edit a formal notice into plain English while preserving the original facts, speaker and degree of certainty.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -5390,7 +5390,7 @@
     {
       "title": "AI Rephraser - How to Use AI Rephraser | EasyWorkTools",
       "url": "https://easyworktools.online/blog/ai-rephraser",
-      "description": "Rewrite text across 7 tone presets (neutral, professional, friendly, formal, casual, confident, persuasive) using rule-based transforms: filler removal, contraction insertion, sentence-rhythm variation, and vocabulary leveling. See exact rule-count changes before/after. Runs locally; no upload.",
+      "description": "Compare rephrased requests by checking the action, recipient and deadline before choosing a tone.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -5401,7 +5401,7 @@
     {
       "title": "How to Use Article Generator | EasyWorkTools.online",
       "url": "https://easyworktools.online/blog/article-generator",
-      "description": "Generate a ready-to-write SEO article brief: enter a topic and target keyword, and get a full structure with H2/H3 headings, keyword placement map, per-section word budgets, and meta tags. You write the content; the brief handles the architecture.",
+      "description": "Plan an article from a reader question and assign a source or demonstration to each section.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -5412,7 +5412,7 @@
     {
       "title": "Article Rewriter Guide — How to Rewrite Articles Without...",
       "url": "https://easyworktools.online/blog/article-rewriter",
-      "description": "Diagnose an article before rewriting: readability score, passive-voice count, sentence-length distribution, and keep/revise/expand recommendations tied to your goal. Guide for using the free Article Rewriter tool.",
+      "description": "Compare an original article with a revised draft and check dates, sources and limitations paragraph by paragraph.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -5423,7 +5423,7 @@
     {
       "title": "Article Writer - How to Use Article Writer | EasyWorkTools",
       "url": "https://easyworktools.online/blog/article-writer",
-      "description": "Produce a detailed article scaffold from any topic or existing brief: get a logical section breakdown, suggested transitions, and word-count targets per section. The outline is editable; the writing is yours.",
+      "description": "Build a tutorial around a reproducible example and separate observed results from advice.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -5434,7 +5434,7 @@
     {
       "title": "Bill of Sale - How to Use Bill of Sale | EasyWorkTools",
       "url": "https://easyworktools.online/blog/bill-of-sale",
-      "description": "Learn which bill-of-sale fields buyers and insurers ask for, including serial numbers, condition, deposit, balance and warranty scope.",
+      "description": "Prepare identifying details and a condition record for a simple sale before reviewing the paperwork.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -5456,7 +5456,7 @@
     {
       "title": "How to Use Blog Outline Generator | EasyWorkTools.online",
       "url": "https://easyworktools.online/blog/blog-outline-generator",
-      "description": "Create a structured blog outline in seconds: input a topic and receive a nested heading hierarchy (H2/H3), key talking points per section, and suggested word allocations. No account, no upload, runs entirely in your browser.",
+      "description": "Order a guide around diagnostic decisions so a reader can stop as soon as the problem is solved.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -5467,7 +5467,7 @@
     {
       "title": "Free Blog Post Generator & Maker Guide | EasyWorkTools",
       "url": "https://easyworktools.online/blog/blog-post-generator",
-      "description": "Convert a blog topic into a complete publishing plan: receive a logical heading hierarchy, section-level word counts, meta title/description drafts, FAQ question targets, and suggested internal links. The plan is yours to execute.",
+      "description": "Build a draft plan around one reader problem, then supply original evidence and a practical stopping point.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -5478,7 +5478,7 @@
     {
       "title": "How to Use Blog Post Ideas | EasyWorkTools.online",
       "url": "https://easyworktools.online/blog/blog-post-ideas",
-      "description": "Learn how to turn keywords into blog post ideas with a deterministic rule set, build a content calendar, and keep every suggestion relevant to your topics.",
+      "description": "Sort topic suggestions by the decision a reader needs to make before putting them on a publishing calendar.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -5489,7 +5489,7 @@
     {
       "title": "How to Use Blog Post Rewriter | EasyWorkTools.online",
       "url": "https://easyworktools.online/blog/blog-post-rewriter",
-      "description": "Refresh a published or draft blog post: paste the URL or text, select a rewrite goal (update facts, improve readability, retarget keyword, adjust tone), and get a tracked-changes view showing every rule-based modification. Approve, reject, or edit each change before publishing.",
+      "description": "Refresh a blog post by reproducing the original steps and separating factual changes from wording edits.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -5500,7 +5500,7 @@
     {
       "title": "How to Use Business Name Generator | EasyWorkTools.online",
       "url": "https://easyworktools.online/blog/business-name-generator",
-      "description": "Generate brandable name candidates by combining 4 word-list categories (roots, suffixes, prefixes, modifiers) with configurable constraints: character length, TLD availability check (optional), phonetic distinctiveness filter, and trademark-style collision warning. Export favorites. Fully client-side.",
+      "description": "Test a proposed business name for pronunciation, spelling and customer expectations before investing in design.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -5511,7 +5511,7 @@
     {
       "title": "How to Use Business Plan Generator | EasyWorkTools.online",
       "url": "https://easyworktools.online/blog/business-plan-generator",
-      "description": "Generate a comprehensive business-plan framework: executive summary, market analysis, organization structure, product/service description, marketing strategy, and financial projections outline. Fill in your specifics; the structure is done.",
+      "description": "Use a small workshop example to connect capacity, pricing and costs before drafting a plan.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -5522,7 +5522,7 @@
     {
       "title": "Business Slogan Generator & Builder Guide | EasyWorkTools",
       "url": "https://easyworktools.online/blog/business-slogan-generator",
-      "description": "Produce tagline variants from a core keyword using 8 rhetorical patterns (rhyme, alliteration, parallelism, antithesis, metaphor, imperative, question, benefit-led). Filter by character count, tone, and keyword position. Copy or iterate. No server calls.",
+      "description": "Compare tagline ideas with a real customer promise and remove claims the business cannot consistently support.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -5544,7 +5544,7 @@
     {
       "title": "How to Use Cold Email Writer | EasyWorkTools.online",
       "url": "https://easyworktools.online/blog/cold-email-writer",
-      "description": "Write effective cold emails with this free AI cold email writer. Create clear, professional outreach messages tailored to your goal directly in your browser.",
+      "description": "Write a focused outreach email using one verified detail and a question the recipient can answer quickly.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -5555,7 +5555,7 @@
     {
       "title": "How to Use Content Brief Generator | EasyWorkTools.online",
       "url": "https://easyworktools.online/blog/content-brief-generator",
-      "description": "Create a complete content brief in one step: define the goal, target audience, primary/secondary keywords, search intent, heading structure, and word-count targets. Everything runs locally; nothing leaves your browser.",
+      "description": "Create a brief with a reader, a decision, a required example and a boundary for the assignment.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -5566,7 +5566,7 @@
     {
       "title": "AI Content Improver — Polish Drafts Free | EasyWorkTools",
       "url": "https://easyworktools.online/blog/content-improver",
-      "description": "Learn how to spot heavy writing: run-on sentences, passive constructions, stock phrases and low word variety that make a draft feel slow.",
+      "description": "Review suggested edits against a support message and preserve the conditions a customer needs to act on.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -5577,7 +5577,7 @@
     {
       "title": "How to Use Content Paraphraser | EasyWorkTools.online",
       "url": "https://easyworktools.online/blog/content-paraphraser",
-      "description": "Paraphrase at the sentence level using deterministic rules: synonym substitution (context-aware), clause reordering, active/passive toggling, and nominalization/denominalization. Compare original vs. paraphrase side-by-side with change highlights. 100% client-side.",
+      "description": "Check a rewritten passage for changes to attribution, certainty, quantity and timing using a survey example.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -5588,7 +5588,7 @@
     {
       "title": "How to Use Content Planner | EasyWorkTools.online",
       "url": "https://easyworktools.online/blog/content-planner",
-      "description": "Map out a content calendar by topic cluster and format: add titles, target keywords, content types (article, guide, listicle), publishing cadence, and status. Export to CSV or JSON. All data stays client-side.",
+      "description": "Build a publishing plan that gives each entry a different reader question, format and completion check.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -5599,7 +5599,7 @@
     {
       "title": "How to Use Content Shortener | EasyWorkTools.online",
       "url": "https://easyworktools.online/blog/content-shortener",
-      "description": "Reduce word count to a target length or percentage: the tool removes redundancy, compresses phrases, converts clauses to phrases, and trims modifiers while preserving core claims. See a diff view with every deletion highlighted. Review and restore any cut you disagree with.",
+      "description": "Shorten a delivery notice without losing deadlines or exceptions. Compare a four-sentence example with a shorter version.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -5610,7 +5610,7 @@
     {
       "title": "How to Use Content Summarizer | EasyWorkTools.online",
       "url": "https://easyworktools.online/blog/content-summarizer",
-      "description": "Generate two summary types from pasted text: (1) Extractive — key sentences ranked by TF-IDF and position, preserving original wording; (2) Abstractive-length — rule-based compression to a target sentence count. Toggle between them. No external API calls.",
+      "description": "Summarise meeting notes while keeping proposals, objections and final decisions distinguishable.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -5632,7 +5632,7 @@
     {
       "title": "Essay Writer - How to Use Essay Writer | EasyWorkTools",
       "url": "https://easyworktools.online/blog/essay-writer",
-      "description": "Outline an essay with academic structure: receive a thesis statement template, introduction hook options, body paragraph frameworks with evidence slots, counterargument sections, and conclusion structure. The argument and evidence are yours to supply.",
+      "description": "Plan a comparison and check the evidence and limits of each proposed essay section.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -5666,7 +5666,7 @@
     {
       "title": "FAQ Generator - How to Use FAQ Generator | EasyWorkTools",
       "url": "https://easyworktools.online/blog/faq-generator",
-      "description": "Learn how to choose the questions people actually ask about a topic, from cost and timing to beginner fit, then write useful answers.",
+      "description": "Group repeated customer questions by the action each answer should help someone take.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -5677,7 +5677,7 @@
     {
       "title": "How to Use FB Headline Generator | EasyWorkTools.online",
       "url": "https://easyworktools.online/blog/fb-headline-generator",
-      "description": "Create Facebook ad headline sets optimized for the 40-character truncation point: primary headline (25-40 chars), link description complement, and 3 creative angles (pain-point, benefit, curiosity, social proof). Preview in mock ad unit. Character counts live.",
+      "description": "Compare event headlines by checking whether a reader can recognise the event, place and timing in a shared post.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -5688,7 +5688,7 @@
     {
       "title": "Grammar Fixer - How to Use Grammar Fixer | EasyWorkTools",
       "url": "https://easyworktools.online/blog/grammar-fixer",
-      "description": "Learn how to catch mechanical grammar errors by eye: punctuation spacing, repeated whitespace, 'I' casing, common misspellings and after-then.",
+      "description": "Check punctuation, repeated words and spacing while protecting product names and deliberate repetition.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -5798,7 +5798,7 @@
     {
       "title": "How to Compare Two Images Online — Slider &amp; Pixel...",
       "url": "https://easyworktools.online/blog/how-to-compare-two-images-online",
-      "description": "Step-by-step guide to comparing two images side by side with a slider or highlighting exact pixel differences using EasyWorkTools.online's free Image Compare tool.",
+      "description": "Compare two image versions online and check alignment, cropping and small visual differences before choosing a final file.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -6161,7 +6161,7 @@
     {
       "title": "Reduce PDF File Size Without Losing Text | EasyWorkTools",
       "url": "https://easyworktools.online/blog/how-to-reduce-pdf-file-size",
-      "description": "Learn the difference between optimizing a PDF's structure and compressing its images, and how to pick the right approach so you don't lose more than you need to.",
+      "description": "Reduce PDF file size for an upload limit and check small print and scanned images before sending the result.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -6304,7 +6304,7 @@
     {
       "title": "How to Use Instagram Caption Generator | EasyWorkTools",
       "url": "https://easyworktools.online/blog/instagram-caption-generator",
-      "description": "Generate Instagram captions with platform-native structure: hook-first opening line, value/body section, engagement question or CTA, line-break formatting, and hashtag clusters (branded, niche, broad, location). Toggle between carousel, Reel, and single-image formats. Copy-ready.",
+      "description": "Plan a caption that supplies missing context and invites a specific response without repeating the image.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -6326,7 +6326,7 @@
     {
       "title": "How to Use Instagram Story Idea | EasyWorkTools.online",
       "url": "https://easyworktools.online/blog/instagram-story-idea",
-      "description": "Plan a 5-7 frame Story sequence: narrative arc templates (problem/solution, behind-the-scenes, poll-driven, tutorial, countdown), interactive sticker prompts (poll, quiz, slider, question), and swipe-up/link-sticker CTA placement. Export as shot list or storyboard text.",
+      "description": "Turn a product question into three connected frames with a choice, a demonstration and an answer.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -6348,7 +6348,7 @@
     {
       "title": "Landing Page Copy Generator Guide | EasyWorkTools",
       "url": "https://easyworktools.online/blog/landing-page-copy-generator",
-      "description": "Generate a conversion-focused landing page framework: hero headline + subheadline, benefit-led feature blocks, social proof placeholders, objection-handling sections, and CTA variants. Customize the copy; the persuasion architecture is ready.",
+      "description": "Check whether the promise, supporting detail and button on a landing page describe the same outcome.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -6359,7 +6359,7 @@
     {
       "title": "How to Use LinkedIn Post Generator | EasyWorkTools.online",
       "url": "https://easyworktools.online/blog/linkedin-post-generator",
-      "description": "Learn how LinkedIn's first line decides whether readers see more, then build a short body and a question that invites real replies.",
+      "description": "Draft a LinkedIn post that explains one change to a team process without exposing private project details.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -6381,7 +6381,7 @@
     {
       "title": "How to Use Meta Description Generator | EasyWorkTools.online",
       "url": "https://easyworktools.online/blog/meta-description-generator",
-      "description": "Write meta descriptions that earn clicks: input target keyword + page summary, receive 5 variants optimized for 155-160 pixel width, active voice, keyword-frontloading, and search-intent alignment (informational, commercial, navigational). SERP preview included. Character/pixel counts live.",
+      "description": "Write a concise page description using the input, useful result and one verified constraint.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -6403,7 +6403,7 @@
     {
       "title": "NDA Generator - How to Use NDA Generator | EasyWorkTools",
       "url": "https://easyworktools.online/blog/nda-generator",
-      "description": "Understand the NDA clauses that matter most: what is confidential, what is excluded, compelled disclosure, term length and return-or-destroy duties.",
+      "description": "Prepare an inventory of information and recipients before reviewing a draft confidentiality agreement.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -6414,7 +6414,7 @@
     {
       "title": "How to Use Paragraph Completer | EasyWorkTools.online",
       "url": "https://easyworktools.online/blog/paragraph-completer",
-      "description": "Overcome paragraph-level writer's block: paste a topic sentence or incomplete paragraph, receive 3-5 continuation prompts (evidence, example, counterpoint, implication, transition), and use the inline checklist to ensure logical flow. You write; the tool suggests the next logical move.",
+      "description": "Finish an incomplete paragraph by choosing evidence, an explanation or a transition based on the opening claim.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -6425,7 +6425,7 @@
     {
       "title": "How to Use Paragraph Rewriter | EasyWorkTools.online",
       "url": "https://easyworktools.online/blog/paragraph-rewriter",
-      "description": "Rewrite a single paragraph with surgical precision: choose a goal (clarity, concision, tone shift, active voice, simpler vocabulary) and see a before/after diff with each rule application counted. Accept the full rewrite or cherry-pick individual changes.",
+      "description": "Reorder a short account around cause and effect while preserving who did what and when.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -6436,7 +6436,7 @@
     {
       "title": "How to Use Paragraph Writer | EasyWorkTools.online",
       "url": "https://easyworktools.online/blog/paragraph-writer",
-      "description": "Get a paragraph-level scaffold for any topic: topic sentence options, supporting point slots, evidence/placeholder cues, and transition suggestions. Write the final prose; the logical flow is mapped.",
+      "description": "Plan a paragraph about a shaded bus stop using an observation, a specific detail and a closing point.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -6458,7 +6458,7 @@
     {
       "title": "How to Use Podcast Script Writer | EasyWorkTools.online",
       "url": "https://easyworktools.online/blog/podcast-script-writer",
-      "description": "Structure a podcast episode from concept to close: hook-driven intro template, segmented talking-point frameworks with time estimates, guest question prompts, ad-read placement markers, and CTA outro options. You write the dialogue; the runtime architecture is set.",
+      "description": "Plan an eight-minute podcast interview with timed questions, a rehearsal and a cut list for longer answers.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -6469,7 +6469,7 @@
     {
       "title": "Poll Generator - How to Use Poll Generator | EasyWorkTools",
       "url": "https://easyworktools.online/blog/poll-generator",
-      "description": "Design methodologically sound polls: choose question type (single-choice, multiple-choice, ranking, Likert, Net Promoter), get bias-reduced wording templates, balanced answer scales, and &quot;none of the above&quot; logic. Export to Google Forms, Typeform, or Pollfish CSV format.",
+      "description": "Design a poll with clear boundaries and check that a respondent cannot fall into two options by mistake.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -6480,7 +6480,7 @@
     {
       "title": "Post Writer - How to Use Post Writer | EasyWorkTools.online",
       "url": "https://easyworktools.online/blog/post-writer",
-      "description": "Generate a ready-to-customize post framework: platform-optimized hook formulas, body structure (problem/agitate/solve or hook/value/CTA), hashtag strategy slots, and engagement-question endings. Adapt the voice; the skeleton is solid.",
+      "description": "Draft a schedule update that tells readers what changed, who is affected and what to do next.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -6491,7 +6491,7 @@
     {
       "title": "How to Use Press Release Generator | EasyWorkTools.online",
       "url": "https://easyworktools.online/blog/press-release-generator",
-      "description": "Produce a journalist-ready press release structure: compelling headline + dateline, inverted-pyramid lead paragraph, quote placeholder, supporting detail sections, boilerplate template, and media contact block. Fill in the facts; the AP-style format is handled.",
+      "description": "Draft a local event press release with a worked headline, opening paragraph and checklist for verifying claims.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -6502,7 +6502,7 @@
     {
       "title": "How to Use Privacy Policy Generator | EasyWorkTools.online",
       "url": "https://easyworktools.online/blog/privacy-policy-generator",
-      "description": "Understand which privacy policy sections your site needs, including analytics and advertising disclosures, and where a draft still needs legal review.",
+      "description": "Map a contact form from collection to deletion and check whether a privacy template describes that path accurately.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -6513,7 +6513,7 @@
     {
       "title": "How to Use Purchase Agreement | EasyWorkTools.online",
       "url": "https://easyworktools.online/blog/purchase-agreement",
-      "description": "Review the purchase agreement clauses that prevent disputes, including title, risk, deposits, completion deadlines and what happens if a sale falls through.",
+      "description": "Organise item details, price and handover arrangements for review using a fictional equipment purchase.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -6524,7 +6524,7 @@
     {
       "title": "How to Use Real Estate Descriptions | EasyWorkTools.online",
       "url": "https://easyworktools.online/blog/real-estate-descriptions",
-      "description": "Create compliant, compelling property descriptions: input address, specs, features, and neighborhood highlights; receive multiple description variants (feature-led, lifestyle-led, investment-led) with fair-housing-compliant language. Edit freely; the regulatory guardrails are built in.",
+      "description": "Turn a listing brief into a factual description with dimensions, access notes and verifiable amenities.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -6535,7 +6535,7 @@
     {
       "title": "Search - How to Use Search | EasyWorkTools.online",
       "url": "https://easyworktools.online/blog/search",
-      "description": "Use AI-powered writing search to explore topics and generate helpful content ideas online for free. Find inspiration and draft text quickly in your.",
+      "description": "Locate an order ID in pasted text and separate exact matches from longer references using the surrounding characters.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -6546,7 +6546,7 @@
     {
       "title": "How to Use Sentence Rewriter | EasyWorkTools.online",
       "url": "https://easyworktools.online/blog/sentence-rewriter",
-      "description": "Refine one sentence at a time: input any sentence, select a transform (simplify, formalize, activate, shorten, expand, vary vocabulary), and compare up to 5 variants with readability scores. Pick the best; discard the rest. No generation — only rule-based rearrangement.",
+      "description": "Rewrite an ambiguous instruction so the reader can identify who must act and when.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -6557,7 +6557,7 @@
     {
       "title": "How to Use Story Generator | EasyWorkTools.online",
       "url": "https://easyworktools.online/blog/story-generator",
-      "description": "Outline a story with structural integrity: protagonist profile template, setting worksheet, three-act beat sheet with turning points, character arc tracker, and scene-by-scene prompt cards. The narrative decisions are yours; the scaffolding prevents sagging middles.",
+      "description": "Use a character goal and a practical obstacle to connect the opening scene to the final choice.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -6568,7 +6568,7 @@
     {
       "title": "How to Use Summarize YouTube | EasyWorkTools.online",
       "url": "https://easyworktools.online/blog/summarize-youtube",
-      "description": "Learn how to turn a video transcript into a one-line summary, ranked key points, timestamped note slots and quotes worth keeping.",
+      "description": "Turn pasted notes into a timestamped recap that keeps instructions and caveats together.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -6590,7 +6590,7 @@
     {
       "title": "How to Use TikTok Script Writer | EasyWorkTools.online",
       "url": "https://easyworktools.online/blog/tiktok-script-writer",
-      "description": "Script a TikTok/Reel/Short with retention-optimized structure: 0-3s visual+verbal hook, value delivery beats, pattern interrupts, native CTA placement, and loop-friendly ending. Swap the topic; the attention architecture stays.",
+      "description": "Plan a short video around one result and a timed sequence of shots that works without narration.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -6612,7 +6612,7 @@
     {
       "title": "Title Rewriter - How to Use Title Rewriter | EasyWorkTools",
       "url": "https://easyworktools.online/blog/title-rewriter",
-      "description": "Craft high-CTR headlines with a repeatable framework: learn the 5 headline archetypes (how-to, list, question, promise, curiosity), the pixel-width reality behind &quot;60 characters,&quot; power-word placement rules, and a 3-step validation checklist (search intent match, specificity, click-worthiness) before you publish.",
+      "description": "Compare title variants for a repair guide and check whether the first few words describe the fix on a narrow screen.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -6623,7 +6623,7 @@
     {
       "title": "Tone of Voice - How to Use Tone of Voice | EasyWorkTools",
       "url": "https://easyworktools.online/blog/tone-of-voice",
-      "description": "Analyze tone across 6 dimensions (professional, friendly, confident, formal, casual, persuasive) using measurable markers: contraction rate, hedging frequency, sentence-length variance, vocabulary complexity, and pronoun distribution. Get a radar-chart visualization and specific rule-based edits to shift toward your target tone.",
+      "description": "Compare two ways of delivering the same support update and test whether both keep the deadline clear.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -6645,7 +6645,7 @@
     {
       "title": "Translate - How to Use Translate | EasyWorkTools.online",
       "url": "https://easyworktools.online/blog/translate",
-      "description": "Understand what this phrase dictionary can and cannot translate, including the common words it covers and why grammar stays in the source language.",
+      "description": "Use a phrase lookup for short expressions and spot cases where a word has more than one meaning.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -6656,7 +6656,7 @@
     {
       "title": "How to Use Trivia Generator | EasyWorkTools.online",
       "url": "https://easyworktools.online/blog/trivia-generator",
-      "description": "Create a trivia/quiz framework: set question count, difficulty distribution, and category tags; receive formatted question stems with 4-option multiple-choice placeholders, answer-key template, and scoring logic (points per question, penalty for wrong, bonus for speed). You provide the facts; the game mechanics are ready.",
+      "description": "Fill a trivia template with an original question, plausible choices and a short answer explanation.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -6667,7 +6667,7 @@
     {
       "title": "How to Use Twitter Generator | EasyWorkTools.online",
       "url": "https://easyworktools.online/blog/twitter-generator",
-      "description": "Draft X/Twitter posts and threads: single-post hooks (statement, question, stat, contrarian, story-open), thread structures (hook → context → evidence → takeaway → CTA), character-count optimization (280 vs. long-form), and hashtag/mention strategy. Preview in timeline mockup.",
+      "description": "Trim a short announcement while preserving the time, place and action readers need to take.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -6799,7 +6799,7 @@
     {
       "title": "Word Counter — How to Count Words and Characters |...",
       "url": "https://easyworktools.online/blog/word-counter",
-      "description": "Learn which text metrics matter for drafts, from characters with and without spaces to unique words, sentence length and reading or speaking time. Use our free Word Counter tool for live counts.",
+      "description": "Compare spaces, letters and paragraph breaks in a short sample before checking a submission limit.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
@@ -6810,7 +6810,7 @@
     {
       "title": "How to Use YouTube Script Writer | EasyWorkTools.online",
       "url": "https://easyworktools.online/blog/youtube-script-writer",
-      "description": "Structure a YouTube video for watch-time: hook-first intro template, chaptered body segments with B-roll cues, retention spikes (open loops, pattern interrupts), end-screen/CTA mapping, and timestamp-ready description draft. You deliver the performance; the pacing blueprint is done.",
+      "description": "Outline a recording with a visible result, a repeatable starting state and a recovery step for common mistakes.",
       "type": "Article",
       "structuredData": [
         "BlogPosting",
