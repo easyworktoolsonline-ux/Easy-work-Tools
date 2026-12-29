@@ -30,7 +30,7 @@ const PAGE_HOSTS = [
 const IMAGE_HOSTS = [
   'ytimg.com', 'i.ytimg.com', 'ggpht.com', 'googleusercontent.com',
   'fbcdn.net', 'cdninstagram.com',
-  'tiktokcdn.com', 'tiktokcdn-us.com', 'ibyteimg.com', 'byteoversea.com',
+  'tiktokcdn.com', 'tiktokcdn-us.com', 'tiktokcdn-eu.com', 'ibyteimg.com', 'byteoversea.com',
   'pinimg.com',
   'vimeocdn.com', 'i.vimeocdn.com'
 ];
@@ -122,26 +122,6 @@ function normalizeImageUrl(raw) {
   const decoded = decodeEntities(raw);
   const url = parseAllowedUrl(decoded, IMAGE_HOSTS);
   return url ? url.toString() : null;
-}
-
-// Classify rejected metadata without returning upstream URLs or signed parameters.
-function rejectedImage(value, source) {
-  const failure = { error: 'image-host-not-allowed', source };
-  const raw = decodeEntities(value);
-  try {
-    const url = new URL(raw);
-    const host = url.hostname;
-    failure.reason = url.protocol !== 'https:' ? 'protocol'
-      : raw.length > MAX_INPUT_URL ? 'length'
-      : hostAllowed(host, IMAGE_HOSTS) ? 'syntax'
-      : hostAllowed(host, ['tiktokcdn-eu.com']) ? 'eu-cdn'
-      : hostAllowed(host, ['tiktokcdn-in.com']) ? 'in-cdn'
-      : hostAllowed(host, ['tiktok.com']) ? 'platform'
-      : hostAllowed(host, ['tiktokv.com']) ? 'video-cdn'
-      : hostAllowed(host, ['muscdn.com']) ? 'mus-cdn'
-      : 'unrecognized';
-  } catch { failure.reason = 'malformed'; }
-  return failure;
 }
 
 function normalizeTitle(value) {
@@ -338,7 +318,7 @@ async function viaOEmbed(target, platform, deadline) {
     raw = raw.replace(/-d_\d+x\d+$/, '-d_1920x1080').replace(/_\d+x\d+(\.\w+)?$/, '_1920$1');
   }
   const image = normalizeImageUrl(raw);
-  if (!image) return rejectedImage(raw, 'embed');
+  if (!image) return { error: 'image-host-not-allowed' };
   return { image, title: normalizeTitle(data.title) };
 }
 
@@ -357,7 +337,7 @@ function publicTikTokCover(html, finalUrl) {
   const cover = item.video?.cover || item.video?.originCover;
   if (!cover) return { error: 'no-image' };
   const image = normalizeImageUrl(cover);
-  if (!image) return rejectedImage(cover, 'video');
+  if (!image) return { error: 'image-host-not-allowed' };
   return { image, title: normalizeTitle(item.desc || scrapeTitle(html)) };
 }
 
@@ -369,13 +349,7 @@ async function viaScrape(target, deadline) {
       'Accept-Language': 'en-US,en;q=0.9'
     }
   }, PAGE_HOSTS, deadline);
-  if (!response.ok) {
-    if (platformOf(finalUrl.hostname) === 'tiktok') {
-      if (response.status === 404) return { error: 'no-image' };
-      return { error: 'video-page-unavailable', status: response.status };
-    }
-    return { error: 'upstream-error' };
-  }
+  if (!response.ok) return { error: 'upstream-error' };
 
   const html = await readLimitedText(response, MAX_PAGE_BYTES, deadline);
   if (platformOf(finalUrl.hostname) === 'tiktok') {
@@ -387,7 +361,7 @@ async function viaScrape(target, deadline) {
     return { error: /login|Log in|not available|isn't available/i.test(html) ? 'private' : 'no-image' };
   }
   const image = normalizeImageUrl(rawImage);
-  if (!image) return rejectedImage(rawImage, 'meta');
+  if (!image) return { error: 'image-host-not-allowed' };
   return { image, title: normalizeTitle(scrapeTitle(html)) };
 }
 
@@ -531,12 +505,6 @@ export async function onRequestGet({ request }) {
       result = await viaScrape(target.toString(), deadline);
     }
 
-    if (platform === 'tiktok' && result?.error === 'image-host-not-allowed') {
-      return json({ ok: false, platform, ...result }, 502);
-    }
-    if (result?.error === 'video-page-unavailable') {
-      return json({ ok: false, platform, error: result.error, upstreamStatus: result.status }, 424);
-    }
     if (result && result.error) return resultErrorResponse(result.error, platform);
 
     // Root-cause fix: the final image is parsed and re-emitted, not returned raw.

@@ -79,3 +79,31 @@ test('TikTok can recover from non-JSON embed metadata using the public video pag
   assert.equal(calls.length, 2);
   assert.equal(calls[1], target);
 });
+
+test('TikTok EU cover resolves and passes the same image proxy checks as global covers', async t => {
+  const image = 'https://p16-common-sign.tiktokcdn-eu.com/video/cover.jpg?expires=1&signature=test';
+  const url = 'https://www.tiktok.com/@sample/video/1234567890123456789';
+  const query = (key, value) => onRequestGet({request:new Request('https://easyworktools.online/api/thumbnail?'+key+'='+encodeURIComponent(value))});
+  const calls = [];
+  t.mock.method(globalThis, 'fetch', async target => {
+    calls.push(target);
+    if (target.includes('/oembed?')) return Response.json({type:'video'});
+    if (target === url) {
+      const itemStruct = {id:'1234567890123456789',video:{cover:image}};
+      const state = {__DEFAULT_SCOPE__:{'webapp.video-detail':{itemInfo:{itemStruct}}}};
+      return new Response('<script id="__UNIVERSAL_DATA_FOR_REHYDRATION__">'+JSON.stringify(state)+'</script>');
+    }
+    assert.equal(target,image);
+    return new Response(new Uint8Array([255,216,255,224,0,16,74,70,73,70,0,1,1,0,255,217]),{headers:{'Content-Type':'image/jpeg'}});
+  });
+  const result = await (await query('url',url)).json();
+  assert.equal(result.image,image);
+  const response = await query('img',result.image);
+  assert.equal(response.status,200);
+  assert.equal(response.headers.get('Content-Type'),'image/jpeg');
+  for(const bad of ['https://tiktokcdn-eu.com.example.org/a.jpg','https://eviltiktokcdn-eu.com/a.jpg',
+    'http://p16-common-sign.tiktokcdn-eu.com/cover.jpg','https://p16-common-sign.tiktokcdn-eu.com:8888/a.jpg']) {
+    assert.equal((await query('img',bad)).status,400);
+  }
+  assert.equal(calls.length,3);
+});
