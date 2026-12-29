@@ -30,7 +30,7 @@ const PAGE_HOSTS = [
 const IMAGE_HOSTS = [
   'ytimg.com', 'i.ytimg.com', 'ggpht.com', 'googleusercontent.com',
   'fbcdn.net', 'cdninstagram.com',
-  'tiktokcdn.com', 'tiktokcdn-us.com', 'ibyteimg.com', 'byteoversea.com',
+  'tiktokcdn.com', 'tiktokcdn-us.com', 'tiktokcdn-eu.com', 'ibyteimg.com', 'byteoversea.com',
   'pinimg.com',
   'vimeocdn.com', 'i.vimeocdn.com'
 ];
@@ -302,7 +302,15 @@ async function viaOEmbed(target, platform, deadline) {
   }, OEMBED_HOSTS, deadline);
   if (!response.ok) return { error: 'upstream-error' };
 
-  const data = await readLimitedJson(response, MAX_JSON_BYTES, deadline);
+  let data;
+  try {
+    data = await readLimitedJson(response, MAX_JSON_BYTES, deadline);
+  } catch (error) {
+    // TikTok sometimes responds with HTML instead of an oEmbed document.
+    // Continue only on a parse failure, never after a size or redirect rejection.
+    if (platform === 'tiktok' && error.code === 'upstream-error') return { error: 'no-image' };
+    throw error;
+  }
   if (!data || !data.thumbnail_url) return { error: 'no-image' };
 
   let raw = String(data.thumbnail_url);
