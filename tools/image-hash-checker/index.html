@@ -433,7 +433,7 @@ input[type=file]{display:none}
       </tbody>
     </table>
           <h3>Limitations &amp; assumptions</h3>
-      <p>This Image Hash & File Signature Checker checks against published standards. Results depend on input format and may not cover all edge cases. Passing an automated check does not guarantee compliance in all contexts.
+      <p>Changing metadata can change a file digest even when the pixels look identical. A recognised signature alone cannot establish that a file is safe.</p>
 
 <div class="faq"><h3>Hash &amp; Signature Checker FAQ</h3><details><summary>What is a file hash used for?</summary><p>A hash is a unique fingerprint of a file's exact contents. It's used to verify two files are byte-for-byte identical, or to detect if a file has been altered since a hash was first recorded.</p></details>
       <details><summary>What is a file signature check?</summary><p>The first few bytes of most image formats are a fixed, predictable pattern (a 'magic number'). Checking it reveals the file's real format regardless of its filename or extension — a .jpg file could actually be a renamed PNG, for example.</p></details>
@@ -466,9 +466,9 @@ input[type=file]{display:none}
       <div class="seo-inner">
         <h2 id="howTo-tools-image-hash-checker">How to use Image Hash &amp; File Signature Checker</h2>
         <ol>
-      <li>Open Image Hash &amp; File Signature Checker in the tool panel above. It runs in your browser, so you can try your inputs immediately.</li>
-      <li>Generate SHA-256, SHA-1 and MD5 hashes and verify a file&#39;s real format from its signature, online for free. Enter the values that match your task.</li>
-      <li>Review the result below the form. If it is not what you expected, adjust the inputs and compare again, or use the related tools linked on this page for a second check.</li>
+      <li>Select the original image file without resaving it.</li>
+      <li>Find the digest labelled with the algorithm used by your reference.</li>
+      <li>Compare the complete digest and check the detected format separately.</li>
         </ol>
       </div>
     </section>
