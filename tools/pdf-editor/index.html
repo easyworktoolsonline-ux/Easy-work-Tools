@@ -173,7 +173,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Dancing+Script:wght@600;700&family=JetBrains+Mono:wght@400;500&family=Pacifico&display=swap" rel="stylesheet" />
-    <script type="module" crossorigin src="../../tools/pdf-editor/assets/index-x--wIZgC.js?v=2"></script>
+    <script type="module" crossorigin src="../../tools/pdf-editor/assets/index-x--wIZgC.js?v=3"></script>
     <!-- The mounted editor uses scoped site styles to avoid global layout overrides. -->
     <noscript><link rel="stylesheet" href="../../assets/styles.css?v=3"></noscript>
     <link rel="stylesheet" crossorigin href="../../tools/pdf-editor/assets/index-C2lVagPW.css">
@@ -1038,6 +1038,90 @@ html[data-theme="dark"] #root .border-dashed:has(> h2) button.w-full:is(.text-wh
 }
 html[data-theme="dark"] #root .border-dashed:has(> h2) button.w-full.bg-white {
   background: #111c2e !important;
+}
+</style>
+<style id="pdf-loaded-mobile">
+body:has(#root [aria-label="PDF editing tools"]) > .navbar { position: relative; }
+@media (max-width: 1340px) {
+  #root [aria-label="PDF editing tools"] { flex-wrap: wrap; }
+}
+@media (max-width: 360px) {
+  body:has(#root [aria-label="PDF editing tools"]) .site-logo { font-size: 16px; }
+}
+html[data-theme="dark"] #root main:has([aria-label="PDF editing tools"]) {
+  & .sticky.top-0 button:not([aria-pressed="true"]) { color: #e2e8f0 !important; }
+  & .sticky.top-0 button svg { color: inherit !important; stroke: currentColor !important; }
+  & .sticky.top-0 button svg [stroke="currentColor"] { stroke: currentColor !important; }
+  & [id^="pdf-page-"] [data-original-run-hitbox] input,
+  & [id^="pdf-page-"] textarea { background: transparent !important; }
+}
+/* Keep the document controls and their popovers inside the loaded workspace. */
+@media (max-width: 767px) {
+  #root main:has([aria-label="PDF editing tools"]) {
+    & > section { padding: 10px 12px; }
+    & > section p { overflow-wrap: anywhere; }
+    & .sticky.top-0 { padding: 6px 8px; }
+    & [role="toolbar"][aria-label="PDF editing tools"] {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 1px;
+      border-radius: 4px;
+      background: #cbd5e1;
+      html[data-theme="dark"] & { background: #475569 !important; }
+      & > div, & > button { border-width: 0; }
+      & > button, & > div > button { border-radius: 0; }
+      position: relative;
+      & > div { position: static; }
+      & > button, & > div > button {
+        width: 100%;
+        min-width: 0;
+        height: 42px;
+        padding: 2px 0;
+        gap: 2px;
+        border: 0;
+        flex-direction: column;
+        font-size: clamp(10px, 2.8vw, 12px);
+        line-height: 1.2;
+      }
+      & > button span { display: inline; }
+      & > div > button svg:last-child { display: none; }
+      & > button:last-child { grid-column: span 2; flex-direction: row; gap: 6px; }
+      & > div > .absolute {
+        left: 0;
+        right: auto;
+        max-width: 100%;
+        max-height: 45dvh;
+        overflow-y: auto;
+      }
+    }
+    & .sticky div:has(> div > button[title="Fit page width"]) {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 5px;
+      & > div:nth-child(2) { grid-column: 1 / -1; grid-row: 2; min-width: 0; }
+      & button { min-height: 34px; }
+    }
+    & .sticky.bottom-0 { padding: 4px 6px max(4px, env(safe-area-inset-bottom)); }
+    & .sticky.bottom-0 > div { max-width: 100%; flex-wrap: wrap; justify-content: center; gap: 4px; }
+    & .sticky.bottom-0 button { padding: 8px 12px; }
+    & .overflow-x-auto { min-width: 0; overscroll-behavior-x: contain; }
+    & #find-match-active { scroll-margin-top: 45dvh; }
+    & [id^="pdf-page-"] { scroll-margin-top: 240px; }
+    & .touch-none.cursor-default { touch-action: pan-x pan-y pinch-zoom; }
+    & .touch-none.cursor-default > :is([data-original-run-hitbox], .cursor-move) { touch-action: none; }
+    & [role="toolbar"] > div:has([aria-haspopup="menu"]) { position: relative; }
+    & [role="toolbar"] > div:has([aria-haspopup="menu"]) > .absolute { max-width: none; }
+    & [data-text-edit-control] { max-width: 100%; }
+    & .sticky [data-text-edit-control] { max-height: 28dvh; overflow: auto; }
+  }
+  #root:has([aria-label="PDF editing tools"]) {
+    & [role="status"].fixed { max-width: calc(100% - 32px); pointer-events: none; }
+    & .fixed.bottom-20:has(button) { width: min(92vw, 380px); }
+    & .fixed.bottom-20:has(button) + [role="status"] { bottom: 165px; }
+  }
+}
+@media (max-width: 767px) and (max-height: 560px) {
+  #root main .sticky.top-0:has([aria-label="PDF editing tools"]) { position: relative; }
 }
 </style>
 <style id="pdf-pre-upload-layout">

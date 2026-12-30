@@ -208,10 +208,19 @@ export async function onRequest(context) {
       if (ct.includes('text/html')) {
         const html = await response.text();
         const modified = injectConversionScript(html);
+        const headers = new Headers(response.headers);
+        // PDFium needs WebAssembly compilation for native text edits. Keep JS eval blocked.
+        if (path === '/tools/pdf-editor' || path === '/tools/pdf-editor/index.html') {
+          const policy = headers.get('content-security-policy');
+          if (policy && !policy.includes("'wasm-unsafe-eval'")) {
+            headers.set('content-security-policy',
+              policy.replace(/(^|;\s*)script-src\s+/i, "$1script-src 'wasm-unsafe-eval' "));
+          }
+        }
         return new Response(modified, {
           status: response.status,
           statusText: response.statusText,
-          headers: response.headers
+          headers
         });
       }
     }
