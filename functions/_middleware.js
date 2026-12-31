@@ -208,10 +208,19 @@ export async function onRequest(context) {
       if (ct.includes('text/html')) {
         const html = await response.text();
         const modified = injectConversionScript(html);
+        const headers = new Headers(response.headers);
+        // PDFium and local OCR require WebAssembly. Keep JavaScript eval blocked.
+        if (/^\/tools\/(?:pdf-editor|whatsapp-poll-to-excel|certificate-batch-verifier)(?:\/index\.html)?$/.test(path)) {
+          const policy = headers.get('content-security-policy');
+          if (policy && !policy.includes("'wasm-unsafe-eval'")) {
+            headers.set('content-security-policy',
+              policy.replace(/(^|;\s*)script-src\s+/i, "$1script-src 'wasm-unsafe-eval' "));
+          }
+        }
         return new Response(modified, {
           status: response.status,
           statusText: response.statusText,
-          headers: response.headers
+          headers
         });
       }
     }

@@ -1,0 +1,13 @@
+{
+  "title": "WhatsApp Poll to Excel",
+  "description": "Turn WhatsApp poll screenshots into an editable voter list. Combine overlapping screenshots, compare a roster and export Excel or CSV in your browser.",
+  "tags": [
+    "whatsapp poll to excel",
+    "export poll votes",
+    "poll screenshot to csv",
+    "poll attendance tracker"
+  ],
+  "url": "tools/whatsapp-poll-to-excel/",
+  "iconKey": "json-csv",
+  "category": "Utility Tools"
+}
