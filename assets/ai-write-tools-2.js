@@ -879,14 +879,47 @@
     },
     'trivia-generator': {
       label: 'Trivia Generator', action: 'Generate trivia',
-      placeholder: 'Enter your topic or category for trivia…',
+      placeholder: 'Paste question | answer pairs, one per line, or enter a topic…',
       options: [{ id: 'optCount', label: 'Questions', type: 'select', values: ['5', '10', '15', '20'] }],
       run: function (text, opts) {
         var topic = need(text).trim();
         var n = parseInt(opts.count, 10) || 10;
         var rng = makeRng(topic + n);
-        var used = {};
-        var out = ['TRIVIA: ' + titleCase(topic), '='.repeat(10 + topic.length), 'Format: multiple choice · ' + n + ' questions · answers at the bottom', ''];
+        function shuffle(list) {
+          for (var j = list.length - 1; j > 0; j--) {
+            var k = Math.floor(rng() * (j + 1));
+            var item = list[j];
+            list[j] = list[k];
+            list[k] = item;
+          }
+          return list;
+        }
+        if (topic.includes('|')) {
+          var rows = topic.split(/\r?\n/).filter(function (line) { return line.trim(); })
+            .map(function (line) { return line.split('|').map(function (value) { return value.trim(); }); });
+          if (rows.length < 4 || rows.some(function (row) { return row.length !== 2 || !row[0] || !row[1]; })) {
+            throw new Error('Use at least four lines, each with one question | answer pair.');
+          }
+          [0, 1].forEach(function (column) {
+            var unique = new Set(rows.map(function (row) { return row[column].toLowerCase(); }));
+            if (unique.size !== rows.length) throw new Error('Use distinct questions and distinct answers in every row.');
+          });
+          var quiz = ['MULTIPLE CHOICE', ''];
+          var key = [];
+          shuffle(rows.slice()).slice(0, n).forEach(function (row, index) {
+            var others = shuffle(rows.filter(function (r) { return r !== row; })).slice(0, 3);
+            var choices = shuffle(others.concat([row]));
+            quiz.push((index + 1) + '. ' + row[0]);
+            choices.forEach(function (choice, j) {
+              var entry = 'ABCD'[j] + ') ' + choice[1];
+              quiz.push(entry);
+              if (choice === row) key.push((index + 1) + '. ' + entry);
+            });
+            quiz.push('');
+          });
+          return quiz.concat(['ANSWER KEY'], key).join('\n');
+        }
+        var out = ['TRIVIA OUTLINE - ' + titleCase(topic), 'Research each prompt before writing your choices.', ''];
         var stems = [
           'Which of these is a real {t} fact?',
           'What is the most common misconception about {t}?',
@@ -901,17 +934,10 @@
         ];
         for (var i = 0; i < n; i++) {
           var stem = stems[i % stems.length].replace('{t}', topic);
-          var opts4 = ['Option A', 'Option B', 'Option C', 'Option D'].sort(function () { return rng() - 0.5; });
-          used[stem] = 1;
-          out.push((i + 1) + '. ' + stem);
-          out.push('   a) ' + opts4[0] + '   b) ' + opts4[1] + '   c) ' + opts4[2] + '   d) ' + opts4[3]);
+          out.push((i + 1) + '. ' + (i >= stems.length ? 'Find a contrasting example. ' : '') + stem);
         }
         out.push('');
-        out.push('ANSWER KEY');
-        out.push('-----------');
-        out.push('Replace each option with a real answer before using this. Invented answers make');
-        out.push('the quiz useless, and a quiz with wrong answers is worse than no quiz.');
-        out.push('');
+        out.push('Return with at least four verified question | answer pairs to generate choices and an answer key.');
         out.push('MAKE IT A REAL QUIZ');
         out.push('-------------------');
         out.push('1. Write 4 plausible options per question, only one correct.');

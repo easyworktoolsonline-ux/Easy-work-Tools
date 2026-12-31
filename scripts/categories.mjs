@@ -152,7 +152,7 @@ export const CATEGORIES = [
     subs: [
       {
         slug: 'pdf-convert', label: 'Convert', tools: [
-          '/tools/pdf-extract-images/', '/tools/pdf-extract-text/', '/tools/certificate-batch-verifier/',
+          '/tools/pdf-extract-images/', '/tools/pdf-extract-text/', '/tools/certificate-batch-verifier/', '/tools/pdf-color-page-splitter/',
           '/tools/pdf-to-text/', '/tools/pdf-summarize/',
           '/tools/gif-to-pdf/', '/tools/heic-to-pdf/', '/tools/jpg-to-pdf/',
           '/tools/pdf-add-images/',

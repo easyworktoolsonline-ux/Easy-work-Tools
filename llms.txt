@@ -4,7 +4,7 @@
 > developer utilities that mostly run in the visitor's browser, with a short and
 > specific list of what does leave it.
 
-EasyWorkTools.online is a static site of 249 free online tools and 133
+EasyWorkTools.online is a static site of 250 free online tools and 133
 how-to guides. Most tools run client-side: the text, images and files you use are
 not uploaded, and there is no account or paywall. A small number of features do
 contact a server - the Thumbnail Downloader sends the link you paste to this site
@@ -16,7 +16,7 @@ See https://easyworktools.online/security for the exact details.
 
 ## Index
 
-- [Tools](#tools) - 249 utilities, listed by category
+- [Tools](#tools) - 250 utilities, listed by category
 - [Guides](#guides) - 133 how-to guides
 - [Legal and informational pages](#legal-and-informational-pages)
 - [How the tools work](#how-the-tools-work)
@@ -29,7 +29,7 @@ Every tool is also reachable from a per-category page that lists the whole set:
 
 - [AI Write](https://easyworktools.online/categories/ai-write/) - Browser-based text tools for drafting, cleaning, summarizing and checking copy. All tools run locally in your browser — no hosted language model is called. (54 tools)
 - [Image Tools](https://easyworktools.online/categories/image/) - Resize, convert, compress, edit and inspect images online. Everything runs in your browser, so your photos never leave your device. (46 tools)
-- [PDF Tools](https://easyworktools.online/categories/pdf/) - Convert, merge, split, compress, reorder, and watermark PDF files free in your browser—no account, no uploads, and nothing to install. (42 tools)
+- [PDF Tools](https://easyworktools.online/categories/pdf/) - Convert, merge, split, compress, reorder, and watermark PDF files free in your browser—no account, no uploads, and nothing to install. (43 tools)
 - [Developer Tools](https://easyworktools.online/categories/developer/) - Format, encode, decode, validate and generate the things developers need constantly: JSON, Base64, JWT, regex, hashes and slugs. (19 tools)
 - [SEO Tools](https://easyworktools.online/categories/seo/) - Check and improve page SEO with free generators for meta tags, schema markup, sitemaps and robots.txt, plus on-page analysis. (14 tools)
 - [Text Tools](https://easyworktools.online/categories/text/) - Count, clean, reformat, compare and extract text with fast utilities for lists, line endings, letter case and word statistics. (12 tools)
@@ -163,7 +163,7 @@ Browse all tools: https://easyworktools.online/tools/
 - [TIFF to SVG Converter](https://easyworktools.online/tools/tiff-to-svg/) - Trace TIFF scans and artwork into real SVG vector shapes online, free and in your browser.
 - [WEBP to AVIF Converter](https://easyworktools.online/tools/webp-to-avif/) - Convert WebP images to the even smaller AVIF format. Free, private, in your browser.
 
-### PDF (42)
+### PDF (43)
 
 - [Add Images to PDF](https://easyworktools.online/tools/pdf-add-images/) - Add JPG, PNG or WebP images to an existing PDF as extra pages - at the end or after any page number, sized to match the document or to each image.
 - [Add Page Numbers to PDF](https://easyworktools.online/tools/pdf-page-numbers/) - Add page numbers to a PDF online for free. Choose the position, starting number, font size and format, preview page 1, then download
@@ -181,6 +181,7 @@ Browse all tools: https://easyworktools.online/tools/
 - [JPG to PDF](https://easyworktools.online/tools/jpg-to-pdf/) - Convert JPG and JPEG images into one PDF, one photo per page, with A4 or fit-to-image sizing. Free, private and fully in your browser
 - [Merge PDF](https://easyworktools.online/tools/pdf-merge/) - Combine multiple PDF files into one document online for free. Add PDFs, arrange the order, then merge and download, all in your browser.
 - [PDF Booklet Maker](https://easyworktools.online/tools/pdf-booklet/) - Create printable PDF booklets online free. Automatic saddle-stitch 2-up page imposition with blank-page padding, sheet size, and fold margin.
+- [PDF Color Page Splitter](https://easyworktools.online/tools/pdf-color-page-splitter/) - Separate color and black-and-white pages into two PDFs for printing. Keep duplex sheets together, review thumbnails and follow a stacking checklist.
 - [PDF Compressor](https://easyworktools.online/tools/pdf-compressor/) - Compress PDF files online for free to reduce file size for email, uploads and storage limits. Adjust the compression level and download the smaller PDF instantly.
 - [PDF Editor — Edit PDF Files Online | EasyWorkTools](https://easyworktools.online/tools/pdf-editor/) - Edit PDF files online for free right in your browser. Add or change PDF text, sign documents, insert images, highlight, whiteout, and organize pages privately.
 - [PDF Flatten](https://easyworktools.online/tools/pdf-flatten/) - Flatten PDF online free. Convert interactive form fields, annotations, and transparent layers into static non-editable PDF pages in your browser.
@@ -254,7 +255,7 @@ Browse all tools: https://easyworktools.online/tools/
 - [BTU to kWh Converter](https://easyworktools.online/tools/btu-to-kwh/) - Free BTU to kWh converter. Convert 1 kWh to BTU, BTU in kWh, MJ to J and other energy values with exact factors.
 - [Celsius to Fahrenheit Converter](https://easyworktools.online/tools/celsius-to-fahrenheit/) - Free Celsius to Fahrenheit converter with the exact ×9/5 + 32 formula. Convert 0°C, 100°C, 11°C, 13°F and any temperature instantly.
 - [Centipoise to Pascal-Second Converter](https://easyworktools.online/tools/cp-to-pa-s/) - Free centipoise to pascal-second converter. Convert 1 cP to Pa·s, cP to mPa·s and Poise values for fluids accurately.
-- [CM to Feet Converter](https://easyworktools.online/tools/cm-to-feet/) - Free cm to feet and inches converter. See 174 cm in feet, 179 cm into foot, 160 cm to feet and reverse feet-to-cm conversions instantly.
+- [CM to Feet Converter](https://easyworktools.online/tools/cm-to-feet/) - Convert cm to feet and inches or decimal feet. See how 174 cm becomes 5 ft 8.5 in and round heights for forms that accept whole inches.
 - [CM to Inches Converter](https://easyworktools.online/tools/cm-to-inches/) - Free cm to inches converter with exact 2.54 cm per inch factor. Convert 12 cm, 160 cm, 174 cm and any value, or switch to inches to cm instantly.
 - [Cubic Inches to CC Converter](https://easyworktools.online/tools/cubic-inches-to-cc/) - Free cubic inches to cc converter using the exact 16.387064 factor. Convert 427 cubic inch to cc, 1 ci to mL and reverse cubic-centimetre values instantly.
 - [Cups to Tablespoons Converter](https://easyworktools.online/tools/cups-to-tablespoons/) - Free cups to tablespoons converter. See how many tbsp are in 3/4 cup, convert tablespoons to teaspoons and switch between US cups and millilitres.
@@ -265,20 +266,20 @@ Browse all tools: https://easyworktools.online/tools/
 - [Grams to Pounds Converter](https://easyworktools.online/tools/grams-to-pounds/) - Free grams to pounds converter. Convert 2000 grams to pounds, 450 g to lbs and reverse pound-to-gram values instantly with exact factors.
 - [Hex to Binary Converter](https://easyworktools.online/tools/hex-to-binary/) - Free hex to binary converter. Convert hex to binary, binary to hexadecimal and values such as 0x137 bin with exact results.
 - [Hex to Decimal Converter](https://easyworktools.online/tools/hex-to-decimal/) - Free hex to decimal converter. Convert hexadec to decimal, decimal to hex, binary to decimal and octal values instantly.
-- [Horsepower to Kilowatts Converter](https://easyworktools.online/tools/hp-to-kw/) - Free horsepower to kilowatts converter. Convert 1 hp to kW, kW to hp and BTU per hour with exact mechanical horsepower factor.
+- [Horsepower to Kilowatts Converter](https://easyworktools.online/tools/hp-to-kw/) - 1 mechanical hp equals 0.7457 kW. Compare mechanical hp with metric PS, convert kW back to hp and check which rating your motor uses.
 - [Inches to Feet Converter](https://easyworktools.online/tools/inches-to-feet/) - Free inches to feet converter with exact 12 inches per foot factor. Convert 98 inches to feet, 1 inch in feet and reverse feet-to-inches instantly.
 - [kg/m³ to g/cm³ Converter](https://easyworktools.online/tools/kg-m3-to-g-cm3/) - Free kg/m3 to g/cm3 converter. Convert 1000 kg/m3 to g/cm3, lb/ft3 and density values used in science and engineering.
 - [KHz to Hz Converter](https://easyworktools.online/tools/khz-to-hz/) - Free kHz to Hz converter. Convert khz en hz, MHz to Hz, frequency to wavelength inputs and radio frequencies instantly.
 - [Kilobits to Megabytes Converter](https://easyworktools.online/tools/kb-to-mb/) - Free kilobits to megabytes converter. See how many kbits in a MB, convert kilobytes to MB and understand bit-vs-byte notation instantly.
-- [Knots to MPH Converter](https://easyworktools.online/tools/knots-to-mph/) - Free knots to mph converter with exact 1.150779 mph per knot factor. Convert 10 knots, 100 knots and mph back to knots instantly.
-- [L/100km to MPG Converter](https://easyworktools.online/tools/fuel-l100km-to-mpg/) - Free L/100km to MPG converter. Convert 6 L/100km to US MPG, UK MPG and reverse fuel-economy figures with exact formulas.
+- [Knots to MPH Converter](https://easyworktools.online/tools/knots-to-mph/) - Convert knots (kts) to mph and back. Check 28, 38 and 65 knots in miles per hour for wind reports and boat speeds.
+- [L/100km to MPG Converter](https://easyworktools.online/tools/fuel-l100km-to-mpg/) - 7 L/100 km equals 33.60 US MPG or 40.35 UK MPG. Convert fuel consumption either way and check whether your figure is in km/L or L/100 km.
 - [LBS to KG Converter](https://easyworktools.online/tools/lbs-to-kg/) - Free lbs to kg and kg to lbs converter with the exact 0.45359237 kg per pound factor. Convert 157 lbs, 65 kg, 37 lbs and more instantly.
 - [Liters to Gallons Converter (US)](https://easyworktools.online/tools/liters-to-gallons/) - Free liters to US gallons converter. Convert 50 litres to gallons, 1 gallon to litres and more with the exact 3.785411784 L per US gal factor.
 - [Liters to Milliliters Converter](https://easyworktools.online/tools/liters-to-milliliters/) - Free liters to milliliters converter. Convert 1 L to mL, 0.5 L to mL and reverse values instantly with the exact 1000 factor.
 - [Liters to UK Gallons Converter](https://easyworktools.online/tools/liters-to-uk-gallons/) - Free litres to UK gallons converter using the exact 4.54609 L per imperial gallon factor. Convert 10 litres, 1 UK gallon and more instantly.
 - [LPM to GPM Converter](https://easyworktools.online/tools/lpm-to-gpm/) - Free LPM to GPM converter. Convert lpm to gpm us, gpm to ltr/min, cfm to m3/h and flow rates with exact volume factors.
-- [Mbps to MB/s Converter](https://easyworktools.online/tools/mbps-to-mbs/) - Free Mbps to MB/s converter. See that 100 Mbps is 12.5 MB/s and convert kbps, Gbps and binary byte rates accurately.
-- [Miles to KM Converter](https://easyworktools.online/tools/miles-to-km/) - Free miles to km converter and km to miles converter. Convert 14 miles, 1 mile, 10 km and any distance with the exact 1.609344 factor.
+- [Mbps to MB/s Converter](https://easyworktools.online/tools/mbps-to-mbs/) - Convert Mbps to MB/s. At 100 Mbps you can transfer up to 12.5 MB per second. Calculate how many MB arrive in a minute and estimate file download time.
+- [Miles to KM Converter](https://easyworktools.online/tools/miles-to-km/) - Convert miles to kilometers and back. Check a 5 km route, a 10-mile trip or a 13.1-mile run with the exact international mile.
 - [ML to OZ Converter (US & UK)](https://easyworktools.online/tools/ml-to-oz/) - Free ml to oz converter with separate US and UK fluid ounce standards. Convert 400 ml to oz, 800 ml to oz and fluid ounces to millilitres instantly.
 - [MM to Inches Converter](https://easyworktools.online/tools/mm-to-inches/) - Free mm to inches converter using the exact 25.4 mm per inch factor. Convert 22 mm, 9 mm, 4 inches and fractional inches to millimeters instantly.
 - [MPa to PSI Converter](https://easyworktools.online/tools/mpa-to-psi/) - Free MPa to PSI converter. Convert m pascal to psi, psi to mpa, 1 MPa to PSI and MPa to ksi with exact pressure factors.
