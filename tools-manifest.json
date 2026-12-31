@@ -853,6 +853,19 @@
     "category": "Converter Tools"
   },
   {
+    "title": "Certificate Batch Verifier",
+    "description": "Compare names and registration IDs inside PDF certificates with an Excel or CSV roster. Find missing, repeated and mismatched records before sending.",
+    "url": "tools/certificate-batch-verifier/",
+    "iconKey": "pdf-meta",
+    "tags": [
+      "batch certificate checker",
+      "match PDF names to Excel",
+      "certificate spelling check",
+      "missing certificates"
+    ],
+    "category": "PDF Tools"
+  },
+  {
     "title": "Chart Maker",
     "description": "Make bar, line, area, pie and doughnut charts from pasted or CSV data and download them as PNG, free in your browser.",
     "url": "tools/chart-maker/",
@@ -3285,6 +3298,19 @@
       "webp to pdf converter free"
     ],
     "category": "PDF Tools"
+  },
+  {
+    "title": "WhatsApp Poll to Excel",
+    "description": "Turn WhatsApp poll screenshots into an editable voter list. Combine overlapping screenshots, compare a roster and export Excel or CSV in your browser.",
+    "url": "tools/whatsapp-poll-to-excel/",
+    "iconKey": "json-csv",
+    "tags": [
+      "whatsapp poll to excel",
+      "export poll votes",
+      "poll screenshot to csv",
+      "poll attendance tracker"
+    ],
+    "category": "Utility Tools"
   },
   {
     "title": "Word & Character Counter",

@@ -149,15 +149,16 @@ test('middleware: preview requests preserve the requested path and query', async
   assert.equal(seenUrl, url);
 });
 
-test('only PDF Editor HTML permits the PDFium WebAssembly compiler', async () => {
+test('PDF Editor and OCR pages permit WebAssembly without enabling JS eval', async () => {
   const policy = "default-src 'self'; script-src 'self' https://example.org; object-src 'none'";
-  for (const path of ['/tools/pdf-editor/', '/tools/pdf-editor/index.html', '/tools/pdf-protect/', '/']) {
+  const allowed = ['/tools/pdf-editor/', '/tools/pdf-editor/index.html', '/tools/whatsapp-poll-to-excel/', '/tools/certificate-batch-verifier/'];
+  for (const path of [...allowed, '/tools/pdf-protect/', '/tools/whatsapp-poll-to-excel/other/', '/']) {
     const { context } = contextFor(CANONICAL + path);
     context.next = async () => new Response('<body>test</body>', {
       headers: { 'content-type': 'text/html', 'content-security-policy': policy }
     });
     const response = await onRequest(context);
-    const expected = path.startsWith('/tools/pdf-editor/')
+    const expected = allowed.includes(path)
       ? policy.replace('script-src ', "script-src 'wasm-unsafe-eval' ")
       : policy;
     assert.equal(response.headers.get('content-security-policy'), expected);

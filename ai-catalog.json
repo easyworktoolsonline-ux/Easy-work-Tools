@@ -4,7 +4,7 @@
   "url": "https://easyworktools.online/",
   "description": "Free browser-based tools for everyday digital work. Text, image, PDF and developer utilities that mostly run in the visitor browser, with a short list of what does leave it published at https://easyworktools.online/security",
   "version": "1.0.0",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "operator": {
     "name": "EasyWorkTools.online",
     "email": "info@easyworktools.online"
@@ -18,7 +18,7 @@
     "cookies": "See https://easyworktools.online/cookies"
   },
   "counts": {
-    "tools": 247,
+    "tools": 249,
     "articles": 133
   },
   "indexes": {
@@ -1397,6 +1397,27 @@
         "1 degree fahrenheit to celsius",
         "116 f to c",
         "celsius conversion"
+      ],
+      "pricing": "free",
+      "browserOnly": true,
+      "requiresAccount": false,
+      "requiresUpload": false,
+      "structuredData": [
+        "BreadcrumbList",
+        "SoftwareApplication",
+        "FAQPage"
+      ]
+    },
+    {
+      "name": "Certificate Batch Verifier",
+      "url": "https://easyworktools.online/tools/certificate-batch-verifier/",
+      "description": "Compare names and registration IDs inside PDF certificates with an Excel or CSV roster. Find missing, repeated and mismatched records before sending.",
+      "category": "PDF Tools",
+      "keywords": [
+        "batch certificate checker",
+        "match PDF names to Excel",
+        "certificate spelling check",
+        "missing certificates"
       ],
       "pricing": "free",
       "browserOnly": true,
@@ -5263,6 +5284,27 @@
         "webp to pdf",
         "convert webp to pdf online",
         "webp to pdf converter free"
+      ],
+      "pricing": "free",
+      "browserOnly": true,
+      "requiresAccount": false,
+      "requiresUpload": false,
+      "structuredData": [
+        "BreadcrumbList",
+        "SoftwareApplication",
+        "FAQPage"
+      ]
+    },
+    {
+      "name": "WhatsApp Poll to Excel",
+      "url": "https://easyworktools.online/tools/whatsapp-poll-to-excel/",
+      "description": "Turn WhatsApp poll screenshots into an editable voter list. Combine overlapping screenshots, compare a roster and export Excel or CSV in your browser.",
+      "category": "Utility Tools",
+      "keywords": [
+        "whatsapp poll to excel",
+        "export poll votes",
+        "poll screenshot to csv",
+        "poll attendance tracker"
       ],
       "pricing": "free",
       "browserOnly": true,
