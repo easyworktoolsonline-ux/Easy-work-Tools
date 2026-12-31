@@ -137,15 +137,28 @@
     document.head.appendChild(script);
   }
 
-  /* feedback-config.js is deferred; read it after the document has loaded. */
-  if (document.readyState === 'complete' || document.readyState === 'interactive') {
+  function prepareChallenge() {
     readConfig();
-    startTurnstile();
-  } else {
-    window.addEventListener('DOMContentLoaded', function () {
-      readConfig();
+    if (!tsSiteKey || !window.IntersectionObserver) {
       startTurnstile();
-    });
+      return;
+    }
+    // Keep verification mandatory but defer the third-party frame until needed.
+    var observer = new window.IntersectionObserver(function (entries) {
+      if (entries.some(function (entry) { return entry.isIntersecting; })) activate();
+    }, { rootMargin: '600px' });
+    function activate() {
+      observer.disconnect();
+      form.removeEventListener('focusin', activate);
+      startTurnstile();
+    }
+    observer.observe(form);
+    form.addEventListener('focusin', activate);
+  }
+  if (document.readyState === 'loading') {
+    window.addEventListener('DOMContentLoaded', prepareChallenge);
+  } else {
+    prepareChallenge();
   }
 
   function normalize(value, max) {

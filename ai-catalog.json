@@ -4,7 +4,7 @@
   "url": "https://easyworktools.online/",
   "description": "Free browser-based tools for everyday digital work. Text, image, PDF and developer utilities that mostly run in the visitor browser, with a short list of what does leave it published at https://easyworktools.online/security",
   "version": "1.0.0",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "operator": {
     "name": "EasyWorkTools.online",
     "email": "info@easyworktools.online"
@@ -18,7 +18,7 @@
     "cookies": "See https://easyworktools.online/cookies"
   },
   "counts": {
-    "tools": 249,
+    "tools": 250,
     "articles": 133
   },
   "indexes": {
@@ -1454,7 +1454,7 @@
     {
       "name": "CM to Feet Converter",
       "url": "https://easyworktools.online/tools/cm-to-feet/",
-      "description": "Free cm to feet and inches converter. See 174 cm in feet, 179 cm into foot, 160 cm to feet and reverse feet-to-cm conversions instantly.",
+      "description": "Convert cm to feet and inches or decimal feet. See how 174 cm becomes 5 ft 8.5 in and round heights for forms that accept whole inches.",
       "category": "Converter Tools",
       "keywords": [
         "cm to feet",
@@ -1899,7 +1899,7 @@
     {
       "name": "L/100km to MPG Converter",
       "url": "https://easyworktools.online/tools/fuel-l100km-to-mpg/",
-      "description": "Free L/100km to MPG converter. Convert 6 L/100km to US MPG, UK MPG and reverse fuel-economy figures with exact formulas.",
+      "description": "7 L/100 km equals 33.60 US MPG or 40.35 UK MPG. Convert fuel consumption either way and check whether your figure is in km/L or L/100 km.",
       "category": "Converter Tools",
       "keywords": [
         "ltr/100km to mpg",
@@ -2159,7 +2159,7 @@
     {
       "name": "Horsepower to Kilowatts Converter",
       "url": "https://easyworktools.online/tools/hp-to-kw/",
-      "description": "Free horsepower to kilowatts converter. Convert 1 hp to kW, kW to hp and BTU per hour with exact mechanical horsepower factor.",
+      "description": "1 mechanical hp equals 0.7457 kW. Compare mechanical hp with metric PS, convert kW back to hp and check which rating your motor uses.",
       "category": "Converter Tools",
       "keywords": [
         "horsepower to kilowatts",
@@ -2931,7 +2931,7 @@
     {
       "name": "Knots to MPH Converter",
       "url": "https://easyworktools.online/tools/knots-to-mph/",
-      "description": "Free knots to mph converter with exact 1.150779 mph per knot factor. Convert 10 knots, 100 knots and mph back to knots instantly.",
+      "description": "Convert knots (kts) to mph and back. Check 28, 38 and 65 knots in miles per hour for wind reports and boat speeds.",
       "category": "Converter Tools",
       "keywords": [
         "knots to mph",
@@ -3194,7 +3194,7 @@
     {
       "name": "Mbps to MB/s Converter",
       "url": "https://easyworktools.online/tools/mbps-to-mbs/",
-      "description": "Free Mbps to MB/s converter. See that 100 Mbps is 12.5 MB/s and convert kbps, Gbps and binary byte rates accurately.",
+      "description": "Convert Mbps to MB/s. At 100 Mbps you can transfer up to 12.5 MB per second. Calculate how many MB arrive in a minute and estimate file download time.",
       "category": "Converter Tools",
       "keywords": [
         "mbps to MB/s",
@@ -3259,7 +3259,7 @@
     {
       "name": "Miles to KM Converter",
       "url": "https://easyworktools.online/tools/miles-to-km/",
-      "description": "Free miles to km converter and km to miles converter. Convert 14 miles, 1 mile, 10 km and any distance with the exact 1.609344 factor.",
+      "description": "Convert miles to kilometers and back. Check a 5 km route, a 10-mile trip or a 13.1-mile run with the exact international mile.",
       "category": "Converter Tools",
       "keywords": [
         "miles to km",
@@ -3569,6 +3569,27 @@
         "saddle stitch",
         "2-up imposition",
         "print booklet"
+      ],
+      "pricing": "free",
+      "browserOnly": true,
+      "requiresAccount": false,
+      "requiresUpload": false,
+      "structuredData": [
+        "BreadcrumbList",
+        "SoftwareApplication",
+        "FAQPage"
+      ]
+    },
+    {
+      "name": "PDF Color Page Splitter",
+      "url": "https://easyworktools.online/tools/pdf-color-page-splitter/",
+      "description": "Separate color and black-and-white pages into two PDFs for printing. Keep duplex sheets together, review thumbnails and follow a stacking checklist.",
+      "category": "PDF Tools",
+      "keywords": [
+        "split PDF by color",
+        "duplex printing",
+        "separate colour pages",
+        "print order checklist"
       ],
       "pricing": "free",
       "browserOnly": true,

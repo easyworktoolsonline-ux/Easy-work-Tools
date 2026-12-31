@@ -1,0 +1,13 @@
+{
+  "title": "PDF Color Page Splitter",
+  "description": "Separate color and black-and-white pages into two PDFs for printing. Keep duplex sheets together, review thumbnails and follow a stacking checklist.",
+  "tags": [
+    "split PDF by color",
+    "duplex printing",
+    "separate colour pages",
+    "print order checklist"
+  ],
+  "url": "tools/pdf-color-page-splitter/",
+  "iconKey": "pdf-meta",
+  "category": "PDF Tools"
+}
