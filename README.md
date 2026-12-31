@@ -2,6 +2,19 @@
 
 Static website (Cloudflare Pages) with automated tool/blog indexing and deployment.
 
+## Try the live tools
+
+[EasyWorkTools.online](https://easyworktools.online/) publishes browser utilities and practical guides.
+For a quick check after deployment, use synthetic data in these examples.
+
+| Tool | Example | Expected result |
+| --- | --- | --- |
+| [PDF Color Page Splitter](https://easyworktools.online/tools/pdf-color-page-splitter/) | Use a four-page PDF with a blue chart only on page 2. Select double-sided printing. | The color job contains pages 1 and 2. The mono job contains pages 3 and 4. |
+| [WhatsApp Poll to Excel](https://easyworktools.online/tools/whatsapp-poll-to-excel/) | Use a sample poll with two choices. | Compare the exported rows with the original choices. |
+| [Certificate Batch Verifier](https://easyworktools.online/tools/certificate-batch-verifier/) | Compare a sample roster with a certificate containing a different registration ID. | Review the discrepancy before distributing the certificate. |
+
+For data handling and private reporting instructions, see the [security page](https://easyworktools.online/security#report-security).
+
 ## Add a new tool
 
 Create a folder under `tools/`:
@@ -383,27 +396,17 @@ Baseline headers are enforced: `X-Content-Type-Options`, `X-Frame-Options`,
 `Referrer-Policy`, `Permissions-Policy`, `Cross-Origin-Opener-Policy` and
 HSTS.
 
-`Content-Security-Policy` is set in **report-only** mode. The site ships a large
-amount of inline `<script>`, inline `<style>` and several hundred inline event
-handlers (`onclick=...`) across 265 pages, so an enforced policy would need
-either `'unsafe-inline'` anyway or a nonce refactor of every page. Report-only
-means the policy is live and observable in Cloudflare's CSP reports dashboard
-without any risk of breaking a tool, a form or an ad slot.
+The browser enforces the Content Security Policy defined in `_headers`.
+The Pages middleware adds WebAssembly support on selected tool routes.
+Test changes against real page loads, the feedback form and document exports.
 
-The policy already allows everything the site needs: the two vendor origins are
-still whitelisted, so it keeps working after the self-hosting change.
-
-**To move to enforcing mode** (a real project, not a one-line flip):
+**Future hardening**
 
 1. Move every inline `<script>` and `<style>` into same-origin files, or adopt
    per-request nonces.
 2. Replace the ~360 `onclick`/`oninput`/`onchange` attributes with
    `addEventListener` so `'unsafe-inline'` is no longer required in `script-src`.
-3. Watch the Cloudflare CSP report dashboard until it is clean.
-4. Rename `Content-Security-Policy-Report-Only` to `Content-Security-Policy`.
-
-Adding `report-to`/`report-uri` to collect reports into Cloudflare's dashboard
-requires the Pages dashboard toggle, not a header change.
+3. Test stricter directives in report-only mode alongside the enforced baseline before rollout.
 
 HSTS is `max-age=31536000` **without** `includeSubDomains` and **without**
 `preload`. Both should be confirmed against every subdomain before being turned

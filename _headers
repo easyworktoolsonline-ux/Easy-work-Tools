@@ -3,17 +3,8 @@
 # Section 1 - baseline security headers for every page.
 # Section 2 - cache lifetimes for static assets (versioned-ish, never for HTML
 #              or the /api/* endpoints).
-# Section 3 - a Content-Security-Policy in REPORT-ONLY mode.
-#
-# The CSP is report-only on purpose. The site ships a large amount of inline
-# <script> and inline <style>, plus several hundred inline event handlers
-# (onclick=...) across 265 pages, so an enforced policy would need either
-# 'unsafe-inline' anyway or a nonce/hash refactor of every page. Running it in
-# report-only mode means the policy is live and observable through the
-# Cloudflare CSP reports dashboard (Security > CSP) without any risk of
-# breaking a tool, a form or an ad slot.
-# See the "Security" section of README.md for the full inventory and the exact
-# steps required to flip it to enforcing mode.
+# Section 3 - enforced Content-Security-Policy.
+# Keep the public security page consistent with the active policy below.
 #
 # Unused cdnjs / jsdelivr sources and the old script.google.com source were
 # removed after an inventory confirmed no public page loads them. Feedback now
