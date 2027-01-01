@@ -170,8 +170,7 @@
         ]
       }
     </script>
-    <link rel="preload" as="font" type="font/woff2" href="../../assets/fonts/plus-jakarta-sans-latin.woff2" crossorigin>
-    <script type="module" crossorigin src="../../tools/pdf-editor/assets/index-x--wIZgC.js?v=4"></script>
+    <link rel="preload" as="font" type="font/woff2" href="../../assets/fonts/plus-jakarta-sans-latin.woff2" crossorigin fetchpriority="high">
     <!-- The mounted editor uses scoped site styles to avoid global layout overrides. -->
     <noscript><link rel="stylesheet" href="../../assets/styles.css?v=3"></noscript>
     <link rel="stylesheet" crossorigin href="../../tools/pdf-editor/assets/index-C2lVagPW.css">
@@ -1126,7 +1125,7 @@ html[data-theme="dark"] #root main:has([aria-label="PDF editing tools"]) {
 </style>
 <style id="pdf-pre-upload-layout">
 /* The initial heading and uploader are siblings. Scope both to the landing view. */
-#root main:has(> section.pt-7 + div > section:first-child > .max-w-3xl > .border-dashed) {
+#root :is(main, .editor-start):has(> section.pt-7 + div > section:first-child > .max-w-3xl > .border-dashed) {
   --upload-paper: #fff;
   --upload-tint: #f1f5f9;
   --upload-edge: #cbd5e1;
@@ -1275,8 +1274,8 @@ html[data-theme="dark"] #root main:has([aria-label="PDF editing tools"]) {
   src: url(../../tools/pdf-editor/assets/fonts/pacifico-400.woff2) format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
-.editor-intro{min-height:100vh;max-width:680px;margin:auto;padding:clamp(24px,6vw,72px) 20px;line-height:1.65}
-.editor-intro h1{font-size:clamp(24px,4vw,38px);line-height:1.2}
+.editor-intro{max-width:680px;margin:auto;padding:clamp(24px,6vw,72px) 20px;line-height:1.65}
+
 .editor-intro h2{font-size:20px;margin-top:24px}
 .editor-intro p{margin:16px 0}
 </style>
@@ -1297,7 +1296,9 @@ html[data-theme="dark"] #root main:has([aria-label="PDF editing tools"]) {
 <div class="search-panel" id="searchPanel"><div class="container search-inner"><div class="search-meta"><span id="searchStatus">Start typing to search the whole site.</span><button class="search-close" type="button" onclick="closeSearch()">Close ✕</button></div><div class="search-results" id="searchResults"></div></div></div>
 <div class="ad-reserved" aria-hidden="true"></div>
 <main id="main-content" class="main-wrapper">
-    <div id="root"><div class="editor-intro"><h1>PDF Editor — Edit PDF Files Online</h1>
+    <div id="root">
+    <div class="editor-start flex-1 w-full flex flex-col"><section class="w-full bg-white dark:bg-slate-900 px-4 text-center pt-7 pb-6"><h1 class="font-display text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 dark:text-slate-50">Online PDF editor<sup class="ml-1.5 align-super text-[0.45em] font-normal tracking-wide text-slate-800 dark:text-slate-200 select-none">BETA</sup></h1><p class="mt-1.5 text-sm sm:text-base text-slate-500 dark:text-slate-400">Edit PDF files for free. Fill &amp; sign PDF directly in your browser</p></section><div class="w-full"><section class="w-full bg-[#f8fafc] dark:bg-slate-950 py-10 sm:py-16 px-4 sm:px-6 lg:px-8"><div class="max-w-3xl mx-auto"><div class="w-full rounded-2xl border-2 border-dashed transition-colors px-6 py-12 sm:px-12 sm:py-16 text-center bg-white border-[#e5e7eb]"><div class="w-14 h-14 mx-auto mb-5 rounded-xl bg-[#eef2f7] text-[#0f172a] flex items-center justify-center"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-up w-7 h-7" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M12 12v6"></path><path d="m15 15-3-3-3 3"></path></svg></div><h2 class="text-xl sm:text-2xl font-bold text-[#0f172a] mb-2">Upload your PDF file</h2><p class="text-sm sm:text-base text-[#475569] max-w-md mx-auto mb-7 leading-relaxed">Drag and drop your PDF here to edit text, type on a PDF, add images, sign documents, annotate, and organize pages online for free.</p><div class="flex flex-col sm:flex-row items-center justify-center gap-3"><button type="button" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3 rounded-lg bg-[#0f172a] hover:bg-[#1e293b] disabled:opacity-60 text-white font-semibold text-sm sm:text-base transition-colors cursor-pointer whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-black focus-visible:ring-offset-2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-upload w-4 h-4" aria-hidden="true"><path d="M12 3v12"></path><path d="m17 8-5-5-5 5"></path><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path></svg>Upload PDF file</button><button type="button" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg border border-black bg-white hover:bg-[#eef2f7] disabled:opacity-60 text-[#0f172a] font-medium text-sm transition-colors cursor-pointer whitespace-nowrap">Try with sample PDF</button></div><p class="mt-6 text-xs text-[#64748b] flex flex-wrap items-center justify-center gap-x-2.5 gap-y-1"><span class="inline-flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shield-check w-3.5 h-3.5 text-[#0f172a]" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path><path d="m9 12 2 2 4-4"></path></svg>No installation or sign-up</span><span aria-hidden="true">·</span><span>Files stay private on your device</span><span aria-hidden="true">·</span><span>Lossless PDF download</span></p></div></div></section></div></div>
+    <div class="editor-intro">
       <p>Open a PDF to edit existing text, add a signature or place an image. The editor is loading on this device.</p>
       <h2>Before you edit</h2>
       <p>Keep a copy of the original. Try selecting a word in the document first. If the whole page is a scanned image, use Add Text to place a new label over the scan. Edit Text needs selectable text.</p>
@@ -1315,6 +1316,66 @@ html[data-theme="dark"] #root main:has([aria-label="PDF editing tools"]) {
       </details>
       <noscript>Enable JavaScript to open the editor.</noscript>
     </div></div>
+<script type="module" crossorigin src="../../tools/pdf-editor/assets/index-x--wIZgC.js?v=4" fetchpriority="low" id="editor-module"></script>
+<script>
+(() => {
+  // Keep the picker alive if React mounts while a native file dialog is open.
+  const root = document.getElementById('root');
+  const initial = root.querySelector('.editor-start');
+  const drop = initial.querySelector('.border-dashed');
+  const [upload, sample] = drop.querySelectorAll('button');
+  const picker = document.createElement('input');
+  const module = document.getElementById('editor-module');
+  module.addEventListener('error', () => {
+    upload.disabled = true;
+    upload.textContent = 'Editor failed to load';
+    sample.disabled = false;
+    sample.textContent = 'Reload page';
+    sample.onclick = () => location.reload();
+  });
+  picker.type = 'file';
+  picker.accept = 'application/pdf,.pdf';
+
+  function openWhenReady(file) {
+    if (initial.isConnected) {
+      module.fetchPriority = 'high';
+      upload.disabled = sample.disabled = true;
+      (file ? upload : sample).textContent = 'Opening PDF...';
+      const observer = new MutationObserver(() => {
+        if (initial.isConnected) return;
+        observer.disconnect();
+        openWhenReady(file);
+      });
+      observer.observe(root, { childList: true });
+      return;
+    }
+    const panel = root.querySelector('section .border-dashed');
+    if (!panel) return;
+    if (!file) {
+      panel.querySelectorAll('button')[1].click();
+      return;
+    }
+    const input = panel.querySelector('input[type=file]');
+    const transfer = new DataTransfer();
+    transfer.items.add(file);
+    input.files = transfer.files;
+    input.dispatchEvent(new Event('change', { bubbles: true }));
+  }
+  picker.onchange = () => {
+    if (picker.files.length) openWhenReady(picker.files[0]);
+  };
+  upload.onclick = () => {
+    module.fetchPriority = 'high';
+    picker.click();
+  };
+  sample.onclick = () => openWhenReady(null);
+  drop.ondragover = event => event.preventDefault();
+  drop.ondrop = event => {
+    event.preventDefault();
+    if (!upload.disabled && event.dataTransfer.files.length) openWhenReady(event.dataTransfer.files[0]);
+  };
+})();
+</script>
 </main>
 <div class="ad-reserved" aria-hidden="true"></div>
 <footer class="site-footer">
