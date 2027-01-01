@@ -1316,11 +1316,23 @@ html[data-theme="dark"] #root main:has([aria-label="PDF editing tools"]) {
       </details>
       <noscript>Enable JavaScript to open the editor.</noscript>
     </div></div>
-<script type="module" crossorigin src="../../tools/pdf-editor/assets/index-x--wIZgC.js?v=4" fetchpriority="low" id="editor-module"></script>
+<script type="module" crossorigin src="../../tools/pdf-editor/assets/index-x--wIZgC.js?v=5" fetchpriority="low" id="editor-module"></script>
 <script>
 (() => {
   // Keep the picker alive if React mounts while a native file dialog is open.
   const root = document.getElementById('root');
+  // Warm the engine during file selection, including after React replaces the panel.
+  function prepareEngine(event) {
+    if (!event.target.closest('section .border-dashed')) return;
+    const link = document.createElement('link');
+    link.rel = 'modulepreload';
+    link.href = '../../tools/pdf-editor/assets/pdf-engine-v1.js';
+    document.head.appendChild(link);
+    root.removeEventListener('click', prepareEngine, true);
+    root.removeEventListener('dragenter', prepareEngine, true);
+  }
+  root.addEventListener('click', prepareEngine, true);
+  root.addEventListener('dragenter', prepareEngine, true);
   const initial = root.querySelector('.editor-start');
   const drop = initial.querySelector('.border-dashed');
   const [upload, sample] = drop.querySelectorAll('button');
