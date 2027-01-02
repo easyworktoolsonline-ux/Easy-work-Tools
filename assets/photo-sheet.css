@@ -1,0 +1,15 @@
+#sheetKit{margin-top:24px;overflow-wrap:anywhere}
+#sheetKit .drop{background:var(--wash);padding:22px 12px}
+#sheetKit .drop:focus-within{outline:3px solid var(--accent)}
+#sheetKit .settings,#sheetKit .portrait{display:flex;gap:12px;flex-wrap:wrap;align-items:end;margin:14px 0}
+#sheetKit .portrait,#sheetKit details{border:1px solid var(--edge);border-radius:14px;padding:14px}
+#sheetKit summary{cursor:pointer;font-weight:700}
+#sheetKit label:not(.drop){display:grid;gap:4px;flex:1 1 124px;font-weight:600;min-width:0}
+#sheetKit input[type=number],#sheetKit select{background:var(--paper);color:var(--ink);min-height:44px;border:1px solid var(--edge);border-radius:10px;padding:8px;width:100%;font:inherit;box-sizing:border-box}
+#sheetKit .portrait strong{width:100%}
+#sheetKit .portrait canvas{width:60px;height:auto}
+#pagesPreview{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:16px;margin-bottom:18px}
+#pagesPreview canvas{width:100%;max-width:350px;border:1px solid var(--edge);margin:auto}
+#sheetKit .brow{flex-wrap:wrap}
+#sheetKit button:disabled{opacity:.55;cursor:default}
+#sheetNotice{color:var(--ink);font-weight:700}

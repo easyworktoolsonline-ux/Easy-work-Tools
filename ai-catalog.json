@@ -18,7 +18,7 @@
     "cookies": "See https://easyworktools.online/cookies"
   },
   "counts": {
-    "tools": 251,
+    "tools": 252,
     "articles": 133
   },
   "indexes": {
@@ -3459,6 +3459,27 @@
         "mph to pace",
         "running pace converter",
         "min mile to mph"
+      ],
+      "pricing": "free",
+      "browserOnly": true,
+      "requiresAccount": false,
+      "requiresUpload": false,
+      "structuredData": [
+        "BreadcrumbList",
+        "SoftwareApplication",
+        "FAQPage"
+      ]
+    },
+    {
+      "name": "Passport Photo Print Sheet",
+      "url": "https://easyworktools.online/tools/passport-photo-print-sheet/",
+      "description": "Arrange multiple passport photos on 4×6, A4 or Letter paper. Mix photo sizes, preview each sheet and correct printer scaling with a 50 mm test before PDF export.",
+      "category": "Image Tools",
+      "keywords": [
+        "passport photo print sheet",
+        "2x2 photos on 4x6",
+        "35x45 mm photo",
+        "print size correction"
       ],
       "pricing": "free",
       "browserOnly": true,

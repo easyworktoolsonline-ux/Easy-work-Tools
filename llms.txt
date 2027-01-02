@@ -4,7 +4,7 @@
 > developer utilities that mostly run in the visitor's browser, with a short and
 > specific list of what does leave it.
 
-EasyWorkTools.online is a static site of 251 free online tools and 133
+EasyWorkTools.online is a static site of 252 free online tools and 133
 how-to guides. Most tools run client-side: the text, images and files you use are
 not uploaded, and there is no account or paywall. A small number of features do
 contact a server - the Thumbnail Downloader sends the link you paste to this site
@@ -16,7 +16,7 @@ See https://easyworktools.online/security for the exact details.
 
 ## Index
 
-- [Tools](#tools) - 251 utilities, listed by category
+- [Tools](#tools) - 252 utilities, listed by category
 - [Guides](#guides) - 133 how-to guides
 - [Legal and informational pages](#legal-and-informational-pages)
 - [How the tools work](#how-the-tools-work)
@@ -28,7 +28,7 @@ See https://easyworktools.online/security for the exact details.
 Every tool is also reachable from a per-category page that lists the whole set:
 
 - [AI Write](https://easyworktools.online/categories/ai-write/) - Browser-based text tools for drafting, cleaning, summarizing and checking copy. All tools run locally in your browser — no hosted language model is called. (54 tools)
-- [Image Tools](https://easyworktools.online/categories/image/) - Resize, convert, compress, edit and inspect images online. Everything runs in your browser, so your photos never leave your device. (47 tools)
+- [Image Tools](https://easyworktools.online/categories/image/) - Resize, convert, compress, edit and inspect images online. Everything runs in your browser, so your photos never leave your device. (48 tools)
 - [PDF Tools](https://easyworktools.online/categories/pdf/) - Convert, merge, split, compress, reorder, and watermark PDF files free in your browser—no account, no uploads, and nothing to install. (43 tools)
 - [Developer Tools](https://easyworktools.online/categories/developer/) - Format, encode, decode, validate and generate the things developers need constantly: JSON, Base64, JWT, regex, hashes and slugs. (19 tools)
 - [SEO Tools](https://easyworktools.online/categories/seo/) - Check and improve page SEO with free generators for meta tags, schema markup, sitemaps and robots.txt, plus on-page analysis. (14 tools)
@@ -114,7 +114,7 @@ Browse all tools: https://easyworktools.online/tools/
 - [Text Sorter & Line Counter](https://easyworktools.online/tools/text-sorter-line-counter/) - Sort lines of text alphabetically, numerically or by length online for free, with a live line count. Ascending or descending order, case-insensitive option included.
 - [Word & Character Counter](https://easyworktools.online/tools/word-character-counter/) - Count words, characters, sentences, paragraphs, reading time, speaking time and unique words online for free, plus quick checks against common character limits.
 
-### Image (47)
+### Image (48)
 
 - [Chart Maker](https://easyworktools.online/tools/chart-maker/) - Make bar, line, area, pie and doughnut charts from pasted or CSV data and download them as PNG, free in your browser.
 - [Easy Image Resizer](https://easyworktools.online/tools/easy-image-resizer/) - Resize and edit images online for free in your browser.
@@ -149,6 +149,7 @@ Browse all tools: https://easyworktools.online/tools/
 - [JPG to TIFF Converter](https://easyworktools.online/tools/jpg-to-tiff/) - Convert JPG images to TIFF online for free, uncompressed or LZW.
 - [Make Background Transparent](https://easyworktools.online/tools/make-background-transparent/) - Click a colour to make it transparent and save a PNG, free in your browser.
 - [Meme Generator](https://easyworktools.online/tools/meme-generator/) - Free online Meme Generator. Add top and bottom outlined meme text to any JPG, PNG, or WebP image and download watermark-free PNG.
+- [Passport Photo Print Sheet](https://easyworktools.online/tools/passport-photo-print-sheet/) - Arrange multiple passport photos on 4×6, A4 or Letter paper. Mix photo sizes, preview each sheet and correct printer scaling with a 50 mm test before PDF export.
 - [Photo and Signature Resizer](https://easyworktools.online/tools/photo-signature-resizer/) - Crop a photo and signature from one scan or two images. Set separate pixel dimensions and KB limits, preview both JPEGs and download each file in your browser.
 - [PNG to AVIF Converter](https://easyworktools.online/tools/png-to-avif/) - Convert PNG images to AVIF and keep transparency. Free, private, in your browser.
 - [PNG to EPS Converter](https://easyworktools.online/tools/png-to-eps/) - Convert PNG images to EPS (Encapsulated PostScript) online for free.
