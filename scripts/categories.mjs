@@ -96,7 +96,7 @@ export const CATEGORIES = [
     subs: [
       {
         slug: 'resize-crop', label: 'Resize & Crop', tools: [
-          '/tools/easy-image-resizer/', '/tools/image-crop-rotate/', '/tools/image-splitter/',
+          '/tools/easy-image-resizer/', '/tools/photo-signature-resizer/', '/tools/image-crop-rotate/', '/tools/image-splitter/',
           '/tools/image-dimensions-checker/', '/tools/image-border-rounded/'
         ]
       },

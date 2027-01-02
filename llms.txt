@@ -4,7 +4,7 @@
 > developer utilities that mostly run in the visitor's browser, with a short and
 > specific list of what does leave it.
 
-EasyWorkTools.online is a static site of 250 free online tools and 133
+EasyWorkTools.online is a static site of 251 free online tools and 133
 how-to guides. Most tools run client-side: the text, images and files you use are
 not uploaded, and there is no account or paywall. A small number of features do
 contact a server - the Thumbnail Downloader sends the link you paste to this site
@@ -16,7 +16,7 @@ See https://easyworktools.online/security for the exact details.
 
 ## Index
 
-- [Tools](#tools) - 250 utilities, listed by category
+- [Tools](#tools) - 251 utilities, listed by category
 - [Guides](#guides) - 133 how-to guides
 - [Legal and informational pages](#legal-and-informational-pages)
 - [How the tools work](#how-the-tools-work)
@@ -28,7 +28,7 @@ See https://easyworktools.online/security for the exact details.
 Every tool is also reachable from a per-category page that lists the whole set:
 
 - [AI Write](https://easyworktools.online/categories/ai-write/) - Browser-based text tools for drafting, cleaning, summarizing and checking copy. All tools run locally in your browser — no hosted language model is called. (54 tools)
-- [Image Tools](https://easyworktools.online/categories/image/) - Resize, convert, compress, edit and inspect images online. Everything runs in your browser, so your photos never leave your device. (46 tools)
+- [Image Tools](https://easyworktools.online/categories/image/) - Resize, convert, compress, edit and inspect images online. Everything runs in your browser, so your photos never leave your device. (47 tools)
 - [PDF Tools](https://easyworktools.online/categories/pdf/) - Convert, merge, split, compress, reorder, and watermark PDF files free in your browser—no account, no uploads, and nothing to install. (43 tools)
 - [Developer Tools](https://easyworktools.online/categories/developer/) - Format, encode, decode, validate and generate the things developers need constantly: JSON, Base64, JWT, regex, hashes and slugs. (19 tools)
 - [SEO Tools](https://easyworktools.online/categories/seo/) - Check and improve page SEO with free generators for meta tags, schema markup, sitemaps and robots.txt, plus on-page analysis. (14 tools)
@@ -60,7 +60,7 @@ Browse all tools: https://easyworktools.online/tools/
 - [Business Slogan Generator](https://easyworktools.online/tools/ai-write/business-slogan-generator/) - Build short slogan and tagline ideas from a keyword using rule-based patterns.
 - [Cold Email Writer](https://easyworktools.online/tools/ai-write/cold-email-writer/) - Fill a cold-email template with your goal, recipient and context. A starting draft you edit yourself.
 - [Content Brief Generator](https://easyworktools.online/tools/ai-write/content-brief-generator/) - Build a content brief covering goals, audience, keywords and structure. Runs locally in your browser.
-- [Content Improver](https://easyworktools.online/tools/ai-write/content-improver/) - Run rule-based checks and substitutions to improve clarity and consistency. Edit the result yourself.
+- [Content Improver](https://easyworktools.online/tools/ai-write/content-improver/) - Improve a draft and compare word count, sentence length and reading ease before and after editing. Find long sentences and possible passive wording in your browser.
 - [Content Paraphraser](https://easyworktools.online/tools/ai-write/content-paraphraser/) - Reword text with rule-based substitutions while keeping the original meaning. Browser-based only.
 - [Content Planner](https://easyworktools.online/tools/ai-write/content-planner/) - Organize topics and formats into a simple content plan you can export. All work stays in your browser.
 - [Content Shortener](https://easyworktools.online/tools/ai-write/content-shortener/) - Condense text to a target length using rule-based trimming. Review the shortened result.
@@ -91,7 +91,7 @@ Browse all tools: https://easyworktools.online/tools/
 - [Story Generator](https://easyworktools.online/tools/ai-write/story-generator/) - Build a story scaffold with characters, setting and plot prompts. You write the narrative.
 - [Summarize YouTube](https://easyworktools.online/tools/ai-write/summarize-youtube/) - Build a video-summary template from information you paste. This tool does not fetch or watch YouTube videos.
 - [TikTok Script Writer](https://easyworktools.online/tools/ai-write/tiktok-script-writer/) - Build a short-form script outline with hook, scenes and call to action.
-- [Title Rewriter](https://easyworktools.online/tools/ai-write/title-rewriter/) - Rewrite titles with rule-based transforms to create clearer headline options.
+- [Title Rewriter](https://easyworktools.online/tools/ai-write/title-rewriter/) - Rewrite a title into 5, 8 or 12 headline options. Compare character counts with the original and choose a version that matches your article. No signup.
 - [Tone of Voice](https://easyworktools.online/tools/ai-write/tone-of-voice/) - Score your text against six tone targets and suggest rule-based adjustments.
 - [Translate](https://easyworktools.online/tools/ai-write/translate/) - Look up words and phrases in a built-in dictionary. This is a phrase dictionary, not a neural translator.
 - [Trivia Generator](https://easyworktools.online/tools/ai-write/trivia-generator/) - Build a quiz shell with questions and option placeholders. You supply the correct answers.
@@ -114,7 +114,7 @@ Browse all tools: https://easyworktools.online/tools/
 - [Text Sorter & Line Counter](https://easyworktools.online/tools/text-sorter-line-counter/) - Sort lines of text alphabetically, numerically or by length online for free, with a live line count. Ascending or descending order, case-insensitive option included.
 - [Word & Character Counter](https://easyworktools.online/tools/word-character-counter/) - Count words, characters, sentences, paragraphs, reading time, speaking time and unique words online for free, plus quick checks against common character limits.
 
-### Image (46)
+### Image (47)
 
 - [Chart Maker](https://easyworktools.online/tools/chart-maker/) - Make bar, line, area, pie and doughnut charts from pasted or CSV data and download them as PNG, free in your browser.
 - [Easy Image Resizer](https://easyworktools.online/tools/easy-image-resizer/) - Resize and edit images online for free in your browser.
@@ -149,6 +149,7 @@ Browse all tools: https://easyworktools.online/tools/
 - [JPG to TIFF Converter](https://easyworktools.online/tools/jpg-to-tiff/) - Convert JPG images to TIFF online for free, uncompressed or LZW.
 - [Make Background Transparent](https://easyworktools.online/tools/make-background-transparent/) - Click a colour to make it transparent and save a PNG, free in your browser.
 - [Meme Generator](https://easyworktools.online/tools/meme-generator/) - Free online Meme Generator. Add top and bottom outlined meme text to any JPG, PNG, or WebP image and download watermark-free PNG.
+- [Photo and Signature Resizer](https://easyworktools.online/tools/photo-signature-resizer/) - Crop a photo and signature from one scan or two images. Set separate pixel dimensions and KB limits, preview both JPEGs and download each file in your browser.
 - [PNG to AVIF Converter](https://easyworktools.online/tools/png-to-avif/) - Convert PNG images to AVIF and keep transparency. Free, private, in your browser.
 - [PNG to EPS Converter](https://easyworktools.online/tools/png-to-eps/) - Convert PNG images to EPS (Encapsulated PostScript) online for free.
 - [PNG to GIF Converter](https://easyworktools.online/tools/png-to-gif/) - Convert PNG images to GIF online for free, keeping transparency, or build an animated GIF.
@@ -281,7 +282,7 @@ Browse all tools: https://easyworktools.online/tools/
 - [Mbps to MB/s Converter](https://easyworktools.online/tools/mbps-to-mbs/) - Convert Mbps to MB/s. At 100 Mbps you can transfer up to 12.5 MB per second. Calculate how many MB arrive in a minute and estimate file download time.
 - [Miles to KM Converter](https://easyworktools.online/tools/miles-to-km/) - Convert miles to kilometers and back. Check a 5 km route, a 10-mile trip or a 13.1-mile run with the exact international mile.
 - [ML to OZ Converter (US & UK)](https://easyworktools.online/tools/ml-to-oz/) - Free ml to oz converter with separate US and UK fluid ounce standards. Convert 400 ml to oz, 800 ml to oz and fluid ounces to millilitres instantly.
-- [MM to Inches Converter](https://easyworktools.online/tools/mm-to-inches/) - Free mm to inches converter using the exact 25.4 mm per inch factor. Convert 22 mm, 9 mm, 4 inches and fractional inches to millimeters instantly.
+- [MM to Inches Converter](https://easyworktools.online/tools/mm-to-inches/) - Convert mm to inches as decimals and ruler fractions. Round to the nearest 1/8, 1/16, 1/32 or 1/64 inch and see the rounding difference in millimeters.
 - [MPa to PSI Converter](https://easyworktools.online/tools/mpa-to-psi/) - Free MPa to PSI converter. Convert m pascal to psi, psi to mpa, 1 MPa to PSI and MPa to ksi with exact pressure factors.
 - [MPH to KPH Converter](https://easyworktools.online/tools/mph-to-kph/) - Free mph to kph converter using the exact 1.609344 factor. Convert 60 mph to km/h, 100 km/h to mph and any road speed instantly.
 - [Newtons to Pounds-Force Converter](https://easyworktools.online/tools/newtons-to-pounds-force/) - Free newtons to pounds-force converter. Convert kN to lbf, n in lb, 1 kN to lbf and lbf to newtons with exact force factors.

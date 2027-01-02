@@ -1,6 +1,6 @@
 {
   "title": "Content Improver",
-  "description": "Run rule-based checks and substitutions to improve clarity and consistency. Edit the result yourself.",
+  "description": "Improve a draft and compare word count, sentence length and reading ease before and after editing. Find long sentences and possible passive wording in your browser.",
   "iconKey": "find-replace",
   "tags": [
     "ai write",

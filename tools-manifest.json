@@ -222,7 +222,7 @@
   },
   {
     "title": "Content Improver",
-    "description": "Run rule-based checks and substitutions to improve clarity and consistency. Edit the result yourself.",
+    "description": "Improve a draft and compare word count, sentence length and reading ease before and after editing. Find long sentences and possible passive wording in your browser.",
     "url": "tools/ai-write/content-improver/",
     "iconKey": "find-replace",
     "tags": [
@@ -625,7 +625,7 @@
   },
   {
     "title": "Title Rewriter",
-    "description": "Rewrite titles with rule-based transforms to create clearer headline options.",
+    "description": "Rewrite a title into 5, 8 or 12 headline options. Compare character counts with the original and choose a version that matches your article. No signup.",
     "url": "tools/ai-write/title-rewriter/",
     "iconKey": "meta-tag",
     "tags": [
@@ -2045,7 +2045,7 @@
   },
   {
     "title": "MM to Inches Converter",
-    "description": "Free mm to inches converter using the exact 25.4 mm per inch factor. Convert 22 mm, 9 mm, 4 inches and fractional inches to millimeters instantly.",
+    "description": "Convert mm to inches as decimals and ruler fractions. Round to the nearest 1/8, 1/16, 1/32 or 1/64 inch and see the rounding difference in millimeters.",
     "url": "tools/mm-to-inches/",
     "iconKey": "unit",
     "tags": [
@@ -2659,6 +2659,19 @@
       "percentage decrease"
     ],
     "category": "Calculator Tools"
+  },
+  {
+    "title": "Photo and Signature Resizer",
+    "description": "Crop a photo and signature from one scan or two images. Set separate pixel dimensions and KB limits, preview both JPEGs and download each file in your browser.",
+    "url": "tools/photo-signature-resizer/",
+    "iconKey": "image",
+    "tags": [
+      "photo resizer in KB",
+      "resize image to 20KB",
+      "signature resizer",
+      "photo and signature from one scan"
+    ],
+    "category": "Image Tools"
   },
   {
     "title": "Pixels to Inches Converter",

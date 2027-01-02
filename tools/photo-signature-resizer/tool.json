@@ -1,0 +1,13 @@
+{
+  "title": "Photo and Signature Resizer",
+  "description": "Crop a photo and signature from one scan or two images. Set separate pixel dimensions and KB limits, preview both JPEGs and download each file in your browser.",
+  "tags": [
+    "photo resizer in KB",
+    "resize image to 20KB",
+    "signature resizer",
+    "photo and signature from one scan"
+  ],
+  "url": "tools/photo-signature-resizer/",
+  "iconKey": "image",
+  "category": "Image Tools"
+}
