@@ -2155,6 +2155,19 @@
     "category": "Converter Tools"
   },
   {
+    "title": "Passport Photo Print Sheet",
+    "description": "Arrange multiple passport photos on 4×6, A4 or Letter paper. Mix photo sizes, preview each sheet and correct printer scaling with a 50 mm test before PDF export.",
+    "url": "tools/passport-photo-print-sheet/",
+    "iconKey": "image",
+    "tags": [
+      "passport photo print sheet",
+      "2x2 photos on 4x6",
+      "35x45 mm photo",
+      "print size correction"
+    ],
+    "category": "Image Tools"
+  },
+  {
     "title": "Password Generator",
     "description": "Generate strong, random passwords online for free with a live strength meter.",
     "url": "tools/password-generator/",
