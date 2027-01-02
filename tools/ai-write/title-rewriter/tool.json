@@ -1,6 +1,6 @@
 {
   "title": "Title Rewriter",
-  "description": "Rewrite titles with rule-based transforms to create clearer headline options.",
+  "description": "Rewrite a title into 5, 8 or 12 headline options. Compare character counts with the original and choose a version that matches your article. No signup.",
   "iconKey": "meta-tag",
   "tags": [
     "ai write",

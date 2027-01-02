@@ -1,0 +1,23 @@
+#cropKit{margin-top:24px;overflow-wrap:anywhere}
+#cropKit .drop{margin:14px 0;padding:24px 10px;background:var(--wash)}
+#cropKit .drop:focus-within,#cropKit .source:focus-within{outline:3px solid var(--accent)}
+#cropKit .cropPair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+#cropKit section{border:1px solid var(--edge);border-radius:18px;padding:clamp(12px,2vw,22px);min-width:0}
+#cropKit h2{font-size:21px;margin:0 0 12px;color:var(--ink)}
+#cropKit .source{position:relative;display:block;text-align:center;background:var(--wash);border-radius:10px;padding:12px;font-weight:750;cursor:pointer}
+#cropKit .cropFields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 12px;margin-top:14px}
+#cropKit label{font-weight:650;min-width:0}
+#cropKit input{box-sizing:border-box}
+#cropKit .sizeChoices{display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:13px}
+#cropKit .sizeChoices button{min-height:36px;flex:1;padding:6px}
+#cropKit .sizeChoices [aria-pressed=true]{color:var(--cat-btn-fg);background:var(--cat-btn-bg)}
+#cropKit .cropStage{height:230px;background:var(--wash);border-radius:12px;margin:14px 0;display:flex;align-items:center;justify-content:center;padding:12px;color:var(--hint)}
+#cropKit canvas{display:block;max-width:100%;max-height:100%;width:auto;height:auto;touch-action:none;cursor:move;outline:2px solid var(--accent)}
+#cropKit input[type=range]{min-height:26px;margin:0;padding:0;accent-color:var(--accent)}
+#cropKit .position label{display:grid;grid-template-columns:84px 1fr;align-items:center;gap:6px;margin:9px 0;font-size:13px}
+#cropKit .cropState{font-size:14px;margin:16px 0 10px}
+#cropKit .btn-primary,#cropKit .ready a{width:100%;box-sizing:border-box}
+#cropKit .ready{margin-top:16px;padding:12px;background:var(--wash);border-radius:12px}
+#cropKit .ready img{max-height:200px;max-width:100%;display:block;margin:0 auto 12px}
+#cropKit .ready a{display:block;color:var(--accent);text-align:center;font-weight:800;padding:10px;text-decoration:underline}
+@media(max-width:740px){#cropKit .cropPair{grid-template-columns:minmax(0,1fr)}}

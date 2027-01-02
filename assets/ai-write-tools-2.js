@@ -1884,11 +1884,11 @@
       run: function (text, opts) {
         var t = need(text).trim();
         var n = parseInt(opts.count, 10) || 8;
-        var kp = keyphrases(t, 3);
-        var topic = kp[0] || toSlug(t).split('-')[0] || 'this';
+        var action = t.replace(/^how to\s+/i, '').replace(/[?.!]+$/, '');
+        var topic = action.length <= 70 ? action : (keyphrases(action, 3)[0] || action);
         var forms = [
           titleCase(topic) + ': A Practical Guide',
-          'How to ' + t.replace(/[?]$/, ''),
+          /^how to\s+/i.test(t) ? 'How to ' + action + ' Step by Step' : 'How to ' + action,
           titleCase(topic) + ' - What Actually Works',
           'The Complete Guide to ' + titleCase(topic),
           'Everything You Need to Know About ' + titleCase(topic),
@@ -1904,13 +1904,13 @@
         forms.slice(0, n).forEach(function (title, i) {
           var len = title.length;
           out.push((i + 1) + '. ' + title);
-          out.push('   [' + len + ' chars - ' + (len > 60 ? 'truncated in SERP' : len < 30 ? 'short, but fine' : 'good') + ']');
+          out.push('   [' + len + ' chars - ' + (len > 60 ? 'may be clipped' : len < 30 ? 'short' : 'medium length') + ']');
         });
         out.push('');
         out.push('WHAT MAKES A TITLE WORK');
         out.push('---------------------');
-        out.push('• Front-load the keyword. The first 50 characters are what show on mobile.');
-        out.push('• A number makes it concrete: "5 Ways" beats "Ways".');
+        out.push('• Put the subject early. Visible length depends on screen width.');
+        out.push('• Use a number only when the article contains that many items.');
         out.push('• Say the benefit, not the category. "Cut Your PDF Size" beats "PDF Tools".');
         out.push('• Title case for most content, sentence case for news-like topics.');
         out.push('• Avoid clickbait. It raises click-through and destroys bounce rate, and readers remember.');

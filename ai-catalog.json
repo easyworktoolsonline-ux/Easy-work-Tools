@@ -4,7 +4,7 @@
   "url": "https://easyworktools.online/",
   "description": "Free browser-based tools for everyday digital work. Text, image, PDF and developer utilities that mostly run in the visitor browser, with a short list of what does leave it published at https://easyworktools.online/security",
   "version": "1.0.0",
-  "updated": "2026-12-31",
+  "updated": "2027-01-02",
   "operator": {
     "name": "EasyWorkTools.online",
     "email": "info@easyworktools.online"
@@ -18,7 +18,7 @@
     "cookies": "See https://easyworktools.online/cookies"
   },
   "counts": {
-    "tools": 250,
+    "tools": 251,
     "articles": 133
   },
   "indexes": {
@@ -393,7 +393,7 @@
     {
       "name": "Content Improver",
       "url": "https://easyworktools.online/tools/ai-write/content-improver/",
-      "description": "Run rule-based checks and substitutions to improve clarity and consistency. Edit the result yourself.",
+      "description": "Improve a draft and compare word count, sentence length and reading ease before and after editing. Find long sentences and possible passive wording in your browser.",
       "category": "AI Write",
       "keywords": [
         "ai write",
@@ -1046,7 +1046,7 @@
     {
       "name": "Title Rewriter",
       "url": "https://easyworktools.online/tools/ai-write/title-rewriter/",
-      "description": "Rewrite titles with rule-based transforms to create clearer headline options.",
+      "description": "Rewrite a title into 5, 8 or 12 headline options. Compare character counts with the original and choose a version that matches your article. No signup.",
       "category": "AI Write",
       "keywords": [
         "ai write",
@@ -3305,7 +3305,7 @@
     {
       "name": "MM to Inches Converter",
       "url": "https://easyworktools.online/tools/mm-to-inches/",
-      "description": "Free mm to inches converter using the exact 25.4 mm per inch factor. Convert 22 mm, 9 mm, 4 inches and fractional inches to millimeters instantly.",
+      "description": "Convert mm to inches as decimals and ruler fractions. Round to the nearest 1/8, 1/16, 1/32 or 1/64 inch and see the rounding difference in millimeters.",
       "category": "Converter Tools",
       "keywords": [
         "mm to inches",
@@ -4275,6 +4275,27 @@
         "SoftwareApplication",
         "FAQPage",
         "HowTo"
+      ]
+    },
+    {
+      "name": "Photo and Signature Resizer",
+      "url": "https://easyworktools.online/tools/photo-signature-resizer/",
+      "description": "Crop a photo and signature from one scan or two images. Set separate pixel dimensions and KB limits, preview both JPEGs and download each file in your browser.",
+      "category": "Image Tools",
+      "keywords": [
+        "photo resizer in KB",
+        "resize image to 20KB",
+        "signature resizer",
+        "photo and signature from one scan"
+      ],
+      "pricing": "free",
+      "browserOnly": true,
+      "requiresAccount": false,
+      "requiresUpload": false,
+      "structuredData": [
+        "BreadcrumbList",
+        "SoftwareApplication",
+        "FAQPage"
       ]
     },
     {
