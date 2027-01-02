@@ -4,23 +4,23 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="index,follow">
-<meta name="description" content="Compress a PDF for email or an upload limit. Check the output size and review the saved document before sharing.">
+<meta name="description" content="Compress scanned PDFs for 200 KB, 500 KB or a custom upload limit. Check the exact file size and keep the original page dimensions in your browser.">
 <meta name="keywords" content="pdf compressor, compress pdf online, reduce pdf file size, shrink pdf free, pdf size reducer">
 <link rel="canonical" href="https://easyworktools.online/tools/pdf-compressor/">
 <link rel="icon" type="image/png" sizes="192x192" href="../../assets/favicon-192.png"><link rel="icon" type="image/png" sizes="48x48" href="../../assets/favicon-48.png"><link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png"><link rel="icon" type="image/png" sizes="16x16" href="../../assets/favicon-16.png"><link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg"><link rel="shortcut icon" href="../../assets/favicon.ico"><link rel="apple-touch-icon" sizes="180x180" href="../../assets/apple-touch-icon.png">
-<meta property="og:title" content="PDF Compressor - Reduce PDF File Size | EasyWorkTools.online">
-<meta property="og:description" content="Compress a PDF for email or an upload limit. Check the output size and review the saved document before sharing.">
+<meta property="og:title" content="PDF Compressor – Set a KB Limit for Scans | EasyWorkTools">
+<meta property="og:description" content="Compress scanned PDFs for 200 KB, 500 KB or a custom upload limit. Check the exact file size and keep the original page dimensions in your browser.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://easyworktools.online/tools/pdf-compressor/">
 <meta property="og:site_name" content="EasyWorkTools.online">
 <meta property="og:image" content="https://easyworktools.online/assets/easyworktools-og.png">
 <meta property="og:image:width" content="2400"><meta property="og:image:height" content="1260">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="PDF Compressor - Reduce PDF File Size | EasyWorkTools.online">
-<meta name="twitter:description" content="Compress a PDF for email or an upload limit. Check the output size and review the saved document before sharing.">
+<meta name="twitter:title" content="PDF Compressor – Set a KB Limit for Scans | EasyWorkTools">
+<meta name="twitter:description" content="Compress scanned PDFs for 200 KB, 500 KB or a custom upload limit. Check the exact file size and keep the original page dimensions in your browser.">
 <meta name="twitter:image" content="https://easyworktools.online/assets/easyworktools-og.png">
 
-<title>PDF Compressor - Reduce PDF File Size | EasyWorkTools.online</title>
+<title>PDF Compressor – Set a KB Limit for Scans | EasyWorkTools</title>
 
 
 
@@ -258,6 +258,7 @@ input[type=file]{display:none}
 .pw-check input{width:17px;height:17px;accent-color:#111827}
 
 .json-toolbar{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:14px;align-items:center}
+html[data-theme="dark"] #levelSelect,html[data-theme="dark"] #limitKB{background:var(--card-bg);color:var(--text-main);border-color:var(--border)}
 .json-select{border:1px solid var(--border);border-radius:10px;padding:9px 12px;font-size:12.5px;font-weight:700;background:#fff;color:var(--black)}
 .json-grid{display:grid;grid-template-columns:1fr;gap:16px}
 @media(min-width:900px){.json-grid{grid-template-columns:1fr 1fr}}
@@ -394,17 +395,22 @@ input[type=file]{display:none}
     <section class="tool-hero" aria-labelledby="toolTitle">
 <h1 id="toolTitle">PDF Compressor</h1>
 <div class="direct-answer"><p><strong>A PDF compressor shrinks a PDF's file size so it fits under email attachment or upload-form limits — re-rendering each page at your chosen quality, entirely in your browser.</strong></p></div>
-<p class="lede">Shrink a PDF's file size so it fits under email attachment or upload-form limits. The tool re-renders each page at your chosen quality and rebuilds a smaller PDF, entirely in your browser.</p>
+<p class="lede">Compress scanned pages in your browser. Choose a quality level or set an upload limit in KB. Page dimensions stay the same.</p>
       <div class="json-toolbar">
         <select class="json-select" id="levelSelect" aria-label="Compression level">
           <option value="high">High compression (smallest file)</option>
           <option value="medium" selected>Medium compression (balanced)</option>
           <option value="low">Low compression (best quality)</option>
+          <option value="target">Fit an upload limit</option>
         </select>
+        <label id="limitField" hidden>Maximum KB
+          <input type="number" class="json-select" id="limitKB" aria-label="Maximum KB" min="1" max="1000000" step="1" value="500" required style="width:9em">
+        </label>
         <label style="display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;cursor:pointer;padding:6px 10px;border:1px solid var(--border);border-radius:10px;background:var(--card-bg);color:var(--text-main)" for="grayscaleCheck"><input type="checkbox" id="grayscaleCheck"> Grayscale (Save Ink)</label>
         <button class="btn-primary" type="button" id="compressBtn" disabled>Compress PDF</button>
         <button class="btn-ghost" type="button" id="clearBtn">Clear</button>
       </div>
+      <p style="font-size:14px">Compressed pages become images. Text selection, interactive forms, links and digital signatures will be lost. Keep the original.</p>
       <div class="dropzone" id="dropzone" tabindex="0" role="button" aria-label="Upload a PDF file to compress">
         <strong>Drop a PDF file here or click to browse</strong>
         <span>Works best on PDFs with photos, scans or large images</span>
@@ -419,14 +425,14 @@ input[type=file]{display:none}
     <section class="tool-seo-content" aria-labelledby="seoHeading">
     <div class="seo-inner">
     <h2 id="seoHeading">Compress a PDF to a Smaller File Size</h2>
-    <p>PDFs full of scanned pages or high-resolution photos can quickly outgrow email attachment limits or upload-form caps. This tool renders each page in your browser, re-encodes it as a compressed image at your chosen quality, and rebuilds a new, much smaller PDF — no software installation or account required.</p>
+    <p>PDFs full of scanned pages or high-resolution photos can quickly outgrow email attachment limits or upload-form caps. This tool renders each page in your browser, re-encodes it as a compressed image at your chosen quality, and checks whether the new PDF saves space — no software installation or account required.</p>
 
     <h3>How to use the PDF Compressor online</h3>
     <ol>
       <li>Drop your PDF into the upload area.</li>
-      <li>Choose a compression level: high for the smallest file, low if you want to preserve more detail.</li>
+      <li>Choose a quality level or select <strong>Fit an upload limit</strong>. For a 200 KB cap enter 200. The tool checks the final PDF against 200,000 bytes.</li>
       <li>Click <b>Compress PDF</b> and wait while each page is processed.</li>
-      <li>Compare the before/after file size, then download the compressed PDF.</li>
+      <li>Check the byte count and download the result. If the file is over the limit, split it only when the recipient accepts multiple files.</li>
     </ol>
 
     <h3>How this compressor works</h3>
@@ -516,7 +522,21 @@ input[type=file]{display:none}
 function $(id){return document.getElementById(id)}
 var dropzone=$("dropzone"),fileInput=$("fileInput"),statusMsg=$("statusMsg"),resultGrid=$("resultGrid");
 var compressBtn=$("compressBtn"),clearBtn=$("clearBtn"),levelSelect=$("levelSelect"),grayscaleCheck=$("grayscaleCheck");
-var pdfFile=null;
+var pdfFile=null, revision=0, downloadURL=null;
+var limitField=$("limitField"), limitKB=$("limitKB");
+function invalidate(){
+  revision++;
+  if(downloadURL) URL.revokeObjectURL(downloadURL);
+  downloadURL=null;
+  resultGrid.textContent="";
+  showStatus("");
+  compressBtn.disabled=!pdfFile;
+  limitField.hidden=levelSelect.value!=="target";
+}
+levelSelect.addEventListener("change",invalidate);
+limitKB.addEventListener("input",invalidate);
+grayscaleCheck.addEventListener("change",invalidate);
+
 function showStatus(msg,type){
   if(!msg){statusMsg.classList.remove("show");return}
   statusMsg.textContent=msg;statusMsg.className="status-msg show "+(type||"info");
@@ -524,6 +544,9 @@ function showStatus(msg,type){
 function fmtBytes(n){return n<1024?n+" B":n<1048576?(n/1024).toFixed(1)+" KB":(n/1048576).toFixed(2)+" MB"}
 
 function setFile(f){
+  pdfFile=null;
+  fileInput.value="";
+  invalidate();
   if(!f||f.type!=="application/pdf"){showStatus("Please choose a PDF file.","error");return}
   pdfFile=f;compressBtn.disabled=false;
   resultGrid.textContent='';
@@ -545,65 +568,117 @@ dropzone.addEventListener("drop",function(e){
   EwtLibs.preload("pdf-lib.min.js");EwtLibs.preload("pdf.min.js");
   var f=e.dataTransfer.files&&e.dataTransfer.files[0];if(f)setFile(f);
 });
-clearBtn.addEventListener("click",function(){pdfFile=null;compressBtn.disabled=true;resultGrid.innerHTML="";showStatus("")});
+clearBtn.addEventListener("click",function(){
+  pdfFile=null;
+  fileInput.value="";
+  invalidate();
+});
 
 var LEVELS={high:{scale:1.1,quality:0.45},medium:{scale:1.5,quality:0.65},low:{scale:2,quality:0.82}};
 
-compressBtn.addEventListener("click",async function(){
-  if(!pdfFile){showStatus("Choose a PDF file first.","error");return}
-  // libraries are fetched on first use (see assets/vendor/lazy-libs.js)
-  try{ await Promise.all([need_pdf_lib_min_js(),need_pdf_min_js()]); }
-  catch(e){ showStatus(e.message||"The PDF libraries could not be loaded. Check your connection and try again.","error"); return; }
-  window.pdfjsLib.GlobalWorkerOptions.workerSrc=EwtLibs.url("pdf.worker.min.js");
-  compressBtn.disabled=true;showStatus("Compressing…","info");
-  var cfg=LEVELS[levelSelect.value];
-  (async function(){
+async function encode(srcDoc,cfg,gray,job){
+  const output=await window.PDFLib.PDFDocument.create();
+  for(let n=1;n<=srcDoc.numPages;n++){
+    if(job!==revision) return null;
+    const page=await srcDoc.getPage(n);
+    // Pixel resolution affects the JPEG only. PDF points describe the visible, rotated page.
+    const points=page.getViewport({scale:1});
+    const scale=Math.min(cfg.scale,8192/Math.max(points.width,points.height),
+      Math.sqrt(12000000/(points.width*points.height)));
+    const viewport=page.getViewport({scale});
+    const canvas=document.createElement("canvas");
+    canvas.width=Math.max(1,Math.round(viewport.width));
+    canvas.height=Math.max(1,Math.round(viewport.height));
     try{
-      var originalSize=pdfFile.size;
-      var buf=await pdfFile.arrayBuffer();
-      var srcDoc=await window.pdfjsLib.getDocument({data:buf}).promise;
-      var PDFDocument=window.PDFLib.PDFDocument;
-      var outDoc=await PDFDocument.create();
-      for(var p=1;p<=srcDoc.numPages;p++){
-        var page=await srcDoc.getPage(p);
-        var viewport=page.getViewport({scale:cfg.scale});
-        var canvas=document.createElement("canvas");
-        canvas.width=viewport.width;canvas.height=viewport.height;
-        var ctx=canvas.getContext("2d");
-        await page.render({canvasContext:ctx,viewport:viewport}).promise;
-        if(grayscaleCheck&&grayscaleCheck.checked){
-          var imgData=ctx.getImageData(0,0,canvas.width,canvas.height),d=imgData.data;
-          for(var idx=0;idx<d.length;idx+=4){
-            var g=Math.round(0.299*d[idx]+0.587*d[idx+1]+0.114*d[idx+2]);
-            d[idx]=g;d[idx+1]=g;d[idx+2]=g;
-          }
-          ctx.putImageData(imgData,0,0);
+      const ctx=canvas.getContext("2d");
+      await page.render({canvasContext:ctx,viewport}).promise;
+      if(gray){
+        const pixels=ctx.getImageData(0,0,canvas.width,canvas.height),data=pixels.data;
+        for(let i=0;i<data.length;i+=4){
+          data[i]=data[i+1]=data[i+2]=Math.round(0.299*data[i]+0.587*data[i+1]+0.114*data[i+2]);
         }
-        var jpegUrl=canvas.toDataURL("image/jpeg",cfg.quality);
-        var jpegBytes=await (await fetch(jpegUrl)).arrayBuffer();
-        var img=await outDoc.embedJpg(jpegBytes);
-        var pdfPage=outDoc.addPage([viewport.width,viewport.height]);
-        pdfPage.drawImage(img,{x:0,y:0,width:viewport.width,height:viewport.height});
+        ctx.putImageData(pixels,0,0);
       }
-      var outBytes=await outDoc.save();
-      var blob=new Blob([outBytes],{type:"application/pdf"});
-      var url=URL.createObjectURL(blob);
-      var newSize=outBytes.length;
-      var saved=originalSize>0?Math.round((1-newSize/originalSize)*100):0;
-      resultGrid.textContent='';
-      var row=document.createElement('div');row.className='heic-row';
-      var name=document.createElement('div');name.className='name';name.textContent=pdfFile.name;
-      var size=document.createElement('div');size.className='size';
-      size.textContent='Original: '+fmtBytes(originalSize)+' → Compressed: '+fmtBytes(newSize)+' ('+(saved>0?saved+"% smaller":"larger — try Low compression")+')';
-      var link=document.createElement('a');link.className='btn-download';link.href=url;
-      link.setAttribute('download','easyworktools-compressed.pdf');
-      link.textContent='Download Compressed PDF';
-      row.appendChild(name);row.appendChild(size);row.appendChild(link);
-      resultGrid.appendChild(row);
-      showStatus("Compression complete.","ok");
-    }catch(err){showStatus("Could not compress PDF: "+err.message,"error")}
-    compressBtn.disabled=false;
-  })();
+      const blob=await new Promise(resolve=>canvas.toBlob(resolve,"image/jpeg",cfg.quality));
+      if(!blob) throw Error("Could not encode page "+n);
+      const image=await output.embedJpg(await blob.arrayBuffer());
+      const sheet=output.addPage([points.width,points.height]);
+      sheet.drawImage(image,{x:0,y:0,width:points.width,height:points.height});
+    }finally{
+      canvas.width=canvas.height=0;
+      page.cleanup();
+    }
+  }
+  return output.save();
+}
+
+compressBtn.addEventListener("click",async function(){
+  if(!pdfFile) return;
+  invalidate();
+  const job=revision, file=pdfFile, mode=levelSelect.value, gray=grayscaleCheck.checked;
+  const target=mode==="target";
+  if(target && !limitKB.reportValidity()) return;
+  const cap=target?Number(limitKB.value)*1000:Infinity;
+  const choices=target?[0.30,0.35,0.40,0.45,0.50,0.60,0.70,0.82].map(quality=>({scale:1.1,quality})):[LEVELS[mode]];
+  let task, best=null;
+  compressBtn.disabled=true;
+  try{
+    if(!target || file.size>cap || gray){
+      showStatus("Opening PDF…","info");
+      await Promise.all([need_pdf_lib_min_js(),need_pdf_min_js()]);
+      if(job!==revision) return;
+      window.pdfjsLib.GlobalWorkerOptions.workerSrc=EwtLibs.url("pdf.worker.min.js");
+      const data=await file.arrayBuffer();
+      if(job!==revision) return;
+      task=window.pdfjsLib.getDocument({data});
+      const source=await task.promise;
+      // Search the quality range in at most four passes. Measure the complete PDF each time.
+      let lo=0, hi=choices.length-1, pass=0;
+      while(lo<=hi){
+        if(job!==revision) return;
+        const mid=Math.floor((lo+hi)/2);
+        showStatus(target?"Checking size, pass "+(++pass)+"…":"Compressing…","info");
+        const bytes=await encode(source,choices[mid],gray,job);
+        if(job!==revision || !bytes) return;
+        if(bytes.length<=cap){
+          best=bytes;
+          lo=mid+1;
+        }else{
+          if(!best || bytes.length<best.length) best=bytes;
+          hi=mid-1;
+        }
+      }
+    }
+    const useOriginal=!best || best.length>=file.size;
+    const result=useOriginal?file:new Blob([best],{type:"application/pdf"});
+    const fits=result.size<=cap;
+    const row=document.createElement("div");
+    row.className="heic-row";
+    const name=document.createElement("div");
+    name.className="name";
+    name.textContent=file.name;
+    const size=document.createElement("div");
+    size.className="size";
+    size.textContent=fmtBytes(file.size)+" → "+result.size.toLocaleString()+" bytes"+
+      (target?" / "+cap.toLocaleString()+" bytes":"");
+    const link=document.createElement("a");
+    link.className="btn-download";
+    downloadURL=URL.createObjectURL(result);
+    link.href=downloadURL;
+    link.download=useOriginal?file.name:"easyworktools-compressed.pdf";
+    link.textContent=useOriginal?"Download original":fits?"Download compressed PDF":"Download over-limit PDF";
+    row.append(name,size,link);
+    resultGrid.appendChild(row);
+    const note=useOriginal?" Original kept unchanged."+(gray?" Grayscale was not applied.":""):" Check small text before submitting.";
+    if(!fits) showStatus("Still over the limit. Try a higher limit or split the document if allowed."+note,"error");
+    else if(useOriginal) showStatus((target?"Original already fits.":"Compression would not save space.")+note,"info");
+    else showStatus((target?"Within your limit.":"Compression complete.")+note,"ok");
+  }catch(error){
+    if(job===revision) showStatus("Could not compress PDF: "+error.message,"error");
+  }finally{
+    if(job===revision) compressBtn.disabled=false;
+    if(task) await task.destroy();
+  }
 });
 
 })();
